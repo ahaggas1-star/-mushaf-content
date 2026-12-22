@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:34:03.231Z",
+  "updated_at": "2026-12-22T17:35:51.478Z",
   "total_pages": 604,
-  "automated_final_check_passed": 16,
+  "automated_final_check_passed": 19,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 7,
   "not_started": 578,
   "human_sharia_approved": 0,
   "published": 0,
@@ -21,8 +21,8 @@
       19,
       20
     ],
-    "status": "final_checks_and_independent_review_in_progress",
-    "description": "حُفظت النسخ المصححة ١١–١٦ وجرى التحقق من عدم تغير ٣٦ آية ورقمها؛ الفحص الختامي جار. التحقيق المستقل للصفحات ١٧–٢٠ جار."
+    "status": "final_checks_and_revisions_in_progress",
+    "description": "اجتازت ١١ و١٥ و١٦ الفحص الختامي. ص١٢ اجتاز متنها؛ تحديث توثيقي محدود جارٍ. ١٣–١٤ بانتظار الفحص الختامي، و١٧–٢٠ بانتظار تصحيح الكاتب."
   },
   "pages": [
     {
@@ -167,7 +167,7 @@
     },
     {
       "page": 11,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -175,9 +175,9 @@
         "pages/p0011/sources-v1.md",
         "pages/p0011/independent-review-v1.md",
         "pages/p0011/reviewed-v2.md",
-        "pages/p0011/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0011/verification-v2.md",
+        "pages/p0011/final-check.md"
+      ]
     },
     {
       "page": 12,
@@ -189,9 +189,10 @@
         "pages/p0012/sources-v1.md",
         "pages/p0012/independent-review-v1.md",
         "pages/p0012/reviewed-v2.md",
-        "pages/p0012/verification-v2.md"
+        "pages/p0012/verification-v2.md",
+        "pages/p0012/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "stage": "documentation_correction_pending"
     },
     {
       "page": 13,
@@ -223,7 +224,7 @@
     },
     {
       "page": 15,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -231,13 +232,13 @@
         "pages/p0015/sources-v1.md",
         "pages/p0015/independent-review-v1.md",
         "pages/p0015/reviewed-v2.md",
-        "pages/p0015/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0015/verification-v2.md",
+        "pages/p0015/final-check.md"
+      ]
     },
     {
       "page": 16,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -245,9 +246,9 @@
         "pages/p0016/sources-v1.md",
         "pages/p0016/independent-review-v1.md",
         "pages/p0016/reviewed-v2.md",
-        "pages/p0016/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0016/verification-v2.md",
+        "pages/p0016/final-check.md"
+      ]
     },
     {
       "page": 17,
@@ -256,9 +257,10 @@
       "published": false,
       "files": [
         "pages/p0017/draft-v1.md",
-        "pages/p0017/sources-v1.md"
+        "pages/p0017/sources-v1.md",
+        "pages/p0017/independent-review-v1.md"
       ],
-      "stage": "awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 18,
@@ -267,9 +269,10 @@
       "published": false,
       "files": [
         "pages/p0018/draft-v1.md",
-        "pages/p0018/sources-v1.md"
+        "pages/p0018/sources-v1.md",
+        "pages/p0018/independent-review-v1.md"
       ],
-      "stage": "awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 19,
@@ -278,9 +281,10 @@
       "published": false,
       "files": [
         "pages/p0019/draft-v1.md",
-        "pages/p0019/sources-v1.md"
+        "pages/p0019/sources-v1.md",
+        "pages/p0019/independent-review-v1.md"
       ],
-      "stage": "awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 20,
@@ -289,9 +293,10 @@
       "published": false,
       "files": [
         "pages/p0020/draft-v1.md",
-        "pages/p0020/sources-v1.md"
+        "pages/p0020/sources-v1.md",
+        "pages/p0020/independent-review-v1.md"
       ],
-      "stage": "awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 21,
