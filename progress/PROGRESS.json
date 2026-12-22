@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:44:59.234Z",
+  "updated_at": "2026-12-22T22:46:00.339Z",
   "total_pages": 604,
-  "automated_final_check_passed": 30,
+  "automated_final_check_passed": 36,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 0,
   "not_started": 568,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
     "pages": [
-      21,
-      22,
-      23,
-      24,
-      25,
-      26,
-      27,
-      28,
-      29,
-      30
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40
     ],
-    "status": "final_checks_in_progress",
-    "description": "اجتازت ٢١–٢٤ الفحص الختامي؛ ٢٥–٣٠ في الفحص الختامي."
+    "status": "queued",
+    "description": "أُنجزت الدفعة الثالثة؛ الصفحات ٣١–٤٠ بانتظار بدء الدفعة الرابعة."
   },
   "pages": [
     {
@@ -366,7 +366,7 @@
     },
     {
       "page": 25,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -374,13 +374,13 @@
         "pages/p0025/sources-v1.md",
         "pages/p0025/independent-review-v1.md",
         "pages/p0025/reviewed-v2.md",
-        "pages/p0025/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0025/verification-v2.md",
+        "pages/p0025/final-check.md"
+      ]
     },
     {
       "page": 26,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -388,13 +388,14 @@
         "pages/p0026/sources-v1.md",
         "pages/p0026/independent-review-v1.md",
         "pages/p0026/reviewed-v2.md",
-        "pages/p0026/verification-v2.md"
+        "pages/p0026/verification-v2.md",
+        "pages/p0026/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "مقابلة فروق الوقف في ٢:١٧٠ و٢:١٧٤ مع الطبعة المصورة؛ لا تغيير يدوي."
     },
     {
       "page": 27,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -402,13 +403,13 @@
         "pages/p0027/sources-v1.md",
         "pages/p0027/independent-review-v1.md",
         "pages/p0027/reviewed-v2.md",
-        "pages/p0027/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0027/verification-v2.md",
+        "pages/p0027/final-check.md"
+      ]
     },
     {
       "page": 28,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -416,13 +417,14 @@
         "pages/p0028/sources-v1.md",
         "pages/p0028/independent-review-v1.md",
         "pages/p0028/reviewed-v2.md",
-        "pages/p0028/verification-v2.md"
+        "pages/p0028/verification-v2.md",
+        "pages/p0028/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "مقابلة فرق الوقف بعد لكم في ٢:١٨٤ مع الطبعة المصورة؛ لا تغيير يدوي."
     },
     {
       "page": 29,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -430,13 +432,13 @@
         "pages/p0029/sources-v1.md",
         "pages/p0029/independent-review-v1.md",
         "pages/p0029/reviewed-v2.md",
-        "pages/p0029/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0029/verification-v2.md",
+        "pages/p0029/final-check.md"
+      ]
     },
     {
       "page": 30,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -444,9 +446,10 @@
         "pages/p0030/sources-v1.md",
         "pages/p0030/independent-review-v1.md",
         "pages/p0030/reviewed-v2.md",
-        "pages/p0030/verification-v2.md"
+        "pages/p0030/verification-v2.md",
+        "pages/p0030/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "مقابلة علامتي التعانق U+06DB في ٢:١٩٥ مع الطبعة المصورة؛ لا تغيير يدوي."
     },
     {
       "page": 31,
