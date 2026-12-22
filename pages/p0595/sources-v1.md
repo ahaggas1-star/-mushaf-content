@@ -1,0 +1,36 @@
+# سجل أولي | ص ٥٩٥ | النسخة الأولى
+يرافق mushaf-p0595-draft-v1.md. حالة التحقق هنا تعني مقابلة الكاتب بالنص الرقمي، وتبقى المراجعة المستقلة والشرعية البشرية. لا اعتماد للنشر.
+
+## النص والحدود
+
+نُسخ الرسم والأرقام من الأسطر العربية المضبوطة في [الشمس](https://quran.com/91) ١–١٥ و[الليل](https://quran.com/92) ١–٩ ثم [تكملة العرض](https://quran.com/page/596) من الليل ١٠–١٤. فُصل الرقم بالقوسين عن النص. طابقت أول ٢٣ آية حرفيًا أيضًا [العرض المتاح هنا](https://quran.com/page/595)، وراجعت تسلسل الأرقام في القسمين. المجموع ٢٩. امتداد العرض الرقمي لا يُعتمد لترقيم صفحات المشروع. تنتهي هذه الوحدة بالإنذار، ويتصل به أول ص٥٩٦. المرجع التحريري والنموذج وموضع الأصل من السطر 101096 حتى عنوان الصفحة التالية قُرئت من الملفات المعيّنة في التكليف. لم يُعتمد القديم حجة.
+
+## مواضع التفسير المقابلة
+
+الروابط إلى تيسير الكريم الرحمن للسعدي وتفسير القرآن العظيم لابن كثير وجامع البيان للطبري. الأرقام للسورة والآية. الشرح بالمعنى، والتحقق من ورود الأقوال في التفاسير لا يتضمن تصحيح أسانيد الآثار.
+
+- الشمس ١–٤. الضوء واتباع القمر ومشهد الهلال وجواب القسم [السعدي 91، 1](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya1.html)، [ابن كثير 91، 1](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya1.html)، [ابن كثير 91، 2](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya2.html). جلاء ما على الأرض وتغشية الليل إياها ودلالة الانتظام [السعدي 91، 3](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya3.html)، [السعدي 91، 4](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya4.html). اختير وجه السعدي في الضمير.
+- ٥–٨. اختير في «ما» معنى الذي دون حصر، وبسط الأرض وتسوية النفس على الفطرة وعمومها وتعريف الطريقين [ابن كثير 91، 5](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya5.html)، [ابن كثير 91، 6](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya6.html)، [ابن كثير 91، 7](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya7.html)، [السعدي 91، 7](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya7.html)، [ابن كثير 91، 8](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya8.html). في القدر اعتُمد لفظ مسلم أدناه دون زيادات روايات التفسير.
+- ٩–١٠. تطهير النفس وتنمية الخير والدس وخفض القدر بالمعصية [السعدي 91، 9](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya9.html)، [السعدي 91، 10](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya10.html)، [ابن كثير 91، 9](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya9.html)، [ابن كثير 91، 10](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya10.html). سلك المتن وجه تزكية الإنسان نفسه، وذكر ابن كثير أيضًا وجه تزكية الله لها. طلب التوفيق ثابت بالدعاء مستقلًا.
+- ١١–١٣. الطغيان وتكذيب صالح وقيام العاقر باتفاقهم والتحذير من أذاها ومنع الماء [السعدي 91، 11](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya11.html)، [ابن كثير 91، 11](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya11.html)، [السعدي 91، 12](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya12.html)، [ابن كثير 91، 13](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya13.html). كونها آية وقسمة الشرب [ابن كثير 7، 73](https://quran.ksu.edu.sa/tafseer/katheer/sura7-aya73.html)، [الطبري 26، 155](https://quran.ksu.edu.sa/tafseer/tabary/sura26-aya155.html). تركت تفاصيل نشأتها واسم العاقر.
+- ١٤–١٥. نداء صاحبهم ومباشرته، ونسبة الفعل للجمع لاشتراكهم في القرار، وتعميم العقوبة على المكذبين [ابن كثير 54، 29](https://quran.ksu.edu.sa/tafseer/katheer/sura54-aya29.html)، [السعدي 91، 12](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya12.html)، [ابن كثير 91، 14](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya14.html). استثناء المؤمنين بنص [هود ٦٦](https://quran.com/ar/11/66). عدم خوف الله تبعة الإهلاك اختيار ابن كثير لدلالة السياق، وذكر قولًا آخر يرجع الضمير للعاقر [ابن كثير 91، 15](https://quran.ksu.edu.sa/tafseer/katheer/sura91-aya15.html)، [السعدي 91، 15](https://quran.ksu.edu.sa/tafseer/saadi/sura91-aya15.html).
+- الليل ١–٤. القسم بالزمان وبالخالق على وجه الموصول، وتفاوت العمل وقصده [السعدي 92، 1](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya1.html)، [السعدي 92، 2](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya2.html)، [السعدي 92، 3](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya3.html)، [السعدي 92، 4](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya4.html).
+- ٥–٧. صور العطاء والتقوى [ابن كثير 92، 5](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya5.html)، [السعدي 92، 5](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya5.html). الحسنى عند السعدي التوحيد ومدلوله، وعند ابن كثير أقوال منها الجزاء والخلف، فلا حصر ولا وعد ببديل مالي عاجل [السعدي 92، 6](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya6.html)، [ابن كثير 92، 6](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya6.html). التيسير للخير والجنة [السعدي 92، 7](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya7.html)، [ابن كثير 92، 7](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya7.html).
+- ٨–١١. البخل والاستغناء والتكذيب والخذلان والتيسير لطريق الشر بقدر الله [السعدي 92، 8](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya8.html)، [السعدي 92، 9](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya9.html)، [ابن كثير 92، 10](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya10.html). الموت والسقوط في النار وجهان للتردي وعجز المال عن دفع الهلاك [ابن كثير 92، 11](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya11.html)، [السعدي 92، 11](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya11.html).
+- ١٢–١٤. بيان الحلال والحرام أحد أوجه الهدى، وملك الدارين، وتوقّد النار [ابن كثير 92، 12](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya12.html)، [ابن كثير 92، 13](https://quran.ksu.edu.sa/tafseer/katheer/sura92-aya13.html)، [السعدي 92، 14](https://quran.ksu.edu.sa/tafseer/saadi/sura92-aya14.html).
+
+## الحديث
+
+جميعها صحيحة لإخراجها في الصحيح المحدد. قوبلت بالمتن العربي، والنقل الحرفي لأجزاء منها مع تخفيف الضبط وإضافة الترقيم.
+
+- الشمس ٩–١٠. [صحيح مسلم ٢٧٢٢](https://sunnah.com/muslim:2722) عن زيد بن أرقم، من وسط الدعاء «اللهم آتِ نفسي تقواها، وزكِّها أنت خير من زكّاها، أنت وليُّها ومولاها». لم يقيّد الدعاء بوقت تلاوة السورة.
+- الشمس ٧–٨، بعد شرح التزكية. [صحيح مسلم ٢٦٥٠](https://sunnah.com/muslim:2650) عن عمران بن حصين، آخر الخبر عن رجلين من مزينة وسبق القضاء والاستشهاد بالآيتين، بالمعنى.
+- الشمس ١٢. [صحيح البخاري ٤٩٤٢](https://sunnah.com/bukhari:4942) عن عبد الله بن زمعة، من الخطبة في ذكر الناقة، بالمعنى في عزّه ومنعته في رهطه.
+- الليل ٥–١٠. [صحيح البخاري ٤٩٤٩](https://sunnah.com/bukhari:4949) عن علي. نص السؤال «يا رسول الله، أفلا نتّكل على كتابنا وندع العمل؟» وأول الجواب «اعملوا، فكلٌّ ميسَّر لما خُلق له». سياق الجنازة والمقعدين وبقية الجواب والقراءة بالمعنى. هذا خبر آخر غير سؤال المزنيّين.
+
+## اجتهاد الكاتب وحدود المراجعة
+
+- الطريق والجبل، وتصحيح العتاب أمام الزملاء، وتساوي نفقة الرجلين، وتأجيل ما يحبه المنفق، وتفاوت الرزق والسائل المحتاج أمثلة مفترضة. لا حكم على شخص ولا إلزام فقهي بطريقة معينة للاعتذار.
+- الربط بين حديثي القدر، والاستدلال بتيسير العطاء دون سعة التجارة، وربط دعاء التزكية بالعمل، وطلب خير الدارين تطبيقات للمعنى. لا استنتاج لمآل شخص بعينه.
+- تعذّر فتح صيغ أولية لروابط الجامعة باستعمال s بدل sura، وعولج ذلك بفتح الروابط أعلاه. ولم تفتح مسارات quranpedia.net/surah/1/{3,8}/{91,92} ولا quran.com/ar/26/155 وquran.com/ar/54/29، فاستُعمل الطبري وابن كثير في الموضعين. لا اعتماد على الروابط المتعذرة.
+- للمختص مراجعة تحرير الإلهام والقدر والخذلان، ووجهي التزكية، ودلالة الحسنى والخلف، ونطاق اشتراك ثمود وعقوبتهم، والتردي والوعيد، ومقابلة الرسم بمصحف المشروع قبل الاعتماد. هذه أول نسخة، ولا تصحيحات لاحقة مسجلة عليها.
