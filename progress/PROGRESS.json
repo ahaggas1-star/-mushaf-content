@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:46:00.339Z",
+  "updated_at": "2026-12-22T22:52:14.519Z",
   "total_pages": 604,
   "automated_final_check_passed": 36,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 568,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 558,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -21,8 +21,8 @@
       39,
       40
     ],
-    "status": "queued",
-    "description": "أُنجزت الدفعة الثالثة؛ الصفحات ٣١–٤٠ بانتظار بدء الدفعة الرابعة."
+    "status": "independent_review_in_progress",
+    "description": "حُفظت مسودات ٣١–٤٠ ومصادرها جميعًا، والتحقيق المستقل جارٍ."
   },
   "pages": [
     {
@@ -453,73 +453,113 @@
     },
     {
       "page": 31,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0031/draft-v1.md",
+        "pages/p0031/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 32,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0032/draft-v1.md",
+        "pages/p0032/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 33,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0033/draft-v1.md",
+        "pages/p0033/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 34,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0034/draft-v1.md",
+        "pages/p0034/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 35,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0035/draft-v1.md",
+        "pages/p0035/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 36,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0036/draft-v1.md",
+        "pages/p0036/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 37,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0037/draft-v1.md",
+        "pages/p0037/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 38,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0038/draft-v1.md",
+        "pages/p0038/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 39,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0039/draft-v1.md",
+        "pages/p0039/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 40,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0040/draft-v1.md",
+        "pages/p0040/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 41,
