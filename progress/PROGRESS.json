@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:26:00Z",
+  "updated_at": "2026-12-22T12:34:44Z",
   "total_pages": 604,
-  "automated_final_check_passed": 10,
+  "automated_final_check_passed": 16,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 0,
   "not_started": 588,
   "human_sharia_approved": 0,
   "published": 0,
@@ -21,8 +21,9 @@
       9,
       10
     ],
-    "status": "in_progress",
-    "description": "١–٢ و٥–٦ اجتازت الفحص الآلي؛ ٣–٤ قيد التصحيح؛ ٧–١٠ قيد التحقيق المستقل."
+    "status": "complete",
+    "description": "اجتازت الصفحات ١–١٠ جميع مراحل الفحص الآلي المستقل وحُفظت. في انتظار المراجعة البشرية مع باقي الصفحات.",
+    "manifest": "progress/batches/batch-001.json"
   },
   "pages": [
     {
@@ -55,27 +56,31 @@
     },
     {
       "page": 3,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0003/draft-v1.md",
         "pages/p0003/sources-v1.md",
-        "pages/p0003/independent-review-v1.md"
-      ],
-      "stage": "awaiting_writer_revision"
+        "pages/p0003/independent-review-v1.md",
+        "pages/p0003/reviewed-v2.md",
+        "pages/p0003/verification-v2.md",
+        "pages/p0003/final-check.md"
+      ]
     },
     {
       "page": 4,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0004/draft-v1.md",
         "pages/p0004/sources-v1.md",
-        "pages/p0004/independent-review-v1.md"
-      ],
-      "stage": "awaiting_writer_revision"
+        "pages/p0004/independent-review-v1.md",
+        "pages/p0004/reviewed-v2.md",
+        "pages/p0004/verification-v2.md",
+        "pages/p0004/final-check.md"
+      ]
     },
     {
       "page": 5,
@@ -107,47 +112,59 @@
     },
     {
       "page": 7,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0007/draft-v1.md",
-        "pages/p0007/sources-v1.md"
-      ],
-      "stage": "awaiting_independent_review"
+        "pages/p0007/sources-v1.md",
+        "pages/p0007/independent-review-v1.md",
+        "pages/p0007/reviewed-v2.md",
+        "pages/p0007/verification-v2.md",
+        "pages/p0007/final-check.md"
+      ]
     },
     {
       "page": 8,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0008/draft-v1.md",
-        "pages/p0008/sources-v1.md"
-      ],
-      "stage": "awaiting_independent_review"
+        "pages/p0008/sources-v1.md",
+        "pages/p0008/independent-review-v1.md",
+        "pages/p0008/reviewed-v2.md",
+        "pages/p0008/verification-v2.md",
+        "pages/p0008/final-check.md"
+      ]
     },
     {
       "page": 9,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0009/draft-v1.md",
-        "pages/p0009/sources-v1.md"
-      ],
-      "stage": "awaiting_independent_review"
+        "pages/p0009/sources-v1.md",
+        "pages/p0009/independent-review-v1.md",
+        "pages/p0009/reviewed-v2.md",
+        "pages/p0009/verification-v2.md",
+        "pages/p0009/final-check.md"
+      ]
     },
     {
       "page": 10,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0010/draft-v1.md",
-        "pages/p0010/sources-v1.md"
-      ],
-      "stage": "awaiting_independent_review"
+        "pages/p0010/sources-v1.md",
+        "pages/p0010/independent-review-v1.md",
+        "pages/p0010/reviewed-v2.md",
+        "pages/p0010/verification-v2.md",
+        "pages/p0010/final-check.md"
+      ]
     },
     {
       "page": 11,
