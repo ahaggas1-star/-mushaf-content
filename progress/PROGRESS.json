@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T17:35:51.478Z",
+  "updated_at": "2026-12-22T17:36:46.184Z",
   "total_pages": 604,
-  "automated_final_check_passed": 19,
+  "automated_final_check_passed": 21,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 7,
+  "draft_awaiting_independent_review": 5,
   "not_started": 578,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       20
     ],
     "status": "final_checks_and_revisions_in_progress",
-    "description": "اجتازت ١١ و١٥ و١٦ الفحص الختامي. ص١٢ اجتاز متنها؛ تحديث توثيقي محدود جارٍ. ١٣–١٤ بانتظار الفحص الختامي، و١٧–٢٠ بانتظار تصحيح الكاتب."
+    "description": "اجتازت ١١ و١٣–١٦ الفحص الختامي؛ ص١٢ اجتاز متنها وتحديث توثيقي محدود جارٍ؛ ١٧–٢٠ قيد تصحيح الكاتب."
   },
   "pages": [
     {
@@ -196,7 +196,7 @@
     },
     {
       "page": 13,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -204,13 +204,13 @@
         "pages/p0013/sources-v1.md",
         "pages/p0013/independent-review-v1.md",
         "pages/p0013/reviewed-v2.md",
-        "pages/p0013/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0013/verification-v2.md",
+        "pages/p0013/final-check.md"
+      ]
     },
     {
       "page": 14,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -218,9 +218,9 @@
         "pages/p0014/sources-v1.md",
         "pages/p0014/independent-review-v1.md",
         "pages/p0014/reviewed-v2.md",
-        "pages/p0014/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0014/verification-v2.md",
+        "pages/p0014/final-check.md"
+      ]
     },
     {
       "page": 15,
