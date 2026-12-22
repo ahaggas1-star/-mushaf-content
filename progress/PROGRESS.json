@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T12:15:00Z",
+  "updated_at": "2026-12-22T12:19:00Z",
   "total_pages": 604,
   "automated_final_check_passed": 6,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
-  "not_started": 596,
+  "draft_awaiting_independent_review": 4,
+  "not_started": 594,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       10
     ],
     "status": "in_progress",
-    "description": "حُفظ تقريران مستقلان للصفحتين ١ و٢، وجارٍ التصحيح؛ كتابة ٣–٦ قيد العمل."
+    "description": "الصفحتان ١–٢ بانتظار الفحص الختامي، ٥–٦ بانتظار المراجعة المستقلة، ٣–٤ قيد استئناف الحفظ و٧–٨ قيد الكتابة."
   },
   "pages": [
     {
@@ -33,8 +33,11 @@
       "files": [
         "pages/p0001/draft-v1.md",
         "pages/p0001/sources-v1.md",
-        "pages/p0001/independent-review-v1.md"
-      ]
+        "pages/p0001/independent-review-v1.md",
+        "pages/p0001/reviewed-v2.md",
+        "pages/p0001/verification-v2.md"
+      ],
+      "stage": "awaiting_final_check"
     },
     {
       "page": 2,
@@ -44,8 +47,11 @@
       "files": [
         "pages/p0002/draft-v1.md",
         "pages/p0002/sources-v1.md",
-        "pages/p0002/independent-review-v1.md"
-      ]
+        "pages/p0002/independent-review-v1.md",
+        "pages/p0002/reviewed-v2.md",
+        "pages/p0002/verification-v2.md"
+      ],
+      "stage": "awaiting_final_check"
     },
     {
       "page": 3,
@@ -63,17 +69,25 @@
     },
     {
       "page": 5,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0005/draft-v1.md",
+        "pages/p0005/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 6,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0006/draft-v1.md",
+        "pages/p0006/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 7,
