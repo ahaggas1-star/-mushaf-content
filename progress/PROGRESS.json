@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T22:56:44.102Z",
+  "updated_at": "2026-12-22T23:02:03.233Z",
   "total_pages": 604,
   "automated_final_check_passed": 36,
   "calibration_to_revisit": 0,
@@ -21,8 +21,8 @@
       39,
       40
     ],
-    "status": "revision_in_progress",
-    "description": "حُفظت تقارير التحقيق المستقل ٣١–٤٠ وبدأ التصحيح؛ الصفحة ٣٦ تتطلب إعادة استيراد الآية ٢٢٩ وتصحيح السقط المحرفي قبل اجتياز الفحص."
+    "status": "awaiting_usage_reset",
+    "description": "حُفظت النسخ المصححة ٣١–٤٠. تحقق تطابق ٥١ آية بين النسختين وتصحيح سقط محرف في ٢:٢٢٩؛ الفحص الختامي ينتظر تجدد حد الاستخدام."
   },
   "pages": [
     {
@@ -459,9 +459,11 @@
       "files": [
         "pages/p0031/draft-v1.md",
         "pages/p0031/sources-v1.md",
-        "pages/p0031/independent-review-v1.md"
+        "pages/p0031/independent-review-v1.md",
+        "pages/p0031/reviewed-v2.md",
+        "pages/p0031/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 32,
@@ -471,9 +473,11 @@
       "files": [
         "pages/p0032/draft-v1.md",
         "pages/p0032/sources-v1.md",
-        "pages/p0032/independent-review-v1.md"
+        "pages/p0032/independent-review-v1.md",
+        "pages/p0032/reviewed-v2.md",
+        "pages/p0032/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 33,
@@ -483,9 +487,11 @@
       "files": [
         "pages/p0033/draft-v1.md",
         "pages/p0033/sources-v1.md",
-        "pages/p0033/independent-review-v1.md"
+        "pages/p0033/independent-review-v1.md",
+        "pages/p0033/reviewed-v2.md",
+        "pages/p0033/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 34,
@@ -495,9 +501,11 @@
       "files": [
         "pages/p0034/draft-v1.md",
         "pages/p0034/sources-v1.md",
-        "pages/p0034/independent-review-v1.md"
+        "pages/p0034/independent-review-v1.md",
+        "pages/p0034/reviewed-v2.md",
+        "pages/p0034/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 35,
@@ -507,9 +515,11 @@
       "files": [
         "pages/p0035/draft-v1.md",
         "pages/p0035/sources-v1.md",
-        "pages/p0035/independent-review-v1.md"
+        "pages/p0035/independent-review-v1.md",
+        "pages/p0035/reviewed-v2.md",
+        "pages/p0035/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 36,
@@ -519,10 +529,12 @@
       "files": [
         "pages/p0036/draft-v1.md",
         "pages/p0036/sources-v1.md",
-        "pages/p0036/independent-review-v1.md"
+        "pages/p0036/independent-review-v1.md",
+        "pages/p0036/reviewed-v2.md",
+        "pages/p0036/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
-      "prepublication_note": "سقط U+0653 في ٢:٢٢٩ في المسودة الأولى. يلزم إعادة استيراد الآية كاملة من المتصل والمقابلة المستقلة قبل اجتياز الفحص؛ لا تعديل يدوي."
+      "stage": "revision_saved_final_check_pending",
+      "prepublication_note": "صحح الكاتب سقط U+0653 في ٢:٢٢٩ باستيراد الآية كاملة. تحقق مدير المشروع من أن هذا هو الفرق الوحيد؛ تنتظر النسخة الفحص الختامي المستقل مع المصدر."
     },
     {
       "page": 37,
@@ -532,9 +544,11 @@
       "files": [
         "pages/p0037/draft-v1.md",
         "pages/p0037/sources-v1.md",
-        "pages/p0037/independent-review-v1.md"
+        "pages/p0037/independent-review-v1.md",
+        "pages/p0037/reviewed-v2.md",
+        "pages/p0037/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 38,
@@ -544,9 +558,11 @@
       "files": [
         "pages/p0038/draft-v1.md",
         "pages/p0038/sources-v1.md",
-        "pages/p0038/independent-review-v1.md"
+        "pages/p0038/independent-review-v1.md",
+        "pages/p0038/reviewed-v2.md",
+        "pages/p0038/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 39,
@@ -556,9 +572,11 @@
       "files": [
         "pages/p0039/draft-v1.md",
         "pages/p0039/sources-v1.md",
-        "pages/p0039/independent-review-v1.md"
+        "pages/p0039/independent-review-v1.md",
+        "pages/p0039/reviewed-v2.md",
+        "pages/p0039/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 40,
@@ -568,9 +586,11 @@
       "files": [
         "pages/p0040/draft-v1.md",
         "pages/p0040/sources-v1.md",
-        "pages/p0040/independent-review-v1.md"
+        "pages/p0040/independent-review-v1.md",
+        "pages/p0040/reviewed-v2.md",
+        "pages/p0040/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 41,
