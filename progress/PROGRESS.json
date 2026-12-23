@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T10:24:07.596Z",
+  "updated_at": "2026-12-23T10:37:11.618Z",
   "total_pages": 604,
   "automated_final_check_passed": 66,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 538,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 528,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "pages": [
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71
+    ],
+    "status": "drafts_saved_partial_independent_review",
+    "description": "حُفظت عشر مسودات وسجلات المصادر، وتقريران مستقلان؛ ثماني صفحات تنتظر التحقيق، وصفحتان تنتظران التصحيح."
+  },
   "pages": [
     {
       "page": 1,
@@ -877,73 +892,117 @@
     },
     {
       "page": 62,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0062/draft-v1.md",
+        "pages/p0062/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 63,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0063/draft-v1.md",
+        "pages/p0063/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 64,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0064/draft-v1.md",
+        "pages/p0064/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 65,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0065/draft-v1.md",
+        "pages/p0065/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 66,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0066/draft-v1.md",
+        "pages/p0066/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 67,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0067/draft-v1.md",
+        "pages/p0067/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 68,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0068/draft-v1.md",
+        "pages/p0068/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 69,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0069/draft-v1.md",
+        "pages/p0069/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 70,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0070/independent-review-v1.md",
+        "pages/p0070/draft-v1.md",
+        "pages/p0070/sources-v1.md"
+      ],
+      "stage": "independent_review_saved_revision_pending",
+      "prepublication_note": "اختلاف علامة الوقف في ٣:١٥٤ موثق للفحص المطبوع، لا تغيير يدوي."
     },
     {
       "page": 71,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0071/independent-review-v1.md",
+        "pages/p0071/draft-v1.md",
+        "pages/p0071/sources-v1.md"
+      ],
+      "stage": "independent_review_saved_revision_pending",
+      "prepublication_note": "اختلاف علامة الوقف في ٣:١٦٢ موثق للفحص المطبوع، لا تغيير يدوي."
     },
     {
       "page": 72,
