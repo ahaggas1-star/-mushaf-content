@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T03:48:45.263Z",
+  "updated_at": "2026-12-23T03:56:35.371Z",
   "total_pages": 604,
   "automated_final_check_passed": 46,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 558,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 548,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "pages": [
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      49,
+      50,
+      51
+    ],
+    "status": "independent_review_in_progress",
+    "description": "حُفظت مسودات الصفحات العشر مع سجلات المصادر؛ بدأت المراجعة المستقلة، والصفحة ٤٨ مكتملة سابقًا."
+  },
   "pages": [
     {
       "page": 1,
@@ -579,52 +594,80 @@
     },
     {
       "page": 41,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0041/draft-v1.md",
+        "pages/p0041/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 42,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0042/draft-v1.md",
+        "pages/p0042/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 43,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0043/draft-v1.md",
+        "pages/p0043/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 44,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0044/draft-v1.md",
+        "pages/p0044/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 45,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0045/draft-v1.md",
+        "pages/p0045/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 46,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0046/draft-v1.md",
+        "pages/p0046/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 47,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0047/draft-v1.md",
+        "pages/p0047/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 48,
@@ -642,24 +685,36 @@
     },
     {
       "page": 49,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0049/draft-v1.md",
+        "pages/p0049/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 50,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0050/draft-v1.md",
+        "pages/p0050/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 51,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0051/draft-v1.md",
+        "pages/p0051/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 52,
