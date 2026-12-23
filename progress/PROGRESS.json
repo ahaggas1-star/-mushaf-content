@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T15:34:00.200Z",
+  "updated_at": "2026-12-23T20:47:24.281Z",
   "total_pages": 604,
   "automated_final_check_passed": 68,
   "calibration_to_revisit": 0,
@@ -21,8 +21,8 @@
       70,
       71
     ],
-    "status": "partial_final_checked_remaining_revision_pending",
-    "description": "اجتازت ٧٠–٧١ الفحص النهائي؛ ٦٢–٦٩ تقارير التحقيق محفوظة وتنتظر التصحيح، ومن ضمنها إعادة استيراد ٣:١٠١ و٣:١١٨."
+    "status": "partial_final_checked_remaining_final_check_pending",
+    "description": "اجتازت ٧٠–٧١، وحُفظت النسخ المصححة للصفحات ٦٢–٦٩؛ الفحص الختامي المستقل جارٍ."
   },
   "pages": [
     {
@@ -898,9 +898,11 @@
       "files": [
         "pages/p0062/draft-v1.md",
         "pages/p0062/sources-v1.md",
-        "pages/p0062/independent-review-v1.md"
+        "pages/p0062/independent-review-v1.md",
+        "pages/p0062/reviewed-v2.md",
+        "pages/p0062/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 63,
@@ -910,10 +912,12 @@
       "files": [
         "pages/p0063/draft-v1.md",
         "pages/p0063/sources-v1.md",
-        "pages/p0063/independent-review-v1.md"
+        "pages/p0063/independent-review-v1.md",
+        "pages/p0063/reviewed-v2.md",
+        "pages/p0063/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
-      "prepublication_note": "مانع مطابقة ٣:١٠١ في v1: U+0627 بدل U+0671 في بِٱللَّهِ، المحرف ١١١، الطول ١٦١. يلزم إعادة استيراد الآية كاملة ثم تحقق مستقل بعد حفظ v2."
+      "stage": "revision_saved_final_check_pending",
+      "prepublication_note": "في v2 استُوردت ٣:١٠١ كاملة من جديد؛ ثبت استبدال U+0627 بـ U+0671 عند المحرف ١١١ فقط، الطول ١٦١، والرقم ثابت. الفحص المستقل للمصدر بعد حفظ v2 معلق، v1 محفوظة للتوثيق فقط."
     },
     {
       "page": 64,
@@ -923,9 +927,11 @@
       "files": [
         "pages/p0064/draft-v1.md",
         "pages/p0064/sources-v1.md",
-        "pages/p0064/independent-review-v1.md"
+        "pages/p0064/independent-review-v1.md",
+        "pages/p0064/reviewed-v2.md",
+        "pages/p0064/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
+      "stage": "revision_saved_final_check_pending",
       "prepublication_note": "وقف ٣:١١٤ موثق للفحص المطبوع؛ لا تعديل يدوي."
     },
     {
@@ -936,10 +942,12 @@
       "files": [
         "pages/p0065/draft-v1.md",
         "pages/p0065/sources-v1.md",
-        "pages/p0065/independent-review-v1.md"
+        "pages/p0065/independent-review-v1.md",
+        "pages/p0065/reviewed-v2.md",
+        "pages/p0065/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
-      "prepublication_note": "مانع مطابقة ٣:١١٨ في v1: U+0627 بدل U+0670 عند المحرف ١٦٧ وU+064A بدل U+0649 عند ١٨٧، الطول ٢٧٢. يلزم إعادة الاستيراد الكامل والمقابلة المستقلة؛ وقف ٣:١١٦ للمطبوع."
+      "stage": "revision_saved_final_check_pending",
+      "prepublication_note": "في v2 استُوردت ٣:١١٨ كاملة من جديد؛ ثبت استبدال U+0627 بـ U+0670 عند ١٦٧ وU+064A بـ U+0649 عند ١٨٧ فقط، الطول ٢٧٢ والرقم ثابت. الفحص المستقل للمصدر بعد الحفظ معلق، ووقف ٣:١١٦ للمطبوع."
     },
     {
       "page": 66,
@@ -949,9 +957,11 @@
       "files": [
         "pages/p0066/draft-v1.md",
         "pages/p0066/sources-v1.md",
-        "pages/p0066/independent-review-v1.md"
+        "pages/p0066/independent-review-v1.md",
+        "pages/p0066/reviewed-v2.md",
+        "pages/p0066/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 67,
@@ -961,9 +971,11 @@
       "files": [
         "pages/p0067/draft-v1.md",
         "pages/p0067/sources-v1.md",
-        "pages/p0067/independent-review-v1.md"
+        "pages/p0067/independent-review-v1.md",
+        "pages/p0067/reviewed-v2.md",
+        "pages/p0067/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 68,
@@ -973,9 +985,11 @@
       "files": [
         "pages/p0068/draft-v1.md",
         "pages/p0068/sources-v1.md",
-        "pages/p0068/independent-review-v1.md"
+        "pages/p0068/independent-review-v1.md",
+        "pages/p0068/reviewed-v2.md",
+        "pages/p0068/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 69,
@@ -985,9 +999,11 @@
       "files": [
         "pages/p0069/draft-v1.md",
         "pages/p0069/sources-v1.md",
-        "pages/p0069/independent-review-v1.md"
+        "pages/p0069/independent-review-v1.md",
+        "pages/p0069/reviewed-v2.md",
+        "pages/p0069/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 70,
