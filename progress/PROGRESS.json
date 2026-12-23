@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T10:37:11.618Z",
+  "updated_at": "2026-12-23T15:34:00.200Z",
   "total_pages": 604,
-  "automated_final_check_passed": 66,
+  "automated_final_check_passed": 68,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 8,
   "not_started": 528,
   "human_sharia_approved": 0,
   "published": 0,
@@ -21,8 +21,8 @@
       70,
       71
     ],
-    "status": "drafts_saved_partial_independent_review",
-    "description": "حُفظت عشر مسودات وسجلات المصادر، وتقريران مستقلان؛ ثماني صفحات تنتظر التحقيق، وصفحتان تنتظران التصحيح."
+    "status": "partial_final_checked_remaining_revision_pending",
+    "description": "اجتازت ٧٠–٧١ الفحص النهائي؛ ٦٢–٦٩ تقارير التحقيق محفوظة وتنتظر التصحيح، ومن ضمنها إعادة استيراد ٣:١٠١ و٣:١١٨."
   },
   "pages": [
     {
@@ -897,9 +897,10 @@
       "published": false,
       "files": [
         "pages/p0062/draft-v1.md",
-        "pages/p0062/sources-v1.md"
+        "pages/p0062/sources-v1.md",
+        "pages/p0062/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 63,
@@ -908,9 +909,11 @@
       "published": false,
       "files": [
         "pages/p0063/draft-v1.md",
-        "pages/p0063/sources-v1.md"
+        "pages/p0063/sources-v1.md",
+        "pages/p0063/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending",
+      "prepublication_note": "مانع مطابقة ٣:١٠١ في v1: U+0627 بدل U+0671 في بِٱللَّهِ، المحرف ١١١، الطول ١٦١. يلزم إعادة استيراد الآية كاملة ثم تحقق مستقل بعد حفظ v2."
     },
     {
       "page": 64,
@@ -919,9 +922,11 @@
       "published": false,
       "files": [
         "pages/p0064/draft-v1.md",
-        "pages/p0064/sources-v1.md"
+        "pages/p0064/sources-v1.md",
+        "pages/p0064/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending",
+      "prepublication_note": "وقف ٣:١١٤ موثق للفحص المطبوع؛ لا تعديل يدوي."
     },
     {
       "page": 65,
@@ -930,9 +935,11 @@
       "published": false,
       "files": [
         "pages/p0065/draft-v1.md",
-        "pages/p0065/sources-v1.md"
+        "pages/p0065/sources-v1.md",
+        "pages/p0065/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending",
+      "prepublication_note": "مانع مطابقة ٣:١١٨ في v1: U+0627 بدل U+0670 عند المحرف ١٦٧ وU+064A بدل U+0649 عند ١٨٧، الطول ٢٧٢. يلزم إعادة الاستيراد الكامل والمقابلة المستقلة؛ وقف ٣:١١٦ للمطبوع."
     },
     {
       "page": 66,
@@ -941,9 +948,10 @@
       "published": false,
       "files": [
         "pages/p0066/draft-v1.md",
-        "pages/p0066/sources-v1.md"
+        "pages/p0066/sources-v1.md",
+        "pages/p0066/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 67,
@@ -952,9 +960,10 @@
       "published": false,
       "files": [
         "pages/p0067/draft-v1.md",
-        "pages/p0067/sources-v1.md"
+        "pages/p0067/sources-v1.md",
+        "pages/p0067/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 68,
@@ -963,9 +972,10 @@
       "published": false,
       "files": [
         "pages/p0068/draft-v1.md",
-        "pages/p0068/sources-v1.md"
+        "pages/p0068/sources-v1.md",
+        "pages/p0068/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 69,
@@ -974,34 +984,39 @@
       "published": false,
       "files": [
         "pages/p0069/draft-v1.md",
-        "pages/p0069/sources-v1.md"
+        "pages/p0069/sources-v1.md",
+        "pages/p0069/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 70,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0070/independent-review-v1.md",
         "pages/p0070/draft-v1.md",
-        "pages/p0070/sources-v1.md"
+        "pages/p0070/sources-v1.md",
+        "pages/p0070/final-check.md",
+        "pages/p0070/reviewed-v2.md",
+        "pages/p0070/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
       "prepublication_note": "اختلاف علامة الوقف في ٣:١٥٤ موثق للفحص المطبوع، لا تغيير يدوي."
     },
     {
       "page": 71,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0071/independent-review-v1.md",
         "pages/p0071/draft-v1.md",
-        "pages/p0071/sources-v1.md"
+        "pages/p0071/sources-v1.md",
+        "pages/p0071/final-check.md",
+        "pages/p0071/reviewed-v2.md",
+        "pages/p0071/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
       "prepublication_note": "اختلاف علامة الوقف في ٣:١٦٢ موثق للفحص المطبوع، لا تغيير يدوي."
     },
     {
