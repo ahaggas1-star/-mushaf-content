@@ -1,29 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T20:47:24.281Z",
+  "updated_at": "2026-12-23T20:53:05.314Z",
   "total_pages": 604,
-  "automated_final_check_passed": 68,
+  "automated_final_check_passed": 76,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 0,
   "not_started": 528,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "pages": [
-      62,
-      63,
-      64,
-      65,
-      66,
-      67,
-      68,
-      69,
-      70,
-      71
-    ],
-    "status": "partial_final_checked_remaining_final_check_pending",
-    "description": "اجتازت ٧٠–٧١، وحُفظت النسخ المصححة للصفحات ٦٢–٦٩؛ الفحص الختامي المستقل جارٍ."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -892,7 +877,7 @@
     },
     {
       "page": 62,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -900,13 +885,13 @@
         "pages/p0062/sources-v1.md",
         "pages/p0062/independent-review-v1.md",
         "pages/p0062/reviewed-v2.md",
-        "pages/p0062/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0062/verification-v2.md",
+        "pages/p0062/final-check.md"
+      ]
     },
     {
       "page": 63,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -914,14 +899,14 @@
         "pages/p0063/sources-v1.md",
         "pages/p0063/independent-review-v1.md",
         "pages/p0063/reviewed-v2.md",
-        "pages/p0063/verification-v2.md"
+        "pages/p0063/verification-v2.md",
+        "pages/p0063/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending",
-      "prepublication_note": "في v2 استُوردت ٣:١٠١ كاملة من جديد؛ ثبت استبدال U+0627 بـ U+0671 عند المحرف ١١١ فقط، الطول ١٦١، والرقم ثابت. الفحص المستقل للمصدر بعد حفظ v2 معلق، v1 محفوظة للتوثيق فقط."
+      "prepublication_note": "أُغلق فرق رسم ٣:١٠١ في v2 بعد إعادة استيراد الآية كاملة والتحقق المستقل من الملف المحفوظ: U+0627→U+0671 في المحرف ١١١ فقط، الطول ١٦١ والرقم ثابت. النص الكامل مطابق للمصدر الرقمي المتصل؛ v1 للتوثيق فقط. يلزم المطبوع والمراجعة البشرية."
     },
     {
       "page": 64,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -929,14 +914,14 @@
         "pages/p0064/sources-v1.md",
         "pages/p0064/independent-review-v1.md",
         "pages/p0064/reviewed-v2.md",
-        "pages/p0064/verification-v2.md"
+        "pages/p0064/verification-v2.md",
+        "pages/p0064/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending",
       "prepublication_note": "وقف ٣:١١٤ موثق للفحص المطبوع؛ لا تعديل يدوي."
     },
     {
       "page": 65,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -944,14 +929,14 @@
         "pages/p0065/sources-v1.md",
         "pages/p0065/independent-review-v1.md",
         "pages/p0065/reviewed-v2.md",
-        "pages/p0065/verification-v2.md"
+        "pages/p0065/verification-v2.md",
+        "pages/p0065/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending",
-      "prepublication_note": "في v2 استُوردت ٣:١١٨ كاملة من جديد؛ ثبت استبدال U+0627 بـ U+0670 عند ١٦٧ وU+064A بـ U+0649 عند ١٨٧ فقط، الطول ٢٧٢ والرقم ثابت. الفحص المستقل للمصدر بعد الحفظ معلق، ووقف ٣:١١٦ للمطبوع."
+      "prepublication_note": "أُغلق فرقا رسم ٣:١١٨ في v2 بعد إعادة استيراد كامل الآية والتحقق المستقل: U+0627→U+0670 عند ١٦٧ وU+064A→U+0649 عند ١٨٧ فقط، الطول ٢٧٢ والرقم ثابت. كامل الآية مطابق للمصدر المتصل. v1 للتوثيق فقط؛ وقف ٣:١١٦ للمطبوع."
     },
     {
       "page": 66,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -959,13 +944,13 @@
         "pages/p0066/sources-v1.md",
         "pages/p0066/independent-review-v1.md",
         "pages/p0066/reviewed-v2.md",
-        "pages/p0066/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0066/verification-v2.md",
+        "pages/p0066/final-check.md"
+      ]
     },
     {
       "page": 67,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -973,13 +958,13 @@
         "pages/p0067/sources-v1.md",
         "pages/p0067/independent-review-v1.md",
         "pages/p0067/reviewed-v2.md",
-        "pages/p0067/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0067/verification-v2.md",
+        "pages/p0067/final-check.md"
+      ]
     },
     {
       "page": 68,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -987,13 +972,13 @@
         "pages/p0068/sources-v1.md",
         "pages/p0068/independent-review-v1.md",
         "pages/p0068/reviewed-v2.md",
-        "pages/p0068/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0068/verification-v2.md",
+        "pages/p0068/final-check.md"
+      ]
     },
     {
       "page": 69,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1001,9 +986,9 @@
         "pages/p0069/sources-v1.md",
         "pages/p0069/independent-review-v1.md",
         "pages/p0069/reviewed-v2.md",
-        "pages/p0069/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0069/verification-v2.md",
+        "pages/p0069/final-check.md"
+      ]
     },
     {
       "page": 70,
