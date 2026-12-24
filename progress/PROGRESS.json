@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:08:52.865Z",
+  "updated_at": "2026-12-24T13:14:32.741Z",
   "total_pages": 604,
-  "automated_final_check_passed": 90,
+  "automated_final_check_passed": 94,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 2,
   "not_started": 508,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       91
     ],
     "status": "partial_final_checks_passed",
-    "description": "اجتازت الصفحات ٨٤–٨٧ الفحص الختامي؛ تصحيح ٨٨–٩١ محفوظ والفحص مستمر؛ ٨٢–٨٣ في التصحيح."
+    "description": "اجتازت ثماني صفحات ٨٤–٩١ الفحص الختامي؛ ٨٢–٨٣ مصححتان ومحفوظتان بانتظار الفحص الختامي."
   },
   "pages": [
     {
@@ -1190,9 +1190,11 @@
       "files": [
         "pages/p0082/draft-v1.md",
         "pages/p0082/sources-v1.md",
-        "pages/p0082/independent-review-v1.md"
+        "pages/p0082/independent-review-v1.md",
+        "pages/p0082/reviewed-v2.md",
+        "pages/p0082/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 83,
@@ -1202,9 +1204,11 @@
       "files": [
         "pages/p0083/draft-v1.md",
         "pages/p0083/sources-v1.md",
-        "pages/p0083/independent-review-v1.md"
+        "pages/p0083/independent-review-v1.md",
+        "pages/p0083/reviewed-v2.md",
+        "pages/p0083/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
+      "stage": "revision_saved_final_check_pending",
       "prepublication_note": "اختلاف وقف ٤:٣٢ موثق للمقابلة المطبوعة؛ لا تعديل يدوي."
     },
     {
@@ -1269,7 +1273,7 @@
     },
     {
       "page": 88,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1277,14 +1281,14 @@
         "pages/p0088/sources-v1.md",
         "pages/p0088/independent-review-v1.md",
         "pages/p0088/reviewed-v2.md",
-        "pages/p0088/verification-v2.md"
+        "pages/p0088/verification-v2.md",
+        "pages/p0088/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending",
-      "prepublication_note": "فرق وقف ٤:٦٠ بين طبقة النص المتصل والكلمات موثق للمراجعة المستقلة والمطبوعة."
+      "prepublication_note": "فرق وقف ٤:٦٠ موثق للمقابلة المطبوعة؛ لا تعديل يدوي. تبقى المراجعة الشرعية البشرية."
     },
     {
       "page": 89,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1292,13 +1296,14 @@
         "pages/p0089/sources-v1.md",
         "pages/p0089/independent-review-v1.md",
         "pages/p0089/reviewed-v2.md",
-        "pages/p0089/verification-v2.md"
+        "pages/p0089/verification-v2.md",
+        "pages/p0089/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الختامي الآلي؛ تبقى المراجعة الشرعية البشرية والمطبوع."
     },
     {
       "page": 90,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1306,13 +1311,14 @@
         "pages/p0090/sources-v1.md",
         "pages/p0090/independent-review-v1.md",
         "pages/p0090/reviewed-v2.md",
-        "pages/p0090/verification-v2.md"
+        "pages/p0090/verification-v2.md",
+        "pages/p0090/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الختامي الآلي؛ تبقى المراجعة الشرعية البشرية والمطبوع."
     },
     {
       "page": 91,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1320,9 +1326,10 @@
         "pages/p0091/sources-v1.md",
         "pages/p0091/independent-review-v1.md",
         "pages/p0091/reviewed-v2.md",
-        "pages/p0091/verification-v2.md"
+        "pages/p0091/verification-v2.md",
+        "pages/p0091/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الختامي الآلي؛ تبقى المراجعة الشرعية البشرية والمطبوع."
     },
     {
       "page": 92,
