@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:22:14.622Z",
+  "updated_at": "2026-12-24T12:49:00.747Z",
   "total_pages": 604,
   "automated_final_check_passed": 86,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 518,
+  "draft_awaiting_independent_review": 6,
+  "not_started": 512,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "pages": [
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91
+    ],
+    "status": "partial_drafts_saved",
+    "description": "حُفظت مسودات الصفحات ٨٢–٨٧ وسجلات المصادر؛ التحقيق المستقل جارٍ، وكتابة ٨٨–٩١ تستمر."
+  },
   "pages": [
     {
       "page": 1,
@@ -1169,45 +1184,69 @@
     },
     {
       "page": 82,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0082/draft-v1.md",
+        "pages/p0082/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 83,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0083/draft-v1.md",
+        "pages/p0083/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 84,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0084/draft-v1.md",
+        "pages/p0084/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 85,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0085/draft-v1.md",
+        "pages/p0085/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 86,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0086/draft-v1.md",
+        "pages/p0086/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 87,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0087/draft-v1.md",
+        "pages/p0087/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 88,
