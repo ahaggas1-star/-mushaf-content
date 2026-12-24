@@ -1,14 +1,29 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-23T20:53:05.314Z",
+  "updated_at": "2026-12-24T01:55:03.862Z",
   "total_pages": 604,
   "automated_final_check_passed": 76,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 528,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 518,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "pages": [
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "status": "drafts_saved_independent_review_pending",
+    "description": "حُفظت عشر مسودات وسجلات المصادر، تشمل ختام آل عمران وبداية النساء. التحقيق المستقل للصفحتين ٨٠–٨١ جارٍ."
+  },
   "pages": [
     {
       "page": 1,
@@ -1022,73 +1037,114 @@
     },
     {
       "page": 72,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0072/draft-v1.md",
+        "pages/p0072/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 73,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0073/draft-v1.md",
+        "pages/p0073/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 74,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0074/draft-v1.md",
+        "pages/p0074/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 75,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0075/draft-v1.md",
+        "pages/p0075/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 76,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0076/draft-v1.md",
+        "pages/p0076/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 77,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0077/draft-v1.md",
+        "pages/p0077/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review",
+      "prepublication_note": "بسملة غير مرقمة، يلزم تحقيقها مستقلًا مع الآيات الست ومقابلة المطبوع."
     },
     {
       "page": 78,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0078/draft-v1.md",
+        "pages/p0078/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 79,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0079/draft-v1.md",
+        "pages/p0079/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 80,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0080/draft-v1.md",
+        "pages/p0080/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 81,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0081/draft-v1.md",
+        "pages/p0081/sources-v1.md"
+      ],
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 82,
