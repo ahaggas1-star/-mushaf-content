@@ -1,12 +1,27 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T20:34:08.454Z",
+  "updated_at": "2026-12-24T20:48:02.534Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
   "prior_pages_target": 126,
   "style_final_checked": 0,
-  "active_restyle_batch": null,
+  "active_restyle_batch": {
+    "id": "restyle-001",
+    "pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "stage": "preparing_baselines"
+  },
   "queue": [
     {
       "page": 1,
@@ -1576,131 +1591,141 @@
     },
     {
       "page": 112,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0112/draft-v1.md",
         "pages/p0112/sources-v1.md",
         "pages/p0112/independent-review-v1.md",
         "pages/p0112/reviewed-v2.md",
-        "pages/p0112/verification-v2.md"
+        "pages/p0112/verification-v2.md",
+        "pages/p0112/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 113,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0113/draft-v1.md",
         "pages/p0113/sources-v1.md",
         "pages/p0113/independent-review-v1.md",
         "pages/p0113/reviewed-v2.md",
-        "pages/p0113/verification-v2.md"
+        "pages/p0113/verification-v2.md",
+        "pages/p0113/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 114,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0114/draft-v1.md",
         "pages/p0114/sources-v1.md",
         "pages/p0114/independent-review-v1.md",
         "pages/p0114/reviewed-v2.md",
-        "pages/p0114/verification-v2.md"
+        "pages/p0114/verification-v2.md",
+        "pages/p0114/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 115,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0115/draft-v1.md",
         "pages/p0115/sources-v1.md",
         "pages/p0115/independent-review-v1.md",
         "pages/p0115/reviewed-v2.md",
-        "pages/p0115/verification-v2.md"
+        "pages/p0115/verification-v2.md",
+        "pages/p0115/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 116,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0116/draft-v1.md",
         "pages/p0116/sources-v1.md",
         "pages/p0116/independent-review-v1.md",
         "pages/p0116/reviewed-v2.md",
-        "pages/p0116/verification-v2.md"
+        "pages/p0116/verification-v2.md",
+        "pages/p0116/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 117,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0117/draft-v1.md",
         "pages/p0117/sources-v1.md",
         "pages/p0117/independent-review-v1.md",
         "pages/p0117/reviewed-v2.md",
-        "pages/p0117/verification-v2.md"
+        "pages/p0117/verification-v2.md",
+        "pages/p0117/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 118,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0118/draft-v1.md",
         "pages/p0118/sources-v1.md",
         "pages/p0118/independent-review-v1.md",
         "pages/p0118/reviewed-v2.md",
-        "pages/p0118/verification-v2.md"
+        "pages/p0118/verification-v2.md",
+        "pages/p0118/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 119,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0119/draft-v1.md",
         "pages/p0119/sources-v1.md",
         "pages/p0119/independent-review-v1.md",
         "pages/p0119/reviewed-v2.md",
-        "pages/p0119/verification-v2.md"
+        "pages/p0119/verification-v2.md",
+        "pages/p0119/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 120,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0120/draft-v1.md",
         "pages/p0120/sources-v1.md",
         "pages/p0120/independent-review-v1.md",
         "pages/p0120/reviewed-v2.md",
-        "pages/p0120/verification-v2.md"
+        "pages/p0120/verification-v2.md",
+        "pages/p0120/final-check.md"
       ],
       "style_files": []
     },
     {
       "page": 121,
-      "source_status": "final_independent_check_pending",
+      "source_status": "automated_final_checked",
       "style_status": "awaiting_full_rephrase",
       "baseline_files": [
         "pages/p0121/draft-v1.md",
         "pages/p0121/sources-v1.md",
         "pages/p0121/independent-review-v1.md",
         "pages/p0121/reviewed-v2.md",
-        "pages/p0121/verification-v2.md"
+        "pages/p0121/verification-v2.md",
+        "pages/p0121/final-check.md"
       ],
       "style_files": []
     },
@@ -1775,5 +1800,6 @@
       ],
       "style_files": []
     }
-  ]
+  ],
+  "historical_source_checked": 126
 }

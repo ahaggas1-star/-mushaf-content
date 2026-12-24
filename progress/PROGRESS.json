@@ -1,30 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T20:18:11.498Z",
+  "updated_at": "2026-12-24T20:48:02.534Z",
   "total_pages": 604,
-  "automated_final_check_passed": 116,
+  "automated_final_check_passed": 126,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 0,
   "not_started": 478,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "012",
-    "pages": [
-      112,
-      113,
-      114,
-      115,
-      116,
-      117,
-      118,
-      119,
-      120,
-      121
-    ],
-    "stage": "corrected_awaiting_final_independent_review",
-    "note": "All 10 v2 manuscripts identical to archived v1; 59 verses, 126 excerpts unchanged. Source ledger p117 line 178 corrected book title only; remaining old source lines identical; appendices added. Printed and human sharia review pending."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -1645,7 +1629,7 @@
     },
     {
       "page": 112,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1653,13 +1637,14 @@
         "pages/p0112/sources-v1.md",
         "pages/p0112/independent-review-v1.md",
         "pages/p0112/reviewed-v2.md",
-        "pages/p0112/verification-v2.md"
+        "pages/p0112/verification-v2.md",
+        "pages/p0112/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 113,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1667,13 +1652,14 @@
         "pages/p0113/sources-v1.md",
         "pages/p0113/independent-review-v1.md",
         "pages/p0113/reviewed-v2.md",
-        "pages/p0113/verification-v2.md"
+        "pages/p0113/verification-v2.md",
+        "pages/p0113/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 114,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1681,13 +1667,14 @@
         "pages/p0114/sources-v1.md",
         "pages/p0114/independent-review-v1.md",
         "pages/p0114/reviewed-v2.md",
-        "pages/p0114/verification-v2.md"
+        "pages/p0114/verification-v2.md",
+        "pages/p0114/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 115,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1695,13 +1682,14 @@
         "pages/p0115/sources-v1.md",
         "pages/p0115/independent-review-v1.md",
         "pages/p0115/reviewed-v2.md",
-        "pages/p0115/verification-v2.md"
+        "pages/p0115/verification-v2.md",
+        "pages/p0115/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 116,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1709,13 +1697,14 @@
         "pages/p0116/sources-v1.md",
         "pages/p0116/independent-review-v1.md",
         "pages/p0116/reviewed-v2.md",
-        "pages/p0116/verification-v2.md"
+        "pages/p0116/verification-v2.md",
+        "pages/p0116/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 117,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1723,13 +1712,14 @@
         "pages/p0117/sources-v1.md",
         "pages/p0117/independent-review-v1.md",
         "pages/p0117/reviewed-v2.md",
-        "pages/p0117/verification-v2.md"
+        "pages/p0117/verification-v2.md",
+        "pages/p0117/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 118,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1737,13 +1727,14 @@
         "pages/p0118/sources-v1.md",
         "pages/p0118/independent-review-v1.md",
         "pages/p0118/reviewed-v2.md",
-        "pages/p0118/verification-v2.md"
+        "pages/p0118/verification-v2.md",
+        "pages/p0118/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 119,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1751,13 +1742,14 @@
         "pages/p0119/sources-v1.md",
         "pages/p0119/independent-review-v1.md",
         "pages/p0119/reviewed-v2.md",
-        "pages/p0119/verification-v2.md"
+        "pages/p0119/verification-v2.md",
+        "pages/p0119/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 120,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1765,13 +1757,14 @@
         "pages/p0120/sources-v1.md",
         "pages/p0120/independent-review-v1.md",
         "pages/p0120/reviewed-v2.md",
-        "pages/p0120/verification-v2.md"
+        "pages/p0120/verification-v2.md",
+        "pages/p0120/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 121,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1779,9 +1772,10 @@
         "pages/p0121/sources-v1.md",
         "pages/p0121/independent-review-v1.md",
         "pages/p0121/reviewed-v2.md",
-        "pages/p0121/verification-v2.md"
+        "pages/p0121/verification-v2.md",
+        "pages/p0121/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_independent_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للنص والسجل؛ إعادة صياغة النثر باللهجة البيضاء والمقابلة المطبوعة والمراجعة الشرعية البشرية ما زالت مطلوبة."
     },
     {
       "page": 122,
