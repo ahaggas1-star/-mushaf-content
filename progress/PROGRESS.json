@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T15:48:11.954Z",
+  "updated_at": "2026-12-24T16:18:15.804Z",
   "total_pages": 604,
   "automated_final_check_passed": 103,
   "calibration_to_revisit": 0,
@@ -21,8 +21,8 @@
       100,
       101
     ],
-    "status": "limited_corrections_pending",
-    "description": "سبع صفحات اجتازت الفحص الختامي؛ ص98 تصحيح إحالة في السجل فقط، وص100–101 استرداد طبقة العرض المتصل ثم الفحص الفاصل."
+    "status": "closure_review_pending",
+    "description": "سبع صفحات اجتازت الفحص الختامي؛ ص98 سجل v3، وص100–101 متن وسجل v3 محفوظة ومطابقة؛ بانتظار الفحص المستقل الفاصل."
   },
   "pages": [
     {
@@ -1435,9 +1435,10 @@
         "pages/p0098/independent-review-v1.md",
         "pages/p0098/reviewed-v2.md",
         "pages/p0098/verification-v2.md",
-        "pages/p0098/final-check-v2-conditional.md"
+        "pages/p0098/final-check-v2-conditional.md",
+        "pages/p0098/verification-v3.md"
       ],
-      "stage": "verification_cross_reference_correction_pending"
+      "stage": "closure_review_pending"
     },
     {
       "page": 99,
@@ -1465,9 +1466,11 @@
         "pages/p0100/independent-review-v1.md",
         "pages/p0100/reviewed-v2.md",
         "pages/p0100/verification-v2.md",
-        "pages/p0100/final-check-v2-conditional.md"
+        "pages/p0100/final-check-v2-conditional.md",
+        "pages/p0100/reviewed-v3.md",
+        "pages/p0100/verification-v3.md"
       ],
-      "stage": "source_layer_v3_correction_pending"
+      "stage": "closure_review_pending"
     },
     {
       "page": 101,
@@ -1480,9 +1483,11 @@
         "pages/p0101/independent-review-v1.md",
         "pages/p0101/reviewed-v2.md",
         "pages/p0101/verification-v2.md",
-        "pages/p0101/final-check-v2-conditional.md"
+        "pages/p0101/final-check-v2-conditional.md",
+        "pages/p0101/reviewed-v3.md",
+        "pages/p0101/verification-v3.md"
       ],
-      "stage": "source_layer_v3_correction_pending"
+      "stage": "closure_review_pending"
     },
     {
       "page": 102,
