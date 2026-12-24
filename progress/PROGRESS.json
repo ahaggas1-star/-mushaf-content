@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:05:48.631Z",
+  "updated_at": "2026-12-24T13:08:52.865Z",
   "total_pages": 604,
-  "automated_final_check_passed": 88,
+  "automated_final_check_passed": 90,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 6,
   "not_started": 508,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       91
     ],
     "status": "partial_final_checks_passed",
-    "description": "اجتازت الصفحتان ٨٦–٨٧ الفحص النهائي؛ حفظت تصحيحات ٨٤–٨٥ و٩٠–٩١، والبقية في مراجعة الكاتب."
+    "description": "اجتازت الصفحات ٨٤–٨٧ الفحص الختامي؛ تصحيح ٨٨–٩١ محفوظ والفحص مستمر؛ ٨٢–٨٣ في التصحيح."
   },
   "pages": [
     {
@@ -1209,7 +1209,7 @@
     },
     {
       "page": 84,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1217,13 +1217,14 @@
         "pages/p0084/sources-v1.md",
         "pages/p0084/independent-review-v1.md",
         "pages/p0084/reviewed-v2.md",
-        "pages/p0084/verification-v2.md"
+        "pages/p0084/verification-v2.md",
+        "pages/p0084/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الآلي الختامي؛ مقابلة المطبوع والمراجعة الفقهية البشرية باقية."
     },
     {
       "page": 85,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1231,9 +1232,10 @@
         "pages/p0085/sources-v1.md",
         "pages/p0085/independent-review-v1.md",
         "pages/p0085/reviewed-v2.md",
-        "pages/p0085/verification-v2.md"
+        "pages/p0085/verification-v2.md",
+        "pages/p0085/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الآلي الختامي؛ مقابلة المطبوع والمراجعة الفقهية البشرية باقية."
     },
     {
       "page": 86,
@@ -1273,9 +1275,11 @@
       "files": [
         "pages/p0088/draft-v1.md",
         "pages/p0088/sources-v1.md",
-        "pages/p0088/independent-review-v1.md"
+        "pages/p0088/independent-review-v1.md",
+        "pages/p0088/reviewed-v2.md",
+        "pages/p0088/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending",
+      "stage": "revision_saved_final_check_pending",
       "prepublication_note": "فرق وقف ٤:٦٠ بين طبقة النص المتصل والكلمات موثق للمراجعة المستقلة والمطبوعة."
     },
     {
@@ -1286,9 +1290,11 @@
       "files": [
         "pages/p0089/draft-v1.md",
         "pages/p0089/sources-v1.md",
-        "pages/p0089/independent-review-v1.md"
+        "pages/p0089/independent-review-v1.md",
+        "pages/p0089/reviewed-v2.md",
+        "pages/p0089/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 90,
