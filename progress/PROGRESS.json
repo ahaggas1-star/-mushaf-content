@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:55:55.964Z",
+  "updated_at": "2026-12-24T14:18:37.176Z",
   "total_pages": 604,
   "automated_final_check_passed": 96,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 508,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 498,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -21,8 +21,8 @@
       100,
       101
     ],
-    "status": "writing_in_project",
-    "description": "خمسة مسارات كتابة ثابتة بدأت فعليًا داخل مشروع إنتاج المحتوى القرآني؛ لم تحفظ المسودات بعد."
+    "status": "drafts_saved_awaiting_independent_review",
+    "description": "عشر مسودات وسجلات مصادر محفوظة داخل المشروع، وفحص تسلسل الآيات ٨٧–١٤٧؛ التحقيق المستقل جارٍ إعداده."
   },
   "pages": [
     {
@@ -1336,73 +1336,113 @@
     },
     {
       "page": 92,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0092/draft-v1.md",
+        "pages/p0092/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 93,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0093/draft-v1.md",
+        "pages/p0093/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 94,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0094/draft-v1.md",
+        "pages/p0094/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 95,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0095/draft-v1.md",
+        "pages/p0095/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 96,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0096/draft-v1.md",
+        "pages/p0096/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 97,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0097/draft-v1.md",
+        "pages/p0097/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 98,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0098/draft-v1.md",
+        "pages/p0098/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 99,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0099/draft-v1.md",
+        "pages/p0099/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 100,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0100/draft-v1.md",
+        "pages/p0100/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 101,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0101/draft-v1.md",
+        "pages/p0101/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 102,
