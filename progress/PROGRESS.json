@@ -1,29 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T16:18:15.804Z",
+  "updated_at": "2026-12-24T16:48:10.779Z",
   "total_pages": 604,
-  "automated_final_check_passed": 103,
+  "automated_final_check_passed": 106,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 0,
   "not_started": 498,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "pages": [
-      92,
-      93,
-      94,
-      95,
-      96,
-      97,
-      98,
-      99,
-      100,
-      101
-    ],
-    "status": "closure_review_pending",
-    "description": "سبع صفحات اجتازت الفحص الختامي؛ ص98 سجل v3، وص100–101 متن وسجل v3 محفوظة ومطابقة؛ بانتظار الفحص المستقل الفاصل."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -1426,7 +1411,7 @@
     },
     {
       "page": 98,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1436,9 +1421,10 @@
         "pages/p0098/reviewed-v2.md",
         "pages/p0098/verification-v2.md",
         "pages/p0098/final-check-v2-conditional.md",
-        "pages/p0098/verification-v3.md"
+        "pages/p0098/verification-v3.md",
+        "pages/p0098/final-check-closure.md"
       ],
-      "stage": "closure_review_pending"
+      "prepublication_note": "اجتاز الفحص الفاصل؛ المتن v2 وسجل التحقق v3 بعد تصحيح إحالة واحدة للبخاري 2449. تبقى المقابلة المطبوعة والمراجعة الشرعية البشرية."
     },
     {
       "page": 99,
@@ -1457,7 +1443,7 @@
     },
     {
       "page": 100,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1468,13 +1454,14 @@
         "pages/p0100/verification-v2.md",
         "pages/p0100/final-check-v2-conditional.md",
         "pages/p0100/reviewed-v3.md",
-        "pages/p0100/verification-v3.md"
+        "pages/p0100/verification-v3.md",
+        "pages/p0100/final-check-closure.md"
       ],
-      "stage": "closure_review_pending"
+      "prepublication_note": "اجتاز الفحص الفاصل للمتن والسجل v3؛ استُعيد العرض المتصل حرفيًا، وبقي النثر بلا تغيير. وقف ٤:١٤٠ للمقابلة المطبوعة؛ المراجعة الشرعية البشرية مطلوبة."
     },
     {
       "page": 101,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1485,9 +1472,10 @@
         "pages/p0101/verification-v2.md",
         "pages/p0101/final-check-v2-conditional.md",
         "pages/p0101/reviewed-v3.md",
-        "pages/p0101/verification-v3.md"
+        "pages/p0101/verification-v3.md",
+        "pages/p0101/final-check-closure.md"
       ],
-      "stage": "closure_review_pending"
+      "prepublication_note": "اجتاز الفحص الفاصل للمتن والسجل v3؛ استُعيد العرض المتصل حرفيًا، وبقي النثر بلا تغيير. وقف ٤:١٤١ للمقابلة المطبوعة؛ المراجعة الشرعية البشرية مطلوبة."
     },
     {
       "page": 102,
