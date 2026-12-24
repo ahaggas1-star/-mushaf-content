@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T01:58:24.207Z",
+  "updated_at": "2026-12-24T06:56:47.317Z",
   "total_pages": 604,
   "automated_final_check_passed": 76,
   "calibration_to_revisit": 0,
@@ -21,8 +21,8 @@
       80,
       81
     ],
-    "status": "partial_independent_review_saved",
-    "description": "حُفظت عشر مسودات، وتقريرا التحقيق للصفحتين ٨٠–٨١؛ بقية التحقيق والتصحيح معلقة."
+    "status": "partial_revision_saved",
+    "description": "حُفظت عشر مسودات وتقريرا التحقيق والتصحيح للصفحتين ٨٠–٨١؛ الفحص الختامي لهما والتحقيق لبقية الصفحات مستمران."
   },
   "pages": [
     {
@@ -1132,9 +1132,11 @@
       "files": [
         "pages/p0080/draft-v1.md",
         "pages/p0080/sources-v1.md",
-        "pages/p0080/independent-review-v1.md"
+        "pages/p0080/independent-review-v1.md",
+        "pages/p0080/reviewed-v2.md",
+        "pages/p0080/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 81,
@@ -1144,9 +1146,11 @@
       "files": [
         "pages/p0081/draft-v1.md",
         "pages/p0081/sources-v1.md",
-        "pages/p0081/independent-review-v1.md"
+        "pages/p0081/independent-review-v1.md",
+        "pages/p0081/reviewed-v2.md",
+        "pages/p0081/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 82,
