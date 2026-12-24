@@ -1,30 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T18:18:10.912Z",
+  "updated_at": "2026-12-24T18:48:04.313Z",
   "total_pages": 604,
-  "automated_final_check_passed": 106,
+  "automated_final_check_passed": 116,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 0,
   "not_started": 488,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "batch": "011",
-    "pages": [
-      102,
-      103,
-      104,
-      105,
-      106,
-      107,
-      108,
-      109,
-      110,
-      111
-    ],
-    "status": "corrected_awaiting_final_review",
-    "description": "المتون العشرة مطابقة حرفيًا للمسودات؛ أُغلق تصحيح معرّف الأرشيف في سجلي ص١١٠/١١١. بانتظار الفحص الختامي المستقل."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -1495,7 +1479,7 @@
     },
     {
       "page": 102,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1503,13 +1487,14 @@
         "pages/p0102/sources-v1.md",
         "pages/p0102/independent-review-v1.md",
         "pages/p0102/reviewed-v2.md",
-        "pages/p0102/verification-v2.md"
+        "pages/p0102/verification-v2.md",
+        "pages/p0102/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 103,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1517,13 +1502,14 @@
         "pages/p0103/sources-v1.md",
         "pages/p0103/independent-review-v1.md",
         "pages/p0103/reviewed-v2.md",
-        "pages/p0103/verification-v2.md"
+        "pages/p0103/verification-v2.md",
+        "pages/p0103/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 104,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1531,13 +1517,14 @@
         "pages/p0104/sources-v1.md",
         "pages/p0104/independent-review-v1.md",
         "pages/p0104/reviewed-v2.md",
-        "pages/p0104/verification-v2.md"
+        "pages/p0104/verification-v2.md",
+        "pages/p0104/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 105,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1545,13 +1532,14 @@
         "pages/p0105/sources-v1.md",
         "pages/p0105/independent-review-v1.md",
         "pages/p0105/reviewed-v2.md",
-        "pages/p0105/verification-v2.md"
+        "pages/p0105/verification-v2.md",
+        "pages/p0105/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 106,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1559,13 +1547,14 @@
         "pages/p0106/sources-v1.md",
         "pages/p0106/independent-review-v1.md",
         "pages/p0106/reviewed-v2.md",
-        "pages/p0106/verification-v2.md"
+        "pages/p0106/verification-v2.md",
+        "pages/p0106/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 107,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1573,13 +1562,14 @@
         "pages/p0107/sources-v1.md",
         "pages/p0107/independent-review-v1.md",
         "pages/p0107/reviewed-v2.md",
-        "pages/p0107/verification-v2.md"
+        "pages/p0107/verification-v2.md",
+        "pages/p0107/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 108,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1587,13 +1577,14 @@
         "pages/p0108/sources-v1.md",
         "pages/p0108/independent-review-v1.md",
         "pages/p0108/reviewed-v2.md",
-        "pages/p0108/verification-v2.md"
+        "pages/p0108/verification-v2.md",
+        "pages/p0108/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 109,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1601,13 +1592,14 @@
         "pages/p0109/sources-v1.md",
         "pages/p0109/independent-review-v1.md",
         "pages/p0109/reviewed-v2.md",
-        "pages/p0109/verification-v2.md"
+        "pages/p0109/verification-v2.md",
+        "pages/p0109/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 110,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1615,13 +1607,14 @@
         "pages/p0110/sources-v1.md",
         "pages/p0110/independent-review-v1.md",
         "pages/p0110/reviewed-v2.md",
-        "pages/p0110/verification-v2.md"
+        "pages/p0110/verification-v2.md",
+        "pages/p0110/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 111,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1629,9 +1622,10 @@
         "pages/p0111/sources-v1.md",
         "pages/p0111/independent-review-v1.md",
         "pages/p0111/reviewed-v2.md",
-        "pages/p0111/verification-v2.md"
+        "pages/p0111/verification-v2.md",
+        "pages/p0111/final-check.md"
       ],
-      "stage": "corrected_awaiting_final_review"
+      "prepublication_note": "اجتاز الفحص الختامي المستقل للمتن والسجل v2؛ المقابلة المطبوعة والمراجعة الشرعية البشرية مطلوبتان قبل النشر."
     },
     {
       "page": 112,
