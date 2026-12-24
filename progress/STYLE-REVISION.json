@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T21:18:09.730Z",
+  "updated_at": "2026-12-24T21:48:00.689Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,13 +20,13 @@
       9,
       10
     ],
-    "stage": "draft_saved_awaiting_independent_review"
+    "stage": "independent_review_saved_awaiting_correction"
   },
   "queue": [
     {
       "page": 1,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0001/draft-v1.md",
         "pages/p0001/sources-v1.md",
@@ -37,13 +37,14 @@
       ],
       "style_files": [
         "pages/p0001/style-draft-v1.md",
-        "pages/p0001/style-change-log-v1.md"
+        "pages/p0001/style-change-log-v1.md",
+        "pages/p0001/style-independent-review-v1.md"
       ]
     },
     {
       "page": 2,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0002/draft-v1.md",
         "pages/p0002/sources-v1.md",
@@ -54,13 +55,14 @@
       ],
       "style_files": [
         "pages/p0002/style-draft-v1.md",
-        "pages/p0002/style-change-log-v1.md"
+        "pages/p0002/style-change-log-v1.md",
+        "pages/p0002/style-independent-review-v1.md"
       ]
     },
     {
       "page": 3,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0003/draft-v1.md",
         "pages/p0003/sources-v1.md",
@@ -71,13 +73,14 @@
       ],
       "style_files": [
         "pages/p0003/style-draft-v1.md",
-        "pages/p0003/style-change-log-v1.md"
+        "pages/p0003/style-change-log-v1.md",
+        "pages/p0003/style-independent-review-v1.md"
       ]
     },
     {
       "page": 4,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0004/draft-v1.md",
         "pages/p0004/sources-v1.md",
@@ -88,13 +91,14 @@
       ],
       "style_files": [
         "pages/p0004/style-draft-v1.md",
-        "pages/p0004/style-change-log-v1.md"
+        "pages/p0004/style-change-log-v1.md",
+        "pages/p0004/style-independent-review-v1.md"
       ]
     },
     {
       "page": 5,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0005/draft-v1.md",
         "pages/p0005/sources-v1.md",
@@ -105,13 +109,14 @@
       ],
       "style_files": [
         "pages/p0005/style-draft-v1.md",
-        "pages/p0005/style-change-log-v1.md"
+        "pages/p0005/style-change-log-v1.md",
+        "pages/p0005/style-independent-review-v1.md"
       ]
     },
     {
       "page": 6,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0006/draft-v1.md",
         "pages/p0006/sources-v1.md",
@@ -122,13 +127,14 @@
       ],
       "style_files": [
         "pages/p0006/style-draft-v1.md",
-        "pages/p0006/style-change-log-v1.md"
+        "pages/p0006/style-change-log-v1.md",
+        "pages/p0006/style-independent-review-v1.md"
       ]
     },
     {
       "page": 7,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0007/draft-v1.md",
         "pages/p0007/sources-v1.md",
@@ -139,13 +145,14 @@
       ],
       "style_files": [
         "pages/p0007/style-draft-v1.md",
-        "pages/p0007/style-change-log-v1.md"
+        "pages/p0007/style-change-log-v1.md",
+        "pages/p0007/style-independent-review-v1.md"
       ]
     },
     {
       "page": 8,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0008/draft-v1.md",
         "pages/p0008/sources-v1.md",
@@ -156,13 +163,14 @@
       ],
       "style_files": [
         "pages/p0008/style-draft-v1.md",
-        "pages/p0008/style-change-log-v1.md"
+        "pages/p0008/style-change-log-v1.md",
+        "pages/p0008/style-independent-review-v1.md"
       ]
     },
     {
       "page": 9,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0009/draft-v1.md",
         "pages/p0009/sources-v1.md",
@@ -173,13 +181,14 @@
       ],
       "style_files": [
         "pages/p0009/style-draft-v1.md",
-        "pages/p0009/style-change-log-v1.md"
+        "pages/p0009/style-change-log-v1.md",
+        "pages/p0009/style-independent-review-v1.md"
       ]
     },
     {
       "page": 10,
       "source_status": "automated_final_checked",
-      "style_status": "draft_saved_awaiting_independent_review",
+      "style_status": "independent_review_saved_awaiting_correction",
       "baseline_files": [
         "pages/p0010/draft-v1.md",
         "pages/p0010/sources-v1.md",
@@ -190,7 +199,8 @@
       ],
       "style_files": [
         "pages/p0010/style-draft-v1.md",
-        "pages/p0010/style-change-log-v1.md"
+        "pages/p0010/style-change-log-v1.md",
+        "pages/p0010/style-independent-review-v1.md"
       ]
     },
     {
