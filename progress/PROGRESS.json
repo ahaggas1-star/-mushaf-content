@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:14:32.741Z",
+  "updated_at": "2026-12-24T13:50:18.763Z",
   "total_pages": 604,
-  "automated_final_check_passed": 94,
+  "automated_final_check_passed": 95,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 1,
   "not_started": 508,
   "human_sharia_approved": 0,
   "published": 0,
@@ -21,8 +21,8 @@
       90,
       91
     ],
-    "status": "partial_final_checks_passed",
-    "description": "اجتازت ثماني صفحات ٨٤–٩١ الفحص الختامي؛ ٨٢–٨٣ مصححتان ومحفوظتان بانتظار الفحص الختامي."
+    "status": "documentation_closure_pending",
+    "description": "تسع صفحات اجتازت الفحص الختامي؛ متن ص٨٢ اجتاز وبقي إغلاق تصحيح رقمي الفتويين في السجل فقط."
   },
   "pages": [
     {
@@ -1192,13 +1192,15 @@
         "pages/p0082/sources-v1.md",
         "pages/p0082/independent-review-v1.md",
         "pages/p0082/reviewed-v2.md",
-        "pages/p0082/verification-v2.md"
+        "pages/p0082/verification-v2.md",
+        "pages/p0082/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "stage": "final_text_pass_documentation_closure_pending",
+      "prepublication_note": "مرور المتن بعد الفحص الختامي، باقي تصويب رقمي الفتويين ٤٦٠٧ و٥٧٠٤ في سجل التحقق فقط؛ لا تغيير في النص والروابط."
     },
     {
       "page": 83,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1206,10 +1208,10 @@
         "pages/p0083/sources-v1.md",
         "pages/p0083/independent-review-v1.md",
         "pages/p0083/reviewed-v2.md",
-        "pages/p0083/verification-v2.md"
+        "pages/p0083/verification-v2.md",
+        "pages/p0083/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending",
-      "prepublication_note": "اختلاف وقف ٤:٣٢ موثق للمقابلة المطبوعة؛ لا تعديل يدوي."
+      "prepublication_note": "اجتاز الفحص الختامي داخل المشروع؛ فرق الوقف في ٤:٣٢ للمقابلة المطبوعة."
     },
     {
       "page": 84,
