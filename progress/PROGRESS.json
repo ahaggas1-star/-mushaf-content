@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T13:02:25.464Z",
+  "updated_at": "2026-12-24T13:05:48.631Z",
   "total_pages": 604,
-  "automated_final_check_passed": 86,
+  "automated_final_check_passed": 88,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 8,
   "not_started": 508,
   "human_sharia_approved": 0,
   "published": 0,
@@ -21,8 +21,8 @@
       90,
       91
     ],
-    "status": "all_independent_reviews_saved_partial_revisions",
-    "description": "تحقيق مستقل لكل الصفحات العشر؛ وحُفظت النسخ المصححة للصفحات ٨٤–٨٧ للفحص الختامي. بقيت مراجعة الكاتب لبقية الدفعة."
+    "status": "partial_final_checks_passed",
+    "description": "اجتازت الصفحتان ٨٦–٨٧ الفحص النهائي؛ حفظت تصحيحات ٨٤–٨٥ و٩٠–٩١، والبقية في مراجعة الكاتب."
   },
   "pages": [
     {
@@ -1237,7 +1237,7 @@
     },
     {
       "page": 86,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1245,13 +1245,14 @@
         "pages/p0086/sources-v1.md",
         "pages/p0086/independent-review-v1.md",
         "pages/p0086/reviewed-v2.md",
-        "pages/p0086/verification-v2.md"
+        "pages/p0086/verification-v2.md",
+        "pages/p0086/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الآلي الختامي؛ مقابلة المطبوع والمراجعة البشرية ما زالت لازمة."
     },
     {
       "page": 87,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1259,9 +1260,10 @@
         "pages/p0087/sources-v1.md",
         "pages/p0087/independent-review-v1.md",
         "pages/p0087/reviewed-v2.md",
-        "pages/p0087/verification-v2.md"
+        "pages/p0087/verification-v2.md",
+        "pages/p0087/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اجتاز الفحص الآلي الختامي؛ مقابلة المطبوع والمراجعة البشرية ما زالت لازمة."
     },
     {
       "page": 88,
@@ -1296,9 +1298,11 @@
       "files": [
         "pages/p0090/draft-v1.md",
         "pages/p0090/sources-v1.md",
-        "pages/p0090/independent-review-v1.md"
+        "pages/p0090/independent-review-v1.md",
+        "pages/p0090/reviewed-v2.md",
+        "pages/p0090/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 91,
@@ -1308,9 +1312,11 @@
       "files": [
         "pages/p0091/draft-v1.md",
         "pages/p0091/sources-v1.md",
-        "pages/p0091/independent-review-v1.md"
+        "pages/p0091/independent-review-v1.md",
+        "pages/p0091/reviewed-v2.md",
+        "pages/p0091/verification-v2.md"
       ],
-      "stage": "independent_review_saved_revision_pending"
+      "stage": "revision_saved_final_check_pending"
     },
     {
       "page": 92,
