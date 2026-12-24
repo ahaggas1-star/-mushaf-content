@@ -1,14 +1,30 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T18:48:04.313Z",
+  "updated_at": "2026-12-24T19:18:16.215Z",
   "total_pages": 604,
   "automated_final_check_passed": 116,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 488,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 478,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "id": "012",
+    "pages": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121
+    ],
+    "stage": "awaiting_independent_review",
+    "note": "59 numbered verses; page 120–121 original manuscript scope and divergent Quran.com pagination documented; printed edition pending."
+  },
   "pages": [
     {
       "page": 1,
@@ -1629,73 +1645,113 @@
     },
     {
       "page": 112,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0112/draft-v1.md",
+        "pages/p0112/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 113,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0113/draft-v1.md",
+        "pages/p0113/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 114,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0114/draft-v1.md",
+        "pages/p0114/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 115,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0115/draft-v1.md",
+        "pages/p0115/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 116,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0116/draft-v1.md",
+        "pages/p0116/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 117,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0117/draft-v1.md",
+        "pages/p0117/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 118,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0118/draft-v1.md",
+        "pages/p0118/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 119,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0119/draft-v1.md",
+        "pages/p0119/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 120,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0120/draft-v1.md",
+        "pages/p0120/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 121,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0121/draft-v1.md",
+        "pages/p0121/sources-v1.md"
+      ],
+      "stage": "awaiting_independent_review"
     },
     {
       "page": 122,
