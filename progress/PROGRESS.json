@@ -1,29 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:17:01.169Z",
+  "updated_at": "2026-12-24T12:22:14.622Z",
   "total_pages": 604,
-  "automated_final_check_passed": 80,
+  "automated_final_check_passed": 86,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 0,
   "not_started": 518,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "pages": [
-      72,
-      73,
-      74,
-      75,
-      76,
-      77,
-      78,
-      79,
-      80,
-      81
-    ],
-    "status": "partial_final_check_passed",
-    "description": "اجتازت الصفحات ٧٦–٧٧ و٨٠–٨١ الفحص الختامي، وحُفظت النسخ المصححة للصفحات ٧٢–٧٥ و٧٨–٧٩؛ فحصها الختامي جارٍ."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -1037,7 +1022,7 @@
     },
     {
       "page": 72,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1045,13 +1030,13 @@
         "pages/p0072/sources-v1.md",
         "pages/p0072/independent-review-v1.md",
         "pages/p0072/reviewed-v2.md",
-        "pages/p0072/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0072/verification-v2.md",
+        "pages/p0072/final-check.md"
+      ]
     },
     {
       "page": 73,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1059,13 +1044,13 @@
         "pages/p0073/sources-v1.md",
         "pages/p0073/independent-review-v1.md",
         "pages/p0073/reviewed-v2.md",
-        "pages/p0073/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0073/verification-v2.md",
+        "pages/p0073/final-check.md"
+      ]
     },
     {
       "page": 74,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1073,13 +1058,13 @@
         "pages/p0074/sources-v1.md",
         "pages/p0074/independent-review-v1.md",
         "pages/p0074/reviewed-v2.md",
-        "pages/p0074/verification-v2.md"
-      ],
-      "stage": "revision_saved_final_check_pending"
+        "pages/p0074/verification-v2.md",
+        "pages/p0074/final-check.md"
+      ]
     },
     {
       "page": 75,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1087,9 +1072,10 @@
         "pages/p0075/sources-v1.md",
         "pages/p0075/independent-review-v1.md",
         "pages/p0075/reviewed-v2.md",
-        "pages/p0075/verification-v2.md"
+        "pages/p0075/verification-v2.md",
+        "pages/p0075/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "اختلاف وقف ٣:١٩٤ موثق للمقابلة المطبوعة؛ لا تعديل يدوي."
     },
     {
       "page": 76,
@@ -1123,7 +1109,7 @@
     },
     {
       "page": 78,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1131,13 +1117,14 @@
         "pages/p0078/sources-v1.md",
         "pages/p0078/independent-review-v1.md",
         "pages/p0078/reviewed-v2.md",
-        "pages/p0078/verification-v2.md"
+        "pages/p0078/verification-v2.md",
+        "pages/p0078/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "جرى التحقق بالحساب المستقل من مسائل الفرائض، تبقى مراجعة فقهية بشرية متخصصة والمطبوع."
     },
     {
       "page": 79,
-      "status": "draft_saved",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -1145,9 +1132,10 @@
         "pages/p0079/sources-v1.md",
         "pages/p0079/independent-review-v1.md",
         "pages/p0079/reviewed-v2.md",
-        "pages/p0079/verification-v2.md"
+        "pages/p0079/verification-v2.md",
+        "pages/p0079/final-check.md"
       ],
-      "stage": "revision_saved_final_check_pending"
+      "prepublication_note": "جرى التحقق بالحساب المستقل من مسائل الفرائض، تبقى مراجعة فقهية بشرية متخصصة والمطبوع."
     },
     {
       "page": 80,
