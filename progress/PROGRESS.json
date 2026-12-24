@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T01:55:03.862Z",
+  "updated_at": "2026-12-24T01:58:24.207Z",
   "total_pages": 604,
   "automated_final_check_passed": 76,
   "calibration_to_revisit": 0,
@@ -21,8 +21,8 @@
       80,
       81
     ],
-    "status": "drafts_saved_independent_review_pending",
-    "description": "حُفظت عشر مسودات وسجلات المصادر، تشمل ختام آل عمران وبداية النساء. التحقيق المستقل للصفحتين ٨٠–٨١ جارٍ."
+    "status": "partial_independent_review_saved",
+    "description": "حُفظت عشر مسودات، وتقريرا التحقيق للصفحتين ٨٠–٨١؛ بقية التحقيق والتصحيح معلقة."
   },
   "pages": [
     {
@@ -1131,9 +1131,10 @@
       "published": false,
       "files": [
         "pages/p0080/draft-v1.md",
-        "pages/p0080/sources-v1.md"
+        "pages/p0080/sources-v1.md",
+        "pages/p0080/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 81,
@@ -1142,9 +1143,10 @@
       "published": false,
       "files": [
         "pages/p0081/draft-v1.md",
-        "pages/p0081/sources-v1.md"
+        "pages/p0081/sources-v1.md",
+        "pages/p0081/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 82,
