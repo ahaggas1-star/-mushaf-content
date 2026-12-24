@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:51:49.316Z",
+  "updated_at": "2026-12-24T12:57:34.892Z",
   "total_pages": 604,
   "automated_final_check_passed": 86,
   "calibration_to_revisit": 0,
@@ -21,8 +21,8 @@
       90,
       91
     ],
-    "status": "all_drafts_saved",
-    "description": "حُفظت مسودات الصفحات ٨٢–٩١ وسجلات المصادر؛ التحقيق المستقل جارٍ في المسارات الخمسة."
+    "status": "partial_independent_review_saved",
+    "description": "حُفظت عشر مسودات وتقارير التحقيق للصفحات ٨٤–٨٧؛ استؤنفت مراجعة الكاتب لهذه الصفحات والتحقيق لباقي الدفعة مستمر."
   },
   "pages": [
     {
@@ -1211,9 +1211,10 @@
       "published": false,
       "files": [
         "pages/p0084/draft-v1.md",
-        "pages/p0084/sources-v1.md"
+        "pages/p0084/sources-v1.md",
+        "pages/p0084/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 85,
@@ -1222,9 +1223,10 @@
       "published": false,
       "files": [
         "pages/p0085/draft-v1.md",
-        "pages/p0085/sources-v1.md"
+        "pages/p0085/sources-v1.md",
+        "pages/p0085/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 86,
@@ -1233,9 +1235,10 @@
       "published": false,
       "files": [
         "pages/p0086/draft-v1.md",
-        "pages/p0086/sources-v1.md"
+        "pages/p0086/sources-v1.md",
+        "pages/p0086/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 87,
@@ -1244,9 +1247,10 @@
       "published": false,
       "files": [
         "pages/p0087/draft-v1.md",
-        "pages/p0087/sources-v1.md"
+        "pages/p0087/sources-v1.md",
+        "pages/p0087/independent-review-v1.md"
       ],
-      "stage": "draft_saved_awaiting_independent_review"
+      "stage": "independent_review_saved_revision_pending"
     },
     {
       "page": 88,
