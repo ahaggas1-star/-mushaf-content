@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T12:49:00.747Z",
+  "updated_at": "2026-12-24T12:51:49.316Z",
   "total_pages": 604,
   "automated_final_check_passed": 86,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 512,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 508,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -21,8 +21,8 @@
       90,
       91
     ],
-    "status": "partial_drafts_saved",
-    "description": "حُفظت مسودات الصفحات ٨٢–٨٧ وسجلات المصادر؛ التحقيق المستقل جارٍ، وكتابة ٨٨–٩١ تستمر."
+    "status": "all_drafts_saved",
+    "description": "حُفظت مسودات الصفحات ٨٢–٩١ وسجلات المصادر؛ التحقيق المستقل جارٍ في المسارات الخمسة."
   },
   "pages": [
     {
@@ -1250,31 +1250,48 @@
     },
     {
       "page": 88,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0088/draft-v1.md",
+        "pages/p0088/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review",
+      "prepublication_note": "فرق وقف ٤:٦٠ بين طبقة النص المتصل والكلمات موثق للمراجعة المستقلة والمطبوعة."
     },
     {
       "page": 89,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0089/draft-v1.md",
+        "pages/p0089/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 90,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0090/draft-v1.md",
+        "pages/p0090/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 91,
-      "status": "not_started",
+      "status": "draft_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0091/draft-v1.md",
+        "pages/p0091/sources-v1.md"
+      ],
+      "stage": "draft_saved_awaiting_independent_review"
     },
     {
       "page": 92,
