@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:43:03.796Z",
+  "updated_at": "2026-12-25T19:45:31.949Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -16,7 +16,7 @@
       557,
       595
     ],
-    "stage": "writer_closure_in_progress",
+    "stage": "writer_closure_partially_archived",
     "chat_writer_lanes": [
       "6b2e8205-a418-83ed-8bf6-c21512fae309",
       "6b2e822f-afd8-83eb-a3e8-60957671c804",
@@ -2585,7 +2585,7 @@
     {
       "page": 121,
       "source_status": "automated_final_checked",
-      "style_status": "writer_closure_in_progress",
+      "style_status": "closure_saved_awaiting_final_check",
       "baseline_files": [
         "pages/p0121/draft-v1.md",
         "pages/p0121/sources-v1.md",
@@ -2597,13 +2597,15 @@
       "style_files": [
         "pages/p0121/style-draft-v1.md",
         "pages/p0121/style-change-log-v1.md",
-        "pages/p0121/style-independent-review-v1.md"
+        "pages/p0121/style-independent-review-v1.md",
+        "pages/p0121/style-reviewed-v2.md",
+        "pages/p0121/style-verification-v2.md"
       ]
     },
     {
       "page": 148,
       "source_status": "automated_final_checked",
-      "style_status": "writer_closure_in_progress",
+      "style_status": "closure_saved_awaiting_final_check",
       "baseline_files": [
         "pages/p0148/draft-v1.md",
         "pages/p0148/sources-v1.md",
@@ -2615,13 +2617,15 @@
       "style_files": [
         "pages/p0148/style-draft-v1.md",
         "pages/p0148/style-change-log-v1.md",
-        "pages/p0148/style-independent-review-v1.md"
+        "pages/p0148/style-independent-review-v1.md",
+        "pages/p0148/style-reviewed-v2.md",
+        "pages/p0148/style-verification-v2.md"
       ]
     },
     {
       "page": 242,
       "source_status": "automated_final_checked",
-      "style_status": "writer_closure_in_progress",
+      "style_status": "closure_saved_awaiting_final_check",
       "baseline_files": [
         "pages/p0242/draft-v1.md",
         "pages/p0242/sources-v1.md",
@@ -2633,13 +2637,15 @@
       "style_files": [
         "pages/p0242/style-draft-v1.md",
         "pages/p0242/style-change-log-v1.md",
-        "pages/p0242/style-independent-review-v1.md"
+        "pages/p0242/style-independent-review-v1.md",
+        "pages/p0242/style-reviewed-v2.md",
+        "pages/p0242/style-verification-v2.md"
       ]
     },
     {
       "page": 366,
       "source_status": "automated_final_checked",
-      "style_status": "writer_closure_in_progress",
+      "style_status": "closure_partially_saved",
       "baseline_files": [
         "pages/p0366/draft-v1.md",
         "pages/p0366/sources-v1.md",
@@ -2651,13 +2657,14 @@
       "style_files": [
         "pages/p0366/style-draft-v1.md",
         "pages/p0366/style-change-log-v1.md",
-        "pages/p0366/style-independent-review-v1.md"
+        "pages/p0366/style-independent-review-v1.md",
+        "pages/p0366/style-reviewed-v2.md"
       ]
     },
     {
       "page": 557,
       "source_status": "automated_final_checked",
-      "style_status": "writer_closure_in_progress",
+      "style_status": "closure_saved_awaiting_final_check",
       "baseline_files": [
         "pages/p0557/draft-v1.md",
         "pages/p0557/sources-v1.md",
@@ -2670,13 +2677,15 @@
       "style_files": [
         "pages/p0557/style-draft-v1.md",
         "pages/p0557/style-change-log-v1.md",
-        "pages/p0557/style-independent-review-v1.md"
+        "pages/p0557/style-independent-review-v1.md",
+        "pages/p0557/style-reviewed-v2.md",
+        "pages/p0557/style-verification-v2.md"
       ]
     },
     {
       "page": 595,
       "source_status": "automated_final_checked",
-      "style_status": "writer_closure_in_progress",
+      "style_status": "closure_saved_awaiting_final_check",
       "baseline_files": [
         "pages/p0595/draft-v1.md",
         "pages/p0595/sources-v1.md",
@@ -2688,7 +2697,9 @@
       "style_files": [
         "pages/p0595/style-draft-v1.md",
         "pages/p0595/style-change-log-v1.md",
-        "pages/p0595/style-independent-review-v1.md"
+        "pages/p0595/style-independent-review-v1.md",
+        "pages/p0595/style-reviewed-v2.md",
+        "pages/p0595/style-verification-v2.md"
       ]
     }
   ],
