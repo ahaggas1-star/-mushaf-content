@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:00:12.824Z",
+  "updated_at": "2026-12-25T22:05:33.172Z",
   "total_pages": 604,
   "automated_final_check_passed": 146,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       151,
       152
     ],
-    "stage": "writer_closure_in_progress",
+    "stage": "writer_closure_awaiting_final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "started_at": "2026-12-25T21:35:25.093Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 5
+    "closure_files_saved": 20
   },
   "pages": [
     {
@@ -2154,7 +2154,7 @@
     },
     {
       "page": 143,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2162,55 +2162,62 @@
         "pages/p0143/sources-v1.md",
         "pages/p0143/draft-v2.md",
         "pages/p0143/independent-review-v1.md",
-        "pages/p0143/reviewed-v2.md"
+        "pages/p0143/reviewed-v2.md",
+        "pages/p0143/verification-v2.md"
       ],
       "draft_baseline": "pages/p0143/draft-v2.md",
       "draft_version_note": "Writer's separate corrected v2, 21235 bytes; v1 21220 bytes preserved. Only line 34 insertion اللَّهَ in Bukhari 2057 quoted text; source ledger uses v2, SHA-256 4394e8003660b56b5d675a07da1ee0505a037460ae02a2b978eb55788612f5c4. Independent review must check v2, not v1."
     },
     {
       "page": 144,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0144/draft-v1.md",
         "pages/p0144/sources-v1.md",
         "pages/p0144/independent-review-v1.md",
-        "pages/p0144/reviewed-v2.md"
+        "pages/p0144/reviewed-v2.md",
+        "pages/p0144/verification-v2.md"
       ]
     },
     {
       "page": 145,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0145/draft-v1.md",
         "pages/p0145/sources-v1.md",
-        "pages/p0145/independent-review-v1.md"
+        "pages/p0145/independent-review-v1.md",
+        "pages/p0145/reviewed-v2.md",
+        "pages/p0145/verification-v2.md"
       ]
     },
     {
       "page": 146,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0146/draft-v1.md",
         "pages/p0146/sources-v1.md",
         "pages/p0146/independent-review-v1.md",
-        "pages/p0146/reviewed-v2.md"
+        "pages/p0146/reviewed-v2.md",
+        "pages/p0146/verification-v2.md"
       ]
     },
     {
       "page": 147,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0147/sources-v1.md",
         "pages/p0147/draft-v1.md",
-        "pages/p0147/independent-review-v1.md"
+        "pages/p0147/independent-review-v1.md",
+        "pages/p0147/reviewed-v2.md",
+        "pages/p0147/verification-v2.md"
       ]
     },
     {
@@ -2229,46 +2236,54 @@
     },
     {
       "page": 149,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0149/draft-v1.md",
         "pages/p0149/sources-v1.md",
-        "pages/p0149/independent-review-v1.md"
+        "pages/p0149/independent-review-v1.md",
+        "pages/p0149/reviewed-v2.md",
+        "pages/p0149/verification-v2.md"
       ]
     },
     {
       "page": 150,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0150/draft-v1.md",
         "pages/p0150/sources-v1.md",
-        "pages/p0150/independent-review-v1.md"
+        "pages/p0150/independent-review-v1.md",
+        "pages/p0150/reviewed-v2.md",
+        "pages/p0150/verification-v2.md"
       ]
     },
     {
       "page": 151,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0151/sources-v1.md",
         "pages/p0151/draft-v1.md",
-        "pages/p0151/independent-review-v1.md"
+        "pages/p0151/independent-review-v1.md",
+        "pages/p0151/reviewed-v2.md",
+        "pages/p0151/verification-v2.md"
       ]
     },
     {
       "page": 152,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0152/sources-v1.md",
         "pages/p0152/draft-v1.md",
-        "pages/p0152/independent-review-v1.md"
+        "pages/p0152/independent-review-v1.md",
+        "pages/p0152/reviewed-v2.md",
+        "pages/p0152/verification-v2.md"
       ]
     },
     {
