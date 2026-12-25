@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T11:22:59.404Z",
+  "updated_at": "2026-12-25T11:30:32.568Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       89,
       90
     ],
-    "stage": "writing_in_progress"
+    "stage": "drafts_partially_archived"
   },
   "queue": [
     {
@@ -1717,7 +1717,10 @@
         "pages/p0081/verification-v2.md",
         "pages/p0081/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0081/style-draft-v1.md",
+        "pages/p0081/style-change-log-v1.md"
+      ]
     },
     {
       "page": 82,
@@ -1747,7 +1750,9 @@
         "pages/p0083/verification-v2.md",
         "pages/p0083/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0083/style-draft-v1.md"
+      ]
     },
     {
       "page": 84,
@@ -1775,7 +1780,9 @@
         "pages/p0085/verification-v2.md",
         "pages/p0085/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0085/style-draft-v1.md"
+      ]
     },
     {
       "page": 86,
@@ -1803,7 +1810,9 @@
         "pages/p0087/verification-v2.md",
         "pages/p0087/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0087/style-draft-v1.md"
+      ]
     },
     {
       "page": 88,
@@ -1831,7 +1840,9 @@
         "pages/p0089/verification-v2.md",
         "pages/p0089/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0089/style-draft-v1.md"
+      ]
     },
     {
       "page": 90,
