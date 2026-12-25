@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:40:59.597Z",
+  "updated_at": "2026-12-25T20:45:59.621Z",
   "total_pages": 604,
-  "automated_final_check_passed": 129,
+  "automated_final_check_passed": 136,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 468,
@@ -22,7 +22,7 @@
       130,
       131
     ],
-    "stage": "final_checks_partially_archived",
+    "stage": "complete",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational, approved restyle-001 through 013; same quality gate",
     "writer_lanes": [
@@ -67,7 +67,7 @@
     "independent_pass": 7,
     "independent_revise": 3,
     "writer_closed": 10,
-    "final_pass": 3
+    "final_pass": 10
   },
   "pages": [
     {
@@ -1849,20 +1849,23 @@
         "pages/p0122/reviewed-v2.md",
         "pages/p0122/sources-v1.md",
         "pages/p0122/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 123,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0123/draft-v1.md",
+        "pages/p0123/final-check.md",
         "pages/p0123/independent-review-v1.md",
         "pages/p0123/reviewed-v2.md",
         "pages/p0123/sources-v1.md",
         "pages/p0123/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 124,
@@ -1876,20 +1879,23 @@
         "pages/p0124/reviewed-v2.md",
         "pages/p0124/sources-v1.md",
         "pages/p0124/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 125,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0125/draft-v1.md",
+        "pages/p0125/final-check.md",
         "pages/p0125/independent-review-v1.md",
         "pages/p0125/reviewed-v2.md",
         "pages/p0125/sources-v1.md",
         "pages/p0125/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 126,
@@ -1903,72 +1909,83 @@
         "pages/p0126/reviewed-v2.md",
         "pages/p0126/sources-v1.md",
         "pages/p0126/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 127,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0127/draft-v1.md",
+        "pages/p0127/final-check.md",
         "pages/p0127/independent-review-v1.md",
         "pages/p0127/reviewed-v2.md",
         "pages/p0127/sources-v1.md",
         "pages/p0127/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 128,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0128/draft-v1.md",
+        "pages/p0128/final-check.md",
         "pages/p0128/independent-review-v1.md",
         "pages/p0128/reviewed-v2.md",
         "pages/p0128/sources-v1.md",
         "pages/p0128/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 129,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0129/draft-v1.md",
+        "pages/p0129/final-check.md",
         "pages/p0129/independent-review-v1.md",
         "pages/p0129/reviewed-v2.md",
         "pages/p0129/sources-v1.md",
         "pages/p0129/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 130,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0130/draft-v1.md",
+        "pages/p0130/final-check.md",
         "pages/p0130/independent-review-v1.md",
         "pages/p0130/reviewed-v2.md",
         "pages/p0130/sources-v1.md",
         "pages/p0130/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 131,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0131/draft-v1.md",
+        "pages/p0131/final-check.md",
         "pages/p0131/independent-review-v1.md",
         "pages/p0131/reviewed-v2.md",
         "pages/p0131/sources-v1.md",
         "pages/p0131/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية قبل أي نشر."
     },
     {
       "page": 132,
