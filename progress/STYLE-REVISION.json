@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:45:32.903Z",
+  "updated_at": "2026-12-25T14:10:40.443Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,14 @@
       99,
       100
     ],
-    "stage": "draft_saved_awaiting_independent_review"
+    "stage": "draft_saved_awaiting_independent_review",
+    "chat_pilot": {
+      "page": 91,
+      "stage": "pilot_report_saved_evaluation_pending",
+      "conversation_id": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "library_file_id": "libfile_0d81cb1593cc8191a9f85f148b419445",
+      "archive_path": "pages/p0091/style-chat-pilot-review-v1.md"
+    }
   },
   "queue": [
     {
@@ -1932,6 +1939,9 @@
       "style_files": [
         "pages/p0091/style-draft-v1.md",
         "pages/p0091/style-change-log-v1.md"
+      ],
+      "pilot_files": [
+        "pages/p0091/style-chat-pilot-review-v1.md"
       ]
     },
     {
