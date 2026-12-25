@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:20:32.108Z",
+  "updated_at": "2026-12-25T20:21:02.437Z",
   "total_pages": 604,
   "automated_final_check_passed": 126,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
+  "draft_awaiting_independent_review": 3,
   "not_started": 468,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 73,
     "scope_notes": "p122 5:83–89, p123 5:90–95; 5:83 display121 and 5:90 display122; realign p124. No dubious Juz7 header; p128 bismla unnumbered",
     "p122_source_alert": "Old manuscript conflates Sahih Muslim 1401 and Bukhari 5063 in 5:87 account; independent reviewer verify narration individually and avoid unsourced sabab al-nuzul.",
-    "independent_pass": 5,
+    "independent_pass": 6,
     "independent_revise": 1
   },
   "pages": [
@@ -1870,11 +1870,12 @@
     },
     {
       "page": 125,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0125/draft-v1.md",
+        "pages/p0125/independent-review-v1.md",
         "pages/p0125/sources-v1.md"
       ]
     },
