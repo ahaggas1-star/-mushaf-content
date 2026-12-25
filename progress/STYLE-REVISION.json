@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T17:15:31.008Z",
+  "updated_at": "2026-12-25T17:20:27.082Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       109,
       110
     ],
-    "stage": "final_checks_partially_archived",
+    "stage": "final_checks_saved_awaiting_batch_close",
     "chat_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
@@ -2217,7 +2217,7 @@
     {
       "page": 104,
       "source_status": "automated_final_checked",
-      "style_status": "closure_saved_awaiting_final_check",
+      "style_status": "style_final_report_saved_awaiting_batch_close",
       "baseline_files": [
         "pages/p0104/draft-v1.md",
         "pages/p0104/sources-v1.md",
@@ -2231,7 +2231,8 @@
         "pages/p0104/style-change-log-v1.md",
         "pages/p0104/style-independent-review-v1.md",
         "pages/p0104/style-reviewed-v2.md",
-        "pages/p0104/style-verification-v2.md"
+        "pages/p0104/style-verification-v2.md",
+        "pages/p0104/style-final-check.md"
       ]
     },
     {
@@ -2300,7 +2301,7 @@
     {
       "page": 108,
       "source_status": "automated_final_checked",
-      "style_status": "closure_saved_awaiting_final_check",
+      "style_status": "style_final_report_saved_awaiting_batch_close",
       "baseline_files": [
         "pages/p0108/draft-v1.md",
         "pages/p0108/sources-v1.md",
@@ -2314,7 +2315,8 @@
         "pages/p0108/style-change-log-v1.md",
         "pages/p0108/style-independent-review-v1.md",
         "pages/p0108/style-reviewed-v2.md",
-        "pages/p0108/style-verification-v2.md"
+        "pages/p0108/style-verification-v2.md",
+        "pages/p0108/style-final-check.md"
       ]
     },
     {
