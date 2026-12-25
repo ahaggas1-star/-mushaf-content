@@ -37,6 +37,18 @@
 
 **تحديث ٢٥ ديسمبر:** أُضيفت خمسة مواضع مؤكدة في الفحص الختامي للصفحات ٤١–٥٠، فأصبح الإجمالي ٢٧ موضعًا. ص٤٨ تتبع المتن التاريخي الموافق لطبقة الكلمات، بعكس العرض المتصل والخام في هذا الموضع. في آل عمران ٧ بعد «إلا الله» عند ٣٠٦، اتفق الرمز والفرق مسافة فقط، لذا لم يُحسب فرقًا للوقف؛ يبقى فحص الطباعة والوقف والابتداء للمتخصص. لا تعديلات في المتن.
 
+| 3:12 | جهنم، الكلمة ٧ | ج | صلى | [ص51](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0051/style-final-check.md) |
+| 3:13 | يشاء، الكلمة ٢٣ | قلى | ج | [ص51](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0051/style-final-check.md) |
+| 3:15 | ذلكم، الكلمة ٥ | ج | صلى | [ص51](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0051/style-final-check.md) |
+| 3:31 | ذنوبكم، الكلمة ١١ | قلى | ج | [ص54](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0054/style-final-check.md) |
+| 3:49 | ربكم الأولى، قبل أني أخلق | صلى | — | [ص56](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0056/style-final-check.md) |
+| 3:51 | فاعبدوه | قلى | ج | [ص56](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0056/style-final-check.md) |
+| 3:76 | بلى | — | ج | [ص59](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0059/style-final-check.md) |
+| 3:78 | الله الثانية، الكلمة ٢٣ | — | صلى | [ص60](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0060/style-final-check.md) |
+| 3:80 | أربابًا، الكلمة ٧ | قلى | ج | [ص60](https://github.com/ahaggas1-star/-mushaf-content/blob/666537f8b6d40a77462862c50e67a26aab9a58a5/pages/p0060/style-final-check.md) |
+
+**تحديث ٢٥ ديسمبر (ص٥١–٦٠):** تسعة مواضع مؤكدة إضافية؛ الإجمالي ٣٦ موضعًا. في ٣:٤٩ غاب رمز الوقف الأول في طبقة الكلمات، وفي ٣:٥١ تغيّر النوع. لا يُحسب الوقف بعد «إصري» في ٣:٨١؛ الرمز واحد والفرق في الرسم والمسافة فقط. لا تغيير في النص. تبقى المقابلة المطبوعة مستقلة.
+
 ## طريقة الإغلاق لاحقًا
 - تحديد جهة إصدار المصحف وطبعة رواية حفص وخط المنصة وإصداره. [مجمع الملك فهد، المصحف المطبوع](https://qurancomplex.gov.sa/mushaf-printing) و[خط حفص](https://qurancomplex.gov.sa/fonts/hafs) مرجعان مرشحان، لا دليل على اعتمادهما بعد.
 - اختبار موضعي التعانق في 2:195 معًا، وموضع الوقف بعد «ينفقون» في 2:219، ثم توسيع المقابلة لكل الصفحات. توثيق الصفحة والسطر والكلمة وعدد مرات ورودها وصورة الموضع ومرجع الطبعة، وتسجيل نتيجة مطابقة الخط النهائي مستقلًا.
