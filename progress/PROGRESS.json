@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:55:20.597Z",
+  "updated_at": "2026-12-25T20:55:48.565Z",
   "total_pages": 604,
   "automated_final_check_passed": 136,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
+  "draft_awaiting_independent_review": 7,
   "not_started": 458,
   "human_sharia_approved": 0,
   "published": 0,
@@ -2034,20 +2034,22 @@
     },
     {
       "page": 137,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0137/draft-v1.md"
+        "pages/p0137/draft-v1.md",
+        "pages/p0137/sources-v1.md"
       ]
     },
     {
       "page": 138,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0138/draft-v1.md"
+        "pages/p0138/draft-v1.md",
+        "pages/p0138/sources-v1.md"
       ]
     },
     {
