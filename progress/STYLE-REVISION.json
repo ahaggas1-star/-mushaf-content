@@ -1,26 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T08:18:47.170Z",
+  "updated_at": "2026-12-25T08:48:11.575Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
   "prior_pages_target": 126,
-  "style_final_checked": 50,
+  "style_final_checked": 60,
   "active_restyle_batch": {
-    "id": "restyle-006",
+    "id": "restyle-007",
     "pages": [
-      51,
-      52,
-      53,
-      54,
-      55,
-      56,
-      57,
-      58,
-      59,
-      60
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70
     ],
-    "stage": "corrected_saved_awaiting_final_check"
+    "stage": "preparing_baselines"
   },
   "queue": [
     {
@@ -1078,7 +1078,7 @@
     {
       "page": 51,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0051/draft-v1.md",
         "pages/p0051/sources-v1.md",
@@ -1092,13 +1092,14 @@
         "pages/p0051/style-change-log-v1.md",
         "pages/p0051/style-independent-review-v1.md",
         "pages/p0051/style-reviewed-v2.md",
-        "pages/p0051/style-verification-v2.md"
+        "pages/p0051/style-verification-v2.md",
+        "pages/p0051/style-final-check.md"
       ]
     },
     {
       "page": 52,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0052/draft-v1.md",
         "pages/p0052/sources-v1.md",
@@ -1112,13 +1113,14 @@
         "pages/p0052/style-change-log-v1.md",
         "pages/p0052/style-independent-review-v1.md",
         "pages/p0052/style-reviewed-v2.md",
-        "pages/p0052/style-verification-v2.md"
+        "pages/p0052/style-verification-v2.md",
+        "pages/p0052/style-final-check.md"
       ]
     },
     {
       "page": 53,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0053/draft-v1.md",
         "pages/p0053/sources-v1.md",
@@ -1132,13 +1134,14 @@
         "pages/p0053/style-change-log-v1.md",
         "pages/p0053/style-independent-review-v1.md",
         "pages/p0053/style-reviewed-v2.md",
-        "pages/p0053/style-verification-v2.md"
+        "pages/p0053/style-verification-v2.md",
+        "pages/p0053/style-final-check.md"
       ]
     },
     {
       "page": 54,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0054/draft-v1.md",
         "pages/p0054/sources-v1.md",
@@ -1152,13 +1155,14 @@
         "pages/p0054/style-change-log-v1.md",
         "pages/p0054/style-independent-review-v1.md",
         "pages/p0054/style-reviewed-v2.md",
-        "pages/p0054/style-verification-v2.md"
+        "pages/p0054/style-verification-v2.md",
+        "pages/p0054/style-final-check.md"
       ]
     },
     {
       "page": 55,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0055/draft-v1.md",
         "pages/p0055/sources-v1.md",
@@ -1172,13 +1176,14 @@
         "pages/p0055/style-change-log-v1.md",
         "pages/p0055/style-independent-review-v1.md",
         "pages/p0055/style-reviewed-v2.md",
-        "pages/p0055/style-verification-v2.md"
+        "pages/p0055/style-verification-v2.md",
+        "pages/p0055/style-final-check.md"
       ]
     },
     {
       "page": 56,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0056/draft-v1.md",
         "pages/p0056/sources-v1.md",
@@ -1192,13 +1197,14 @@
         "pages/p0056/style-change-log-v1.md",
         "pages/p0056/style-independent-review-v1.md",
         "pages/p0056/style-reviewed-v2.md",
-        "pages/p0056/style-verification-v2.md"
+        "pages/p0056/style-verification-v2.md",
+        "pages/p0056/style-final-check.md"
       ]
     },
     {
       "page": 57,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0057/draft-v1.md",
         "pages/p0057/sources-v1.md",
@@ -1212,13 +1218,14 @@
         "pages/p0057/style-change-log-v1.md",
         "pages/p0057/style-independent-review-v1.md",
         "pages/p0057/style-reviewed-v2.md",
-        "pages/p0057/style-verification-v2.md"
+        "pages/p0057/style-verification-v2.md",
+        "pages/p0057/style-final-check.md"
       ]
     },
     {
       "page": 58,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0058/draft-v1.md",
         "pages/p0058/sources-v1.md",
@@ -1232,13 +1239,14 @@
         "pages/p0058/style-change-log-v1.md",
         "pages/p0058/style-independent-review-v1.md",
         "pages/p0058/style-reviewed-v2.md",
-        "pages/p0058/style-verification-v2.md"
+        "pages/p0058/style-verification-v2.md",
+        "pages/p0058/style-final-check.md"
       ]
     },
     {
       "page": 59,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0059/draft-v1.md",
         "pages/p0059/sources-v1.md",
@@ -1252,13 +1260,14 @@
         "pages/p0059/style-change-log-v1.md",
         "pages/p0059/style-independent-review-v1.md",
         "pages/p0059/style-reviewed-v2.md",
-        "pages/p0059/style-verification-v2.md"
+        "pages/p0059/style-verification-v2.md",
+        "pages/p0059/style-final-check.md"
       ]
     },
     {
       "page": 60,
       "source_status": "automated_final_checked",
-      "style_status": "corrected_saved_awaiting_final_check",
+      "style_status": "style_final_checked",
       "baseline_files": [
         "pages/p0060/draft-v1.md",
         "pages/p0060/sources-v1.md",
@@ -1272,7 +1281,8 @@
         "pages/p0060/style-change-log-v1.md",
         "pages/p0060/style-independent-review-v1.md",
         "pages/p0060/style-reviewed-v2.md",
-        "pages/p0060/style-verification-v2.md"
+        "pages/p0060/style-verification-v2.md",
+        "pages/p0060/style-final-check.md"
       ]
     },
     {
