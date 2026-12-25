@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:00:48.651Z",
+  "updated_at": "2026-12-25T19:05:38.182Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       119,
       120
     ],
-    "stage": "final_check_extra_high_pilot_validated",
+    "stage": "final_checks_extra_high_in_progress",
     "chat_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
@@ -44,8 +44,28 @@
       "validation": "Require full seven input reads, exact byte/prefix and independent meaningful source and paragraph comparisons before expanding.",
       "report": "pages/p0111/style-final-check.md",
       "report_library_file_id": "libfile_e8e269963f18819197d08f3d9a547969",
-      "verification": "Seven input reads to EOF; 25/25 before/after paragraph pairs independently matched to archived text; full body and log prefixes match; 6 verses, 9 excerpts, 13 quotations, 8 stop marks; direct-source review with raw API and printed comparison limitations explicitly stated; report reopened to EOF. p118 required prose correction remains further control."
-    }
+      "verification": "Seven input reads to EOF; 25/25 before/after paragraph pairs independently matched to archived text; full body and log prefixes match; 6 verses, 9 excerpts, 13 quotations, 8 stop marks; direct-source review with raw API and printed comparison limitations explicitly stated; report reopened to EOF. p118 required prose correction remains further control.",
+      "additional_correction_control": {
+        "page": 118,
+        "status": "in_progress",
+        "lane": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+        "verify": "M118-M01 one exact sentence, 38 paragraphs, 7 verses 19 excerpts 13 quotations, Bukhari 2641 and Sa'di 49:6, intact immutable prefix and precise appendix. Dispatch p117 after p118 final validated."
+      }
+    },
+    "final_checks_dispatched": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      118,
+      119,
+      120
+    ],
+    "final_check_model": "GPT-6 Extra High",
+    "final_checks_not_started": [
+      117
+    ]
   },
   "queue": [
     {
