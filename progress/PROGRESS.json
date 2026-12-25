@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:05:40.898Z",
+  "updated_at": "2026-12-25T20:10:33.584Z",
   "total_pages": 604,
   "automated_final_check_passed": 126,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
+  "draft_awaiting_independent_review": 10,
   "not_started": 468,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       130,
       131
     ],
-    "stage": "writing_partially_archived",
+    "stage": "drafts_archived_awaiting_independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational, approved restyle-001 through 013; same quality gate",
     "writer_lanes": [
@@ -1845,11 +1845,12 @@
     },
     {
       "page": 123,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0123/draft-v1.md"
+        "pages/p0123/draft-v1.md",
+        "pages/p0123/sources-v1.md"
       ]
     },
     {
@@ -1884,11 +1885,12 @@
     },
     {
       "page": 127,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0127/draft-v1.md"
+        "pages/p0127/draft-v1.md",
+        "pages/p0127/sources-v1.md"
       ]
     },
     {
@@ -1903,26 +1905,33 @@
     },
     {
       "page": 129,
-      "status": "writing_in_progress",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 130,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0130/draft-v1.md"
+        "pages/p0129/draft-v1.md",
+        "pages/p0129/sources-v1.md"
+      ]
+    },
+    {
+      "page": 130,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0130/draft-v1.md",
+        "pages/p0130/sources-v1.md"
       ]
     },
     {
       "page": 131,
-      "status": "writing_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0131/draft-v1.md",
+        "pages/p0131/sources-v1.md"
+      ]
     },
     {
       "page": 132,
