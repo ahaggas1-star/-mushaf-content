@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T15:50:51.157Z",
+  "updated_at": "2026-12-25T15:55:35.254Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       109,
       110
     ],
-    "stage": "drafts_partially_archived",
+    "stage": "drafts_saved_awaiting_independent_review",
     "chat_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
@@ -2239,7 +2239,7 @@
     {
       "page": 106,
       "source_status": "automated_final_checked",
-      "style_status": "draft_partially_archived",
+      "style_status": "draft_saved_awaiting_independent_review",
       "baseline_files": [
         "pages/p0106/draft-v1.md",
         "pages/p0106/sources-v1.md",
@@ -2249,7 +2249,8 @@
         "pages/p0106/final-check.md"
       ],
       "style_files": [
-        "pages/p0106/style-draft-v1.md"
+        "pages/p0106/style-draft-v1.md",
+        "pages/p0106/style-change-log-v1.md"
       ]
     },
     {
@@ -2272,7 +2273,7 @@
     {
       "page": 108,
       "source_status": "automated_final_checked",
-      "style_status": "writing_in_progress",
+      "style_status": "draft_saved_awaiting_independent_review",
       "baseline_files": [
         "pages/p0108/draft-v1.md",
         "pages/p0108/sources-v1.md",
@@ -2281,7 +2282,10 @@
         "pages/p0108/verification-v2.md",
         "pages/p0108/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0108/style-draft-v1.md",
+        "pages/p0108/style-change-log-v1.md"
+      ]
     },
     {
       "page": 109,
@@ -2303,7 +2307,7 @@
     {
       "page": 110,
       "source_status": "automated_final_checked",
-      "style_status": "writing_in_progress",
+      "style_status": "draft_saved_awaiting_independent_review",
       "baseline_files": [
         "pages/p0110/draft-v1.md",
         "pages/p0110/sources-v1.md",
@@ -2312,7 +2316,10 @@
         "pages/p0110/verification-v2.md",
         "pages/p0110/final-check.md"
       ],
-      "style_files": []
+      "style_files": [
+        "pages/p0110/style-draft-v1.md",
+        "pages/p0110/style-change-log-v1.md"
+      ]
     },
     {
       "page": 111,
