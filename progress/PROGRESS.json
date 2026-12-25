@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:40:32.267Z",
+  "updated_at": "2026-12-25T23:45:29.963Z",
   "total_pages": 604,
   "automated_final_check_passed": 166,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       171,
       172
     ],
-    "stage": "independent_review_in_progress",
+    "stage": "writer_closure_awaiting_dispatch",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,7 @@
     "scope_notes": "7:96–170, contiguous page bounds 163–172; no basmala; rub 117, 142, 156 verified from connected display.",
     "started_at": "2026-12-25T23:21:05.233Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 7,
+    "independent_reports_saved": 10,
     "closure_files_saved": 0
   },
   "pages": [
@@ -2511,12 +2511,13 @@
     },
     {
       "page": 168,
-      "status": "independent_review_in_progress",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0168/draft-v1.md",
-        "pages/p0168/sources-v1.md"
+        "pages/p0168/sources-v1.md",
+        "pages/p0168/independent-review-v1.md"
       ]
     },
     {
@@ -2532,12 +2533,13 @@
     },
     {
       "page": 170,
-      "status": "independent_review_in_progress",
+      "status": "independent_review_requires_revision",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0170/draft-v1.md",
-        "pages/p0170/sources-v1.md"
+        "pages/p0170/sources-v1.md",
+        "pages/p0170/independent-review-v1.md"
       ]
     },
     {
@@ -2553,12 +2555,13 @@
     },
     {
       "page": 172,
-      "status": "independent_review_in_progress",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0172/draft-v1.md",
-        "pages/p0172/sources-v1.md"
+        "pages/p0172/sources-v1.md",
+        "pages/p0172/independent-review-v1.md"
       ]
     },
     {
