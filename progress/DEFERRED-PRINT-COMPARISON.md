@@ -49,6 +49,17 @@
 
 **تحديث ٢٥ ديسمبر (ص٥١–٦٠):** تسعة مواضع مؤكدة إضافية؛ الإجمالي ٣٦ موضعًا. في ٣:٤٩ غاب رمز الوقف الأول في طبقة الكلمات، وفي ٣:٥١ تغيّر النوع. لا يُحسب الوقف بعد «إصري» في ٣:٨١؛ الرمز واحد والفرق في الرسم والمسافة فقط. لا تغيير في النص. تبقى المقابلة المطبوعة مستقلة.
 
+| 3:93 | التوراة، الكلمة ١٧ | قلى | ج | [ص62](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0062/style-final-check.md) |
+| 3:95 | حنيفًا، الكلمة ٧ | — | صلى | [ص62](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0062/style-final-check.md) |
+| 3:107 | الله من رحمة الله، الكلمة ٧ | — | صلى | [ص63](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0063/style-final-check.md) |
+| 3:114 | الخيرات، الكلمة ١٢ | — | صلى | [ص64](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0064/style-final-check.md) |
+| 3:116 | النار، الكلمة ١٥ | ج | صلى | [ص65](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0065/style-final-check.md) |
+| 3:144 | شيئًا، الكلمة ٢٤ | قلى | ج | [ص68](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0068/style-final-check.md) |
+| 3:151 | النار، الكلمة ١٦ | ج | صلى | [ص69](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0069/style-final-check.md) |
+| 3:154 | قلوبكم، الكلمة ٧١ | قلى | ج | [ص70](https://github.com/ahaggas1-star/-mushaf-content/blob/cde76896c2738dc256cbea3eb3d3e21e6bf8b189/pages/p0070/style-final-check.md) |
+
+**تحديث ٢٥ ديسمبر (ص٦١–٧٠):** ثمانية مواضع إضافية مؤكدة؛ الإجمالي ٤٤ موضعًا. في ٩٥ و١٠٧ و١١٤ تظهر العلامة في طبقة الكلمات فقط، وفي المواضع الخمسة الأخرى يختلف النوع. لا يُحسب اختلاف الرسم والمسافة بعد «كسبوا» في ١٥٥؛ نوع الوقف متفق. لا تغيير للنص. تبقى المقابلة المطبوعة والمراجعة الشرعية البشرية مستقلتين.
+
 ## طريقة الإغلاق لاحقًا
 - تحديد جهة إصدار المصحف وطبعة رواية حفص وخط المنصة وإصداره. [مجمع الملك فهد، المصحف المطبوع](https://qurancomplex.gov.sa/mushaf-printing) و[خط حفص](https://qurancomplex.gov.sa/fonts/hafs) مرجعان مرشحان، لا دليل على اعتمادهما بعد.
 - اختبار موضعي التعانق في 2:195 معًا، وموضع الوقف بعد «ينفقون» في 2:219، ثم توسيع المقابلة لكل الصفحات. توثيق الصفحة والسطر والكلمة وعدد مرات ورودها وصورة الموضع ومرجع الطبعة، وتسجيل نتيجة مطابقة الخط النهائي مستقلًا.
