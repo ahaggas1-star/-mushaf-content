@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T18:50:30.538Z",
+  "updated_at": "2026-12-25T18:53:09.598Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       119,
       120
     ],
-    "stage": "closure_saved_awaiting_final_check",
+    "stage": "final_check_extra_high_pilot_in_progress",
     "chat_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
@@ -34,7 +34,15 @@
       "6b2e825a-29b4-83ed-ae19-50970a7ec198",
       "6b2e8282-85c4-83eb-8044-2765c774afd2",
       "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ]
+    ],
+    "final_check_pilot": {
+      "page": 111,
+      "model": "GPT-6 Extra High",
+      "status": "in_progress",
+      "reason": "GPT-6 Pro locked; usage weekly 0%, credits 0; reset Dec31 15:34 Riyadh; no purchase authorized",
+      "lane": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "validation": "Require full seven input reads, exact byte/prefix and independent meaningful source and paragraph comparisons before expanding."
+    }
   },
   "queue": [
     {
