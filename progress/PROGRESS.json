@@ -1,34 +1,34 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:45:59.621Z",
+  "updated_at": "2026-12-25T20:50:24.053Z",
   "total_pages": 604,
   "automated_final_check_passed": 136,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 468,
+  "not_started": 458,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-013",
+    "id": "batch-014",
     "pages": [
-      122,
-      123,
-      124,
-      125,
-      126,
-      127,
-      128,
-      129,
-      130,
-      131
+      132,
+      133,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      141
     ],
-    "stage": "complete",
+    "stage": "writing_in_progress",
     "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational, approved restyle-001 through 013; same quality gate",
+    "style": "Saudi white conversational approved",
     "writer_lanes": [
       "6b2e8205-a418-83ed-8bf6-c21512fae309",
       "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2e825a-29b4-83ed-ae19-50970a7ec198",
+      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "6b2e8282-85c4-83eb-8044-2765c774afd2",
       "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
     ],
@@ -41,33 +41,29 @@
     ],
     "lane_pages": [
       [
-        122,
-        123
+        132,
+        133
       ],
       [
-        124,
-        125
+        134,
+        135
       ],
       [
-        126,
-        127
+        136,
+        137
       ],
       [
-        128,
-        129
+        138,
+        139
       ],
       [
-        130,
-        131
+        140,
+        141
       ]
     ],
-    "expected_numbered_verses": 73,
-    "scope_notes": "p122 5:83–89, p123 5:90–95; 5:83 display121 and 5:90 display122; realign p124. No dubious Juz7 header; p128 bismla unnumbered",
-    "p122_source_alert": "Old manuscript conflates Sahih Muslim 1401 and Bukhari 5063 in 5:87 account; independent reviewer verify narration individually and avoid unsourced sabab al-nuzul.",
-    "independent_pass": 7,
-    "independent_revise": 3,
-    "writer_closed": 10,
-    "final_pass": 10
+    "expected_numbered_verses": 75,
+    "scope_notes": "6:36–110, exact project/display boundaries, quarter before 6:36; no new basmala",
+    "started_at": "2026-12-25T20:50:24.053Z"
   },
   "pages": [
     {
@@ -1989,70 +1985,70 @@
     },
     {
       "page": 132,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 133,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 134,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 135,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 136,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 137,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 138,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 139,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 140,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 141,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
