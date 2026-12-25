@@ -1,33 +1,26 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T15:30:53.470Z",
+  "updated_at": "2026-12-25T15:36:16.763Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
   "prior_pages_target": 126,
   "style_final_checked": 100,
   "active_restyle_batch": {
-    "id": "restyle-010",
+    "id": "restyle-011",
     "pages": [
-      91,
-      92,
-      93,
-      94,
-      95,
-      96,
-      97,
-      98,
-      99,
-      100
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110
     ],
-    "stage": "style_final_checked",
-    "chat_pilot": {
-      "page": 91,
-      "stage": "passed_independent_review",
-      "conversation_id": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "library_file_id": "libfile_0d81cb1593cc8191a9f85f148b419445",
-      "archive_path": "pages/p0091/style-chat-pilot-review-v1.md"
-    },
+    "stage": "writing_in_progress",
     "chat_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
@@ -2158,7 +2151,7 @@
     {
       "page": 101,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0101/draft-v1.md",
         "pages/p0101/sources-v1.md",
@@ -2175,7 +2168,7 @@
     {
       "page": 102,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0102/draft-v1.md",
         "pages/p0102/sources-v1.md",
@@ -2189,7 +2182,7 @@
     {
       "page": 103,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0103/draft-v1.md",
         "pages/p0103/sources-v1.md",
@@ -2203,7 +2196,7 @@
     {
       "page": 104,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0104/draft-v1.md",
         "pages/p0104/sources-v1.md",
@@ -2217,7 +2210,7 @@
     {
       "page": 105,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0105/draft-v1.md",
         "pages/p0105/sources-v1.md",
@@ -2231,7 +2224,7 @@
     {
       "page": 106,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0106/draft-v1.md",
         "pages/p0106/sources-v1.md",
@@ -2245,7 +2238,7 @@
     {
       "page": 107,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0107/draft-v1.md",
         "pages/p0107/sources-v1.md",
@@ -2259,7 +2252,7 @@
     {
       "page": 108,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0108/draft-v1.md",
         "pages/p0108/sources-v1.md",
@@ -2273,7 +2266,7 @@
     {
       "page": 109,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0109/draft-v1.md",
         "pages/p0109/sources-v1.md",
@@ -2287,7 +2280,7 @@
     {
       "page": 110,
       "source_status": "automated_final_checked",
-      "style_status": "awaiting_full_rephrase",
+      "style_status": "writing_in_progress",
       "baseline_files": [
         "pages/p0110/draft-v1.md",
         "pages/p0110/sources-v1.md",
