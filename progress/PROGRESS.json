@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:25:58.243Z",
+  "updated_at": "2026-12-25T22:30:30.074Z",
   "total_pages": 604,
   "automated_final_check_passed": 156,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 10,
   "not_started": 438,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       161,
       162
     ],
-    "stage": "writing_in_progress",
+    "stage": "draft_awaiting_independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 73,
     "scope_notes": "7:23–95, contiguous page bounds 153–162; no new basmala; rub before 7:31 per connected display, all actual marks preserved.",
     "started_at": "2026-12-25T22:19:45.172Z",
-    "draft_files_saved": 17
+    "draft_files_saved": 20
   },
   "pages": [
     {
@@ -2376,10 +2376,13 @@
     },
     {
       "page": 160,
-      "status": "writing_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0160/sources-v1.md",
+        "pages/p0160/draft-v1.md"
+      ]
     },
     {
       "page": 161,
@@ -2393,11 +2396,12 @@
     },
     {
       "page": 162,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0162/draft-v1.md"
+        "pages/p0162/draft-v1.md",
+        "pages/p0162/sources-v1.md"
       ]
     },
     {
