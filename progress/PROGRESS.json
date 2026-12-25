@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:50:24.053Z",
+  "updated_at": "2026-12-25T20:51:02.489Z",
   "total_pages": 604,
   "automated_final_check_passed": 136,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       140,
       141
     ],
-    "stage": "writing_in_progress",
+    "stage": "writing_partially_archived",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -1985,10 +1985,12 @@
     },
     {
       "page": 132,
-      "status": "writing_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0132/draft-v1.md"
+      ]
     },
     {
       "page": 133,
