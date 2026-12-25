@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T19:10:35.269Z",
+  "updated_at": "2026-12-25T19:12:26.455Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -47,9 +47,12 @@
       "verification": "Seven input reads to EOF; 25/25 before/after paragraph pairs independently matched to archived text; full body and log prefixes match; 6 verses, 9 excerpts, 13 quotations, 8 stop marks; direct-source review with raw API and printed comparison limitations explicitly stated; report reopened to EOF. p118 required prose correction remains further control.",
       "additional_correction_control": {
         "page": 118,
-        "status": "in_progress",
+        "status": "validated_pass",
         "lane": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-        "verify": "M118-M01 one exact sentence, 38 paragraphs, 7 verses 19 excerpts 13 quotations, Bukhari 2641 and Sa'di 49:6, intact immutable prefix and precise appendix. Dispatch p117 after p118 final validated."
+        "verify": "M118-M01 one exact sentence, 38 paragraphs, 7 verses 19 excerpts 13 quotations, Bukhari 2641 and Sa'di 49:6, intact immutable prefix and precise appendix. Dispatch p117 after p118 final validated.",
+        "report": "pages/p0118/style-final-check.md",
+        "report_library_file_id": "libfile_472aa06a9c808191ab1f48ee9f0f4d44",
+        "validation": "38 separate paragraph rows, 7 verses, 19 excerpts, 13 hadith/athar quotations; current direct sources Bukhari 2641 and Sa'di 49:6; documented source limits; exact one sentence replacement and full log prefix/unchanged protected passages independently matched GitHub; report saved and reopened, archived and verified."
       }
     },
     "final_checks_dispatched": [
@@ -58,14 +61,13 @@
       114,
       115,
       116,
+      117,
       118,
       119,
       120
     ],
     "final_check_model": "GPT-6 Extra High",
-    "final_checks_not_started": [
-      117
-    ]
+    "final_checks_not_started": []
   },
   "queue": [
     {
