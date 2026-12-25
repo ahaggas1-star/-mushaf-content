@@ -1,14 +1,70 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:15:56.978Z",
+  "updated_at": "2026-12-25T22:19:45.172Z",
   "total_pages": 604,
   "automated_final_check_passed": 156,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 448,
+  "not_started": 438,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "id": "batch-016",
+    "pages": [
+      153,
+      154,
+      155,
+      156,
+      157,
+      158,
+      159,
+      160,
+      161,
+      162
+    ],
+    "stage": "writing_in_progress",
+    "model": "GPT-6 Extra High",
+    "style": "Saudi white conversational approved",
+    "writer_lanes": [
+      "6b2e8205-a418-83ed-8bf6-c21512fae309",
+      "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "6b2e8282-85c4-83eb-8044-2765c774afd2",
+      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+    ],
+    "reviewer_lanes": [
+      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
+      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
+    ],
+    "lane_pages": [
+      [
+        153,
+        154
+      ],
+      [
+        155,
+        156
+      ],
+      [
+        157,
+        158
+      ],
+      [
+        159,
+        160
+      ],
+      [
+        161,
+        162
+      ]
+    ],
+    "expected_numbered_verses": 73,
+    "scope_notes": "7:23–95, contiguous page bounds 153–162; no new basmala; rub before 7:31 per connected display, all actual marks preserved.",
+    "started_at": "2026-12-25T22:19:45.172Z"
+  },
   "pages": [
     {
       "page": 1,
@@ -2249,70 +2305,70 @@
     },
     {
       "page": 153,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 154,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 155,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 156,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 157,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 158,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 159,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 160,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 161,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 162,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
