@@ -60,6 +60,18 @@
 
 **تحديث ٢٥ ديسمبر (ص٦١–٧٠):** ثمانية مواضع إضافية مؤكدة؛ الإجمالي ٤٤ موضعًا. في ٩٥ و١٠٧ و١١٤ تظهر العلامة في طبقة الكلمات فقط، وفي المواضع الخمسة الأخرى يختلف النوع. لا يُحسب اختلاف الرسم والمسافة بعد «كسبوا» في ١٥٥؛ نوع الوقف متفق. لا تغيير للنص. تبقى المقابلة المطبوعة والمراجعة الشرعية البشرية مستقلتين.
 
+| 3:162 | جهنم، الكلمة ١١ | ج | صلى | [ص71](https://github.com/ahaggas1-star/-mushaf-content/blob/3315f5b80de9f3bf63d9484ba436e5abdfd64984/pages/p0071/style-final-check.md) |
+| 3:167 | قلوبهم، الكلمة ٢٩ | قلى | ج | [ص72](https://github.com/ahaggas1-star/-mushaf-content/blob/3315f5b80de9f3bf63d9484ba436e5abdfd64984/pages/p0072/style-final-check.md) |
+| 3:176 | شيئًا، الكلمة ١١ | قلى | ج | [ص73](https://github.com/ahaggas1-star/-mushaf-content/blob/3315f5b80de9f3bf63d9484ba436e5abdfd64984/pages/p0073/style-final-check.md) |
+| 3:177 | شيئًا، الكلمة ٩ | — | صلى | [ص73](https://github.com/ahaggas1-star/-mushaf-content/blob/3315f5b80de9f3bf63d9484ba436e5abdfd64984/pages/p0073/style-final-check.md) |
+| 3:178 | إثمًا، الكلمة ١٤ | ج | صلى | [ص73](https://github.com/ahaggas1-star/-mushaf-content/blob/3315f5b80de9f3bf63d9484ba436e5abdfd64984/pages/p0073/style-final-check.md) |
+| 3:194 | القيامة، الكلمة ١٠ | قلى | صلى | [ص75](https://github.com/ahaggas1-star/-mushaf-content/blob/3315f5b80de9f3bf63d9484ba436e5abdfd64984/pages/p0075/style-final-check.md) |
+| 3:195 | الله، الكلمة ٣٩ | قلى | ج | [ص76](https://github.com/ahaggas1-star/-mushaf-content/blob/15f587ec3b8e1b40d68649dcc0031e3238163f19/pages/p0076/style-final-check.md) |
+| 3:197 | جهنم، الكلمة ٥ | ج | صلى | [ص76](https://github.com/ahaggas1-star/-mushaf-content/blob/15f587ec3b8e1b40d68649dcc0031e3238163f19/pages/p0076/style-final-check.md) |
+| 3:199 | قليلًا، الكلمة ٢١ | قلى | ج | [ص76](https://github.com/ahaggas1-star/-mushaf-content/blob/15f587ec3b8e1b40d68649dcc0031e3238163f19/pages/p0076/style-final-check.md) |
+
+**تحديث ٢٥ ديسمبر (ص٧١–٨٠):** تسعة مواضع مؤكدة إضافية؛ الإجمالي ٥٣ موضعًا. في ١٧٧ بعد «شيئًا» تظهر العلامة في طبقة الكلمات فقط، وفي المواضع الثمانية الأخرى يختلف النوع. لا تُحسب ميم ١٨١ أو علامة الربع ١٨٦ أو اختلافات الرسم والمسافات، ولا توجد فروق وجود أو نوع في ص٧٧–٨٠. لم يتغير النص؛ المقابلة المطبوعة والمراجعة البشرية مستقلتان.
+
 ## طريقة الإغلاق لاحقًا
 - تحديد جهة إصدار المصحف وطبعة رواية حفص وخط المنصة وإصداره. [مجمع الملك فهد، المصحف المطبوع](https://qurancomplex.gov.sa/mushaf-printing) و[خط حفص](https://qurancomplex.gov.sa/fonts/hafs) مرجعان مرشحان، لا دليل على اعتمادهما بعد.
 - اختبار موضعي التعانق في 2:195 معًا، وموضع الوقف بعد «ينفقون» في 2:219، ثم توسيع المقابلة لكل الصفحات. توثيق الصفحة والسطر والكلمة وعدد مرات ورودها وصورة الموضع ومرجع الطبعة، وتسجيل نتيجة مطابقة الخط النهائي مستقلًا.
