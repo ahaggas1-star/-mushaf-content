@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:55:23.868Z",
+  "updated_at": "2026-12-25T21:55:50.572Z",
   "total_pages": 604,
   "automated_final_check_passed": 146,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 0,
   "not_started": 448,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       151,
       152
     ],
-    "stage": "independent_review_in_progress",
+    "stage": "writer_closure_awaiting_dispatch",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,7 @@
     "scope_notes": "p142–147,149–152; p148 already completed. p144 6:125–131 (131 display 145), p145 6:132–137. p151 7:1–11 and unnumbered Basmala. No duplicates.",
     "started_at": "2026-12-25T21:35:25.093Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 9
+    "independent_reports_saved": 10
   },
   "pages": [
     {
@@ -2234,12 +2234,13 @@
     },
     {
       "page": 150,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0150/draft-v1.md",
-        "pages/p0150/sources-v1.md"
+        "pages/p0150/sources-v1.md",
+        "pages/p0150/independent-review-v1.md"
       ]
     },
     {
