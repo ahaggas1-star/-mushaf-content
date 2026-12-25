@@ -1,0 +1,35 @@
+# قائمة أولية للمقابلة المطبوعة — مع المصحف
+
+**الحالة:** مؤجلة إلى تحديد طبعة المصحف المعتمدة وخط العرض النهائي. هذا سجل للمراجعة وليس تصحيحًا للنص أو حكمًا على الوقف والابتداء. لا اعتماد شرعي أو إذن بالنشر. لا تعديل على نصوص الآيات أو نتائج الفحص الرقمي.
+
+استخرجت القائمة من تقارير الفحص الختامي المحفوظة حتى الصفحات ١–٤٠، مثبتة عند الإصدار `30b51cc50c3882660ce5acfdcc40d84fa52d7dc1` (٢٥ ديسمبر ٢٠٢٦). تضم ٢٢ موضعًا صريحًا للوقف تختلف فيه طبقة العرض المتصل أو المتن عن حقل الكلمات البديل؛ منها زوج تعانق واحد يعالج معًا. ليست حصرًا كاملًا، ولا تشمل الميمات الصغيرة أو الرسم أو الفراغات أو الخط. الشرطة تعني عدم ظهور علامة. عمود التقرير يبيّن صفحة التقرير، لا رقم الصفحة التي تقع فيها الآية بالضرورة، خصوصًا أول تسعة مواضع.
+
+| الآية (البقرة) | بعد الكلمة | المتن/المتصل | طبقة المقارنة | التقرير المثبت |
+|---|---|---|---|---|
+| 2:81 | بلى | — | ج | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:95 | أيديهم | قلى | ج | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:103 | خير | صلى | ج | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:105 | ربكم | قلى | ج | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:112 | بلى | — | ج | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:120 | العلم | لا | — | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:126 | الآخر | صلى | ج | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:129 | ويزكيهم | ج | صلى | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:133 | بعدي | — | صلى | [ص13](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0013/style-final-check.md) |
+| 2:147 | ربك | صلى | — | [ص23](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0023/style-final-check.md) |
+| 2:159 | الكتاب | لا | — | [ص24](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0024/style-final-check.md) |
+| 2:160 | عليهم | ج | — | [ص24](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0024/style-final-check.md) |
+| 2:162 | فيها | صلى | — | [ص24](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0024/style-final-check.md) |
+| 2:195 | التهلكة | تعانق U+06DB | — | [ص30](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0030/style-final-check.md) |
+| 2:195 | وأحسنوا | تعانق U+06DB | ج | [ص30](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0030/style-final-check.md) |
+| 2:216 | لكم الثالثة | قلى | ج | [ص34](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0034/style-final-check.md) |
+| 2:217 | كبير | صلى | ج | [ص34](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0034/style-final-check.md) |
+| 2:219 | ينفقون | — | صلى | [ص34](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0034/style-final-check.md) |
+| 2:222 | المحيض الثانية | صلى | — | [ص35](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0035/style-final-check.md) |
+| 2:224 | الناس | قلى | ج | [ص35](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0035/style-final-check.md) |
+| 2:232 | وأطهر | قلى | ج | [ص37](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0037/style-final-check.md) |
+| 2:246 | منهم، الكلمة ٥١ | قلى | ج | [ص40](https://github.com/ahaggas1-star/-mushaf-content/blob/30b51cc50c3882660ce5acfdcc40d84fa52d7dc1/pages/p0040/style-final-check.md) |
+
+## طريقة الإغلاق لاحقًا
+- تحديد جهة إصدار المصحف وطبعة رواية حفص وخط المنصة وإصداره. [مجمع الملك فهد، المصحف المطبوع](https://qurancomplex.gov.sa/mushaf-printing) و[خط حفص](https://qurancomplex.gov.sa/fonts/hafs) مرجعان مرشحان، لا دليل على اعتمادهما بعد.
+- اختبار موضعي التعانق في 2:195 معًا، وموضع الوقف بعد «ينفقون» في 2:219، ثم توسيع المقابلة لكل الصفحات. توثيق الصفحة والسطر والكلمة وعدد مرات ورودها وصورة الموضع ومرجع الطبعة، وتسجيل نتيجة مطابقة الخط النهائي مستقلًا.
+- عدم نسخ الرموز أو تغيير النص المحقق بسبب اختلاف الطبقات. تبقى المقابلة المطبوعة والمراجعة الشرعية البشرية مستقلة عن فحص الأسلوب الآلي. تُضاف فروق الدفعات اللاحقة في سجل مستقل دون إسقاط الاستثناءات الأخرى المعروفة من مراجعة الحدود والرسم وعلامات الأرباع.
