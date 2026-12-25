@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:55:50.572Z",
+  "updated_at": "2026-12-25T22:00:12.824Z",
   "total_pages": 604,
   "automated_final_check_passed": 146,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       151,
       152
     ],
-    "stage": "writer_closure_awaiting_dispatch",
+    "stage": "writer_closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,8 @@
     "scope_notes": "p142–147,149–152; p148 already completed. p144 6:125–131 (131 display 145), p145 6:132–137. p151 7:1–11 and unnumbered Basmala. No duplicates.",
     "started_at": "2026-12-25T21:35:25.093Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 10
+    "independent_reports_saved": 10,
+    "closure_files_saved": 5
   },
   "pages": [
     {
@@ -2140,38 +2141,42 @@
     },
     {
       "page": 142,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0142/draft-v1.md",
         "pages/p0142/sources-v1.md",
-        "pages/p0142/independent-review-v1.md"
+        "pages/p0142/independent-review-v1.md",
+        "pages/p0142/reviewed-v2.md",
+        "pages/p0142/verification-v2.md"
       ]
     },
     {
       "page": 143,
-      "status": "independent_review_requires_revision",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0143/draft-v1.md",
         "pages/p0143/sources-v1.md",
         "pages/p0143/draft-v2.md",
-        "pages/p0143/independent-review-v1.md"
+        "pages/p0143/independent-review-v1.md",
+        "pages/p0143/reviewed-v2.md"
       ],
       "draft_baseline": "pages/p0143/draft-v2.md",
       "draft_version_note": "Writer's separate corrected v2, 21235 bytes; v1 21220 bytes preserved. Only line 34 insertion اللَّهَ in Bukhari 2057 quoted text; source ledger uses v2, SHA-256 4394e8003660b56b5d675a07da1ee0505a037460ae02a2b978eb55788612f5c4. Independent review must check v2, not v1."
     },
     {
       "page": 144,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0144/draft-v1.md",
         "pages/p0144/sources-v1.md",
-        "pages/p0144/independent-review-v1.md"
+        "pages/p0144/independent-review-v1.md",
+        "pages/p0144/reviewed-v2.md"
       ]
     },
     {
@@ -2187,13 +2192,14 @@
     },
     {
       "page": 146,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0146/draft-v1.md",
         "pages/p0146/sources-v1.md",
-        "pages/p0146/independent-review-v1.md"
+        "pages/p0146/independent-review-v1.md",
+        "pages/p0146/reviewed-v2.md"
       ]
     },
     {
