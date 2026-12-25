@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:10:33.584Z",
+  "updated_at": "2026-12-25T20:20:32.108Z",
   "total_pages": 604,
   "automated_final_check_passed": 126,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 4,
   "not_started": 468,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       130,
       131
     ],
-    "stage": "drafts_archived_awaiting_independent_review",
+    "stage": "independent_review_partially_archived",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational, approved restyle-001 through 013; same quality gate",
     "writer_lanes": [
@@ -63,7 +63,9 @@
     ],
     "expected_numbered_verses": 73,
     "scope_notes": "p122 5:83–89, p123 5:90–95; 5:83 display121 and 5:90 display122; realign p124. No dubious Juz7 header; p128 bismla unnumbered",
-    "p122_source_alert": "Old manuscript conflates Sahih Muslim 1401 and Bukhari 5063 in 5:87 account; independent reviewer verify narration individually and avoid unsourced sabab al-nuzul."
+    "p122_source_alert": "Old manuscript conflates Sahih Muslim 1401 and Bukhari 5063 in 5:87 account; independent reviewer verify narration individually and avoid unsourced sabab al-nuzul.",
+    "independent_pass": 5,
+    "independent_revise": 1
   },
   "pages": [
     {
@@ -1835,31 +1837,34 @@
     },
     {
       "page": 122,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_requires_revision",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0122/draft-v1.md",
+        "pages/p0122/independent-review-v1.md",
         "pages/p0122/sources-v1.md"
       ]
     },
     {
       "page": 123,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0123/draft-v1.md",
+        "pages/p0123/independent-review-v1.md",
         "pages/p0123/sources-v1.md"
       ]
     },
     {
       "page": 124,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0124/draft-v1.md",
+        "pages/p0124/independent-review-v1.md",
         "pages/p0124/sources-v1.md"
       ]
     },
@@ -1875,11 +1880,12 @@
     },
     {
       "page": 126,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0126/draft-v1.md",
+        "pages/p0126/independent-review-v1.md",
         "pages/p0126/sources-v1.md"
       ]
     },
@@ -1895,11 +1901,12 @@
     },
     {
       "page": 128,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0128/draft-v1.md",
+        "pages/p0128/independent-review-v1.md",
         "pages/p0128/sources-v1.md"
       ]
     },
@@ -1915,11 +1922,12 @@
     },
     {
       "page": 130,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0130/draft-v1.md",
+        "pages/p0130/independent-review-v1.md",
         "pages/p0130/sources-v1.md"
       ]
     },
