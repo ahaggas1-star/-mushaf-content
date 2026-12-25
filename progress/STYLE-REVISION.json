@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T18:53:09.598Z",
+  "updated_at": "2026-12-25T19:00:48.651Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       119,
       120
     ],
-    "stage": "final_check_extra_high_pilot_in_progress",
+    "stage": "final_check_extra_high_pilot_validated",
     "chat_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
@@ -38,10 +38,13 @@
     "final_check_pilot": {
       "page": 111,
       "model": "GPT-6 Extra High",
-      "status": "in_progress",
+      "status": "validated_pass",
       "reason": "GPT-6 Pro locked; usage weekly 0%, credits 0; reset Dec31 15:34 Riyadh; no purchase authorized",
       "lane": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "validation": "Require full seven input reads, exact byte/prefix and independent meaningful source and paragraph comparisons before expanding."
+      "validation": "Require full seven input reads, exact byte/prefix and independent meaningful source and paragraph comparisons before expanding.",
+      "report": "pages/p0111/style-final-check.md",
+      "report_library_file_id": "libfile_e8e269963f18819197d08f3d9a547969",
+      "verification": "Seven input reads to EOF; 25/25 before/after paragraph pairs independently matched to archived text; full body and log prefixes match; 6 verses, 9 excerpts, 13 quotations, 8 stop marks; direct-source review with raw API and printed comparison limitations explicitly stated; report reopened to EOF. p118 required prose correction remains further control."
     }
   },
   "queue": [
@@ -2372,7 +2375,7 @@
     {
       "page": 111,
       "source_status": "automated_final_checked",
-      "style_status": "closure_saved_awaiting_final_check",
+      "style_status": "style_final_report_saved_awaiting_batch_close",
       "baseline_files": [
         "pages/p0111/draft-v1.md",
         "pages/p0111/sources-v1.md",
@@ -2386,7 +2389,8 @@
         "pages/p0111/style-change-log-v1.md",
         "pages/p0111/style-independent-review-v1.md",
         "pages/p0111/style-reviewed-v2.md",
-        "pages/p0111/style-verification-v2.md"
+        "pages/p0111/style-verification-v2.md",
+        "pages/p0111/style-final-check.md"
       ]
     },
     {
