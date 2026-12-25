@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:21:05.233Z",
+  "updated_at": "2026-12-25T23:21:32.438Z",
   "total_pages": 604,
   "automated_final_check_passed": 166,
   "calibration_to_revisit": 0,
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 75,
     "scope_notes": "7:96–170, contiguous page bounds 163–172; no basmala; rub 117, 142, 156 verified from connected display.",
     "started_at": "2026-12-25T23:21:05.233Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 1,
     "independent_reports_saved": 0,
     "closure_files_saved": 0
   },
@@ -2456,10 +2456,12 @@
     },
     {
       "page": 163,
-      "status": "writing_in_progress",
+      "status": "writer_draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0163/draft-v1.md"
+      ]
     },
     {
       "page": 164,
