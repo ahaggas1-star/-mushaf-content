@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:31:00.901Z",
+  "updated_at": "2026-12-25T21:35:25.093Z",
   "total_pages": 604,
   "automated_final_check_passed": 146,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 458,
+  "not_started": 448,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-014",
+    "id": "batch-015",
     "pages": [
-      132,
-      133,
-      134,
-      135,
-      136,
-      137,
-      138,
-      139,
-      140,
-      141
+      142,
+      143,
+      144,
+      145,
+      146,
+      147,
+      149,
+      150,
+      151,
+      152
     ],
-    "stage": "complete",
+    "stage": "writing_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -41,36 +41,29 @@
     ],
     "lane_pages": [
       [
-        132,
-        133
+        142,
+        143
       ],
       [
-        134,
-        135
+        144,
+        145
       ],
       [
-        136,
-        137
+        146,
+        147
       ],
       [
-        138,
-        139
+        149,
+        150
       ],
       [
-        140,
-        141
+        151,
+        152
       ]
     ],
-    "expected_numbered_verses": 75,
-    "scope_notes": "6:36–110, exact project/display boundaries, quarter before 6:36; no new basmala",
-    "started_at": "2026-12-25T20:50:24.053Z",
-    "independent_pass": 10,
-    "independent_revise": 0,
-    "documentation_closure_required": [
-      137
-    ],
-    "writer_closed": 10,
-    "final_pass": 10
+    "expected_numbered_verses": 72,
+    "scope_notes": "p142–147,149–152; p148 already completed. p144 6:125–131 (131 display 145), p145 6:132–137. p151 7:1–11 and unnumbered Basmala. No duplicates.",
+    "started_at": "2026-12-25T21:35:25.093Z"
   },
   "pages": [
     {
@@ -2145,42 +2138,42 @@
     },
     {
       "page": 142,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 143,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 144,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 145,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 146,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 147,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
@@ -2201,28 +2194,28 @@
     },
     {
       "page": 149,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 150,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 151,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
     },
     {
       "page": 152,
-      "status": "not_started",
+      "status": "writing_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": []
