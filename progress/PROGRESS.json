@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:10:38.593Z",
+  "updated_at": "2026-12-25T21:15:27.285Z",
   "total_pages": 604,
   "automated_final_check_passed": 136,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 0,
   "not_started": 458,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       140,
       141
     ],
-    "stage": "independent_review_partially_archived",
+    "stage": "independent_reviews_archived_awaiting_closure",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 75,
     "scope_notes": "6:36–110, exact project/display boundaries, quarter before 6:36; no new basmala",
     "started_at": "2026-12-25T20:50:24.053Z",
-    "independent_pass": 9,
+    "independent_pass": 10,
     "independent_revise": 0,
     "documentation_closure_required": [
       137
@@ -2067,11 +2067,12 @@
     },
     {
       "page": 139,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0139/draft-v1.md",
+        "pages/p0139/independent-review-v1.md",
         "pages/p0139/sources-v1.md"
       ]
     },
