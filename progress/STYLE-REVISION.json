@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T14:45:36.770Z",
+  "updated_at": "2026-12-25T14:50:53.059Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       99,
       100
     ],
-    "stage": "independent_review_saved_awaiting_correction",
+    "stage": "closure_partially_archived",
     "chat_pilot": {
       "page": 91,
       "stage": "passed_independent_review",
@@ -34,6 +34,13 @@
       "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
       "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
+    ],
+    "chat_writer_lanes": [
+      "6b2e8205-a418-83ed-8bf6-c21512fae309",
+      "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "6b2e825a-29b4-83ed-ae19-50970a7ec198",
+      "6b2e8282-85c4-83eb-8044-2765c774afd2",
+      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
     ]
   },
   "queue": [
@@ -1945,7 +1952,8 @@
       ],
       "style_files": [
         "pages/p0091/style-draft-v1.md",
-        "pages/p0091/style-change-log-v1.md"
+        "pages/p0091/style-change-log-v1.md",
+        "pages/p0091/style-reviewed-v2.md"
       ],
       "pilot_files": [
         "pages/p0091/style-chat-pilot-review-v1.md"
@@ -1984,7 +1992,8 @@
       "style_files": [
         "pages/p0093/style-draft-v1.md",
         "pages/p0093/style-change-log-v1.md",
-        "pages/p0093/style-independent-review-v1.md"
+        "pages/p0093/style-independent-review-v1.md",
+        "pages/p0093/style-reviewed-v2.md"
       ]
     },
     {
