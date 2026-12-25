@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:15:27.285Z",
+  "updated_at": "2026-12-25T21:20:57.653Z",
   "total_pages": 604,
   "automated_final_check_passed": 136,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       140,
       141
     ],
-    "stage": "independent_reviews_archived_awaiting_closure",
+    "stage": "writer_closure_partially_archived",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -68,7 +68,8 @@
     "independent_revise": 0,
     "documentation_closure_required": [
       137
-    ]
+    ],
+    "writer_closed": 3
   },
   "pages": [
     {
@@ -1990,35 +1991,43 @@
     },
     {
       "page": 132,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0132/draft-v1.md",
+        "pages/p0132/draft-v1b.md",
         "pages/p0132/independent-review-v1.md",
-        "pages/p0132/sources-v1.md"
-      ]
+        "pages/p0132/reviewed-v2.md",
+        "pages/p0132/sources-v1.md",
+        "pages/p0132/verification-v2.md"
+      ],
+      "draft_baseline": "pages/p0132/draft-v1b.md",
+      "baseline_note": "Library original writer file libfile_dd7788e540888191ba92108c86617ae6 was edited between first immediate archive and source/review stages (16491→16489 bytes): only «كوني ترابًا»→«كوني ترابا» in s32. The current Library draft and reviewed-v2 are byte-identical and match the independent report's recorded digest. Preserve first archive and authoritative post-writer baseline separately; final review must confirm this provenance and source quotation. No Quran change."
     },
     {
       "page": 133,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0133/draft-v1.md",
         "pages/p0133/independent-review-v1.md",
+        "pages/p0133/reviewed-v2.md",
         "pages/p0133/sources-v1.md"
       ]
     },
     {
       "page": 134,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0134/draft-v1.md",
         "pages/p0134/independent-review-v1.md",
-        "pages/p0134/sources-v1.md"
+        "pages/p0134/reviewed-v2.md",
+        "pages/p0134/sources-v1.md",
+        "pages/p0134/verification-v2.md"
       ]
     },
     {
@@ -2034,34 +2043,38 @@
     },
     {
       "page": 136,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0136/draft-v1.md",
         "pages/p0136/independent-review-v1.md",
-        "pages/p0136/sources-v1.md"
+        "pages/p0136/reviewed-v2.md",
+        "pages/p0136/sources-v1.md",
+        "pages/p0136/verification-v2.md"
       ]
     },
     {
       "page": 137,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0137/draft-v1.md",
         "pages/p0137/independent-review-v1.md",
+        "pages/p0137/reviewed-v2.md",
         "pages/p0137/sources-v1.md"
       ]
     },
     {
       "page": 138,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0138/draft-v1.md",
         "pages/p0138/independent-review-v1.md",
+        "pages/p0138/reviewed-v2.md",
         "pages/p0138/sources-v1.md"
       ]
     },
@@ -2078,12 +2091,13 @@
     },
     {
       "page": 140,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0140/draft-v1.md",
         "pages/p0140/independent-review-v1.md",
+        "pages/p0140/reviewed-v2.md",
         "pages/p0140/sources-v1.md"
       ]
     },
