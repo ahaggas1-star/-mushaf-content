@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T20:30:39.031Z",
+  "updated_at": "2026-12-25T20:31:16.300Z",
   "total_pages": 604,
   "automated_final_check_passed": 126,
   "calibration_to_revisit": 0,
@@ -66,7 +66,7 @@
     "p122_source_alert": "Old manuscript conflates Sahih Muslim 1401 and Bukhari 5063 in 5:87 account; independent reviewer verify narration individually and avoid unsourced sabab al-nuzul.",
     "independent_pass": 7,
     "independent_revise": 3,
-    "writer_closed": 5
+    "writer_closed": 7
   },
   "pages": [
     {
@@ -1851,14 +1851,15 @@
     },
     {
       "page": 123,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0123/draft-v1.md",
         "pages/p0123/independent-review-v1.md",
         "pages/p0123/reviewed-v2.md",
-        "pages/p0123/sources-v1.md"
+        "pages/p0123/sources-v1.md",
+        "pages/p0123/verification-v2.md"
       ]
     },
     {
@@ -1876,12 +1877,13 @@
     },
     {
       "page": 125,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0125/draft-v1.md",
         "pages/p0125/independent-review-v1.md",
+        "pages/p0125/reviewed-v2.md",
         "pages/p0125/sources-v1.md"
       ]
     },
@@ -1926,24 +1928,27 @@
     },
     {
       "page": 129,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0129/draft-v1.md",
         "pages/p0129/independent-review-v1.md",
+        "pages/p0129/reviewed-v2.md",
         "pages/p0129/sources-v1.md"
       ]
     },
     {
       "page": 130,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0130/draft-v1.md",
         "pages/p0130/independent-review-v1.md",
-        "pages/p0130/sources-v1.md"
+        "pages/p0130/reviewed-v2.md",
+        "pages/p0130/sources-v1.md",
+        "pages/p0130/verification-v2.md"
       ]
     },
     {
