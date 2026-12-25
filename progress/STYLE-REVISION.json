@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T12:00:27.090Z",
+  "updated_at": "2026-12-25T12:05:31.404Z",
   "style": "saudi_white_conversational",
   "policy": "Full prose rephrase of every previously produced page before starting new forward pages. Preserve exact verified scripture, hadith quotations, evidentiary richness and source records; independently verify revised version and natural conversational style. No publication or human approval.",
   "historical_source_checked_at_creation": 116,
@@ -20,7 +20,7 @@
       89,
       90
     ],
-    "stage": "independent_review_saved_awaiting_correction"
+    "stage": "corrected_partially_archived"
   },
   "queue": [
     {
@@ -1720,7 +1720,8 @@
       "style_files": [
         "pages/p0081/style-draft-v1.md",
         "pages/p0081/style-change-log-v1.md",
-        "pages/p0081/style-independent-review-v1.md"
+        "pages/p0081/style-independent-review-v1.md",
+        "pages/p0081/style-reviewed-v2.md"
       ]
     },
     {
@@ -1758,7 +1759,8 @@
       "style_files": [
         "pages/p0083/style-draft-v1.md",
         "pages/p0083/style-change-log-v1.md",
-        "pages/p0083/style-independent-review-v1.md"
+        "pages/p0083/style-independent-review-v1.md",
+        "pages/p0083/style-reviewed-v2.md"
       ]
     },
     {
@@ -1794,7 +1796,8 @@
       "style_files": [
         "pages/p0085/style-draft-v1.md",
         "pages/p0085/style-change-log-v1.md",
-        "pages/p0085/style-independent-review-v1.md"
+        "pages/p0085/style-independent-review-v1.md",
+        "pages/p0085/style-reviewed-v2.md"
       ]
     },
     {
@@ -1830,7 +1833,8 @@
       "style_files": [
         "pages/p0087/style-draft-v1.md",
         "pages/p0087/style-change-log-v1.md",
-        "pages/p0087/style-independent-review-v1.md"
+        "pages/p0087/style-independent-review-v1.md",
+        "pages/p0087/style-reviewed-v2.md"
       ]
     },
     {
