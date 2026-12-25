@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:51:04.859Z",
+  "updated_at": "2026-12-25T21:51:33.139Z",
   "total_pages": 604,
   "automated_final_check_passed": 146,
   "calibration_to_revisit": 0,
@@ -2156,8 +2156,11 @@
       "published": false,
       "files": [
         "pages/p0143/draft-v1.md",
-        "pages/p0143/sources-v1.md"
-      ]
+        "pages/p0143/sources-v1.md",
+        "pages/p0143/draft-v2.md"
+      ],
+      "draft_baseline": "pages/p0143/draft-v2.md",
+      "draft_version_note": "Writer's separate corrected v2, 21235 bytes; v1 21220 bytes preserved. Only line 34 insertion اللَّهَ in Bukhari 2057 quoted text; source ledger uses v2, SHA-256 4394e8003660b56b5d675a07da1ee0505a037460ae02a2b978eb55788612f5c4. Independent review must check v2, not v1."
     },
     {
       "page": 144,
