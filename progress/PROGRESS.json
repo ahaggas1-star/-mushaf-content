@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:45:29.963Z",
+  "updated_at": "2026-12-25T23:50:33.279Z",
   "total_pages": 604,
   "automated_final_check_passed": 166,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       171,
       172
     ],
-    "stage": "writer_closure_awaiting_dispatch",
+    "stage": "writer_closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "started_at": "2026-12-25T23:21:05.233Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 0
+    "closure_files_saved": 5
   },
   "pages": [
     {
@@ -2456,35 +2456,39 @@
     },
     {
       "page": 163,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0163/draft-v1.md",
         "pages/p0163/sources-v1.md",
-        "pages/p0163/independent-review-v1.md"
+        "pages/p0163/independent-review-v1.md",
+        "pages/p0163/reviewed-v2.md",
+        "pages/p0163/verification-v2.md"
       ]
     },
     {
       "page": 164,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0164/draft-v1.md",
         "pages/p0164/sources-v1.md",
-        "pages/p0164/independent-review-v1.md"
+        "pages/p0164/independent-review-v1.md",
+        "pages/p0164/reviewed-v2.md"
       ]
     },
     {
       "page": 165,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0165/draft-v1.md",
         "pages/p0165/sources-v1.md",
-        "pages/p0165/independent-review-v1.md"
+        "pages/p0165/independent-review-v1.md",
+        "pages/p0165/reviewed-v2.md"
       ]
     },
     {
@@ -2500,13 +2504,14 @@
     },
     {
       "page": 167,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0167/draft-v1.md",
         "pages/p0167/sources-v1.md",
-        "pages/p0167/independent-review-v1.md"
+        "pages/p0167/independent-review-v1.md",
+        "pages/p0167/reviewed-v2.md"
       ]
     },
     {
