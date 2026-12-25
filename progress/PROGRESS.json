@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:51:02.334Z",
+  "updated_at": "2026-12-25T23:55:39.619Z",
   "total_pages": 604,
   "automated_final_check_passed": 166,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       171,
       172
     ],
-    "stage": "writer_closure_in_progress",
+    "stage": "writer_closure_awaiting_final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "started_at": "2026-12-25T23:21:05.233Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 8
+    "closure_files_saved": 20
   },
   "pages": [
     {
@@ -2495,81 +2495,93 @@
     },
     {
       "page": 166,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0166/draft-v1.md",
         "pages/p0166/sources-v1.md",
         "pages/p0166/independent-review-v1.md",
-        "pages/p0166/reviewed-v2.md"
+        "pages/p0166/reviewed-v2.md",
+        "pages/p0166/verification-v2.md"
       ]
     },
     {
       "page": 167,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0167/draft-v1.md",
         "pages/p0167/sources-v1.md",
         "pages/p0167/independent-review-v1.md",
-        "pages/p0167/reviewed-v2.md"
+        "pages/p0167/reviewed-v2.md",
+        "pages/p0167/verification-v2.md"
       ]
     },
     {
       "page": 168,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0168/draft-v1.md",
         "pages/p0168/sources-v1.md",
-        "pages/p0168/independent-review-v1.md"
+        "pages/p0168/independent-review-v1.md",
+        "pages/p0168/reviewed-v2.md",
+        "pages/p0168/verification-v2.md"
       ]
     },
     {
       "page": 169,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0169/draft-v1.md",
         "pages/p0169/sources-v1.md",
-        "pages/p0169/independent-review-v1.md"
+        "pages/p0169/independent-review-v1.md",
+        "pages/p0169/reviewed-v2.md",
+        "pages/p0169/verification-v2.md"
       ]
     },
     {
       "page": 170,
-      "status": "independent_review_requires_revision",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0170/draft-v1.md",
         "pages/p0170/sources-v1.md",
-        "pages/p0170/independent-review-v1.md"
+        "pages/p0170/independent-review-v1.md",
+        "pages/p0170/reviewed-v2.md",
+        "pages/p0170/verification-v2.md"
       ]
     },
     {
       "page": 171,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0171/draft-v1.md",
         "pages/p0171/sources-v1.md",
-        "pages/p0171/independent-review-v1.md"
+        "pages/p0171/independent-review-v1.md",
+        "pages/p0171/reviewed-v2.md",
+        "pages/p0171/verification-v2.md"
       ]
     },
     {
       "page": 172,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0172/draft-v1.md",
         "pages/p0172/sources-v1.md",
-        "pages/p0172/independent-review-v1.md"
+        "pages/p0172/independent-review-v1.md",
+        "pages/p0172/reviewed-v2.md",
+        "pages/p0172/verification-v2.md"
       ]
     },
     {
