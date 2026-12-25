@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T21:40:37.804Z",
+  "updated_at": "2026-12-25T21:45:29.835Z",
   "total_pages": 604,
   "automated_final_check_passed": 146,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 10,
   "not_started": 448,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       151,
       152
     ],
-    "stage": "writing_in_progress",
+    "stage": "draft_awaiting_independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 72,
     "scope_notes": "p142–147,149–152; p148 already completed. p144 6:125–131 (131 display 145), p145 6:132–137. p151 7:1–11 and unnumbered Basmala. No duplicates.",
     "started_at": "2026-12-25T21:35:25.093Z",
-    "draft_files_saved": 14
+    "draft_files_saved": 20
   },
   "pages": [
     {
@@ -2149,11 +2149,12 @@
     },
     {
       "page": 143,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0143/draft-v1.md"
+        "pages/p0143/draft-v1.md",
+        "pages/p0143/sources-v1.md"
       ]
     },
     {
@@ -2168,11 +2169,12 @@
     },
     {
       "page": 145,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0145/draft-v1.md"
+        "pages/p0145/draft-v1.md",
+        "pages/p0145/sources-v1.md"
       ]
     },
     {
@@ -2221,10 +2223,13 @@
     },
     {
       "page": 150,
-      "status": "writing_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0150/draft-v1.md",
+        "pages/p0150/sources-v1.md"
+      ]
     },
     {
       "page": 151,
@@ -2238,10 +2243,13 @@
     },
     {
       "page": 152,
-      "status": "writing_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0152/sources-v1.md",
+        "pages/p0152/draft-v1.md"
+      ]
     },
     {
       "page": 153,
