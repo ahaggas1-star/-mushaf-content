@@ -1,74 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T22:10:24.746Z",
+  "updated_at": "2026-12-25T22:15:56.978Z",
   "total_pages": 604,
-  "automated_final_check_passed": 147,
+  "automated_final_check_passed": 156,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 448,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-015",
-    "pages": [
-      142,
-      143,
-      144,
-      145,
-      146,
-      147,
-      149,
-      150,
-      151,
-      152
-    ],
-    "stage": "final_check_in_progress",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e8205-a418-83ed-8bf6-c21512fae309",
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
-    ],
-    "lane_pages": [
-      [
-        142,
-        143
-      ],
-      [
-        144,
-        145
-      ],
-      [
-        146,
-        147
-      ],
-      [
-        149,
-        150
-      ],
-      [
-        151,
-        152
-      ]
-    ],
-    "expected_numbered_verses": 72,
-    "scope_notes": "p142–147,149–152; p148 already completed. p144 6:125–131 (131 display 145), p145 6:132–137. p151 7:1–11 and unnumbered Basmala. No duplicates.",
-    "started_at": "2026-12-25T21:35:25.093Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 1
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -2147,80 +2087,91 @@
       "published": false,
       "files": [
         "pages/p0142/draft-v1.md",
-        "pages/p0142/sources-v1.md",
+        "pages/p0142/final-check.md",
         "pages/p0142/independent-review-v1.md",
         "pages/p0142/reviewed-v2.md",
-        "pages/p0142/verification-v2.md",
-        "pages/p0142/final-check.md"
-      ]
+        "pages/p0142/sources-v1.md",
+        "pages/p0142/verification-v2.md"
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 143,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0143/draft-v1.md",
-        "pages/p0143/sources-v1.md",
         "pages/p0143/draft-v2.md",
+        "pages/p0143/final-check.md",
         "pages/p0143/independent-review-v1.md",
         "pages/p0143/reviewed-v2.md",
+        "pages/p0143/sources-v1.md",
         "pages/p0143/verification-v2.md"
       ],
       "draft_baseline": "pages/p0143/draft-v2.md",
-      "draft_version_note": "Writer's separate corrected v2, 21235 bytes; v1 21220 bytes preserved. Only line 34 insertion اللَّهَ in Bukhari 2057 quoted text; source ledger uses v2, SHA-256 4394e8003660b56b5d675a07da1ee0505a037460ae02a2b978eb55788612f5c4. Independent review must check v2, not v1."
+      "draft_version_note": "Writer's separate corrected v2, 21235 bytes; v1 21220 bytes preserved. Only line 34 insertion اللَّهَ in Bukhari 2057 quoted text; source ledger uses v2, SHA-256 4394e8003660b56b5d675a07da1ee0505a037460ae02a2b978eb55788612f5c4. Independent review must check v2, not v1.",
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 144,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0144/draft-v1.md",
-        "pages/p0144/sources-v1.md",
+        "pages/p0144/final-check.md",
         "pages/p0144/independent-review-v1.md",
         "pages/p0144/reviewed-v2.md",
+        "pages/p0144/sources-v1.md",
         "pages/p0144/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 145,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0145/draft-v1.md",
-        "pages/p0145/sources-v1.md",
+        "pages/p0145/final-check.md",
         "pages/p0145/independent-review-v1.md",
         "pages/p0145/reviewed-v2.md",
+        "pages/p0145/sources-v1.md",
         "pages/p0145/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 146,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0146/draft-v1.md",
-        "pages/p0146/sources-v1.md",
+        "pages/p0146/final-check.md",
         "pages/p0146/independent-review-v1.md",
         "pages/p0146/reviewed-v2.md",
+        "pages/p0146/sources-v1.md",
         "pages/p0146/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 147,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0147/sources-v1.md",
         "pages/p0147/draft-v1.md",
+        "pages/p0147/final-check.md",
         "pages/p0147/independent-review-v1.md",
         "pages/p0147/reviewed-v2.md",
+        "pages/p0147/sources-v1.md",
         "pages/p0147/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 148,
@@ -2238,55 +2189,63 @@
     },
     {
       "page": 149,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0149/draft-v1.md",
-        "pages/p0149/sources-v1.md",
+        "pages/p0149/final-check.md",
         "pages/p0149/independent-review-v1.md",
         "pages/p0149/reviewed-v2.md",
+        "pages/p0149/sources-v1.md",
         "pages/p0149/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 150,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0150/draft-v1.md",
-        "pages/p0150/sources-v1.md",
+        "pages/p0150/final-check.md",
         "pages/p0150/independent-review-v1.md",
         "pages/p0150/reviewed-v2.md",
+        "pages/p0150/sources-v1.md",
         "pages/p0150/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 151,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0151/sources-v1.md",
         "pages/p0151/draft-v1.md",
+        "pages/p0151/final-check.md",
         "pages/p0151/independent-review-v1.md",
         "pages/p0151/reviewed-v2.md",
+        "pages/p0151/sources-v1.md",
         "pages/p0151/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 152,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0152/sources-v1.md",
         "pages/p0152/draft-v1.md",
+        "pages/p0152/final-check.md",
         "pages/p0152/independent-review-v1.md",
         "pages/p0152/reviewed-v2.md",
+        "pages/p0152/sources-v1.md",
         "pages/p0152/verification-v2.md"
-      ]
+      ],
+      "prepublication_note": "اجتاز الفحص الختامي المستقل وفق الأسلوب السعودي الأبيض المعتمد؛ المقابلة المطبوعة والمراجعة الشرعية البشرية لازمتان قبل أي نشر."
     },
     {
       "page": 153,
