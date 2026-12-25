@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:26:05.678Z",
+  "updated_at": "2026-12-25T23:30:32.655Z",
   "total_pages": 604,
   "automated_final_check_passed": 166,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 7,
+  "draft_awaiting_independent_review": 10,
   "not_started": 428,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       171,
       172
     ],
-    "stage": "writing_in_progress",
+    "stage": "draft_awaiting_independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 75,
     "scope_notes": "7:96–170, contiguous page bounds 163–172; no basmala; rub 117, 142, 156 verified from connected display.",
     "started_at": "2026-12-25T23:21:05.233Z",
-    "draft_files_saved": 15,
+    "draft_files_saved": 20,
     "independent_reports_saved": 0,
     "closure_files_saved": 0
   },
@@ -2516,19 +2516,23 @@
     },
     {
       "page": 169,
-      "status": "writer_draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0169/draft-v1.md"
+        "pages/p0169/draft-v1.md",
+        "pages/p0169/sources-v1.md"
       ]
     },
     {
       "page": 170,
-      "status": "writing_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0170/draft-v1.md",
+        "pages/p0170/sources-v1.md"
+      ]
     },
     {
       "page": 171,
@@ -2542,10 +2546,13 @@
     },
     {
       "page": 172,
-      "status": "writing_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0172/draft-v1.md",
+        "pages/p0172/sources-v1.md"
+      ]
     },
     {
       "page": 173,
