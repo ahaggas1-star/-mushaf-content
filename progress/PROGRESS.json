@@ -1,80 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T23:10:31.946Z",
+  "updated_at": "2026-12-25T23:15:36.920Z",
   "total_pages": 604,
-  "automated_final_check_passed": 164,
+  "automated_final_check_passed": 166,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 438,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-016",
-    "pages": [
-      153,
-      154,
-      155,
-      156,
-      157,
-      158,
-      159,
-      160,
-      161,
-      162
-    ],
-    "stage": "documentation_addendum_awaiting_supplementary_final_check",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e8205-a418-83ed-8bf6-c21512fae309",
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
-    ],
-    "lane_pages": [
-      [
-        153,
-        154
-      ],
-      [
-        155,
-        156
-      ],
-      [
-        157,
-        158
-      ],
-      [
-        159,
-        160
-      ],
-      [
-        161,
-        162
-      ]
-    ],
-    "expected_numbered_verses": 73,
-    "scope_notes": "7:23–95, contiguous page bounds 153–162; no new basmala; rub before 7:31 per connected display, all actual marks preserved.",
-    "started_at": "2026-12-25T22:19:45.172Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 10,
-    "final_revise": [
-      153,
-      154
-    ],
-    "addenda_saved": 2
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -2315,33 +2249,39 @@
     },
     {
       "page": 153,
-      "status": "documentation_addendum_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0153/draft-v1.md",
-        "pages/p0153/sources-v1.md",
+        "pages/p0153/final-check-v2.md",
+        "pages/p0153/final-check.md",
         "pages/p0153/independent-review-v1.md",
         "pages/p0153/reviewed-v2.md",
-        "pages/p0153/verification-v2.md",
-        "pages/p0153/final-check.md",
-        "pages/p0153/verification-addendum-v1.md"
-      ]
+        "pages/p0153/sources-v1.md",
+        "pages/p0153/verification-addendum-v1.md",
+        "pages/p0153/verification-v2.md"
+      ],
+      "final_report": "pages/p0153/final-check-v2.md",
+      "documentation_addendum": "pages/p0153/verification-addendum-v1.md"
     },
     {
       "page": 154,
-      "status": "documentation_addendum_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0154/draft-v1.md",
-        "pages/p0154/sources-v1.md",
+        "pages/p0154/final-check-v2.md",
+        "pages/p0154/final-check.md",
         "pages/p0154/independent-review-v1.md",
         "pages/p0154/reviewed-v2.md",
-        "pages/p0154/verification-v2.md",
-        "pages/p0154/final-check.md",
-        "pages/p0154/verification-addendum-v1.md"
-      ]
+        "pages/p0154/sources-v1.md",
+        "pages/p0154/verification-addendum-v1.md",
+        "pages/p0154/verification-v2.md"
+      ],
+      "final_report": "pages/p0154/final-check-v2.md",
+      "documentation_addendum": "pages/p0154/verification-addendum-v1.md"
     },
     {
       "page": 155,
@@ -2350,11 +2290,11 @@
       "published": false,
       "files": [
         "pages/p0155/draft-v1.md",
-        "pages/p0155/sources-v1.md",
+        "pages/p0155/final-check.md",
         "pages/p0155/independent-review-v1.md",
         "pages/p0155/reviewed-v2.md",
-        "pages/p0155/verification-v2.md",
-        "pages/p0155/final-check.md"
+        "pages/p0155/sources-v1.md",
+        "pages/p0155/verification-v2.md"
       ]
     },
     {
@@ -2364,11 +2304,11 @@
       "published": false,
       "files": [
         "pages/p0156/draft-v1.md",
-        "pages/p0156/sources-v1.md",
+        "pages/p0156/final-check.md",
         "pages/p0156/independent-review-v1.md",
         "pages/p0156/reviewed-v2.md",
-        "pages/p0156/verification-v2.md",
-        "pages/p0156/final-check.md"
+        "pages/p0156/sources-v1.md",
+        "pages/p0156/verification-v2.md"
       ]
     },
     {
@@ -2377,12 +2317,12 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0157/sources-v1.md",
         "pages/p0157/draft-v1.md",
+        "pages/p0157/final-check.md",
         "pages/p0157/independent-review-v1.md",
         "pages/p0157/reviewed-v2.md",
-        "pages/p0157/verification-v2.md",
-        "pages/p0157/final-check.md"
+        "pages/p0157/sources-v1.md",
+        "pages/p0157/verification-v2.md"
       ]
     },
     {
@@ -2392,11 +2332,11 @@
       "published": false,
       "files": [
         "pages/p0158/draft-v1.md",
-        "pages/p0158/sources-v1.md",
+        "pages/p0158/final-check.md",
         "pages/p0158/independent-review-v1.md",
         "pages/p0158/reviewed-v2.md",
-        "pages/p0158/verification-v2.md",
-        "pages/p0158/final-check.md"
+        "pages/p0158/sources-v1.md",
+        "pages/p0158/verification-v2.md"
       ]
     },
     {
@@ -2406,11 +2346,11 @@
       "published": false,
       "files": [
         "pages/p0159/draft-v1.md",
-        "pages/p0159/sources-v1.md",
+        "pages/p0159/final-check.md",
         "pages/p0159/independent-review-v1.md",
         "pages/p0159/reviewed-v2.md",
-        "pages/p0159/verification-v2.md",
-        "pages/p0159/final-check.md"
+        "pages/p0159/sources-v1.md",
+        "pages/p0159/verification-v2.md"
       ]
     },
     {
@@ -2419,12 +2359,12 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0160/sources-v1.md",
         "pages/p0160/draft-v1.md",
+        "pages/p0160/final-check.md",
         "pages/p0160/independent-review-v1.md",
         "pages/p0160/reviewed-v2.md",
-        "pages/p0160/verification-v2.md",
-        "pages/p0160/final-check.md"
+        "pages/p0160/sources-v1.md",
+        "pages/p0160/verification-v2.md"
       ]
     },
     {
@@ -2433,12 +2373,12 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0161/sources-v1.md",
         "pages/p0161/draft-v1.md",
+        "pages/p0161/final-check.md",
         "pages/p0161/independent-review-v1.md",
         "pages/p0161/reviewed-v2.md",
-        "pages/p0161/verification-v2.md",
-        "pages/p0161/final-check.md"
+        "pages/p0161/sources-v1.md",
+        "pages/p0161/verification-v2.md"
       ]
     },
     {
@@ -2448,11 +2388,11 @@
       "published": false,
       "files": [
         "pages/p0162/draft-v1.md",
-        "pages/p0162/sources-v1.md",
+        "pages/p0162/final-check.md",
         "pages/p0162/independent-review-v1.md",
         "pages/p0162/reviewed-v2.md",
-        "pages/p0162/verification-v2.md",
-        "pages/p0162/final-check.md"
+        "pages/p0162/sources-v1.md",
+        "pages/p0162/verification-v2.md"
       ]
     },
     {
