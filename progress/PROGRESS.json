@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:20:29.915Z",
+  "updated_at": "2026-12-26T04:27:10.216Z",
   "total_pages": 604,
   "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       211,
       212
     ],
-    "stage": "closure_ready_for_final",
+    "stage": "final_check_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -79,7 +79,8 @@
       3,
       4,
       5
-    ]
+    ],
+    "final_lanes_dispatched": 5
   },
   "pages": [
     {
