@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:42:04.664Z",
+  "updated_at": "2026-12-26T00:45:34.386Z",
   "total_pages": 604,
   "automated_final_check_passed": 176,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       181,
       182
     ],
-    "stage": "writer_closure_in_progress",
+    "stage": "writer_closure_complete_awaiting_final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T00:11:15.237Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 15,
+    "closure_files_saved": 20,
     "final_pass": 0,
     "final_reports_saved": 0
   },
@@ -2637,13 +2637,15 @@
     },
     {
       "page": 176,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0176/draft-v1.md",
         "pages/p0176/sources-v1.md",
-        "pages/p0176/independent-review-v1.md"
+        "pages/p0176/independent-review-v1.md",
+        "pages/p0176/reviewed-v2.md",
+        "pages/p0176/verification-v2.md"
       ]
     },
     {
@@ -2700,25 +2702,28 @@
     },
     {
       "page": 181,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0181/draft-v1.md",
         "pages/p0181/sources-v1.md",
         "pages/p0181/independent-review-v1.md",
-        "pages/p0181/reviewed-v2.md"
+        "pages/p0181/reviewed-v2.md",
+        "pages/p0181/verification-v2.md"
       ]
     },
     {
       "page": 182,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0182/draft-v1.md",
         "pages/p0182/sources-v1.md",
-        "pages/p0182/independent-review-v1.md"
+        "pages/p0182/independent-review-v1.md",
+        "pages/p0182/reviewed-v2.md",
+        "pages/p0182/verification-v2.md"
       ]
     },
     {
