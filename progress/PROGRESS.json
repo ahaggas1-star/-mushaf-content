@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:05:39.280Z",
+  "updated_at": "2026-12-26T16:10:49.311Z",
   "total_pages": 604,
-  "automated_final_check_passed": 315,
+  "automated_final_check_passed": 316,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 0,
   "not_started": 288,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-031",
+    "id": "batch-032",
     "pages": [
-      304,
-      305,
-      306,
-      307,
-      308,
-      309,
-      310,
-      311,
-      312,
-      313
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323
     ],
-    "stage": "final_check",
+    "stage": "writer_drafting",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -39,153 +39,66 @@
     ],
     "lane_pages": [
       [
-        304,
-        305
+        314,
+        315
       ],
       [
-        306,
-        307
+        316,
+        317
       ],
       [
-        308,
-        309
+        318,
+        319
       ],
       [
-        310,
-        311
+        320,
+        321
       ],
       [
-        312,
-        313
+        322,
+        323
       ]
     ],
-    "expected_numbered_verses": 148,
-    "scope_notes": "Kahf 18:98–110; Maryam 19:1–98; Taha 20:1–37. Rub 18:99,19:22,19:59; sajda 19:58 U+06E9 after وبكيا, two standalone Arabic Basmala before 19:1 and 20:1 (Nahfaz pages305,312). Exact connected text, approved Saudi white style, Sunni evidence, no publication or human approval.",
-    "started_at": "2026-12-26T15:06:34.331Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 9,
-    "final_reports_saved": 9,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 122,
+    "scope_notes": "Taha 20:38–135; Anbiya 21:1–24. Rub 20:55,20:83,20:111; no sajda. Arabic unnumbered Basmala before 21:1 (Nahfaz p322). Preserve verified historical context and established causes of revelation, distinction from author examples; no invented story; exact connected text, Sunni evidence, no publication or human approval.",
+    "started_at": "2026-12-26T16:10:49.311Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        304,
-        305
+        314,
+        315
       ],
       [
-        306,
-        307
+        316,
+        317
       ],
       [
-        308,
-        309
+        318,
+        319
       ],
       [
-        310,
-        311
+        320,
+        321
       ],
       [
-        312,
-        313
+        322,
+        323
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "304/305": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "306/307": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "308/309": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "310/311": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "312/313": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        304,
-        305
-      ],
-      [
-        306,
-        307
-      ],
-      [
-        308,
-        309
-      ],
-      [
-        310,
-        311
-      ],
-      [
-        312,
-        313
-      ]
-    ],
-    "reviewer_assignment": {
-      "304/305": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "306/307": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "308/309": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "310/311": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "312/313": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
-    },
-    "closure_assignment": {
-      "304/305": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "306/307": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "308/309": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "310/311": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "312/313": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "closure_confirmed_pairs": [
-      [
-        304,
-        305
-      ],
-      [
-        306,
-        307
-      ],
-      [
-        308,
-        309
-      ],
-      [
-        310,
-        311
-      ],
-      [
-        312,
-        313
-      ]
-    ],
-    "final_assignment": {
-      "304/305": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "306/307": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "308/309": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "310/311": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "312/313": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
-    },
-    "final_confirmed_pairs": [
-      [
-        304,
-        305
-      ],
-      [
-        306,
-        307
-      ],
-      [
-        308,
-        309
-      ],
-      [
-        310,
-        311
-      ],
-      [
-        312,
-        313
-      ]
-    ]
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
@@ -4909,7 +4822,7 @@
     },
     {
       "page": 313,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4917,10 +4830,11 @@
         "pages/p0313/sources-v1.md",
         "pages/p0313/independent-review-v1.md",
         "pages/p0313/reviewed-v2.md",
-        "pages/p0313/verification-v2.md"
+        "pages/p0313/verification-v2.md",
+        "pages/p0313/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 314,
