@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 326,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
-  "not_started": 270,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 268,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       332,
       333
     ],
-    "stage": "writer_draft",
+    "stage": "independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -62,8 +62,8 @@
     "expected_numbered_verses": 103,
     "scope_notes": "Anbiya 21:25–112; Hajj 22:1–15. Rub 21:29,21:51,21:83; no sajda; Arabic unnumbered Basmala before 22:1 (Nahfaz p332). Preserve verified historical context and established causes, distinguish transmitted history from cause of revelation and author example; no invented story; connected Quran exact, Sunni sources, no publication or human approval.",
     "started_at": "2026-12-26T17:35:49.310Z",
-    "draft_files_saved": 17,
-    "independent_reports_saved": 1,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 6,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -5044,9 +5044,11 @@
       "published": false,
       "files": [
         "pages/p0325/draft-v1.md",
-        "pages/p0325/sources-v1.md"
+        "pages/p0325/sources-v1.md",
+        "pages/p0325/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 326,
@@ -5055,9 +5057,11 @@
       "published": false,
       "files": [
         "pages/p0326/draft-v1.md",
-        "pages/p0326/sources-v1.md"
+        "pages/p0326/sources-v1.md",
+        "pages/p0326/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 327,
@@ -5066,9 +5070,11 @@
       "published": false,
       "files": [
         "pages/p0327/draft-v1.md",
-        "pages/p0327/sources-v1.md"
+        "pages/p0327/sources-v1.md",
+        "pages/p0327/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 328,
@@ -5077,9 +5083,11 @@
       "published": false,
       "files": [
         "pages/p0328/draft-v1.md",
-        "pages/p0328/sources-v1.md"
+        "pages/p0328/sources-v1.md",
+        "pages/p0328/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 329,
@@ -5088,9 +5096,11 @@
       "published": false,
       "files": [
         "pages/p0329/draft-v1.md",
-        "pages/p0329/sources-v1.md"
+        "pages/p0329/sources-v1.md",
+        "pages/p0329/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 330,
@@ -5116,21 +5126,25 @@
     },
     {
       "page": 332,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0332/draft-v1.md"
+        "pages/p0332/draft-v1.md",
+        "pages/p0332/sources-v1.md"
       ],
-      "stage": "draft_saved_sources_pending"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 333,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0333/draft-v1.md",
+        "pages/p0333/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 334,
