@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:55:21.561Z",
+  "updated_at": "2026-12-26T05:00:30.478Z",
   "total_pages": 604,
   "automated_final_check_passed": 216,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 379,
+  "not_started": 378,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       221,
       222
     ],
-    "stage": "writer_in_progress",
+    "stage": "drafts_ready_for_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 88,
     "scope_notes": "Yunus 10:34–109 and Hud 11:1–12; one unnumbered Basmala before 11:1; rub 10:53, 10:71, 10:90, 11:6; no sajda. Historical stories of prophets and Moses, no operational details/modern individual verdict, no compulsion, no forced scientific interpretations; divine justice, repentance and providence.",
     "started_at": "2026-12-26T04:41:21.301Z",
-    "draft_files_saved": 17,
+    "draft_files_saved": 20,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3256,10 +3256,13 @@
     },
     {
       "page": 220,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0220/draft-v1.md",
+        "pages/p0220/sources-v1.md"
+      ]
     },
     {
       "page": 221,
@@ -3273,11 +3276,12 @@
     },
     {
       "page": 222,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0222/draft-v1.md"
+        "pages/p0222/draft-v1.md",
+        "pages/p0222/sources-v1.md"
       ]
     },
     {
