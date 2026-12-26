@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:26:13.601Z",
+  "updated_at": "2026-12-26T06:29:32.975Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 14,
+    "closure_files_saved": 13,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -74,7 +74,8 @@
     "reviewer_lanes_dispatched": 5,
     "preflight_format_notes": "85 canonical numbered verses, four rub inside brackets (11:24,41,61,84), zero standalone Basmala/sajda. p224 authoritative sources-v2; reverse to historical v1 via s208/217/221 and appendix removal verified. p226 connected imala and Muslim 1342 verified, detailed independent check requested.",
     "closure_lanes_dispatched": 5,
-    "invalid_closure_files_archived": 2
+    "invalid_closure_files_archived": 3,
+    "supplemental_closure_lanes_dispatched": 2
   },
   "pages": [
     {
@@ -3455,7 +3456,7 @@
     },
     {
       "page": 232,
-      "status": "closure_awaiting_final_check",
+      "status": "closure_correction_required",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3464,7 +3465,8 @@
         "pages/p0232/independent-review-v1.md",
         "pages/p0232/verification-v2.md",
         "pages/p0232/reviewed-v2.md"
-      ]
+      ],
+      "verification_note": "verification-v2 historical; appendix repeats reversed meaning after explicit correction. Require v3 with single corrected appendix statement and unchanged source prefix."
     },
     {
       "page": 233,
