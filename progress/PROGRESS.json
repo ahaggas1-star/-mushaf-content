@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:40:30.967Z",
+  "updated_at": "2026-12-26T05:45:27.711Z",
   "total_pages": 604,
-  "automated_final_check_passed": 222,
+  "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 378,
@@ -22,7 +22,7 @@
       221,
       222
     ],
-    "stage": "final_check_in_progress",
+    "stage": "final_check_complete_pending_manifest",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 6,
-    "final_reports_saved": 6,
+    "final_pass": 10,
+    "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "additional_draft_versions_saved": 2,
     "reviewer_lanes_dispatched": 5,
@@ -3278,7 +3278,7 @@
     },
     {
       "page": 219,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3287,14 +3287,15 @@
         "pages/p0219/draft-v2.md",
         "pages/p0219/independent-review-v1.md",
         "pages/p0219/reviewed-v2.md",
-        "pages/p0219/verification-v2.md"
+        "pages/p0219/verification-v2.md",
+        "pages/p0219/final-check.md"
       ],
       "authoritative_draft": "pages/p0219/draft-v2.md",
       "draft_version_note": "v1 محفوظة تاريخيًا؛ v2 مسودة الكاتب الحاكمة للتحقيق، سجل sources-v1 يتبع v2، الآيات المرقمة محفوظة حرفيًا."
     },
     {
       "page": 220,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3302,12 +3303,13 @@
         "pages/p0220/sources-v1.md",
         "pages/p0220/independent-review-v1.md",
         "pages/p0220/reviewed-v2.md",
-        "pages/p0220/verification-v2.md"
+        "pages/p0220/verification-v2.md",
+        "pages/p0220/final-check.md"
       ]
     },
     {
       "page": 221,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3315,12 +3317,13 @@
         "pages/p0221/sources-v1.md",
         "pages/p0221/independent-review-v1.md",
         "pages/p0221/reviewed-v2.md",
-        "pages/p0221/verification-v2.md"
+        "pages/p0221/verification-v2.md",
+        "pages/p0221/final-check.md"
       ]
     },
     {
       "page": 222,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3328,7 +3331,8 @@
         "pages/p0222/sources-v1.md",
         "pages/p0222/independent-review-v1.md",
         "pages/p0222/verification-v2.md",
-        "pages/p0222/reviewed-v2.md"
+        "pages/p0222/reviewed-v2.md",
+        "pages/p0222/final-check.md"
       ]
     },
     {
