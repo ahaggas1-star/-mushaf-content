@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:41:36.946Z",
+  "updated_at": "2026-12-26T00:42:04.664Z",
   "total_pages": 604,
   "automated_final_check_passed": 176,
   "calibration_to_revisit": 0,
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T00:11:15.237Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 9,
+    "closure_files_saved": 15,
     "final_pass": 0,
     "final_reports_saved": 0
   },
@@ -2624,14 +2624,15 @@
     },
     {
       "page": 175,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0175/draft-v1.md",
         "pages/p0175/sources-v1.md",
         "pages/p0175/independent-review-v1.md",
-        "pages/p0175/reviewed-v2.md"
+        "pages/p0175/reviewed-v2.md",
+        "pages/p0175/verification-v2.md"
       ]
     },
     {
@@ -2673,35 +2674,40 @@
     },
     {
       "page": 179,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0179/draft-v1.md",
         "pages/p0179/sources-v1.md",
-        "pages/p0179/independent-review-v1.md"
+        "pages/p0179/independent-review-v1.md",
+        "pages/p0179/reviewed-v2.md",
+        "pages/p0179/verification-v2.md"
       ]
     },
     {
       "page": 180,
-      "status": "independent_review_passed",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0180/draft-v1.md",
         "pages/p0180/sources-v1.md",
-        "pages/p0180/independent-review-v1.md"
+        "pages/p0180/independent-review-v1.md",
+        "pages/p0180/reviewed-v2.md",
+        "pages/p0180/verification-v2.md"
       ]
     },
     {
       "page": 181,
-      "status": "independent_review_passed",
+      "status": "writer_closure_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0181/draft-v1.md",
         "pages/p0181/sources-v1.md",
-        "pages/p0181/independent-review-v1.md"
+        "pages/p0181/independent-review-v1.md",
+        "pages/p0181/reviewed-v2.md"
       ]
     },
     {
