@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T03:21:17.725Z",
+  "updated_at": "2026-12-26T03:25:23.696Z",
   "total_pages": 604,
   "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 398,
+  "not_started": 394,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 63,
     "scope_notes": "At-Tawbah 9:100–129 and Yunus 10:1–33; one unnumbered Basmala before 10:1, no sajda; rub 9:111, 9:122, 10:11, 10:26; historical context and repentance, no contemporary individual verdict or operational guidance, no forced scientific interpretation.",
     "started_at": "2026-12-26T03:16:50.018Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 6,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3040,17 +3040,22 @@
     },
     {
       "page": 203,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0203/draft-v1.md",
+        "pages/p0203/sources-v1.md"
+      ]
     },
     {
       "page": 204,
-      "status": "not_started",
+      "status": "draft_in_progress",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0204/draft-v1.md"
+      ]
     },
     {
       "page": 205,
@@ -3068,10 +3073,13 @@
     },
     {
       "page": 207,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0207/sources-v1.md",
+        "pages/p0207/draft-v1.md"
+      ]
     },
     {
       "page": 208,
@@ -3096,10 +3104,12 @@
     },
     {
       "page": 211,
-      "status": "not_started",
+      "status": "draft_in_progress",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0211/draft-v1.md"
+      ]
     },
     {
       "page": 212,
