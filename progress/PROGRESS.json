@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:50:59.510Z",
+  "updated_at": "2026-12-26T12:53:02.929Z",
   "total_pages": 604,
   "automated_final_check_passed": 280,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       282,
       283
     ],
-    "stage": "writer_closure_and_final_check",
+    "stage": "final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -161,7 +161,8 @@
       "274/275": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "276/277": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
       "278/279": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "280/281": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+      "280/281": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "282/283": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     },
     "final_confirmed_pairs": [
       [
@@ -179,6 +180,10 @@
       [
         280,
         281
+      ],
+      [
+        282,
+        283
       ]
     ]
   },
@@ -4411,7 +4416,7 @@
         "pages/p0282/reviewed-v2.md",
         "pages/p0282/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4426,7 +4431,7 @@
         "pages/p0283/reviewed-v2.md",
         "pages/p0283/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
