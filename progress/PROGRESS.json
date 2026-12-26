@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:41:39.449Z",
+  "updated_at": "2026-12-26T08:43:06.884Z",
   "total_pages": 604,
-  "automated_final_check_passed": 239,
+  "automated_final_check_passed": 241,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 358,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 3,
-    "final_reports_saved": 3,
+    "final_pass": 5,
+    "final_reports_saved": 5,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -188,6 +188,10 @@
       [
         239,
         240
+      ],
+      [
+        235,
+        236
       ]
     ],
     "final_lanes_pending_verification": [
@@ -196,8 +200,8 @@
         238
       ],
       [
-        239,
-        240
+        235,
+        236
       ]
     ],
     "final_lanes_confirmed": [
@@ -208,13 +212,18 @@
       [
         241,
         243
+      ],
+      [
+        239,
+        240
       ]
     ],
     "final_reviewer_assignment": {
       "237/238": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
       "241/243": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
       "233/234": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "239/240": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "239/240": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "235/236": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
     },
     "retired_reviewer_lane5": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0: maximum conversation length. Replacement remains in project; initial 6 Medium stopped before artifact, full Extra High restart verified."
   },
@@ -3666,7 +3675,7 @@
     },
     {
       "page": 234,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3674,9 +3683,11 @@
         "pages/p0234/draft-v1.md",
         "pages/p0234/independent-review-v1.md",
         "pages/p0234/reviewed-v2.md",
-        "pages/p0234/verification-v2.md"
+        "pages/p0234/verification-v2.md",
+        "pages/p0234/final-check.md"
       ],
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 235,
@@ -3736,7 +3747,7 @@
     },
     {
       "page": 239,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3744,9 +3755,11 @@
         "pages/p0239/draft-v1.md",
         "pages/p0239/independent-review-v1.md",
         "pages/p0239/reviewed-v2.md",
-        "pages/p0239/verification-v2.md"
+        "pages/p0239/verification-v2.md",
+        "pages/p0239/final-check.md"
       ],
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 240,
