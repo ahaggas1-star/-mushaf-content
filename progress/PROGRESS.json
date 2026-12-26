@@ -147,7 +147,8 @@
     ],
     "final_assignment": {
       "334/335": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "336/337": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
+      "336/337": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "342/343": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
     "final_confirmed_pairs": [
       [
@@ -157,6 +158,10 @@
       [
         336,
         337
+      ],
+      [
+        342,
+        343
       ]
     ],
     "reviewer_retry": {
@@ -5340,7 +5345,7 @@
         "pages/p0342/reviewed-v2.md",
         "pages/p0342/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5355,7 +5360,7 @@
         "pages/p0343/reviewed-v2.md",
         "pages/p0343/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
