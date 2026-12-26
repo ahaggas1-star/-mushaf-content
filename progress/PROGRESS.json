@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:15:32.794Z",
+  "updated_at": "2026-12-26T06:21:05.538Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       231,
       232
     ],
-    "stage": "independent_review_ready_for_closure",
+    "stage": "closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -72,7 +72,8 @@
     "writer_lanes_dispatched": 5,
     "additional_source_versions_saved": 1,
     "reviewer_lanes_dispatched": 5,
-    "preflight_format_notes": "85 canonical numbered verses, four rub inside brackets (11:24,41,61,84), zero standalone Basmala/sajda. p224 authoritative sources-v2; reverse to historical v1 via s208/217/221 and appendix removal verified. p226 connected imala and Muslim 1342 verified, detailed independent check requested."
+    "preflight_format_notes": "85 canonical numbered verses, four rub inside brackets (11:24,41,61,84), zero standalone Basmala/sajda. p224 authoritative sources-v2; reverse to historical v1 via s208/217/221 and appendix removal verified. p226 connected imala and Muslim 1342 verified, detailed independent check requested.",
+    "closure_lanes_dispatched": 5
   },
   "pages": [
     {
@@ -3335,7 +3336,7 @@
     },
     {
       "page": 223,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3346,7 +3347,7 @@
     },
     {
       "page": 224,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3359,7 +3360,7 @@
     },
     {
       "page": 225,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3370,7 +3371,7 @@
     },
     {
       "page": 226,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3381,7 +3382,7 @@
     },
     {
       "page": 227,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3392,7 +3393,7 @@
     },
     {
       "page": 228,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3403,7 +3404,7 @@
     },
     {
       "page": 229,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3415,7 +3416,7 @@
     },
     {
       "page": 230,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3426,7 +3427,7 @@
     },
     {
       "page": 231,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3437,7 +3438,7 @@
     },
     {
       "page": 232,
-      "status": "independent_review_saved",
+      "status": "closure_in_progress",
       "human_sharia_approval": false,
       "published": false,
       "files": [
