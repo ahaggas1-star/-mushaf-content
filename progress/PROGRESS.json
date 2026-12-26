@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:10:30.055Z",
+  "updated_at": "2026-12-26T06:15:32.794Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
+  "draft_awaiting_independent_review": 0,
   "not_started": 368,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       231,
       232
     ],
-    "stage": "independent_review_in_progress",
+    "stage": "independent_review_ready_for_closure",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,7 @@
     "scope_notes": "Hud 11:13–97; rub 11:24, 11:41, 11:61, 11:84; no sajda or new unnumbered Basmala (11:41 phrase part of verse). Stories of Noah, Hud, Salih, Ibrahim, Lut, Shuayb within historical context; no unsupported details, individual judgment or operational instruction. Honest trade and moral lessons contextualized.",
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 5,
+    "independent_reports_saved": 10,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -3392,52 +3392,58 @@
     },
     {
       "page": 228,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0228/draft-v1.md",
-        "pages/p0228/sources-v1.md"
+        "pages/p0228/sources-v1.md",
+        "pages/p0228/independent-review-v1.md"
       ]
     },
     {
       "page": 229,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0229/draft-v1.md",
-        "pages/p0229/sources-v1.md"
-      ]
+        "pages/p0229/sources-v1.md",
+        "pages/p0229/independent-review-v1.md"
+      ],
+      "independent_decision": "Revise: M229-X01 and X02 excerpt glyphs only"
     },
     {
       "page": 230,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0230/draft-v1.md",
-        "pages/p0230/sources-v1.md"
+        "pages/p0230/sources-v1.md",
+        "pages/p0230/independent-review-v1.md"
       ]
     },
     {
       "page": 231,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0231/draft-v1.md",
-        "pages/p0231/sources-v1.md"
+        "pages/p0231/sources-v1.md",
+        "pages/p0231/independent-review-v1.md"
       ]
     },
     {
       "page": 232,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0232/draft-v1.md",
-        "pages/p0232/sources-v1.md"
+        "pages/p0232/sources-v1.md",
+        "pages/p0232/independent-review-v1.md"
       ]
     },
     {
