@@ -26,7 +26,6 @@
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
       "6b2f828d-b064-83eb-aecd-1c01c803f664"
     ],
@@ -131,7 +130,7 @@
       "336/337": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "338/339": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
       "342/343": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "340/341": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
+      "340/341": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     },
     "closure_confirmed_pairs": [
       [
@@ -184,6 +183,9 @@
     },
     "writer_retry": {
       "340/341": "Previous confirmed prompt disappeared; reassigned 19:48 UTC after no Library files."
+    },
+    "closure_retry": {
+      "340/341": "Prompt sent 20:12 disappeared on reopening 20:21; same scope and verified Extra High reassigned to existing writer 20:22."
     }
   },
   "pages": [
