@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:14:22.302Z",
+  "updated_at": "2026-12-26T10:15:46.184Z",
   "total_pages": 604,
   "automated_final_check_passed": 256,
   "calibration_to_revisit": 0,
@@ -62,8 +62,8 @@
     "scope_notes": "Ra'd 13:35–43, Ibrahim 14:1–52, Hijr 15:1–31. Three rub 13:35, 14:10, 14:28. Two unnumbered Basmalas 14:1 and 15:1; no sajda. Preserve religious evidence and natural Saudi white register; no speculative science, individual judgment, therapy or guarantees. All production inside existing project and no publication.",
     "started_at": "2026-12-26T09:46:37.425Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
-    "closure_files_saved": 3,
+    "independent_reports_saved": 8,
+    "closure_files_saved": 8,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -3932,9 +3932,10 @@
         "pages/p0255/draft-v1.md",
         "pages/p0255/sources-v1.md",
         "pages/p0255/independent-review-v1.md",
-        "pages/p0255/reviewed-v2.md"
+        "pages/p0255/reviewed-v2.md",
+        "pages/p0255/verification-v2.md"
       ],
-      "stage": "reviewed_saved_verification_pending",
+      "stage": "closure_awaiting_final_check",
       "independent_decision": "Pass"
     },
     {
@@ -3971,9 +3972,11 @@
       "files": [
         "pages/p0258/sources-v1.md",
         "pages/p0258/draft-v1.md",
-        "pages/p0258/independent-review-v1.md"
+        "pages/p0258/independent-review-v1.md",
+        "pages/p0258/reviewed-v2.md",
+        "pages/p0258/verification-v2.md"
       ],
-      "stage": "independent_review_completed",
+      "stage": "closure_awaiting_final_check",
       "independent_decision": "Pass"
     },
     {
@@ -3984,9 +3987,11 @@
       "files": [
         "pages/p0259/draft-v1.md",
         "pages/p0259/sources-v1.md",
-        "pages/p0259/independent-review-v1.md"
+        "pages/p0259/independent-review-v1.md",
+        "pages/p0259/reviewed-v2.md",
+        "pages/p0259/verification-v2.md"
       ],
-      "stage": "independent_review_completed",
+      "stage": "closure_awaiting_final_check",
       "independent_decision": "Revise"
     },
     {
@@ -3996,9 +4001,11 @@
       "published": false,
       "files": [
         "pages/p0260/sources-v1.md",
-        "pages/p0260/draft-v1.md"
+        "pages/p0260/draft-v1.md",
+        "pages/p0260/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 261,
@@ -4007,9 +4014,11 @@
       "published": false,
       "files": [
         "pages/p0261/sources-v1.md",
-        "pages/p0261/draft-v1.md"
+        "pages/p0261/draft-v1.md",
+        "pages/p0261/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 262,
