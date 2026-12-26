@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:53:08.249Z",
+  "updated_at": "2026-12-26T00:53:35.666Z",
   "total_pages": 604,
-  "automated_final_check_passed": 176,
+  "automated_final_check_passed": 180,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 418,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 0,
-    "final_reports_saved": 0
+    "final_pass": 4,
+    "final_reports_saved": 4
   },
   "pages": [
     {
@@ -2598,7 +2598,7 @@
     },
     {
       "page": 173,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2606,12 +2606,13 @@
         "pages/p0173/sources-v1.md",
         "pages/p0173/independent-review-v1.md",
         "pages/p0173/reviewed-v2.md",
-        "pages/p0173/verification-v2.md"
+        "pages/p0173/verification-v2.md",
+        "pages/p0173/final-check.md"
       ]
     },
     {
       "page": 174,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2619,12 +2620,13 @@
         "pages/p0174/sources-v1.md",
         "pages/p0174/independent-review-v1.md",
         "pages/p0174/reviewed-v2.md",
-        "pages/p0174/verification-v2.md"
+        "pages/p0174/verification-v2.md",
+        "pages/p0174/final-check.md"
       ]
     },
     {
       "page": 175,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2632,7 +2634,8 @@
         "pages/p0175/sources-v1.md",
         "pages/p0175/independent-review-v1.md",
         "pages/p0175/reviewed-v2.md",
-        "pages/p0175/verification-v2.md"
+        "pages/p0175/verification-v2.md",
+        "pages/p0175/final-check.md"
       ]
     },
     {
@@ -2650,7 +2653,7 @@
     },
     {
       "page": 177,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2658,7 +2661,8 @@
         "pages/p0177/sources-v1.md",
         "pages/p0177/independent-review-v1.md",
         "pages/p0177/reviewed-v2.md",
-        "pages/p0177/verification-v2.md"
+        "pages/p0177/verification-v2.md",
+        "pages/p0177/final-check.md"
       ]
     },
     {
