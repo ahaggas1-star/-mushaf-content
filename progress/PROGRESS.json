@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:15:41.752Z",
+  "updated_at": "2026-12-26T09:19:17.658Z",
   "total_pages": 604,
   "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 9,
-  "not_started": 349,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 348,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       252,
       253
     ],
-    "stage": "writer_and_independent_review_in_progress",
+    "stage": "writer_complete_review_and_closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -62,8 +62,8 @@
     "expected_numbered_verses": 76,
     "scope_notes": "Yusuf 12:70–111, Ar-Ra'd 13:1–34, one unnumbered Basmala before 13:1, four rub 12:77,12:101,13:5,13:19; one sajda 13:15. Preserve theological context 13:11 (loss of blessing due to injustice and return to obedience, no guaranteed individual outcomes); both original parables in 13:17; no invented details or diagnosis. All pages within existing project, no publication.",
     "started_at": "2026-12-26T08:55:07.484Z",
-    "draft_files_saved": 17,
-    "independent_reports_saved": 5,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 6,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -111,14 +111,28 @@
       [
         248,
         249
+      ],
+      [
+        250,
+        251
       ]
     ],
-    "reviewer_lanes_dispatched": 3,
+    "reviewer_lanes_dispatched": 4,
     "reviewer_assignment": {
       "244/245": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "246/247": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "248/249": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    }
+      "248/249": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "250/251": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+    },
+    "closure_assignment": {
+      "244/245": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+    },
+    "closure_confirmed_pairs": [
+      [
+        244,
+        245
+      ]
+    ]
   },
   "pages": [
     {
@@ -3807,9 +3821,11 @@
       "published": false,
       "files": [
         "pages/p0250/draft-v1.md",
-        "pages/p0250/sources-v1.md"
+        "pages/p0250/sources-v1.md",
+        "pages/p0249/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 251,
@@ -3835,16 +3851,21 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0252/draft-v1.md"
+        "pages/p0252/draft-v1.md",
+        "pages/p0252/sources-v1.md"
       ],
-      "stage": "writer_partial"
+      "stage": "writer_complete"
     },
     {
       "page": 254,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0253/draft-v1.md",
+        "pages/p0253/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 255,
