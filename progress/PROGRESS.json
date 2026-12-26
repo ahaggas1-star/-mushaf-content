@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updated_at": "2026-12-26T20:36:22.249Z",
   "total_pages": 604,
-  "automated_final_check_passed": 346,
+  "automated_final_check_passed": 348,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 8,
   "not_started": 248,
   "human_sharia_approved": 0,
   "published": 0,
@@ -61,10 +61,10 @@
     "scope_notes": "Mu'minun 23:28–118; An-Nur 24:1–31. Rub 23:36,23:75,24:21; standalone Basmala before 24:1; no sajda. Established context and sources, historical legal context and privacy, no individualized fatwa. No publication or human approval.",
     "started_at": "2026-12-26T20:36:22.249Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 4,
-    "closure_files_saved": 4,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "independent_reports_saved": 6,
+    "closure_files_saved": 8,
+    "final_pass": 2,
+    "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -5363,7 +5363,7 @@
     },
     {
       "page": 344,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5371,14 +5371,15 @@
         "pages/p0344/sources-v1.md",
         "pages/p0344/independent-review-v1.md",
         "pages/p0344/reviewed-v2.md",
-        "pages/p0344/verification-v2.md"
+        "pages/p0344/verification-v2.md",
+        "pages/p0344/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 345,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5386,10 +5387,11 @@
         "pages/p0345/sources-v1.md",
         "pages/p0345/independent-review-v1.md",
         "pages/p0345/reviewed-v2.md",
-        "pages/p0345/verification-v2.md"
+        "pages/p0345/verification-v2.md",
+        "pages/p0345/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 346,
@@ -5399,9 +5401,11 @@
       "files": [
         "pages/p0346/draft-v1.md",
         "pages/p0346/sources-v1.md",
-        "pages/p0346/independent-review-v1.md"
+        "pages/p0346/independent-review-v1.md",
+        "pages/p0346/reviewed-v2.md",
+        "pages/p0346/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5412,9 +5416,11 @@
       "files": [
         "pages/p0347/draft-v1.md",
         "pages/p0347/sources-v1.md",
-        "pages/p0347/independent-review-v1.md"
+        "pages/p0347/independent-review-v1.md",
+        "pages/p0347/reviewed-v2.md",
+        "pages/p0347/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5424,9 +5430,11 @@
       "published": false,
       "files": [
         "pages/p0348/draft-v1.md",
-        "pages/p0348/sources-v1.md"
+        "pages/p0348/sources-v1.md",
+        "pages/p0348/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 349,
@@ -5435,9 +5443,11 @@
       "published": false,
       "files": [
         "pages/p0349/draft-v1.md",
-        "pages/p0349/sources-v1.md"
+        "pages/p0349/sources-v1.md",
+        "pages/p0349/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 350,
