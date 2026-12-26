@@ -22,7 +22,7 @@
       362,
       363
     ],
-    "stage": "independent_review",
+    "stage": "writer_closure",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -61,7 +61,7 @@
     "scope_notes": "An-Nur 24:32–64; Al-Furqan 25:1–43. Rub 24:35,24:53,25:21; standalone Basmala p359 before 25:1; no sajda. Source-backed historical context and asbab; no invented scientific or contemporary claims, no individual fatwa. No publication or human approval.",
     "started_at": "2026-12-26T21:50:56.966Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 8,
+    "independent_reports_saved": 10,
     "closure_files_saved": 16,
     "final_pass": 6,
     "final_reports_saved": 6,
@@ -5687,9 +5687,11 @@
       "published": false,
       "files": [
         "pages/p0362/draft-v1.md",
-        "pages/p0362/sources-v1.md"
+        "pages/p0362/sources-v1.md",
+        "pages/p0362/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 363,
@@ -5698,9 +5700,11 @@
       "published": false,
       "files": [
         "pages/p0363/draft-v1.md",
-        "pages/p0363/sources-v1.md"
+        "pages/p0363/sources-v1.md",
+        "pages/p0363/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 364,
