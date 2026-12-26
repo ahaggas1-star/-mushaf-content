@@ -188,7 +188,8 @@
     ],
     "final_correction_assignment": {
       "266": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
-    }
+    },
+    "final_correction_files_saved": 2
   },
   "pages": [
     {
@@ -4159,12 +4160,16 @@
         "pages/p0266/independent-review-v1.md",
         "pages/p0266/reviewed-v2.md",
         "pages/p0266/verification-v2.md",
-        "pages/p0266/final-check.md"
+        "pages/p0266/final-check.md",
+        "pages/p0266/reviewed-v3.md",
+        "pages/p0266/verification-v3.md"
       ],
-      "stage": "final_correction_dispatched",
+      "stage": "final_correction_closed_awaiting_recheck",
       "independent_decision": "Revise",
       "final_decision": "Revise",
-      "final_correction": "F266-Q01 U+0640 after فَ in 15:71 line 8, restore exact connected Quran.com; preserve v2 and historical report"
+      "final_correction": "F266-Q01 U+0640 after فَ in 15:71 line 8, restore exact connected Quran.com; preserve v2 and historical report",
+      "governing_reviewed": "reviewed-v3.md",
+      "governing_verification": "verification-v3.md"
     },
     {
       "page": 267,
