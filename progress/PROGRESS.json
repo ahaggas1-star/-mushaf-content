@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 346,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
-  "not_started": 256,
+  "draft_awaiting_independent_review": 4,
+  "not_started": 254,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 122,
     "scope_notes": "Mu'minun 23:28–118; An-Nur 24:1–31. Rub 23:36,23:75,24:21; standalone Basmala before 24:1; no sajda. Established context and sources, historical legal context and privacy, no individualized fatwa. No publication or human approval.",
     "started_at": "2026-12-26T20:36:22.249Z",
-    "draft_files_saved": 5,
+    "draft_files_saved": 8,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -5351,21 +5351,25 @@
     },
     {
       "page": 346,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0346/draft-v1.md"
+        "pages/p0346/draft-v1.md",
+        "pages/p0346/sources-v1.md"
       ],
-      "stage": "writing_in_progress"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 347,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "writing_in_progress"
+      "files": [
+        "pages/p0347/draft-v1.md",
+        "pages/p0347/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 348,
