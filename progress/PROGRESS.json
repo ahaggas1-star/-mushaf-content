@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:33:27.012Z",
+  "updated_at": "2026-12-26T13:34:04.582Z",
   "total_pages": 604,
   "automated_final_check_passed": 286,
   "calibration_to_revisit": 0,
@@ -63,8 +63,8 @@
     "scope_notes": "Isra 17:18–111; Kahf 18:1–4. Rub 17:23,17:50,17:70,17:99; sajda 17:109 U+06E9, standalone Arabic Basmala between 17:111 and 18:1 Nahfaz page293 lines56/84. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T13:02:02.585Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
-    "closure_files_saved": 0,
+    "independent_reports_saved": 9,
+    "closure_files_saved": 1,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -4411,7 +4411,8 @@
       "files": [
         "pages/p0284/draft-v1.md",
         "pages/p0284/sources-v1.md",
-        "pages/p0284/independent-review-v1.md"
+        "pages/p0284/independent-review-v1.md",
+        "pages/p0284/reviewed-v2.md"
       ],
       "stage": "writer_closure_in_progress",
       "independent_review": "Pass"
@@ -4488,9 +4489,11 @@
       "published": false,
       "files": [
         "pages/p0290/draft-v1.md",
-        "pages/p0290/sources-v1.md"
+        "pages/p0290/sources-v1.md",
+        "pages/p0290/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_pass_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 291,
@@ -4499,9 +4502,11 @@
       "published": false,
       "files": [
         "pages/p0291/draft-v1.md",
-        "pages/p0291/sources-v1.md"
+        "pages/p0291/sources-v1.md",
+        "pages/p0291/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_pass_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 292,
@@ -4510,9 +4515,11 @@
       "published": false,
       "files": [
         "pages/p0292/draft-v1.md",
-        "pages/p0292/sources-v1.md"
+        "pages/p0292/sources-v1.md",
+        "pages/p0292/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_pass_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 293,
