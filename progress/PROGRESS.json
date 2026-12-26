@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:10:29.509Z",
+  "updated_at": "2026-12-26T01:15:31.670Z",
   "total_pages": 604,
   "automated_final_check_passed": 186,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 9,
   "not_started": 408,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 66,
     "scope_notes": "8:46–75 and 9:1–36; no Basmala at opening At-Tawbah; rub 8:61, 9:19, 9:34; historical ethical and covenant context, no contemporary individual violence license, no operational military guidance.",
     "started_at": "2026-12-26T01:07:03.735Z",
-    "draft_files_saved": 9,
+    "draft_files_saved": 19,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -2758,19 +2758,23 @@
     },
     {
       "page": 185,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0185/draft-v1.md"
+        "pages/p0185/draft-v1.md",
+        "pages/p0185/sources-v1.md"
       ]
     },
     {
       "page": 186,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0186/draft-v1.md",
+        "pages/p0186/sources-v1.md"
+      ]
     },
     {
       "page": 187,
@@ -2784,42 +2788,52 @@
     },
     {
       "page": 188,
-      "status": "draft_in_progress",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 189,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0189/draft-v1.md"
+        "pages/p0188/draft-v1.md",
+        "pages/p0188/sources-v1.md"
+      ]
+    },
+    {
+      "page": 189,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0189/draft-v1.md",
+        "pages/p0189/sources-v1.md"
       ]
     },
     {
       "page": 190,
-      "status": "draft_in_progress",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 191,
       "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0191/draft-v1.md"
+        "pages/p0190/draft-v1.md"
+      ]
+    },
+    {
+      "page": 191,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0191/draft-v1.md",
+        "pages/p0191/sources-v1.md"
       ]
     },
     {
       "page": 192,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0192/draft-v1.md",
+        "pages/p0192/sources-v1.md"
+      ]
     },
     {
       "page": 193,
