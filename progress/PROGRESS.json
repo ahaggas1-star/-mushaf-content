@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:29:29.333Z",
+  "updated_at": "2026-12-26T14:30:18.136Z",
   "total_pages": 604,
   "automated_final_check_passed": 296,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
-  "not_started": 300,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 298,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       302,
       303
     ],
-    "stage": "writer_drafting",
+    "stage": "independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -62,8 +62,8 @@
     "expected_numbered_verses": 93,
     "scope_notes": "Kahf 18:5–97; rub 18:17,18:32,18:51,18:75; no standalone Basmala or sajda. Exact connected text, approved Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T14:06:34.605Z",
-    "draft_files_saved": 16,
-    "independent_reports_saved": 1,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 2,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -4561,9 +4561,11 @@
       "published": false,
       "files": [
         "pages/p0295/draft-v1.md",
-        "pages/p0295/sources-v1.md"
+        "pages/p0295/sources-v1.md",
+        "pages/p0295/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 296,
@@ -4633,19 +4635,25 @@
     },
     {
       "page": 302,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0302/draft-v1.md",
+        "pages/p0302/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 303,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0303/draft-v1.md",
+        "pages/p0303/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 304,
