@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T15:58:51.156Z",
+  "updated_at": "2026-12-26T16:00:40.332Z",
   "total_pages": 604,
-  "automated_final_check_passed": 310,
+  "automated_final_check_passed": 314,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 2,
   "not_started": 288,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,8 +65,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 4,
-    "final_reports_saved": 4,
+    "final_pass": 8,
+    "final_reports_saved": 8,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4826,7 +4826,7 @@
     },
     {
       "page": 308,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4834,14 +4834,15 @@
         "pages/p0308/sources-v1.md",
         "pages/p0308/independent-review-v1.md",
         "pages/p0308/reviewed-v2.md",
-        "pages/p0308/verification-v2.md"
+        "pages/p0308/verification-v2.md",
+        "pages/p0308/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 309,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4849,14 +4850,15 @@
         "pages/p0309/sources-v1.md",
         "pages/p0309/independent-review-v1.md",
         "pages/p0309/reviewed-v2.md",
-        "pages/p0309/verification-v2.md"
+        "pages/p0309/verification-v2.md",
+        "pages/p0309/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 310,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4865,16 +4867,17 @@
         "pages/p0310/independent-review-v1.md",
         "pages/p0310/reviewed-v2.md",
         "pages/p0310/sources-v2.md",
-        "pages/p0310/verification-v2.md"
+        "pages/p0310/verification-v2.md",
+        "pages/p0310/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise",
       "corrected_source": "pages/p0310/sources-v2.md",
-      "source_correction": "R310-S01 documentation only; original source v1 preserved; verification-v2 prefix corrected source v2"
+      "source_correction": "R310-S01 documentation only; original source v1 preserved; verification-v2 prefix corrected source v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 311,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4882,10 +4885,11 @@
         "pages/p0311/sources-v1.md",
         "pages/p0311/independent-review-v1.md",
         "pages/p0311/reviewed-v2.md",
-        "pages/p0311/verification-v2.md"
+        "pages/p0311/verification-v2.md",
+        "pages/p0311/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 312,
