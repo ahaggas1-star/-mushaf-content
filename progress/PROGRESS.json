@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:42:06.544Z",
+  "updated_at": "2026-12-26T06:45:41.869Z",
   "total_pages": 604,
-  "automated_final_check_passed": 227,
+  "automated_final_check_passed": 228,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 368,
@@ -22,7 +22,7 @@
       231,
       232
     ],
-    "stage": "closure_and_final_check_in_progress",
+    "stage": "final_check_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,9 +66,9 @@
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 18,
-    "final_pass": 1,
-    "final_reports_saved": 1,
+    "closure_files_saved": 20,
+    "final_pass": 2,
+    "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
     "additional_source_versions_saved": 1,
     "reviewer_lanes_dispatched": 5,
@@ -3378,9 +3378,12 @@
         "pages/p0224/draft-v1.md",
         "pages/p0224/sources-v1.md",
         "pages/p0224/sources-v2.md",
-        "pages/p0224/independent-review-v1.md"
+        "pages/p0224/independent-review-v1.md",
+        "pages/p0224/reviewed-v2.md",
+        "pages/p0224/verification-v2.md"
       ],
-      "authoritative_sources": "pages/p0224/sources-v2.md"
+      "authoritative_sources": "pages/p0224/sources-v2.md",
+      "stage": "closure_awaiting_final_check"
     },
     {
       "page": 225,
@@ -3398,7 +3401,7 @@
     },
     {
       "page": 226,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3406,7 +3409,8 @@
         "pages/p0226/sources-v1.md",
         "pages/p0226/independent-review-v1.md",
         "pages/p0226/verification-v2.md",
-        "pages/p0226/reviewed-v2.md"
+        "pages/p0226/reviewed-v2.md",
+        "pages/p0226/final-check.md"
       ]
     },
     {
