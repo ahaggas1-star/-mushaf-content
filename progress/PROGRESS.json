@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 356,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
-  "not_started": 243,
+  "draft_awaiting_independent_review": 6,
+  "not_started": 242,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 76,
     "scope_notes": "An-Nur 24:32–64; Al-Furqan 25:1–43. Rub 24:35,24:53,25:21; standalone Basmala p359 before 25:1; no sajda. Source-backed historical context and asbab; no invented scientific or contemporary claims, no individual fatwa. No publication or human approval.",
     "started_at": "2026-12-26T21:50:56.966Z",
-    "draft_files_saved": 11,
+    "draft_files_saved": 12,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -5517,12 +5517,14 @@
     },
     {
       "page": 357,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0357/draft-v1.md"
-      ]
+        "pages/p0357/draft-v1.md",
+        "pages/p0357/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 358,
