@@ -2,10 +2,10 @@
   "schema_version": 1,
   "updated_at": "2026-12-26T19:15:57.763Z",
   "total_pages": 604,
-  "automated_final_check_passed": 338,
+  "automated_final_check_passed": 340,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 7,
-  "not_started": 259,
+  "draft_awaiting_independent_review": 6,
+  "not_started": 258,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       342,
       343
     ],
-    "stage": "writing",
+    "stage": "independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -60,11 +60,11 @@
     "expected_numbered_verses": 90,
     "scope_notes": "Hajj 22:16–78; Mu'minun 23:1–27. Rub 22:19,22:38,22:60; sajda 22:18 and 22:77 inside verse brackets, standalone Basmala before 23:1. History and established asbab where applicable, distinguish opinions and examples. No publication or human approval.",
     "started_at": "2026-12-26T19:15:57.763Z",
-    "draft_files_saved": 18,
+    "draft_files_saved": 20,
     "independent_reports_saved": 8,
     "closure_files_saved": 16,
-    "final_pass": 2,
-    "final_reports_saved": 2,
+    "final_pass": 4,
+    "final_reports_saved": 4,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -5266,7 +5266,7 @@
     },
     {
       "page": 336,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5274,14 +5274,15 @@
         "pages/p0336/sources-v1.md",
         "pages/p0336/independent-review-v1.md",
         "pages/p0336/reviewed-v2.md",
-        "pages/p0336/verification-v2.md"
+        "pages/p0336/verification-v2.md",
+        "pages/p0336/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 337,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5289,10 +5290,11 @@
         "pages/p0337/sources-v1.md",
         "pages/p0337/independent-review-v1.md",
         "pages/p0337/reviewed-v2.md",
-        "pages/p0337/verification-v2.md"
+        "pages/p0337/verification-v2.md",
+        "pages/p0337/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 338,
@@ -5337,10 +5339,14 @@
     },
     {
       "page": 341,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0341/draft-v1.md",
+        "pages/p0341/sources-v1.md"
+      ],
+      "stage": "draft_and_sources_complete_awaiting_review"
     },
     {
       "page": 342,
