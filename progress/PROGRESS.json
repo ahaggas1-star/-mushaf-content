@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:55:25.399Z",
+  "updated_at": "2026-12-26T06:57:57.796Z",
   "total_pages": 604,
   "automated_final_check_passed": 232,
   "calibration_to_revisit": 0,
@@ -68,7 +68,7 @@
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
     "final_pass": 6,
-    "final_reports_saved": 7,
+    "final_reports_saved": 8,
     "writer_lanes_dispatched": 5,
     "additional_source_versions_saved": 1,
     "reviewer_lanes_dispatched": 5,
@@ -101,6 +101,10 @@
     ],
     "alternate_closure_lane": "6b2e822f-afd8-83eb-a3e8-60957671c804 for p223/224",
     "final_revise_pages": [
+      227,
+      228
+    ],
+    "final_supplemental_closure_dispatched": [
       227
     ]
   },
@@ -3450,10 +3454,12 @@
         "pages/p0228/independent-review-v1.md",
         "pages/p0228/reviewed-v2.md",
         "pages/p0228/verification-v2.md",
-        "pages/p0228/verification-v3.md"
+        "pages/p0228/verification-v3.md",
+        "pages/p0228/final-check.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
-      "authoritative_verification": "pages/p0228/verification-v3.md"
+      "authoritative_verification": "pages/p0228/verification-v3.md",
+      "stage": "supplemental_closure_awaiting_final_check"
     },
     {
       "page": 229,
