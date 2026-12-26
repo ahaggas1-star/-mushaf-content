@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:05:33.359Z",
+  "updated_at": "2026-12-26T08:10:46.531Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 362,
+  "draft_awaiting_independent_review": 9,
+  "not_started": 359,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 84,
     "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
     "started_at": "2026-12-26T07:46:45.929Z",
-    "draft_files_saved": 12,
+    "draft_files_saved": 18,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -97,6 +97,25 @@
     "alternative_writer_lanes": {
       "233/234": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "239/240": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
+    },
+    "reviewers_confirmed_pairs": [
+      [
+        237,
+        238
+      ]
+    ],
+    "reviewers_dispatched_pending_verification": [
+      [
+        235,
+        236
+      ],
+      [
+        241,
+        243
+      ]
+    ],
+    "alternative_reviewer_lanes": {
+      "235/236": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
     }
   },
   "pages": [
@@ -3531,17 +3550,23 @@
     },
     {
       "page": 233,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0233/sources-v1.md",
+        "pages/p0233/draft-v1.md"
+      ]
     },
     {
       "page": 234,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0234/sources-v1.md",
+        "pages/p0234/draft-v1.md"
+      ]
     },
     {
       "page": 235,
@@ -3585,10 +3610,13 @@
     },
     {
       "page": 239,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0239/sources-v1.md",
+        "pages/p0239/draft-v1.md"
+      ]
     },
     {
       "page": 240,
