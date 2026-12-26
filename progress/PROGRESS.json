@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:27:10.216Z",
+  "updated_at": "2026-12-26T04:30:29.605Z",
   "total_pages": 604,
-  "automated_final_check_passed": 206,
+  "automated_final_check_passed": 212,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 388,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "final_pass": 6,
+    "final_reports_saved": 6,
     "writer_lanes_dispatched": 5,
     "reviewer_lanes_dispatched": 5,
     "preflight_format_notes": "63 actual numbered verses (48 standard, 1 with rub outside brackets p206 9:122, 14 bold unbracketed p209/210); all 4 rub and one unnumbered Basmala present. Reviewer instructed to specify canonical wrapper corrections and verify p209/210 richness against original.",
@@ -3051,7 +3051,7 @@
     },
     {
       "page": 203,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3059,12 +3059,13 @@
         "pages/p0203/sources-v1.md",
         "pages/p0203/independent-review-v1.md",
         "pages/p0203/reviewed-v2.md",
-        "pages/p0203/verification-v2.md"
+        "pages/p0203/verification-v2.md",
+        "pages/p0203/final-check.md"
       ]
     },
     {
       "page": 204,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3072,12 +3073,13 @@
         "pages/p0204/sources-v1.md",
         "pages/p0204/independent-review-v1.md",
         "pages/p0204/reviewed-v2.md",
-        "pages/p0204/verification-v2.md"
+        "pages/p0204/verification-v2.md",
+        "pages/p0204/final-check.md"
       ]
     },
     {
       "page": 205,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3085,12 +3087,13 @@
         "pages/p0205/sources-v1.md",
         "pages/p0205/independent-review-v1.md",
         "pages/p0205/reviewed-v2.md",
-        "pages/p0205/verification-v2.md"
+        "pages/p0205/verification-v2.md",
+        "pages/p0205/final-check.md"
       ]
     },
     {
       "page": 206,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3098,12 +3101,13 @@
         "pages/p0206/sources-v1.md",
         "pages/p0206/independent-review-v1.md",
         "pages/p0206/reviewed-v2.md",
-        "pages/p0206/verification-v2.md"
+        "pages/p0206/verification-v2.md",
+        "pages/p0206/final-check.md"
       ]
     },
     {
       "page": 207,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3111,7 +3115,8 @@
         "pages/p0207/draft-v1.md",
         "pages/p0207/independent-review-v1.md",
         "pages/p0207/reviewed-v2.md",
-        "pages/p0207/verification-v2.md"
+        "pages/p0207/verification-v2.md",
+        "pages/p0207/final-check.md"
       ]
     },
     {
@@ -3161,7 +3166,7 @@
     },
     {
       "page": 211,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3169,7 +3174,8 @@
         "pages/p0211/sources-v1.md",
         "pages/p0211/independent-review-v1.md",
         "pages/p0211/reviewed-v2.md",
-        "pages/p0211/verification-v2.md"
+        "pages/p0211/verification-v2.md",
+        "pages/p0211/final-check.md"
       ]
     },
     {
