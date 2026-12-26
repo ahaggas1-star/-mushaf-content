@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:37:25.791Z",
+  "updated_at": "2026-12-26T05:37:54.857Z",
   "total_pages": 604,
-  "automated_final_check_passed": 216,
+  "automated_final_check_passed": 218,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 378,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "final_pass": 2,
+    "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
     "additional_draft_versions_saved": 2,
     "reviewer_lanes_dispatched": 5,
@@ -3191,7 +3191,7 @@
     },
     {
       "page": 213,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3200,7 +3200,8 @@
         "pages/p0213/draft-v2.md",
         "pages/p0213/independent-review-v1.md",
         "pages/p0213/reviewed-v2.md",
-        "pages/p0213/verification-v2.md"
+        "pages/p0213/verification-v2.md",
+        "pages/p0213/final-check.md"
       ],
       "authoritative_draft": "pages/p0213/draft-v2.md",
       "draft_version_note": "v1 محفوظة تاريخيًا؛ v2 مسودة الكاتب الحاكمة للتحقيق، سجل sources-v1 يتبع v2، الآيات المرقمة محفوظة حرفيًا."
@@ -3220,7 +3221,7 @@
     },
     {
       "page": 215,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3228,7 +3229,8 @@
         "pages/p0215/sources-v1.md",
         "pages/p0215/independent-review-v1.md",
         "pages/p0215/reviewed-v2.md",
-        "pages/p0215/verification-v2.md"
+        "pages/p0215/verification-v2.md",
+        "pages/p0215/final-check.md"
       ]
     },
     {
