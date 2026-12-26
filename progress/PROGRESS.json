@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:50:27.687Z",
+  "updated_at": "2026-12-26T04:55:21.561Z",
   "total_pages": 604,
   "automated_final_check_passed": 216,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 383,
+  "not_started": 379,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 88,
     "scope_notes": "Yunus 10:34–109 and Hud 11:1–12; one unnumbered Basmala before 11:1; rub 10:53, 10:71, 10:90, 11:6; no sajda. Historical stories of prophets and Moses, no operational details/modern individual verdict, no compulsion, no forced scientific interpretations; divine justice, repentance and providence.",
     "started_at": "2026-12-26T04:41:21.301Z",
-    "draft_files_saved": 6,
+    "draft_files_saved": 17,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3186,35 +3186,43 @@
     },
     {
       "page": 213,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0213/draft-v1.md"
+        "pages/p0213/draft-v1.md",
+        "pages/p0213/sources-v1.md"
       ]
     },
     {
       "page": 214,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 215,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0215/draft-v1.md"
+        "pages/p0214/draft-v1.md",
+        "pages/p0214/sources-v1.md"
+      ]
+    },
+    {
+      "page": 215,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0215/draft-v1.md",
+        "pages/p0215/sources-v1.md"
       ]
     },
     {
       "page": 216,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0216/draft-v1.md",
+        "pages/p0216/sources-v1.md"
+      ]
     },
     {
       "page": 217,
@@ -3228,18 +3236,22 @@
     },
     {
       "page": 218,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 219,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0219/draft-v1.md"
+        "pages/p0218/draft-v1.md",
+        "pages/p0218/sources-v1.md"
+      ]
+    },
+    {
+      "page": 219,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0219/draft-v1.md",
+        "pages/p0219/sources-v1.md"
       ]
     },
     {
@@ -3251,19 +3263,22 @@
     },
     {
       "page": 221,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0221/draft-v1.md"
+        "pages/p0221/draft-v1.md",
+        "pages/p0221/sources-v1.md"
       ]
     },
     {
       "page": 222,
-      "status": "not_started",
+      "status": "draft_in_progress",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0222/draft-v1.md"
+      ]
     },
     {
       "page": 223,
