@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:52:33.607Z",
+  "updated_at": "2026-12-26T14:55:25.905Z",
   "total_pages": 604,
-  "automated_final_check_passed": 296,
+  "automated_final_check_passed": 301,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 5,
   "not_started": 298,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,8 +65,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "final_pass": 5,
+    "final_reports_saved": 5,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4597,7 +4597,7 @@
     },
     {
       "page": 294,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4605,14 +4605,15 @@
         "pages/p0294/sources-v1.md",
         "pages/p0294/independent-review-v1.md",
         "pages/p0294/reviewed-v2.md",
-        "pages/p0294/verification-v2.md"
+        "pages/p0294/verification-v2.md",
+        "pages/p0294/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 295,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4620,14 +4621,15 @@
         "pages/p0295/sources-v1.md",
         "pages/p0295/independent-review-v1.md",
         "pages/p0295/reviewed-v2.md",
-        "pages/p0295/verification-v2.md"
+        "pages/p0295/verification-v2.md",
+        "pages/p0295/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 296,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4635,10 +4637,11 @@
         "pages/p0296/sources-v1.md",
         "pages/p0296/independent-review-v1.md",
         "pages/p0296/reviewed-v2.md",
-        "pages/p0296/verification-v2.md"
+        "pages/p0296/verification-v2.md",
+        "pages/p0296/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 297,
@@ -4657,7 +4660,7 @@
     },
     {
       "page": 298,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4665,14 +4668,15 @@
         "pages/p0298/sources-v1.md",
         "pages/p0298/independent-review-v1.md",
         "pages/p0298/reviewed-v2.md",
-        "pages/p0298/verification-v2.md"
+        "pages/p0298/verification-v2.md",
+        "pages/p0298/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 299,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4680,10 +4684,11 @@
         "pages/p0299/sources-v1.md",
         "pages/p0299/independent-review-v1.md",
         "pages/p0299/reviewed-v2.md",
-        "pages/p0299/verification-v2.md"
+        "pages/p0299/verification-v2.md",
+        "pages/p0299/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 300,
