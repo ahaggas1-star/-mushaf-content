@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:08:20.157Z",
+  "updated_at": "2026-12-26T10:10:04.973Z",
   "total_pages": 604,
   "automated_final_check_passed": 256,
   "calibration_to_revisit": 0,
@@ -123,12 +123,17 @@
       "260/261": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
     },
     "closure_assignment": {
-      "254/255": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
+      "254/255": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "258/259": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
     },
     "closure_confirmed_pairs": [
       [
         254,
         255
+      ],
+      [
+        258,
+        259
       ]
     ],
     "final_assignment": {},
