@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:06:44.259Z",
+  "updated_at": "2026-12-26T12:15:34.743Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 328,
+  "draft_awaiting_independent_review": 2,
+  "not_started": 326,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 81,
     "scope_notes": "Nahl 16:65–128; Isra 17:1–17. Rub 16:75,16:90,16:111, standalone Arabic Basmala before 17:1 verified Nahfaz lines41/68, no sajda. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T12:06:44.259Z",
-    "draft_files_saved": 1,
+    "draft_files_saved": 5,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4201,13 +4201,14 @@
     },
     {
       "page": 274,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0274/draft-v1.md"
+        "pages/p0274/draft-v1.md",
+        "pages/p0274/sources-v1.md"
       ],
-      "stage": "draft_saved_sources_pending"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 275,
@@ -4218,10 +4219,14 @@
     },
     {
       "page": 276,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0276/draft-v1.md",
+        "pages/p0276/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 277,
@@ -4235,7 +4240,10 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0278/draft-v1.md"
+      ],
+      "stage": "draft_saved_sources_pending"
     },
     {
       "page": 279,
