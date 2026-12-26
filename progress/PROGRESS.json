@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:00:26.666Z",
+  "updated_at": "2026-12-26T08:05:33.359Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
-  "not_started": 363,
+  "draft_awaiting_independent_review": 6,
+  "not_started": 362,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -64,13 +64,17 @@
     "expected_numbered_verses": 84,
     "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
     "started_at": "2026-12-26T07:46:45.929Z",
-    "draft_files_saved": 10,
+    "draft_files_saved": 12,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 3,
+    "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
+      [
+        233,
+        234
+      ],
       [
         235,
         236
@@ -80,21 +84,20 @@
         238
       ],
       [
+        239,
+        240
+      ],
+      [
         241,
         243
       ]
     ],
-    "pending_writer_pairs": [
-      [
-        233,
-        234
-      ],
-      [
-        239,
-        240
-      ]
-    ],
-    "writer_dispatch_note": "Lane 1 and lane 4 submissions not persisted; three other native project lanes confirmed running, reassign missing pairs after checking no duplicate."
+    "pending_writer_pairs": [],
+    "writer_dispatch_note": "Lane 1 and lane 4 failed to persist; reassigned missing pairs to completed existing writer lanes 2 and 3, both prompts persisted and working. No duplicate file.",
+    "alternative_writer_lanes": {
+      "233/234": "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "239/240": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
+    }
   },
   "pages": [
     {
@@ -3620,10 +3623,13 @@
     },
     {
       "page": 243,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0243/sources-v1.md",
+        "pages/p0243/draft-v1.md"
+      ]
     },
     {
       "page": 244,
