@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:08:20.706Z",
+  "updated_at": "2026-12-26T01:10:29.509Z",
   "total_pages": 604,
   "automated_final_check_passed": 186,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 3,
   "not_started": 408,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 66,
     "scope_notes": "8:46–75 and 9:1–36; no Basmala at opening At-Tawbah; rub 8:61, 9:19, 9:34; historical ethical and covenant context, no contemporary individual violence license, no operational military guidance.",
     "started_at": "2026-12-26T01:07:03.735Z",
-    "draft_files_saved": 3,
+    "draft_files_saved": 9,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -2748,17 +2748,22 @@
     },
     {
       "page": 184,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0184/draft-v1.md",
+        "pages/p0184/sources-v1.md"
+      ]
     },
     {
       "page": 185,
-      "status": "draft_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0185/draft-v1.md"
+      ]
     },
     {
       "page": 186,
@@ -2769,11 +2774,12 @@
     },
     {
       "page": 187,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0187/draft-v1.md"
+        "pages/p0187/draft-v1.md",
+        "pages/p0187/sources-v1.md"
       ]
     },
     {
@@ -2785,10 +2791,12 @@
     },
     {
       "page": 189,
-      "status": "draft_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0189/draft-v1.md"
+      ]
     },
     {
       "page": 190,
@@ -2799,10 +2807,12 @@
     },
     {
       "page": 191,
-      "status": "draft_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0191/draft-v1.md"
+      ]
     },
     {
       "page": 192,
