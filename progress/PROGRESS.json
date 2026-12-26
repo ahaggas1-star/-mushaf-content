@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T01:25:34.859Z",
+  "updated_at": "2026-12-26T01:30:40.206Z",
   "total_pages": 604,
   "automated_final_check_passed": 186,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
+  "draft_awaiting_independent_review": 2,
   "not_started": 408,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,7 +65,7 @@
     "scope_notes": "8:46–75 and 9:1–36; no Basmala at opening At-Tawbah; rub 8:61, 9:19, 9:34; historical ethical and covenant context, no contemporary individual violence license, no operational military guidance.",
     "started_at": "2026-12-26T01:07:03.735Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
+    "independent_reports_saved": 8,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0
@@ -2813,12 +2813,13 @@
     },
     {
       "page": 190,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_requires_revision",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0190/draft-v1.md",
-        "pages/p0190/sources-v1.md"
+        "pages/p0190/sources-v1.md",
+        "pages/p0190/independent-review-v1.md"
       ]
     },
     {
@@ -2834,12 +2835,13 @@
     },
     {
       "page": 192,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0192/draft-v1.md",
-        "pages/p0192/sources-v1.md"
+        "pages/p0192/sources-v1.md",
+        "pages/p0192/independent-review-v1.md"
       ]
     },
     {
