@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:10:46.531Z",
+  "updated_at": "2026-12-26T08:12:56.284Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 9,
-  "not_started": 359,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 358,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       241,
       243
     ],
-    "stage": "writing_in_progress",
+    "stage": "writing_complete_independent_review_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,8 +64,8 @@
     "expected_numbered_verses": 84,
     "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
     "started_at": "2026-12-26T07:46:45.929Z",
-    "draft_files_saved": 18,
-    "independent_reports_saved": 0,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 2,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -100,22 +100,27 @@
     },
     "reviewers_confirmed_pairs": [
       [
-        237,
-        238
-      ]
-    ],
-    "reviewers_dispatched_pending_verification": [
-      [
         235,
         236
+      ],
+      [
+        237,
+        238
       ],
       [
         241,
         243
       ]
     ],
+    "reviewers_dispatched_pending_verification": [
+      [
+        233,
+        234
+      ]
+    ],
     "alternative_reviewer_lanes": {
-      "235/236": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+      "235/236": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "233/234": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
     }
   },
   "pages": [
@@ -3590,13 +3595,15 @@
     },
     {
       "page": 237,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_completed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0237/draft-v1.md",
-        "pages/p0237/sources-v1.md"
-      ]
+        "pages/p0237/sources-v1.md",
+        "pages/p0237/independent-review-v1.md"
+      ],
+      "independent_decision": "Revise"
     },
     {
       "page": 238,
@@ -3620,20 +3627,25 @@
     },
     {
       "page": 240,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 241,
       "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0241/draft-v1.md",
-        "pages/p0241/sources-v1.md"
+        "pages/p0240/sources-v1.md",
+        "pages/p0240/draft-v1.md"
       ]
+    },
+    {
+      "page": 241,
+      "status": "independent_review_completed",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0241/draft-v1.md",
+        "pages/p0241/sources-v1.md",
+        "pages/p0241/independent-review-v1.md"
+      ],
+      "independent_decision": "Pass"
     },
     {
       "page": 242,
