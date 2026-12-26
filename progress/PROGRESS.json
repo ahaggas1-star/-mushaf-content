@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:52:34.466Z",
+  "updated_at": "2026-12-26T09:55:26.094Z",
   "total_pages": 604,
   "automated_final_check_passed": 256,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 348,
+  "draft_awaiting_independent_review": 4,
+  "not_started": 344,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -61,7 +61,7 @@
     "expected_numbered_verses": 92,
     "scope_notes": "Ra'd 13:35–43, Ibrahim 14:1–52, Hijr 15:1–31. Three rub 13:35, 14:10, 14:28. Two unnumbered Basmalas 14:1 and 15:1; no sajda. Preserve religious evidence and natural Saudi white register; no speculative science, individual judgment, therapy or guarantees. All production inside existing project and no publication.",
     "started_at": "2026-12-26T09:46:37.425Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 7,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3871,31 +3871,46 @@
     },
     {
       "page": 254,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0254/draft-v1.md",
+        "pages/p0254/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 255,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0255/draft-v1.md",
+        "pages/p0255/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 256,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0256/draft-v1.md",
+        "pages/p0256/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 257,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0257/draft-v1.md"
+      ],
+      "stage": "writer_partial"
     },
     {
       "page": 258,
