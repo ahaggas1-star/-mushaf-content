@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updated_at": "2026-12-26T11:06:17.015Z",
   "total_pages": 604,
-  "automated_final_check_passed": 275,
+  "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 0,
   "not_started": 328,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       272,
       273
     ],
-    "stage": "final_correction_recheck_in_progress",
+    "stage": "all_final_checks_passed",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,7 @@
     "draft_files_saved": 21,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 9,
+    "final_pass": 10,
     "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
@@ -192,7 +192,8 @@
     "final_correction_files_saved": 2,
     "final_recheck_assignment": {
       "266": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    }
+    },
+    "final_recheck_files_saved": 1
   },
   "pages": [
     {
@@ -4154,7 +4155,7 @@
     },
     {
       "page": 266,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4165,14 +4166,15 @@
         "pages/p0266/verification-v2.md",
         "pages/p0266/final-check.md",
         "pages/p0266/reviewed-v3.md",
-        "pages/p0266/verification-v3.md"
+        "pages/p0266/verification-v3.md",
+        "pages/p0266/final-check-v2.md"
       ],
-      "stage": "final_correction_recheck_dispatched",
       "independent_decision": "Revise",
-      "final_decision": "Revise",
+      "final_decision": "Pass",
       "final_correction": "F266-Q01 U+0640 after فَ in 15:71 line 8, restore exact connected Quran.com; preserve v2 and historical report",
       "governing_reviewed": "reviewed-v3.md",
-      "governing_verification": "verification-v3.md"
+      "governing_verification": "verification-v3.md",
+      "governing_final": "final-check-v2.md"
     },
     {
       "page": 267,
