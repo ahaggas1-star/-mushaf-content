@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 338,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 260,
+  "draft_awaiting_independent_review": 7,
+  "not_started": 259,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 90,
     "scope_notes": "Hajj 22:16–78; Mu'minun 23:1–27. Rub 22:19,22:38,22:60; sajda 22:18 and 22:77 inside verse brackets, standalone Basmala before 23:1. History and established asbab where applicable, distinguish opinions and examples. No publication or human approval.",
     "started_at": "2026-12-26T19:15:57.763Z",
-    "draft_files_saved": 16,
+    "draft_files_saved": 18,
     "independent_reports_saved": 8,
     "closure_files_saved": 16,
     "final_pass": 2,
@@ -5321,10 +5321,14 @@
     },
     {
       "page": 340,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0340/draft-v1.md",
+        "pages/p0340/sources-v1.md"
+      ],
+      "stage": "draft_and_sources_complete_awaiting_review"
     },
     {
       "page": 341,
