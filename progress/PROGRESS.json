@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:25:50.579Z",
+  "updated_at": "2026-12-26T10:30:44.169Z",
   "total_pages": 604,
   "automated_final_check_passed": 259,
   "calibration_to_revisit": 0,
@@ -131,7 +131,8 @@
       "254/255": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "258/259": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
       "256/257": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "260/261": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "260/261": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "262/263": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
     },
     "closure_confirmed_pairs": [
       [
@@ -149,11 +150,17 @@
       [
         260,
         261
+      ],
+      [
+        262,
+        263
       ]
     ],
     "final_assignment": {
       "254/255": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "258/259": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+      "258/259": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "256/257": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "260/261": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
     },
     "final_confirmed_pairs": [
       [
@@ -163,6 +170,14 @@
       [
         258,
         259
+      ],
+      [
+        256,
+        257
+      ],
+      [
+        260,
+        261
       ]
     ]
   },
