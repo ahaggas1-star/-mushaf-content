@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:46:00.447Z",
+  "updated_at": "2026-12-26T09:46:37.425Z",
   "total_pages": 604,
   "automated_final_check_passed": 256,
   "calibration_to_revisit": 0,
@@ -8,7 +8,97 @@
   "not_started": 348,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "id": "batch-026",
+    "pages": [
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      261,
+      262,
+      263
+    ],
+    "stage": "writer_dispatch_in_progress",
+    "model": "GPT-6 Extra High",
+    "style": "Saudi white conversational approved",
+    "writer_lanes": [
+      "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+      "6b2f828d-b064-83eb-aecd-1c01c803f664"
+    ],
+    "reviewer_lanes": [
+      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
+    ],
+    "lane_pages": [
+      [
+        254,
+        255
+      ],
+      [
+        256,
+        257
+      ],
+      [
+        258,
+        259
+      ],
+      [
+        260,
+        261
+      ],
+      [
+        262,
+        263
+      ]
+    ],
+    "expected_numbered_verses": 92,
+    "scope_notes": "Ra'd 13:35–43, Ibrahim 14:1–52, Hijr 15:1–31. Three rub 13:35, 14:10, 14:28. Two unnumbered Basmalas 14:1 and 15:1; no sajda. Preserve religious evidence and natural Saudi white register; no speculative science, individual judgment, therapy or guarantees. All production inside existing project and no publication.",
+    "started_at": "2026-12-26T09:46:37.425Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
+      [
+        254,
+        255
+      ],
+      [
+        256,
+        257
+      ],
+      [
+        258,
+        259
+      ],
+      [
+        260,
+        261
+      ],
+      [
+        262,
+        263
+      ]
+    ],
+    "writer_assignment": {},
+    "reviewers_confirmed_pairs": [],
+    "reviewer_lanes_dispatched": 0,
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
+  },
   "pages": [
     {
       "page": 1,
