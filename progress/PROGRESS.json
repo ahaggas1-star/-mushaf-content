@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T02:45:44.045Z",
+  "updated_at": "2026-12-26T02:53:00.550Z",
   "total_pages": 604,
-  "automated_final_check_passed": 196,
+  "automated_final_check_passed": 198,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 398,
@@ -22,7 +22,7 @@
       201,
       202
     ],
-    "stage": "writer_closure_complete",
+    "stage": "final_check_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "final_pass": 2,
+    "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
     "reviewer_lanes_dispatched": 5,
     "additional_draft_versions_saved": 1,
@@ -78,7 +78,8 @@
       3,
       4,
       5
-    ]
+    ],
+    "final_lanes_dispatched": 5
   },
   "pages": [
     {
@@ -2898,7 +2899,7 @@
     },
     {
       "page": 193,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2906,7 +2907,8 @@
         "pages/p0193/sources-v1.md",
         "pages/p0193/independent-review-v1.md",
         "pages/p0193/reviewed-v2.md",
-        "pages/p0193/verification-v2.md"
+        "pages/p0193/verification-v2.md",
+        "pages/p0193/final-check.md"
       ]
     },
     {
@@ -2924,7 +2926,7 @@
     },
     {
       "page": 195,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -2932,7 +2934,8 @@
         "pages/p0195/sources-v1.md",
         "pages/p0195/independent-review-v1.md",
         "pages/p0195/reviewed-v2.md",
-        "pages/p0195/verification-v2.md"
+        "pages/p0195/verification-v2.md",
+        "pages/p0195/final-check.md"
       ]
     },
     {
