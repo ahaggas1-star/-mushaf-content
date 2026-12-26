@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:40:52.089Z",
+  "updated_at": "2026-12-26T04:41:21.301Z",
   "total_pages": 604,
   "automated_final_check_passed": 216,
   "calibration_to_revisit": 0,
@@ -8,7 +8,69 @@
   "not_started": 388,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "id": "batch-022",
+    "pages": [
+      213,
+      214,
+      215,
+      216,
+      217,
+      218,
+      219,
+      220,
+      221,
+      222
+    ],
+    "stage": "writer_dispatch_in_progress",
+    "model": "GPT-6 Extra High",
+    "style": "Saudi white conversational approved",
+    "writer_lanes": [
+      "6b2e8205-a418-83ed-8bf6-c21512fae309",
+      "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "6b2e8282-85c4-83eb-8044-2765c774afd2",
+      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+    ],
+    "reviewer_lanes": [
+      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
+      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
+    ],
+    "lane_pages": [
+      [
+        213,
+        214
+      ],
+      [
+        215,
+        216
+      ],
+      [
+        217,
+        218
+      ],
+      [
+        219,
+        220
+      ],
+      [
+        221,
+        222
+      ]
+    ],
+    "expected_numbered_verses": 88,
+    "scope_notes": "Yunus 10:34–109 and Hud 11:1–12; one unnumbered Basmala before 11:1; rub 10:53, 10:71, 10:90, 11:6; no sajda. Historical stories of prophets and Moses, no operational details/modern individual verdict, no compulsion, no forced scientific interpretations; divine justice, repentance and providence.",
+    "started_at": "2026-12-26T04:41:21.301Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0
+  },
   "pages": [
     {
       "page": 1,
