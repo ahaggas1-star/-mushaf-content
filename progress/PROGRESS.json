@@ -130,7 +130,8 @@
       "354/355": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "356/357": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "358/359": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "360/361": "6b302653-a110-83eb-8c64-3a9728403ad7"
+      "360/361": "6b302653-a110-83eb-8c64-3a9728403ad7",
+      "362/363": "6b302653-a110-83eb-8c64-3a9728403ad7"
     },
     "closure_confirmed_pairs": [
       [
@@ -148,6 +149,10 @@
       [
         360,
         361
+      ],
+      [
+        362,
+        363
       ]
     ],
     "final_assignment": {
@@ -5690,7 +5695,7 @@
         "pages/p0362/sources-v1.md",
         "pages/p0362/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5703,7 +5708,7 @@
         "pages/p0363/sources-v1.md",
         "pages/p0363/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
