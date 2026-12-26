@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:57:01.563Z",
+  "updated_at": "2026-12-26T07:57:24.353Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
-  "not_started": 366,
+  "draft_awaiting_independent_review": 3,
+  "not_started": 365,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 84,
     "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
     "started_at": "2026-12-26T07:46:45.929Z",
-    "draft_files_saved": 3,
+    "draft_files_saved": 4,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3552,10 +3552,13 @@
     },
     {
       "page": 236,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0236/draft-v1.md"
+      ],
+      "stage": "draft_saved_sources_pending"
     },
     {
       "page": 237,
