@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:12:56.284Z",
+  "updated_at": "2026-12-26T08:15:37.851Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 6,
   "not_started": 358,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,7 +65,7 @@
     "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
     "started_at": "2026-12-26T07:46:45.929Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 2,
+    "independent_reports_saved": 4,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -100,6 +100,10 @@
     },
     "reviewers_confirmed_pairs": [
       [
+        233,
+        234
+      ],
+      [
         235,
         236
       ],
@@ -112,16 +116,12 @@
         243
       ]
     ],
-    "reviewers_dispatched_pending_verification": [
-      [
-        233,
-        234
-      ]
-    ],
+    "reviewers_dispatched_pending_verification": [],
     "alternative_reviewer_lanes": {
       "235/236": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "233/234": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
-    }
+    },
+    "reviewer_lanes_dispatched": 4
   },
   "pages": [
     {
@@ -3607,13 +3607,15 @@
     },
     {
       "page": 238,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_completed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0238/sources-v1.md",
-        "pages/p0238/draft-v1.md"
-      ]
+        "pages/p0238/draft-v1.md",
+        "pages/p0238/independent-review-v1.md"
+      ],
+      "independent_decision": "Pass"
     },
     {
       "page": 239,
@@ -3663,13 +3665,15 @@
     },
     {
       "page": 243,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_completed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0243/sources-v1.md",
-        "pages/p0243/draft-v1.md"
-      ]
+        "pages/p0243/draft-v1.md",
+        "pages/p0243/independent-review-v1.md"
+      ],
+      "independent_decision": "Pass"
     },
     {
       "page": 244,
