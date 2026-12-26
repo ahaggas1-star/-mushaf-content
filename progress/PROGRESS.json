@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:15:27.843Z",
+  "updated_at": "2026-12-26T07:20:51.339Z",
   "total_pages": 604,
-  "automated_final_check_passed": 234,
+  "automated_final_check_passed": 235,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 368,
@@ -67,7 +67,7 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 8,
+    "final_pass": 9,
     "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "additional_source_versions_saved": 1,
@@ -116,8 +116,11 @@
       228,
       230
     ],
-    "final_supplemental_reports_saved": 1,
-    "final_supplemental_pass": 1
+    "final_supplemental_reports_saved": 3,
+    "final_supplemental_pass": 2,
+    "second_supplemental_revise_pages": [
+      227
+    ]
   },
   "pages": [
     {
@@ -3450,7 +3453,8 @@
         "pages/p0227/verification-v3.md",
         "pages/p0227/final-check.md",
         "pages/p0227/reviewed-v3.md",
-        "pages/p0227/verification-v4.md"
+        "pages/p0227/verification-v4.md",
+        "pages/p0227/final-check-v2.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
       "authoritative_verification": "pages/p0227/verification-v3.md",
@@ -3458,7 +3462,7 @@
     },
     {
       "page": 228,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3470,11 +3474,13 @@
         "pages/p0228/verification-v3.md",
         "pages/p0228/final-check.md",
         "pages/p0228/reviewed-v3.md",
-        "pages/p0228/verification-v4.md"
+        "pages/p0228/verification-v4.md",
+        "pages/p0228/final-check-v2.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
-      "authoritative_verification": "pages/p0228/verification-v3.md",
-      "stage": "supplemental_closure_awaiting_final_check"
+      "authoritative_verification": "pages/p0228/verification-v4.md",
+      "authoritative_reviewed": "pages/p0228/reviewed-v3.md",
+      "authoritative_final_check": "pages/p0228/final-check-v2.md"
     },
     {
       "page": 229,
