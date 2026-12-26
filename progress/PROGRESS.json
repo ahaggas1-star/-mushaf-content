@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:25:59.839Z",
+  "updated_at": "2026-12-26T05:26:26.680Z",
   "total_pages": 604,
   "automated_final_check_passed": 216,
   "calibration_to_revisit": 0,
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T04:41:21.301Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 0,
+    "closure_files_saved": 3,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -3190,14 +3190,16 @@
     },
     {
       "page": 213,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0213/draft-v1.md",
         "pages/p0213/sources-v1.md",
         "pages/p0213/draft-v2.md",
-        "pages/p0213/independent-review-v1.md"
+        "pages/p0213/independent-review-v1.md",
+        "pages/p0213/reviewed-v2.md",
+        "pages/p0213/verification-v2.md"
       ],
       "authoritative_draft": "pages/p0213/draft-v2.md",
       "draft_version_note": "v1 محفوظة تاريخيًا؛ v2 مسودة الكاتب الحاكمة للتحقيق، سجل sources-v1 يتبع v2، الآيات المرقمة محفوظة حرفيًا."
@@ -3221,7 +3223,8 @@
       "files": [
         "pages/p0215/draft-v1.md",
         "pages/p0215/sources-v1.md",
-        "pages/p0215/independent-review-v1.md"
+        "pages/p0215/independent-review-v1.md",
+        "pages/p0215/reviewed-v2.md"
       ]
     },
     {
