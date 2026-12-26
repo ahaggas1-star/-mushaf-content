@@ -32,7 +32,7 @@
       "6b2f828d-b064-83eb-aecd-1c01c803f664"
     ],
     "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
@@ -159,8 +159,9 @@
     ],
     "final_assignment": {
       "324/325": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "326/327": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0",
-      "328/329": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "326/327": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "328/329": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "330/331": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
     "final_confirmed_pairs": [
       [
@@ -174,6 +175,10 @@
       [
         328,
         329
+      ],
+      [
+        330,
+        331
       ]
     ],
     "reviewer_retry": {
@@ -182,7 +187,7 @@
     },
     "final_retry": {
       "324/325": "18:42 UTC explicit maximum conversation length on old 6b2f7d74-a100-83eb-b313-bd0f0dec7b03; retired that lane and opened fixed replacement inside same project at 18:44 UTC, selected GPT-6 Extra High in project composer, actual prompt & Stop on new lane. Not separate outside project. Verify persistence. 18:46 reopened new lane, default unexpectedly showed 6 Medium despite project composer Extra High. Stopped at 1m45s before final reports; do not accept that attempt. Set 6 Extra High with two Right increments in model menu, verified selector, sent full recheck continuation of previous prompt/files, visible new prompt and Stop with 6 Extra High. Only new effort-confirmed result accepted.",
-      "326/327": "18:48 retried existing fixed reviewer 6b2e7b19-fd8c-83eb-addb-e28b222b74d0, actual prompt and Stop with 6 Extra High; verify persistence and explicit max length next wake."
+      "326/327": "18:48 retried existing fixed reviewer 6b2e7b19-fd8c-83eb-addb-e28b222b74d0, actual prompt and Stop with 6 Extra High; verify persistence and explicit max length next wake. Reopened 18:57 old lane idle, no persisted prompt/reports. Replaced fixed lane in same project using readiness-only initial prompt; new lane defaulted to Medium, switched to 6 Extra High (4 of 4) BEFORE sending any content files/task. Actual final prompt and Stop with Extra High confirmed."
     },
     "closure_retry": {
       "330/331": "18:42 reopened actual prompt and Stop, still running."
@@ -5188,7 +5193,7 @@
         "pages/p0330/reviewed-v2.md",
         "pages/p0330/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5203,7 +5208,7 @@
         "pages/p0331/reviewed-v2.md",
         "pages/p0331/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
