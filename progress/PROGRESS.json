@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:15:37.851Z",
+  "updated_at": "2026-12-26T08:20:43.029Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 5,
   "not_started": 358,
   "human_sharia_approved": 0,
   "published": 0,
@@ -22,7 +22,7 @@
       241,
       243
     ],
-    "stage": "writing_complete_independent_review_in_progress",
+    "stage": "independent_review_and_writer_closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,7 @@
     "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
     "started_at": "2026-12-26T07:46:45.929Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 4,
+    "independent_reports_saved": 5,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -112,6 +112,10 @@
         238
       ],
       [
+        239,
+        240
+      ],
+      [
         241,
         243
       ]
@@ -119,9 +123,32 @@
     "reviewers_dispatched_pending_verification": [],
     "alternative_reviewer_lanes": {
       "235/236": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "233/234": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+      "233/234": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "239/240": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     },
-    "reviewer_lanes_dispatched": 4
+    "reviewer_lanes_dispatched": 5,
+    "closure_pairs_dispatched": [
+      [
+        237,
+        238
+      ],
+      [
+        241,
+        243
+      ]
+    ],
+    "closure_lanes_confirmed": [
+      [
+        237,
+        238
+      ]
+    ],
+    "closure_lanes_pending_verification": [
+      [
+        241,
+        243
+      ]
+    ]
   },
   "pages": [
     {
@@ -3555,13 +3582,15 @@
     },
     {
       "page": 233,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_completed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0233/sources-v1.md",
-        "pages/p0233/draft-v1.md"
-      ]
+        "pages/p0233/draft-v1.md",
+        "pages/p0233/independent-review-v1.md"
+      ],
+      "independent_decision": "Pass"
     },
     {
       "page": 234,
