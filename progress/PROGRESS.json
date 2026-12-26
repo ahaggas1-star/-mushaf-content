@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:34:01.295Z",
+  "updated_at": "2026-12-26T10:35:30.142Z",
   "total_pages": 604,
-  "automated_final_check_passed": 262,
+  "automated_final_check_passed": 264,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
+  "draft_awaiting_independent_review": 2,
   "not_started": 338,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,8 +64,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 6,
-    "final_reports_saved": 6,
+    "final_pass": 8,
+    "final_reports_saved": 8,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4048,7 +4048,7 @@
     },
     {
       "page": 260,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4056,14 +4056,15 @@
         "pages/p0260/draft-v1.md",
         "pages/p0260/independent-review-v1.md",
         "pages/p0260/reviewed-v2.md",
-        "pages/p0260/verification-v2.md"
+        "pages/p0260/verification-v2.md",
+        "pages/p0260/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 261,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4071,10 +4072,11 @@
         "pages/p0261/draft-v1.md",
         "pages/p0261/independent-review-v1.md",
         "pages/p0261/reviewed-v2.md",
-        "pages/p0261/verification-v2.md"
+        "pages/p0261/verification-v2.md",
+        "pages/p0261/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 262,
