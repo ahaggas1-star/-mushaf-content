@@ -62,8 +62,8 @@
     "expected_numbered_verses": 103,
     "scope_notes": "Anbiya 21:25–112; Hajj 22:1–15. Rub 21:29,21:51,21:83; no sajda; Arabic unnumbered Basmala before 22:1 (Nahfaz p332). Preserve verified historical context and established causes, distinguish transmitted history from cause of revelation and author example; no invented story; connected Quran exact, Sunni sources, no publication or human approval.",
     "started_at": "2026-12-26T17:35:49.310Z",
-    "draft_files_saved": 16,
-    "independent_reports_saved": 0,
+    "draft_files_saved": 17,
+    "independent_reports_saved": 1,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -5031,9 +5031,11 @@
       "published": false,
       "files": [
         "pages/p0324/draft-v1.md",
-        "pages/p0324/sources-v1.md"
+        "pages/p0324/sources-v1.md",
+        "pages/p0324/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 325,
@@ -5117,8 +5119,10 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0332/draft-v1.md"
+      ],
+      "stage": "draft_saved_sources_pending"
     },
     {
       "page": 333,
