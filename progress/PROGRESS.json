@@ -161,7 +161,8 @@
       "324/325": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "326/327": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "328/329": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "330/331": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
+      "330/331": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+      "332/333": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "final_confirmed_pairs": [
       [
@@ -179,6 +180,10 @@
       [
         330,
         331
+      ],
+      [
+        332,
+        333
       ]
     ],
     "reviewer_retry": {
@@ -5230,7 +5235,7 @@
         "pages/p0332/reviewed-v2.md",
         "pages/p0332/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5245,7 +5250,7 @@
         "pages/p0333/reviewed-v2.md",
         "pages/p0333/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
