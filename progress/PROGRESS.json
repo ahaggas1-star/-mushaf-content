@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:30:34.310Z",
+  "updated_at": "2026-12-26T00:31:02.300Z",
   "total_pages": 604,
   "automated_final_check_passed": 176,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
+  "draft_awaiting_independent_review": 3,
   "not_started": 418,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,7 +65,7 @@
     "scope_notes": "7:171–206 and 8:1–45; unnumbered Basmala before 8:1; rub 7:171, 7:189, 8:22, 8:41; sajda U+06E9 after 7:206. Historical context and ethical teachings, no modern individual license for violence or tactical elaboration.",
     "started_at": "2026-12-26T00:11:15.237Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
+    "independent_reports_saved": 7,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0
@@ -2663,12 +2663,13 @@
     },
     {
       "page": 179,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0179/draft-v1.md",
-        "pages/p0179/sources-v1.md"
+        "pages/p0179/sources-v1.md",
+        "pages/p0179/independent-review-v1.md"
       ]
     },
     {
