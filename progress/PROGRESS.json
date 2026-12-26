@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:30:29.605Z",
+  "updated_at": "2026-12-26T04:35:30.854Z",
   "total_pages": 604,
-  "automated_final_check_passed": 212,
+  "automated_final_check_passed": 215,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 388,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 6,
-    "final_reports_saved": 6,
+    "final_pass": 9,
+    "final_reports_saved": 9,
     "writer_lanes_dispatched": 5,
     "reviewer_lanes_dispatched": 5,
     "preflight_format_notes": "63 actual numbered verses (48 standard, 1 with rub outside brackets p206 9:122, 14 bold unbracketed p209/210); all 4 rub and one unnumbered Basmala present. Reviewer instructed to specify canonical wrapper corrections and verify p209/210 richness against original.",
@@ -3121,7 +3121,7 @@
     },
     {
       "page": 208,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3129,12 +3129,13 @@
         "pages/p0208/draft-v1.md",
         "pages/p0208/independent-review-v1.md",
         "pages/p0208/reviewed-v2.md",
-        "pages/p0208/verification-v2.md"
+        "pages/p0208/verification-v2.md",
+        "pages/p0208/final-check.md"
       ]
     },
     {
       "page": 209,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3143,7 +3144,8 @@
         "pages/p0209/independent-review-v1.md",
         "pages/p0209/draft-v2.md",
         "pages/p0209/reviewed-v2.md",
-        "pages/p0209/verification-v2.md"
+        "pages/p0209/verification-v2.md",
+        "pages/p0209/final-check.md"
       ],
       "authoritative_draft": "pages/p0209/draft-v2.md",
       "draft_version_note": "نسخة الكاتب المحدثة داخل Library بعد حفظ v1 التاريخية؛ التحقيق المستقل وسجل المصادر يستندان لهذه النسخة، لا تستبدل التاريخية."
@@ -3180,7 +3182,7 @@
     },
     {
       "page": 212,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3188,7 +3190,8 @@
         "pages/p0212/sources-v1.md",
         "pages/p0212/independent-review-v1.md",
         "pages/p0212/reviewed-v2.md",
-        "pages/p0212/verification-v2.md"
+        "pages/p0212/verification-v2.md",
+        "pages/p0212/final-check.md"
       ]
     },
     {
