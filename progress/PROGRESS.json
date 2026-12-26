@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:07:19.252Z",
+  "updated_at": "2026-12-26T06:07:45.590Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 8,
   "not_started": 368,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,7 +65,7 @@
     "scope_notes": "Hud 11:13–97; rub 11:24, 11:41, 11:61, 11:84; no sajda or new unnumbered Basmala (11:41 phrase part of verse). Stories of Noah, Hud, Salih, Ibrahim, Lut, Shuayb within historical context; no unsupported details, individual judgment or operational instruction. Honest trade and moral lessons contextualized.",
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 0,
+    "independent_reports_saved": 2,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -3335,12 +3335,13 @@
     },
     {
       "page": 223,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0223/draft-v1.md",
-        "pages/p0223/sources-v1.md"
+        "pages/p0223/sources-v1.md",
+        "pages/p0223/independent-review-v1.md"
       ]
     },
     {
@@ -3357,12 +3358,13 @@
     },
     {
       "page": 225,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0225/draft-v1.md",
-        "pages/p0225/sources-v1.md"
+        "pages/p0225/sources-v1.md",
+        "pages/p0225/independent-review-v1.md"
       ]
     },
     {
