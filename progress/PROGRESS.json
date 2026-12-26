@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 366,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
-  "not_started": 235,
+  "draft_awaiting_independent_review": 6,
+  "not_started": 232,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 207,
     "scope_notes": "Al-Furqan 25:44–67; p366 already final checked in sample calibration, do not overwrite. Al-Shu'ara 26:1–183. Rub 25:53,26:52,26:111,26:181; sajda 25:60; standalone basmala p367 before 26:1 (Nahfaz p367). Preserve every numbered verse, original narrative context, established asbab, exact reader footer. No publication or human approval.",
     "started_at": "2026-12-26T23:00:49.499Z",
-    "draft_files_saved": 6,
+    "draft_files_saved": 12,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -5699,24 +5699,36 @@
     },
     {
       "page": 368,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0368/draft-v1.md",
+        "pages/p0368/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 369,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0369/draft-v1.md",
+        "pages/p0369/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 370,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0370/draft-v1.md",
+        "pages/p0370/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 371,
