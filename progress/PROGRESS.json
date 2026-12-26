@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:34:51.124Z",
+  "updated_at": "2026-12-26T12:35:19.584Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
@@ -63,7 +63,7 @@
     "scope_notes": "Nahl 16:65–128; Isra 17:1–17. Rub 16:75,16:90,16:111, standalone Arabic Basmala before 17:1 verified Nahfaz lines41/68, no sajda. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T12:06:44.259Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 7,
+    "independent_reports_saved": 8,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -4341,9 +4341,11 @@
       "published": false,
       "files": [
         "pages/p0281/draft-v1.md",
-        "pages/p0281/sources-v1.md"
+        "pages/p0281/sources-v1.md",
+        "pages/p0281/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_pass_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 282,
