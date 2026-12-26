@@ -159,7 +159,8 @@
       "354/355": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "356/357": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "358/359": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "360/361": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "360/361": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "362/363": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
     "final_confirmed_pairs": [
       [
@@ -177,6 +178,10 @@
       [
         360,
         361
+      ],
+      [
+        362,
+        363
       ]
     ]
   },
@@ -5699,7 +5704,7 @@
         "pages/p0362/reviewed-v2.md",
         "pages/p0362/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5714,7 +5719,7 @@
         "pages/p0363/reviewed-v2.md",
         "pages/p0363/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
