@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:48:52.699Z",
+  "updated_at": "2026-12-26T17:35:49.310Z",
   "total_pages": 604,
-  "automated_final_check_passed": 324,
+  "automated_final_check_passed": 326,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 0,
   "not_started": 278,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-032",
+    "id": "batch-033",
     "pages": [
-      314,
-      315,
-      316,
-      317,
-      318,
-      319,
-      320,
-      321,
-      322,
-      323
+      324,
+      325,
+      326,
+      327,
+      328,
+      329,
+      330,
+      331,
+      332,
+      333
     ],
-    "stage": "final_check",
+    "stage": "writer_draft",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -39,156 +39,66 @@
     ],
     "lane_pages": [
       [
-        314,
-        315
+        324,
+        325
       ],
       [
-        316,
-        317
+        326,
+        327
       ],
       [
-        318,
-        319
+        328,
+        329
       ],
       [
-        320,
-        321
+        330,
+        331
       ],
       [
-        322,
-        323
+        332,
+        333
       ]
     ],
-    "expected_numbered_verses": 122,
-    "scope_notes": "Taha 20:38–135; Anbiya 21:1–24. Rub 20:55,20:83,20:111; no sajda. Arabic unnumbered Basmala before 21:1 (Nahfaz p322). Preserve verified historical context and established causes of revelation, distinction from author examples; no invented story; exact connected text, Sunni evidence, no publication or human approval.",
-    "started_at": "2026-12-26T16:10:49.311Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 103,
+    "scope_notes": "Anbiya 21:25–112; Hajj 22:1–15. Rub 21:29,21:51,21:83; no sajda; Arabic unnumbered Basmala before 22:1 (Nahfaz p332). Preserve verified historical context and established causes, distinguish transmitted history from cause of revelation and author example; no invented story; connected Quran exact, Sunni sources, no publication or human approval.",
+    "started_at": "2026-12-26T17:35:49.310Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        314,
-        315
+        324,
+        325
       ],
       [
-        316,
-        317
+        326,
+        327
       ],
       [
-        318,
-        319
+        328,
+        329
       ],
       [
-        320,
-        321
+        330,
+        331
       ],
       [
-        322,
-        323
+        332,
+        333
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "314/315": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "316/317": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "318/319": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "320/321": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "322/323": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        314,
-        315
-      ],
-      [
-        316,
-        317
-      ],
-      [
-        318,
-        319
-      ],
-      [
-        320,
-        321
-      ],
-      [
-        322,
-        323
-      ]
-    ],
-    "reviewer_assignment": {
-      "314/315": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "316/317": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "318/319": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "320/321": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "322/323": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    },
-    "closure_assignment": {
-      "316/317": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "318/319": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "320/321": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "322/323": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "314/315": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "closure_confirmed_pairs": [
-      [
-        316,
-        317
-      ],
-      [
-        318,
-        319
-      ],
-      [
-        320,
-        321
-      ],
-      [
-        322,
-        323
-      ],
-      [
-        314,
-        315
-      ]
-    ],
-    "final_assignment": {
-      "316/317": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "318/319": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "320/321": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "322/323": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "314/315": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
-    },
-    "final_confirmed_pairs": [
-      [
-        316,
-        317
-      ],
-      [
-        318,
-        319
-      ],
-      [
-        320,
-        321
-      ],
-      [
-        322,
-        323
-      ],
-      [
-        314,
-        315
-      ]
-    ],
-    "reviewer_retry": {
-      "314/315": "First submitted task was not present in project thread after reload and produced no files; resubmitted once; visible prompt and Stop at GPT-6 Extra High 2026-12-26T16:47Z.; second prompt missing on reload with no reports at 17:06 UTC; reassigned to idle existing project lane 6b2f7d74 after p318/319 finals completed; actual prompt and Stop confirmed at GPT-6 Extra High. Reopened lane at 17:12 UTC; prompt persisted, Stop and 6 Extra High, active research/verification visible."
-    }
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
@@ -4928,7 +4838,7 @@
     },
     {
       "page": 314,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4936,14 +4846,15 @@
         "pages/p0314/sources-v1.md",
         "pages/p0314/independent-review-v1.md",
         "pages/p0314/reviewed-v2.md",
-        "pages/p0314/verification-v2.md"
+        "pages/p0314/verification-v2.md",
+        "pages/p0314/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 315,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4951,10 +4862,11 @@
         "pages/p0315/sources-v1.md",
         "pages/p0315/independent-review-v1.md",
         "pages/p0315/reviewed-v2.md",
-        "pages/p0315/verification-v2.md"
+        "pages/p0315/verification-v2.md",
+        "pages/p0315/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 316,
