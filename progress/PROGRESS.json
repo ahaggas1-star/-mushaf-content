@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:15:38.741Z",
+  "updated_at": "2026-12-26T04:20:29.915Z",
   "total_pages": 604,
   "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       211,
       212
     ],
-    "stage": "closure_in_progress",
+    "stage": "closure_ready_for_final",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T03:16:50.018Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 14,
+    "closure_files_saved": 20,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -3144,38 +3144,44 @@
     },
     {
       "page": 210,
-      "status": "independent_review_saved",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0210/draft-v1.md",
         "pages/p0210/sources-v1.md",
         "pages/p0210/independent-review-v1.md",
-        "pages/p0210/draft-v2.md"
+        "pages/p0210/draft-v2.md",
+        "pages/p0210/reviewed-v2.md",
+        "pages/p0210/verification-v2.md"
       ],
       "authoritative_draft": "pages/p0210/draft-v2.md",
       "draft_version_note": "نسخة الكاتب المحدثة داخل Library بعد حفظ v1 التاريخية؛ التحقيق المستقل وسجل المصادر يستندان لهذه النسخة، لا تستبدل التاريخية."
     },
     {
       "page": 211,
-      "status": "independent_review_saved",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0211/draft-v1.md",
         "pages/p0211/sources-v1.md",
-        "pages/p0211/independent-review-v1.md"
+        "pages/p0211/independent-review-v1.md",
+        "pages/p0211/reviewed-v2.md",
+        "pages/p0211/verification-v2.md"
       ]
     },
     {
       "page": 212,
-      "status": "independent_review_saved",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0212/draft-v1.md",
         "pages/p0212/sources-v1.md",
-        "pages/p0212/independent-review-v1.md"
+        "pages/p0212/independent-review-v1.md",
+        "pages/p0212/reviewed-v2.md",
+        "pages/p0212/verification-v2.md"
       ]
     },
     {
