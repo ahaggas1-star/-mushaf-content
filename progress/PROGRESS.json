@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:03:58.179Z",
+  "updated_at": "2026-12-26T07:05:41.633Z",
   "total_pages": 604,
   "automated_final_check_passed": 233,
   "calibration_to_revisit": 0,
@@ -110,7 +110,7 @@
       228,
       230
     ],
-    "final_supplemental_closure_files_saved": 2
+    "final_supplemental_closure_files_saved": 4
   },
   "pages": [
     {
@@ -3461,7 +3461,8 @@
         "pages/p0228/reviewed-v2.md",
         "pages/p0228/verification-v2.md",
         "pages/p0228/verification-v3.md",
-        "pages/p0228/final-check.md"
+        "pages/p0228/final-check.md",
+        "pages/p0228/reviewed-v3.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
       "authoritative_verification": "pages/p0228/verification-v3.md",
@@ -3493,7 +3494,8 @@
         "pages/p0230/independent-review-v1.md",
         "pages/p0230/reviewed-v2.md",
         "pages/p0230/verification-v2.md",
-        "pages/p0230/final-check.md"
+        "pages/p0230/final-check.md",
+        "pages/p0230/reviewed-v3.md"
       ],
       "stage": "supplemental_closure_awaiting_final_check"
     },
