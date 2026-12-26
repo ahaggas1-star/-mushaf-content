@@ -61,8 +61,8 @@
     "scope_notes": "Mu'minun 23:28–118; An-Nur 24:1–31. Rub 23:36,23:75,24:21; standalone Basmala before 24:1; no sajda. Established context and sources, historical legal context and privacy, no individualized fatwa. No publication or human approval.",
     "started_at": "2026-12-26T20:36:22.249Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
-    "closure_files_saved": 8,
+    "independent_reports_saved": 8,
+    "closure_files_saved": 12,
     "final_pass": 2,
     "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
@@ -158,7 +158,10 @@
         346,
         347
       ]
-    ]
+    ],
+    "editorial_context": {
+      "350": "M350-C01 verified historical context enrichment per Abdullah's explicit direction, independent review Pass retained, management supplement distinct, exact limited correction and final confirmation required."
+    }
   },
   "pages": [
     {
@@ -5446,9 +5449,11 @@
       "files": [
         "pages/p0348/draft-v1.md",
         "pages/p0348/sources-v1.md",
-        "pages/p0348/independent-review-v1.md"
+        "pages/p0348/independent-review-v1.md",
+        "pages/p0348/reviewed-v2.md",
+        "pages/p0348/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -5459,9 +5464,11 @@
       "files": [
         "pages/p0349/draft-v1.md",
         "pages/p0349/sources-v1.md",
-        "pages/p0349/independent-review-v1.md"
+        "pages/p0349/independent-review-v1.md",
+        "pages/p0349/reviewed-v2.md",
+        "pages/p0349/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -5471,9 +5478,12 @@
       "published": false,
       "files": [
         "pages/p0350/draft-v1.md",
-        "pages/p0350/sources-v1.md"
+        "pages/p0350/sources-v1.md",
+        "pages/p0350/independent-review-v1.md",
+        "pages/p0350/editorial-context-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 351,
@@ -5482,9 +5492,11 @@
       "published": false,
       "files": [
         "pages/p0351/draft-v1.md",
-        "pages/p0351/sources-v1.md"
+        "pages/p0351/sources-v1.md",
+        "pages/p0351/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 352,
