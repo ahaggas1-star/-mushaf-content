@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:51:23.435Z",
+  "updated_at": "2026-12-26T10:55:56.702Z",
   "total_pages": 604,
   "automated_final_check_passed": 266,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       272,
       273
     ],
-    "stage": "writer_in_progress",
+    "stage": "writer_and_review_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 4,
+    "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
         264,
@@ -83,23 +83,35 @@
       [
         270,
         271
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         272,
         273
       ]
     ],
+    "pending_writer_pairs": [],
     "writer_assignment": {
       "264/265": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "266/267": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "268/269": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "270/271": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "270/271": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "272/273": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     },
-    "reviewers_confirmed_pairs": [],
-    "reviewer_lanes_dispatched": 0,
-    "reviewer_assignment": {},
+    "reviewers_confirmed_pairs": [
+      [
+        264,
+        265
+      ],
+      [
+        270,
+        271
+      ]
+    ],
+    "reviewer_lanes_dispatched": 2,
+    "reviewer_assignment": {
+      "264/265": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "270/271": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+    },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
@@ -4115,14 +4127,16 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "writer_in_progress"
     },
     {
       "page": 273,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "writer_in_progress"
     },
     {
       "page": 274,
