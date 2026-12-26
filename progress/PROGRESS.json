@@ -26,7 +26,6 @@
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
       "6b2f828d-b064-83eb-aecd-1c01c803f664"
@@ -95,7 +94,7 @@
       "334/335": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "336/337": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "338/339": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "340/341": "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "340/341": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "342/343": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     },
     "reviewer_lanes_dispatched": 4,
@@ -137,9 +136,24 @@
         337
       ]
     ],
-    "final_assignment": {},
-    "final_confirmed_pairs": [],
-    "reviewer_retry": {}
+    "final_assignment": {
+      "334/335": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "336/337": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+    },
+    "final_confirmed_pairs": [
+      [
+        334,
+        335
+      ],
+      [
+        336,
+        337
+      ]
+    ],
+    "reviewer_retry": {},
+    "writer_retry": {
+      "340/341": "Previous confirmed prompt disappeared; reassigned 19:48 UTC after no Library files."
+    }
   },
   "pages": [
     {
@@ -5209,7 +5223,7 @@
         "pages/p0334/reviewed-v2.md",
         "pages/p0334/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5224,7 +5238,7 @@
         "pages/p0335/reviewed-v2.md",
         "pages/p0335/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5239,7 +5253,7 @@
         "pages/p0336/reviewed-v2.md",
         "pages/p0336/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5254,7 +5268,7 @@
         "pages/p0337/reviewed-v2.md",
         "pages/p0337/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
