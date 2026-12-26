@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:46:32.908Z",
+  "updated_at": "2026-12-26T10:50:48.844Z",
   "total_pages": 604,
   "automated_final_check_passed": 266,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 338,
+  "draft_awaiting_independent_review": 3,
+  "not_started": 335,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -61,7 +61,7 @@
     "expected_numbered_verses": 132,
     "scope_notes": "Hijr 15:32–99, Nahl16:1–64. Rub 15:49,16:30,16:51; sajda 16:50; standalone unnumbered Basmala before 16:1. Preserve exact text, Sunni sources, religious depth and Saudi white register, no speculation or individual judgment. All production inside existing project and unpublished.",
     "started_at": "2026-12-26T10:41:28.450Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 5,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4031,19 +4031,26 @@
     },
     {
       "page": 264,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "writer_in_progress"
+      "files": [
+        "pages/p0264/draft-v1.md",
+        "pages/p0264/sources-v1.md",
+        "pages/p0264/draft-v2.md"
+      ],
+      "stage": "writer_complete",
+      "governing_draft": "draft-v2.md"
     },
     {
       "page": 265,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "writer_in_progress"
+      "files": [
+        "pages/p0265/draft-v1.md"
+      ],
+      "stage": "writer_files_pending"
     },
     {
       "page": 266,
@@ -4063,11 +4070,13 @@
     },
     {
       "page": 268,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "writer_in_progress"
+      "files": [
+        "pages/p0268/draft-v1.md"
+      ],
+      "stage": "writer_files_pending"
     },
     {
       "page": 269,
