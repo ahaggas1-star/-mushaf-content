@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:46:15.267Z",
+  "updated_at": "2026-12-26T05:47:06.557Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -8,7 +8,69 @@
   "not_started": 378,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "id": "batch-023",
+    "pages": [
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      232
+    ],
+    "stage": "writer_dispatch_in_progress",
+    "model": "GPT-6 Extra High",
+    "style": "Saudi white conversational approved",
+    "writer_lanes": [
+      "6b2e8205-a418-83ed-8bf6-c21512fae309",
+      "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "6b2e8282-85c4-83eb-8044-2765c774afd2",
+      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+    ],
+    "reviewer_lanes": [
+      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
+      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
+    ],
+    "lane_pages": [
+      [
+        223,
+        224
+      ],
+      [
+        225,
+        226
+      ],
+      [
+        227,
+        228
+      ],
+      [
+        229,
+        230
+      ],
+      [
+        231,
+        232
+      ]
+    ],
+    "expected_numbered_verses": 85,
+    "scope_notes": "Hud 11:13–97; rub 11:24, 11:41, 11:61, 11:84; no sajda or new unnumbered Basmala (11:41 phrase part of verse). Stories of Noah, Hud, Salih, Ibrahim, Lut, Shuayb within historical context; no unsupported details, individual judgment or operational instruction. Honest trade and moral lessons contextualized.",
+    "started_at": "2026-12-26T05:47:06.557Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0
+  },
   "pages": [
     {
       "page": 1,
