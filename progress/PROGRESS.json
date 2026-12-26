@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:50:48.648Z",
+  "updated_at": "2026-12-26T08:55:07.484Z",
   "total_pages": 604,
   "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
@@ -8,7 +8,96 @@
   "not_started": 358,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": null,
+  "active_batch": {
+    "id": "batch-025",
+    "pages": [
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253
+    ],
+    "stage": "writer_in_progress",
+    "model": "GPT-6 Extra High",
+    "style": "Saudi white conversational approved",
+    "writer_lanes": [
+      "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+    ],
+    "reviewer_lanes": [
+      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
+    ],
+    "lane_pages": [
+      [
+        244,
+        245
+      ],
+      [
+        246,
+        247
+      ],
+      [
+        248,
+        249
+      ],
+      [
+        250,
+        251
+      ],
+      [
+        252,
+        253
+      ]
+    ],
+    "expected_numbered_verses": 76,
+    "scope_notes": "Yusuf 12:70–111, Ar-Ra'd 13:1–34, one unnumbered Basmala before 13:1, four rub 12:77,12:101,13:5,13:19; one sajda 13:15. Preserve theological context 13:11 (loss of blessing due to injustice and return to obedience, no guaranteed individual outcomes); both original parables in 13:17; no invented details or diagnosis. All pages within existing project, no publication.",
+    "started_at": "2026-12-26T08:55:07.484Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 3,
+    "confirmed_writer_pairs": [
+      [
+        244,
+        245
+      ],
+      [
+        246,
+        247
+      ]
+    ],
+    "pending_writer_pairs": [
+      [
+        248,
+        249
+      ],
+      [
+        250,
+        251
+      ],
+      [
+        252,
+        253
+      ]
+    ],
+    "writer_assignment": {
+      "244/245": "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "246/247": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "248/249": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+    },
+    "writer_dispatch_note": "Three existing lanes initially dispatched. Next use capped lane replacement only when necessary, without lower reasoning effort."
+  },
   "pages": [
     {
       "page": 1,
