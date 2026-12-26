@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:25:30.322Z",
+  "updated_at": "2026-12-26T08:29:49.524Z",
   "total_pages": 604,
   "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
@@ -135,6 +135,14 @@
       [
         241,
         243
+      ],
+      [
+        233,
+        234
+      ],
+      [
+        239,
+        240
       ]
     ],
     "closure_lanes_confirmed": [
@@ -145,9 +153,33 @@
       [
         241,
         243
+      ],
+      [
+        233,
+        234
+      ],
+      [
+        239,
+        240
       ]
     ],
-    "closure_lanes_pending_verification": []
+    "closure_lanes_pending_verification": [],
+    "final_pairs_dispatched": [
+      [
+        237,
+        238
+      ]
+    ],
+    "final_lanes_pending_verification": [
+      [
+        237,
+        238
+      ]
+    ],
+    "final_lanes_confirmed": [],
+    "final_reviewer_assignment": {
+      "237/238": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
+    }
   },
   "pages": [
     {
