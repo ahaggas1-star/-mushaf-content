@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:10:15.274Z",
+  "updated_at": "2026-12-26T09:11:09.050Z",
   "total_pages": 604,
   "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 352,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 350,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 76,
     "scope_notes": "Yusuf 12:70–111, Ar-Ra'd 13:1–34, one unnumbered Basmala before 13:1, four rub 12:77,12:101,13:5,13:19; one sajda 13:15. Preserve theological context 13:11 (loss of blessing due to injustice and return to obedience, no guaranteed individual outcomes); both original parables in 13:17; no invented details or diagnosis. All pages within existing project, no publication.",
     "started_at": "2026-12-26T08:55:07.484Z",
-    "draft_files_saved": 12,
+    "draft_files_saved": 16,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -84,14 +84,13 @@
       [
         250,
         251
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         252,
         253
       ]
     ],
+    "pending_writer_pairs": [],
     "writer_assignment": {
       "244/245": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "246/247": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
@@ -99,7 +98,7 @@
       "250/251": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "252/253": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
-    "writer_dispatch_note": "p250/251 verified replacement lane. p252/253 reallocated to existing completed writer2 after old lane4 failed persistence; Stop and 6 Extra High observed, check persistence and Library.",
+    "writer_dispatch_note": "All five pairs persist in project. p250/251 fixed replacement writer; p252/253 existing writer2 worked and persisted.",
     "reviewers_confirmed_pairs": [
       [
         244,
@@ -3793,17 +3792,25 @@
     },
     {
       "page": 250,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0250/draft-v1.md",
+        "pages/p0250/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 251,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0251/draft-v1.md",
+        "pages/p0251/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 252,
