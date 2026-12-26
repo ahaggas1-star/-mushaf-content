@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T00:11:50.057Z",
+  "updated_at": "2026-12-26T00:15:31.268Z",
   "total_pages": 604,
   "automated_final_check_passed": 176,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
+  "draft_awaiting_independent_review": 4,
   "not_started": 418,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 81,
     "scope_notes": "7:171–206 and 8:1–45; unnumbered Basmala before 8:1; rub 7:171, 7:189, 8:22, 8:41; sajda U+06E9 after 7:206. Historical context and ethical teachings, no modern individual license for violence or tactical elaboration.",
     "started_at": "2026-12-26T00:11:15.237Z",
-    "draft_files_saved": 1,
+    "draft_files_saved": 11,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -2598,40 +2598,52 @@
     },
     {
       "page": 173,
-      "status": "draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0173/draft-v1.md"
+        "pages/p0173/draft-v1.md",
+        "pages/p0173/sources-v1.md"
       ]
     },
     {
       "page": 174,
-      "status": "draft_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0174/draft-v1.md"
+      ]
     },
     {
       "page": 175,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0175/draft-v1.md",
+        "pages/p0175/sources-v1.md"
+      ]
     },
     {
       "page": 176,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0176/draft-v1.md",
+        "pages/p0176/sources-v1.md"
+      ]
     },
     {
       "page": 177,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0177/draft-v1.md",
+        "pages/p0177/sources-v1.md"
+      ]
     },
     {
       "page": 178,
@@ -2642,10 +2654,12 @@
     },
     {
       "page": 179,
-      "status": "draft_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0179/draft-v1.md"
+      ]
     },
     {
       "page": 180,
@@ -2656,10 +2670,12 @@
     },
     {
       "page": 181,
-      "status": "draft_in_progress",
+      "status": "draft_partially_saved",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0181/draft-v1.md"
+      ]
     },
     {
       "page": 182,
