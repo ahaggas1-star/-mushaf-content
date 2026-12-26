@@ -22,7 +22,7 @@
       191,
       192
     ],
-    "stage": "writer_closure_in_progress",
+    "stage": "final_check_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T01:07:03.735Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 19,
+    "closure_files_saved": 20,
     "final_pass": 0,
     "final_reports_saved": 0
   },
@@ -2855,14 +2855,15 @@
     },
     {
       "page": 192,
-      "status": "writer_closure_partially_saved",
+      "status": "writer_closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0192/draft-v1.md",
         "pages/p0192/sources-v1.md",
         "pages/p0192/independent-review-v1.md",
-        "pages/p0192/reviewed-v2.md"
+        "pages/p0192/reviewed-v2.md",
+        "pages/p0192/verification-v2.md"
       ]
     },
     {
