@@ -126,12 +126,13 @@
       "326/327": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "328/329": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
       "330/331": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "332/333": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+      "332/333": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     },
     "closure_assignment": {
       "324/325": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "326/327": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+      "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     },
     "closure_confirmed_pairs": [
       [
@@ -145,13 +146,17 @@
       [
         328,
         329
+      ],
+      [
+        330,
+        331
       ]
     ],
     "final_assignment": {},
     "final_confirmed_pairs": [],
     "reviewer_retry": {
       "330/331": "Reassigned 18:21 UTC to proven existing project lane, actual prompt & Stop shown, GPT-6 Extra High. Verify persisted next wake. Reopened 18:26 UTC: prompt persisted and Stop visible.",
-      "332/333": "18:23 UTC reload showed old prior result and no new prompt or running state; retried same existing lane with actual prompt & Stop confirmed, GPT-6 Extra High; confirm persisted. Reopened 18:26 UTC, again idle and no prompt, no output yet. Hold until active review returns; then use proven lane."
+      "332/333": "Reassigned to proven completed 330/331 reviewer at18:37 UTC, actual prompt/Stop confirmed and remained Working in its own tab while preparing separate closure tab. Check persistence next run."
     },
     "final_retry": {
       "324/325": "18:26 reload idle, no new prompt or file; retry after actual active job completes.",
@@ -5154,7 +5159,7 @@
         "pages/p0330/sources-v1.md",
         "pages/p0330/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5167,7 +5172,7 @@
         "pages/p0331/sources-v1.md",
         "pages/p0331/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
