@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T15:55:30.456Z",
+  "updated_at": "2026-12-26T15:56:19.757Z",
   "total_pages": 604,
-  "automated_final_check_passed": 308,
+  "automated_final_check_passed": 310,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 6,
   "not_started": 288,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,8 +65,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 2,
-    "final_reports_saved": 2,
+    "final_pass": 4,
+    "final_reports_saved": 4,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4773,7 +4773,7 @@
     },
     {
       "page": 305,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4781,10 +4781,11 @@
         "pages/p0305/sources-v1.md",
         "pages/p0305/independent-review-v1.md",
         "pages/p0305/reviewed-v2.md",
-        "pages/p0305/verification-v2.md"
+        "pages/p0305/verification-v2.md",
+        "pages/p0305/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 306,
@@ -4804,7 +4805,7 @@
     },
     {
       "page": 307,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4812,10 +4813,11 @@
         "pages/p0307/sources-v1.md",
         "pages/p0307/independent-review-v1.md",
         "pages/p0307/reviewed-v2.md",
-        "pages/p0307/verification-v2.md"
+        "pages/p0307/verification-v2.md",
+        "pages/p0307/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 308,
