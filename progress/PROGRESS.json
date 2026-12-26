@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:05:36.844Z",
+  "updated_at": "2026-12-26T09:10:15.274Z",
   "total_pages": 604,
   "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
@@ -22,15 +22,14 @@
       252,
       253
     ],
-    "stage": "writer_in_progress",
+    "stage": "writer_and_independent_review_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
       "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2"
+      "6b2f828d-b064-83eb-aecd-1c01c803f664"
     ],
     "reviewer_lanes": [
       "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
@@ -98,9 +97,29 @@
       "246/247": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "248/249": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
       "250/251": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "252/253": "6b2e8282-85c4-83eb-8044-2765c774afd2"
+      "252/253": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
-    "writer_dispatch_note": "p250/251 old writer1 repeatedly failed persistence; verified idle and no files, new fixed project continuation initialized without producing content, explicitly set Extra High before task and checked after. p252/253 pending."
+    "writer_dispatch_note": "p250/251 verified replacement lane. p252/253 reallocated to existing completed writer2 after old lane4 failed persistence; Stop and 6 Extra High observed, check persistence and Library.",
+    "reviewers_confirmed_pairs": [
+      [
+        244,
+        245
+      ],
+      [
+        246,
+        247
+      ],
+      [
+        248,
+        249
+      ]
+    ],
+    "reviewer_lanes_dispatched": 3,
+    "reviewer_assignment": {
+      "244/245": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "246/247": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "248/249": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+    }
   },
   "pages": [
     {
