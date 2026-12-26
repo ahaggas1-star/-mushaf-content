@@ -33,8 +33,7 @@
     "reviewer_lanes": [
       "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+      "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     ],
     "lane_pages": [
       [
@@ -148,7 +147,7 @@
     ],
     "final_assignment": {
       "334/335": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "336/337": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+      "336/337": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "final_confirmed_pairs": [
       [
@@ -160,7 +159,9 @@
         337
       ]
     ],
-    "reviewer_retry": {},
+    "reviewer_retry": {
+      "final336/337": "Prompt disappeared on reopening 19:55 UTC; reassigned same Extra High effort to existing independent lane."
+    },
     "writer_retry": {
       "340/341": "Previous confirmed prompt disappeared; reassigned 19:48 UTC after no Library files."
     }
