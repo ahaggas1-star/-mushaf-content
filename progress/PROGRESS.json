@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updated_at": "2026-12-26T20:36:22.249Z",
   "total_pages": 604,
-  "automated_final_check_passed": 350,
+  "automated_final_check_passed": 352,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 4,
   "not_started": 248,
   "human_sharia_approved": 0,
   "published": 0,
@@ -62,9 +62,9 @@
     "started_at": "2026-12-26T20:36:22.249Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 16,
-    "final_pass": 4,
-    "final_reports_saved": 4,
+    "closure_files_saved": 17,
+    "final_pass": 6,
+    "final_reports_saved": 6,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -5465,7 +5465,7 @@
     },
     {
       "page": 348,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5473,14 +5473,16 @@
         "pages/p0348/sources-v1.md",
         "pages/p0348/independent-review-v1.md",
         "pages/p0348/reviewed-v2.md",
-        "pages/p0348/verification-v2.md"
+        "pages/p0348/verification-v2.md",
+        "pages/p0348/final-check.md",
+        "pages/p0348/final-check-documentation-note-v1.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 349,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5488,10 +5490,12 @@
         "pages/p0349/sources-v1.md",
         "pages/p0349/independent-review-v1.md",
         "pages/p0349/reviewed-v2.md",
-        "pages/p0349/verification-v2.md"
+        "pages/p0349/verification-v2.md",
+        "pages/p0349/final-check.md",
+        "pages/p0349/final-check-documentation-note-v1.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 350,
@@ -5532,7 +5536,8 @@
       "files": [
         "pages/p0352/draft-v1.md",
         "pages/p0352/sources-v1.md",
-        "pages/p0352/independent-review-v1.md"
+        "pages/p0352/independent-review-v1.md",
+        "pages/p0352/reviewed-v2.md"
       ],
       "stage": "closure_in_progress",
       "independent_review": "Pass"
