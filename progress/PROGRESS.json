@@ -22,7 +22,7 @@
       272,
       273
     ],
-    "stage": "final_correction_in_progress",
+    "stage": "final_correction_recheck_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -189,7 +189,10 @@
     "final_correction_assignment": {
       "266": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
     },
-    "final_correction_files_saved": 2
+    "final_correction_files_saved": 2,
+    "final_recheck_assignment": {
+      "266": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+    }
   },
   "pages": [
     {
@@ -4164,7 +4167,7 @@
         "pages/p0266/reviewed-v3.md",
         "pages/p0266/verification-v3.md"
       ],
-      "stage": "final_correction_closed_awaiting_recheck",
+      "stage": "final_correction_recheck_dispatched",
       "independent_decision": "Revise",
       "final_decision": "Revise",
       "final_correction": "F266-Q01 U+0640 after فَ in 15:71 line 8, restore exact connected Quran.com; preserve v2 and historical report",
