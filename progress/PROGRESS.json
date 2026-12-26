@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updated_at": "2026-12-26T13:47:48.274Z",
   "total_pages": 604,
-  "automated_final_check_passed": 287,
+  "automated_final_check_passed": 293,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 9,
+  "draft_awaiting_independent_review": 3,
   "not_started": 308,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,8 +65,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 1,
-    "final_reports_saved": 1,
+    "final_pass": 7,
+    "final_reports_saved": 7,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4453,7 +4453,7 @@
     },
     {
       "page": 285,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4461,14 +4461,15 @@
         "pages/p0285/sources-v1.md",
         "pages/p0285/independent-review-v1.md",
         "pages/p0285/reviewed-v2.md",
-        "pages/p0285/verification-v2.md"
+        "pages/p0285/verification-v2.md",
+        "pages/p0285/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 286,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4476,14 +4477,15 @@
         "pages/p0286/sources-v1.md",
         "pages/p0286/independent-review-v1.md",
         "pages/p0286/reviewed-v2.md",
-        "pages/p0286/verification-v2.md"
+        "pages/p0286/verification-v2.md",
+        "pages/p0286/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 287,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4491,14 +4493,15 @@
         "pages/p0287/sources-v1.md",
         "pages/p0287/independent-review-v1.md",
         "pages/p0287/reviewed-v2.md",
-        "pages/p0287/verification-v2.md"
+        "pages/p0287/verification-v2.md",
+        "pages/p0287/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 288,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4506,14 +4509,15 @@
         "pages/p0288/sources-v1.md",
         "pages/p0288/independent-review-v1.md",
         "pages/p0288/reviewed-v2.md",
-        "pages/p0288/verification-v2.md"
+        "pages/p0288/verification-v2.md",
+        "pages/p0288/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 289,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4521,14 +4525,15 @@
         "pages/p0289/sources-v1.md",
         "pages/p0289/independent-review-v1.md",
         "pages/p0289/reviewed-v2.md",
-        "pages/p0289/verification-v2.md"
+        "pages/p0289/verification-v2.md",
+        "pages/p0289/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 290,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4536,10 +4541,11 @@
         "pages/p0290/sources-v1.md",
         "pages/p0290/independent-review-v1.md",
         "pages/p0290/reviewed-v2.md",
-        "pages/p0290/verification-v2.md"
+        "pages/p0290/verification-v2.md",
+        "pages/p0290/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 291,
