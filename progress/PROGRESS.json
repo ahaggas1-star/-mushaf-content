@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:23:18.442Z",
+  "updated_at": "2026-12-26T07:25:31.664Z",
   "total_pages": 604,
   "automated_final_check_passed": 235,
   "calibration_to_revisit": 0,
@@ -123,7 +123,8 @@
     ],
     "second_supplemental_closure_dispatched": [
       227
-    ]
+    ],
+    "second_supplemental_closure_files_saved": 1
   },
   "pages": [
     {
@@ -3457,7 +3458,8 @@
         "pages/p0227/final-check.md",
         "pages/p0227/reviewed-v3.md",
         "pages/p0227/verification-v4.md",
-        "pages/p0227/final-check-v2.md"
+        "pages/p0227/final-check-v2.md",
+        "pages/p0227/reviewed-v4.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
       "authoritative_verification": "pages/p0227/verification-v3.md",
