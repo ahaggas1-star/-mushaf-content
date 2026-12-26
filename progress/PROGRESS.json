@@ -173,6 +173,17 @@
         371,
         372
       ]
+    ],
+    "reviewer_retry_notes": [
+      {
+        "pair": [
+          373,
+          374
+        ],
+        "time": "2026-12-26T23:54:40Z",
+        "lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+        "reason": "Prior send confirmed Stop at 23:37 but both reports absent at 23:54 and exact conversation reopened idle with latest visible prior task, search did not surface prior prompt; resumed same lane with explicit skip existing files. Do not double count."
+      }
     ]
   },
   "pages": [
