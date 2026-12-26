@@ -132,7 +132,8 @@
       "324/325": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "326/327": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "332/333": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
     "closure_confirmed_pairs": [
       [
@@ -150,11 +151,16 @@
       [
         330,
         331
+      ],
+      [
+        332,
+        333
       ]
     ],
     "final_assignment": {
       "324/325": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "326/327": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
+      "326/327": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0",
+      "328/329": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     },
     "final_confirmed_pairs": [
       [
@@ -164,6 +170,10 @@
       [
         326,
         327
+      ],
+      [
+        328,
+        329
       ]
     ],
     "reviewer_retry": {
@@ -5146,7 +5156,7 @@
         "pages/p0328/reviewed-v2.md",
         "pages/p0328/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5161,7 +5171,7 @@
         "pages/p0329/reviewed-v2.md",
         "pages/p0329/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5204,7 +5214,7 @@
         "pages/p0332/sources-v1.md",
         "pages/p0332/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5217,7 +5227,7 @@
         "pages/p0333/sources-v1.md",
         "pages/p0333/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
