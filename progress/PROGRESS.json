@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T19:15:57.763Z",
+  "updated_at": "2026-12-26T20:36:22.249Z",
   "total_pages": 604,
-  "automated_final_check_passed": 344,
+  "automated_final_check_passed": 346,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 0,
   "not_started": 258,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-034",
+    "id": "batch-035",
     "pages": [
-      334,
-      335,
-      336,
-      337,
-      338,
-      339,
-      340,
-      341,
-      342,
-      343
+      344,
+      345,
+      346,
+      347,
+      348,
+      349,
+      350,
+      351,
+      352,
+      353
     ],
-    "stage": "final_check",
+    "stage": "writing",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -36,162 +36,66 @@
     ],
     "lane_pages": [
       [
-        334,
-        335
+        344,
+        345
       ],
       [
-        336,
-        337
+        346,
+        347
       ],
       [
-        338,
-        339
+        348,
+        349
       ],
       [
-        340,
-        341
+        350,
+        351
       ],
       [
-        342,
-        343
+        352,
+        353
       ]
     ],
-    "expected_numbered_verses": 90,
-    "scope_notes": "Hajj 22:16–78; Mu'minun 23:1–27. Rub 22:19,22:38,22:60; sajda 22:18 and 22:77 inside verse brackets, standalone Basmala before 23:1. History and established asbab where applicable, distinguish opinions and examples. No publication or human approval.",
-    "started_at": "2026-12-26T19:15:57.763Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 122,
+    "scope_notes": "Mu'minun 23:28–118; An-Nur 24:1–31. Rub 23:36,23:75,24:21; standalone Basmala before 24:1; no sajda. Established context and sources, historical legal context and privacy, no individualized fatwa. No publication or human approval.",
+    "started_at": "2026-12-26T20:36:22.249Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        334,
-        335
+        344,
+        345
       ],
       [
-        336,
-        337
+        346,
+        347
       ],
       [
-        338,
-        339
+        348,
+        349
       ],
       [
-        340,
-        341
+        350,
+        351
       ],
       [
-        342,
-        343
+        352,
+        353
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "334/335": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "336/337": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "338/339": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "340/341": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "342/343": "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        334,
-        335
-      ],
-      [
-        336,
-        337
-      ],
-      [
-        342,
-        343
-      ],
-      [
-        338,
-        339
-      ],
-      [
-        340,
-        341
-      ]
-    ],
-    "reviewer_assignment": {
-      "334/335": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "336/337": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "342/343": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "338/339": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "340/341": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
-    },
-    "closure_assignment": {
-      "334/335": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "336/337": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "338/339": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "342/343": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "340/341": "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    },
-    "closure_confirmed_pairs": [
-      [
-        334,
-        335
-      ],
-      [
-        336,
-        337
-      ],
-      [
-        338,
-        339
-      ],
-      [
-        342,
-        343
-      ],
-      [
-        340,
-        341
-      ]
-    ],
-    "final_assignment": {
-      "334/335": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "336/337": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "342/343": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "338/339": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "340/341": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
-    },
-    "final_confirmed_pairs": [
-      [
-        334,
-        335
-      ],
-      [
-        336,
-        337
-      ],
-      [
-        342,
-        343
-      ],
-      [
-        338,
-        339
-      ],
-      [
-        340,
-        341
-      ]
-    ],
-    "reviewer_retry": {
-      "final336/337": "Prompt disappeared on reopening 19:55 UTC; reassigned same Extra High effort to existing independent lane."
-    },
-    "writer_retry": {
-      "340/341": "Previous confirmed prompt disappeared; reassigned 19:48 UTC after no Library files."
-    },
-    "closure_retry": {
-      "340/341": "Prompt sent 20:12 disappeared on reopening 20:21; same scope and verified Extra High reassigned to existing writer 20:22."
-    }
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
@@ -5347,7 +5251,7 @@
     },
     {
       "page": 340,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5355,14 +5259,15 @@
         "pages/p0340/sources-v1.md",
         "pages/p0340/independent-review-v1.md",
         "pages/p0340/reviewed-v2.md",
-        "pages/p0340/verification-v2.md"
+        "pages/p0340/verification-v2.md",
+        "pages/p0340/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 341,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5370,10 +5275,11 @@
         "pages/p0341/sources-v1.md",
         "pages/p0341/independent-review-v1.md",
         "pages/p0341/reviewed-v2.md",
-        "pages/p0341/verification-v2.md"
+        "pages/p0341/verification-v2.md",
+        "pages/p0341/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 342,
