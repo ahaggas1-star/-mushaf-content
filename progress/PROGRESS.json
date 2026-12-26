@@ -62,8 +62,8 @@
     "scope_notes": "Hijr 15:32–99, Nahl16:1–64. Rub 15:49,16:30,16:51; sajda 16:50; standalone unnumbered Basmala before 16:1. Preserve exact text, Sunni sources, religious depth and Saudi white register, no speculation or individual judgment. All production inside existing project and unpublished.",
     "started_at": "2026-12-26T10:41:28.450Z",
     "draft_files_saved": 21,
-    "independent_reports_saved": 6,
-    "closure_files_saved": 1,
+    "independent_reports_saved": 8,
+    "closure_files_saved": 4,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -4083,9 +4083,10 @@
         "pages/p0264/sources-v1.md",
         "pages/p0264/draft-v2.md",
         "pages/p0264/independent-review-v1.md",
-        "pages/p0264/reviewed-v2.md"
+        "pages/p0264/reviewed-v2.md",
+        "pages/p0264/verification-v2.md"
       ],
-      "stage": "reviewed_saved_verification_pending",
+      "stage": "closure_awaiting_final_check",
       "governing_draft": "draft-v2.md",
       "independent_decision": "Pass"
     },
@@ -4097,9 +4098,11 @@
       "files": [
         "pages/p0265/draft-v1.md",
         "pages/p0265/sources-v1.md",
-        "pages/p0265/independent-review-v1.md"
+        "pages/p0265/independent-review-v1.md",
+        "pages/p0265/reviewed-v2.md",
+        "pages/p0265/verification-v2.md"
       ],
-      "stage": "independent_review_completed",
+      "stage": "closure_awaiting_final_check",
       "independent_decision": "Pass"
     },
     {
@@ -4183,9 +4186,11 @@
       "published": false,
       "files": [
         "pages/p0272/draft-v1.md",
-        "pages/p0272/sources-v1.md"
+        "pages/p0272/sources-v1.md",
+        "pages/p0272/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 273,
@@ -4194,9 +4199,11 @@
       "published": false,
       "files": [
         "pages/p0273/draft-v1.md",
-        "pages/p0273/sources-v1.md"
+        "pages/p0273/sources-v1.md",
+        "pages/p0273/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 274,
