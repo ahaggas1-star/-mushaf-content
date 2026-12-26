@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:22:21.616Z",
+  "updated_at": "2026-12-26T14:25:30.341Z",
   "total_pages": 604,
   "automated_final_check_passed": 296,
   "calibration_to_revisit": 0,
@@ -63,7 +63,7 @@
     "scope_notes": "Kahf 18:5–97; rub 18:17,18:32,18:51,18:75; no standalone Basmala or sajda. Exact connected text, approved Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T14:06:34.605Z",
     "draft_files_saved": 16,
-    "independent_reports_saved": 0,
+    "independent_reports_saved": 1,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -4533,9 +4533,11 @@
       "published": false,
       "files": [
         "pages/p0294/draft-v1.md",
-        "pages/p0294/sources-v1.md"
+        "pages/p0294/sources-v1.md",
+        "pages/p0294/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 295,
