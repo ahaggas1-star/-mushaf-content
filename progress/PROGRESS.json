@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:41:09.955Z",
+  "updated_at": "2026-12-26T13:45:41.254Z",
   "total_pages": 604,
   "automated_final_check_passed": 286,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       292,
       293
     ],
-    "stage": "writer_closure",
+    "stage": "writer_closure_and_final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -157,8 +157,30 @@
         293
       ]
     ],
-    "final_assignment": {},
-    "final_confirmed_pairs": []
+    "final_assignment": {
+      "284/285": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "286/287": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "288/289": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "290/291": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+    },
+    "final_confirmed_pairs": [
+      [
+        284,
+        285
+      ],
+      [
+        286,
+        287
+      ],
+      [
+        288,
+        289
+      ],
+      [
+        290,
+        291
+      ]
+    ]
   },
   "pages": [
     {
@@ -4425,7 +4447,7 @@
         "pages/p0284/reviewed-v2.md",
         "pages/p0284/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4440,7 +4462,7 @@
         "pages/p0285/reviewed-v2.md",
         "pages/p0285/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4455,7 +4477,7 @@
         "pages/p0286/reviewed-v2.md",
         "pages/p0286/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4470,7 +4492,7 @@
         "pages/p0287/reviewed-v2.md",
         "pages/p0287/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4485,7 +4507,7 @@
         "pages/p0288/reviewed-v2.md",
         "pages/p0288/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -4500,7 +4522,7 @@
         "pages/p0289/reviewed-v2.md",
         "pages/p0289/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4515,7 +4537,7 @@
         "pages/p0290/reviewed-v2.md",
         "pages/p0290/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4530,7 +4552,7 @@
         "pages/p0291/reviewed-v2.md",
         "pages/p0291/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
