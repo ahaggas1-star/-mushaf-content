@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:41:14.336Z",
+  "updated_at": "2026-12-26T12:45:09.286Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       282,
       283
     ],
-    "stage": "independent_review_and_writer_closure",
+    "stage": "writer_closure_and_final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -132,7 +132,8 @@
       "274/275": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "276/277": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "278/279": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "280/281": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "280/281": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "282/283": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
     "closure_confirmed_pairs": [
       [
@@ -150,10 +151,21 @@
       [
         280,
         281
+      ],
+      [
+        282,
+        283
       ]
     ],
-    "final_assignment": {},
-    "final_confirmed_pairs": []
+    "final_assignment": {
+      "274/275": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+    },
+    "final_confirmed_pairs": [
+      [
+        274,
+        275
+      ]
+    ]
   },
   "pages": [
     {
@@ -4260,7 +4272,7 @@
         "pages/p0274/reviewed-v2.md",
         "pages/p0274/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4275,7 +4287,7 @@
         "pages/p0275/reviewed-v2.md",
         "pages/p0275/verification-v2.md"
       ],
-      "stage": "writer_closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4378,7 +4390,7 @@
         "pages/p0282/sources-v1.md",
         "pages/p0282/independent-review-v1.md"
       ],
-      "stage": "independent_review_pass_awaiting_closure",
+      "stage": "writer_closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4391,7 +4403,7 @@
         "pages/p0283/sources-v1.md",
         "pages/p0283/independent-review-v1.md"
       ],
-      "stage": "independent_review_pass_awaiting_closure",
+      "stage": "writer_closure_in_progress",
       "independent_review": "Pass"
     },
     {
