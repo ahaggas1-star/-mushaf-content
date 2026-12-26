@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T11:00:47.506Z",
+  "updated_at": "2026-12-26T11:05:30.098Z",
   "total_pages": 604,
   "automated_final_check_passed": 266,
   "calibration_to_revisit": 0,
@@ -109,16 +109,28 @@
       [
         268,
         269
+      ],
+      [
+        272,
+        273
       ]
     ],
-    "reviewer_lanes_dispatched": 3,
+    "reviewer_lanes_dispatched": 4,
     "reviewer_assignment": {
       "264/265": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
       "270/271": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "268/269": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "268/269": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "272/273": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
     },
-    "closure_assignment": {},
-    "closure_confirmed_pairs": [],
+    "closure_assignment": {
+      "264/265": "6b2e822f-afd8-83eb-a3e8-60957671c804"
+    },
+    "closure_confirmed_pairs": [
+      [
+        264,
+        265
+      ]
+    ],
     "final_assignment": {},
     "final_confirmed_pairs": []
   },
