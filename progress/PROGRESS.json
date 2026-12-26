@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:47:48.274Z",
+  "updated_at": "2026-12-26T14:06:34.605Z",
   "total_pages": 604,
   "automated_final_check_passed": 296,
   "calibration_to_revisit": 0,
@@ -9,20 +9,20 @@
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-029",
+    "id": "batch-030",
     "pages": [
-      284,
-      285,
-      286,
-      287,
-      288,
-      289,
-      290,
-      291,
-      292,
-      293
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303
     ],
-    "stage": "final_check",
+    "stage": "writer_drafting",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -39,153 +39,66 @@
     ],
     "lane_pages": [
       [
-        284,
-        285
+        294,
+        295
       ],
       [
-        286,
-        287
+        296,
+        297
       ],
       [
-        288,
-        289
+        298,
+        299
       ],
       [
-        290,
-        291
+        300,
+        301
       ],
       [
-        292,
-        293
+        302,
+        303
       ]
     ],
-    "expected_numbered_verses": 98,
-    "scope_notes": "Isra 17:18–111; Kahf 18:1–4. Rub 17:23,17:50,17:70,17:99; sajda 17:109 U+06E9, standalone Arabic Basmala between 17:111 and 18:1 Nahfaz page293 lines56/84. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
-    "started_at": "2026-12-26T13:02:02.585Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 10,
-    "final_reports_saved": 10,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 93,
+    "scope_notes": "Kahf 18:5–97; rub 18:17,18:32,18:51,18:75; no standalone Basmala or sajda. Exact connected text, approved Saudi white style, Sunni evidence, no publication or human approval.",
+    "started_at": "2026-12-26T14:06:34.605Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        284,
-        285
+        294,
+        295
       ],
       [
-        286,
-        287
+        296,
+        297
       ],
       [
-        288,
-        289
+        298,
+        299
       ],
       [
-        290,
-        291
+        300,
+        301
       ],
       [
-        292,
-        293
+        302,
+        303
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "284/285": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "286/287": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "288/289": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "290/291": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "292/293": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        284,
-        285
-      ],
-      [
-        286,
-        287
-      ],
-      [
-        288,
-        289
-      ],
-      [
-        290,
-        291
-      ],
-      [
-        292,
-        293
-      ]
-    ],
-    "reviewer_assignment": {
-      "284/285": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "286/287": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "288/289": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "290/291": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "292/293": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
-    },
-    "closure_assignment": {
-      "284/285": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "286/287": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "288/289": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "290/291": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "292/293": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "closure_confirmed_pairs": [
-      [
-        284,
-        285
-      ],
-      [
-        286,
-        287
-      ],
-      [
-        288,
-        289
-      ],
-      [
-        290,
-        291
-      ],
-      [
-        292,
-        293
-      ]
-    ],
-    "final_assignment": {
-      "284/285": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "286/287": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "288/289": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "290/291": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "292/293": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
-    },
-    "final_confirmed_pairs": [
-      [
-        284,
-        285
-      ],
-      [
-        286,
-        287
-      ],
-      [
-        288,
-        289
-      ],
-      [
-        290,
-        291
-      ],
-      [
-        292,
-        293
-      ]
-    ]
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
