@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T03:00:35.938Z",
+  "updated_at": "2026-12-26T03:02:41.903Z",
   "total_pages": 604,
-  "automated_final_check_passed": 203,
+  "automated_final_check_passed": 204,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 398,
@@ -22,7 +22,7 @@
       201,
       202
     ],
-    "stage": "final_check_in_progress",
+    "stage": "supplemental_closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 7,
-    "final_reports_saved": 8,
+    "final_pass": 8,
+    "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "reviewer_lanes_dispatched": 5,
     "additional_draft_versions_saved": 1,
@@ -79,7 +79,10 @@
       4,
       5
     ],
-    "final_lanes_dispatched": 5
+    "final_lanes_dispatched": 5,
+    "supplemental_lanes_dispatched": [
+      3
+    ]
   },
   "pages": [
     {
@@ -3014,7 +3017,7 @@
     },
     {
       "page": 201,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3022,12 +3025,13 @@
         "pages/p0201/sources-v1.md",
         "pages/p0201/independent-review-v1.md",
         "pages/p0201/reviewed-v2.md",
-        "pages/p0201/verification-v2.md"
+        "pages/p0201/verification-v2.md",
+        "pages/p0201/final-check.md"
       ]
     },
     {
       "page": 202,
-      "status": "writer_closure_awaiting_final_check",
+      "status": "final_check_requires_revision",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3035,7 +3039,8 @@
         "pages/p0202/sources-v1.md",
         "pages/p0202/independent-review-v1.md",
         "pages/p0202/reviewed-v2.md",
-        "pages/p0202/verification-v2.md"
+        "pages/p0202/verification-v2.md",
+        "pages/p0202/final-check.md"
       ]
     },
     {
