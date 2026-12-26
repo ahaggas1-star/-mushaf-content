@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:57:52.797Z",
+  "updated_at": "2026-12-26T09:00:39.929Z",
   "total_pages": 604,
   "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 358,
+  "draft_awaiting_independent_review": 3,
+  "not_started": 355,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -63,7 +63,7 @@
     "expected_numbered_verses": 76,
     "scope_notes": "Yusuf 12:70–111, Ar-Ra'd 13:1–34, one unnumbered Basmala before 13:1, four rub 12:77,12:101,13:5,13:19; one sajda 13:15. Preserve theological context 13:11 (loss of blessing due to injustice and return to obedience, no guaranteed individual outcomes); both original parables in 13:17; no invented details or diagnosis. All pages within existing project, no publication.",
     "started_at": "2026-12-26T08:55:07.484Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 4,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3708,10 +3708,13 @@
     },
     {
       "page": 244,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0244/draft-v1.md"
+      ],
+      "stage": "writer_partial"
     },
     {
       "page": 245,
@@ -3722,10 +3725,13 @@
     },
     {
       "page": 246,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0246/draft-v1.md"
+      ],
+      "stage": "writer_partial"
     },
     {
       "page": 247,
@@ -3736,10 +3742,14 @@
     },
     {
       "page": 248,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0248/draft-v1.md",
+        "pages/p0248/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 249,
