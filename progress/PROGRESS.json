@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:33:32.072Z",
+  "updated_at": "2026-12-26T10:34:01.295Z",
   "total_pages": 604,
-  "automated_final_check_passed": 260,
+  "automated_final_check_passed": 262,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 4,
   "not_started": 338,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,8 +64,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 4,
-    "final_reports_saved": 4,
+    "final_pass": 6,
+    "final_reports_saved": 6,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -3984,7 +3984,7 @@
     },
     {
       "page": 256,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3992,14 +3992,15 @@
         "pages/p0256/sources-v1.md",
         "pages/p0256/independent-review-v1.md",
         "pages/p0256/reviewed-v2.md",
-        "pages/p0256/verification-v2.md"
+        "pages/p0256/verification-v2.md",
+        "pages/p0256/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 257,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4007,10 +4008,11 @@
         "pages/p0257/sources-v1.md",
         "pages/p0257/independent-review-v1.md",
         "pages/p0257/reviewed-v2.md",
-        "pages/p0257/verification-v2.md"
+        "pages/p0257/verification-v2.md",
+        "pages/p0257/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 258,
