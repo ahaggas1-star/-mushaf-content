@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:44:25.450Z",
+  "updated_at": "2026-12-26T14:45:35.758Z",
   "total_pages": 604,
   "automated_final_check_passed": 296,
   "calibration_to_revisit": 0,
@@ -64,7 +64,7 @@
     "started_at": "2026-12-26T14:06:34.605Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 7,
+    "closure_files_saved": 16,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -4626,9 +4626,11 @@
       "files": [
         "pages/p0297/draft-v1.md",
         "pages/p0297/sources-v1.md",
-        "pages/p0297/independent-review-v1.md"
+        "pages/p0297/independent-review-v1.md",
+        "pages/p0297/reviewed-v2.md",
+        "pages/p0297/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -4640,9 +4642,10 @@
         "pages/p0298/draft-v1.md",
         "pages/p0298/sources-v1.md",
         "pages/p0298/independent-review-v1.md",
-        "pages/p0298/reviewed-v2.md"
+        "pages/p0298/reviewed-v2.md",
+        "pages/p0298/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -4653,9 +4656,11 @@
       "files": [
         "pages/p0299/draft-v1.md",
         "pages/p0299/sources-v1.md",
-        "pages/p0299/independent-review-v1.md"
+        "pages/p0299/independent-review-v1.md",
+        "pages/p0299/reviewed-v2.md",
+        "pages/p0299/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -4666,9 +4671,11 @@
       "files": [
         "pages/p0300/draft-v1.md",
         "pages/p0300/sources-v1.md",
-        "pages/p0300/independent-review-v1.md"
+        "pages/p0300/independent-review-v1.md",
+        "pages/p0300/reviewed-v2.md",
+        "pages/p0300/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -4679,9 +4686,11 @@
       "files": [
         "pages/p0301/draft-v1.md",
         "pages/p0301/sources-v1.md",
-        "pages/p0301/independent-review-v1.md"
+        "pages/p0301/independent-review-v1.md",
+        "pages/p0301/reviewed-v2.md",
+        "pages/p0301/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
