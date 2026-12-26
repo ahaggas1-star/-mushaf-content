@@ -2,9 +2,9 @@
   "schema_version": 1,
   "updated_at": "2026-12-26T11:06:17.015Z",
   "total_pages": 604,
-  "automated_final_check_passed": 274,
+  "automated_final_check_passed": 275,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 1,
   "not_started": 328,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,8 +65,8 @@
     "draft_files_saved": 21,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
+    "final_pass": 9,
+    "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4155,14 +4155,17 @@
         "pages/p0266/sources-v1.md",
         "pages/p0266/independent-review-v1.md",
         "pages/p0266/reviewed-v2.md",
-        "pages/p0266/verification-v2.md"
+        "pages/p0266/verification-v2.md",
+        "pages/p0266/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Revise"
+      "stage": "final_review_requires_correction",
+      "independent_decision": "Revise",
+      "final_decision": "Revise",
+      "final_correction": "F266-Q01 U+0640 after فَ in 15:71 line 8, restore exact connected Quran.com; preserve v2 and historical report"
     },
     {
       "page": 267,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4170,10 +4173,11 @@
         "pages/p0267/sources-v1.md",
         "pages/p0267/independent-review-v1.md",
         "pages/p0267/reviewed-v2.md",
-        "pages/p0267/verification-v2.md"
+        "pages/p0267/verification-v2.md",
+        "pages/p0267/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 268,
