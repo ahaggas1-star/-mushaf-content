@@ -113,8 +113,15 @@
       "334/335": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "336/337": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
-    "closure_assignment": {},
-    "closure_confirmed_pairs": [],
+    "closure_assignment": {
+      "334/335": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
+    },
+    "closure_confirmed_pairs": [
+      [
+        334,
+        335
+      ]
+    ],
     "final_assignment": {},
     "final_confirmed_pairs": [],
     "reviewer_retry": {}
@@ -5185,7 +5192,7 @@
         "pages/p0334/sources-v1.md",
         "pages/p0334/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5198,7 +5205,7 @@
         "pages/p0335/sources-v1.md",
         "pages/p0335/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
