@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:25:35.541Z",
+  "updated_at": "2026-12-26T06:26:13.601Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -73,7 +73,8 @@
     "additional_source_versions_saved": 1,
     "reviewer_lanes_dispatched": 5,
     "preflight_format_notes": "85 canonical numbered verses, four rub inside brackets (11:24,41,61,84), zero standalone Basmala/sajda. p224 authoritative sources-v2; reverse to historical v1 via s208/217/221 and appendix removal verified. p226 connected imala and Muslim 1342 verified, detailed independent check requested.",
-    "closure_lanes_dispatched": 5
+    "closure_lanes_dispatched": 5,
+    "invalid_closure_files_archived": 2
   },
   "pages": [
     {
@@ -3386,27 +3387,31 @@
     },
     {
       "page": 227,
-      "status": "closure_in_progress",
+      "status": "closure_correction_required",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0227/draft-v1.md",
         "pages/p0227/sources-v1.md",
         "pages/p0227/independent-review-v1.md",
-        "pages/p0227/reviewed-v2.md"
-      ]
+        "pages/p0227/reviewed-v2.md",
+        "pages/p0227/verification-v2.md"
+      ],
+      "verification_note": "verification-v2 archived historical only: erroneous page 224 source prefix, not valid for final check; require verification-v3 with own sources-v1 prefix."
     },
     {
       "page": 228,
-      "status": "closure_in_progress",
+      "status": "closure_correction_required",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0228/draft-v1.md",
         "pages/p0228/sources-v1.md",
         "pages/p0228/independent-review-v1.md",
-        "pages/p0228/reviewed-v2.md"
-      ]
+        "pages/p0228/reviewed-v2.md",
+        "pages/p0228/verification-v2.md"
+      ],
+      "verification_note": "verification-v2 archived historical only: erroneous page 224 source prefix, not valid for final check; require verification-v3 with own sources-v1 prefix."
     },
     {
       "page": 229,
