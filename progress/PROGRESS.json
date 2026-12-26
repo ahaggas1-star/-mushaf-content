@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:00:38.131Z",
+  "updated_at": "2026-12-26T06:07:19.252Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       231,
       232
     ],
-    "stage": "writer_ready_for_independent_review",
+    "stage": "independent_review_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -70,7 +70,9 @@
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
-    "additional_source_versions_saved": 1
+    "additional_source_versions_saved": 1,
+    "reviewer_lanes_dispatched": 5,
+    "preflight_format_notes": "85 canonical numbered verses, four rub inside brackets (11:24,41,61,84), zero standalone Basmala/sajda. p224 authoritative sources-v2; reverse to historical v1 via s208/217/221 and appendix removal verified. p226 connected imala and Muslim 1342 verified, detailed independent check requested."
   },
   "pages": [
     {
