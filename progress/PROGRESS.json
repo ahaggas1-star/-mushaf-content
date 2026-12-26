@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:50:27.498Z",
+  "updated_at": "2026-12-26T06:55:25.399Z",
   "total_pages": 604,
-  "automated_final_check_passed": 230,
+  "automated_final_check_passed": 232,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 368,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 4,
-    "final_reports_saved": 4,
+    "final_pass": 6,
+    "final_reports_saved": 7,
     "writer_lanes_dispatched": 5,
     "additional_source_versions_saved": 1,
     "reviewer_lanes_dispatched": 5,
@@ -99,7 +99,10 @@
         232
       ]
     ],
-    "alternate_closure_lane": "6b2e822f-afd8-83eb-a3e8-60957671c804 for p223/224"
+    "alternate_closure_lane": "6b2e822f-afd8-83eb-a3e8-60957671c804 for p223/224",
+    "final_revise_pages": [
+      227
+    ]
   },
   "pages": [
     {
@@ -3362,7 +3365,7 @@
     },
     {
       "page": 223,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3370,12 +3373,13 @@
         "pages/p0223/sources-v1.md",
         "pages/p0223/independent-review-v1.md",
         "pages/p0223/reviewed-v2.md",
-        "pages/p0223/verification-v2.md"
+        "pages/p0223/verification-v2.md",
+        "pages/p0223/final-check.md"
       ]
     },
     {
       "page": 224,
-      "status": "closure_in_progress",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3384,10 +3388,10 @@
         "pages/p0224/sources-v2.md",
         "pages/p0224/independent-review-v1.md",
         "pages/p0224/reviewed-v2.md",
-        "pages/p0224/verification-v2.md"
+        "pages/p0224/verification-v2.md",
+        "pages/p0224/final-check.md"
       ],
-      "authoritative_sources": "pages/p0224/sources-v2.md",
-      "stage": "closure_awaiting_final_check"
+      "authoritative_sources": "pages/p0224/sources-v2.md"
     },
     {
       "page": 225,
@@ -3428,10 +3432,12 @@
         "pages/p0227/independent-review-v1.md",
         "pages/p0227/reviewed-v2.md",
         "pages/p0227/verification-v2.md",
-        "pages/p0227/verification-v3.md"
+        "pages/p0227/verification-v3.md",
+        "pages/p0227/final-check.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
-      "authoritative_verification": "pages/p0227/verification-v3.md"
+      "authoritative_verification": "pages/p0227/verification-v3.md",
+      "stage": "supplemental_closure_awaiting_final_check"
     },
     {
       "page": 228,
