@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:05:29.751Z",
+  "updated_at": "2026-12-26T04:06:20.903Z",
   "total_pages": 604,
   "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       211,
       212
     ],
-    "stage": "independent_review_ready_for_closure",
+    "stage": "closure_dispatch_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -71,7 +71,8 @@
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
     "reviewer_lanes_dispatched": 5,
-    "preflight_format_notes": "63 actual numbered verses (48 standard, 1 with rub outside brackets p206 9:122, 14 bold unbracketed p209/210); all 4 rub and one unnumbered Basmala present. Reviewer instructed to specify canonical wrapper corrections and verify p209/210 richness against original."
+    "preflight_format_notes": "63 actual numbered verses (48 standard, 1 with rub outside brackets p206 9:122, 14 bold unbracketed p209/210); all 4 rub and one unnumbered Basmala present. Reviewer instructed to specify canonical wrapper corrections and verify p209/210 richness against original.",
+    "additional_draft_versions_saved": 2
   },
   "pages": [
     {
@@ -3114,8 +3115,11 @@
       "files": [
         "pages/p0209/draft-v1.md",
         "pages/p0209/sources-v1.md",
-        "pages/p0209/independent-review-v1.md"
-      ]
+        "pages/p0209/independent-review-v1.md",
+        "pages/p0209/draft-v2.md"
+      ],
+      "authoritative_draft": "pages/p0209/draft-v2.md",
+      "draft_version_note": "نسخة الكاتب المحدثة داخل Library بعد حفظ v1 التاريخية؛ التحقيق المستقل وسجل المصادر يستندان لهذه النسخة، لا تستبدل التاريخية."
     },
     {
       "page": 210,
@@ -3125,8 +3129,11 @@
       "files": [
         "pages/p0210/draft-v1.md",
         "pages/p0210/sources-v1.md",
-        "pages/p0210/independent-review-v1.md"
-      ]
+        "pages/p0210/independent-review-v1.md",
+        "pages/p0210/draft-v2.md"
+      ],
+      "authoritative_draft": "pages/p0210/draft-v2.md",
+      "draft_version_note": "نسخة الكاتب المحدثة داخل Library بعد حفظ v1 التاريخية؛ التحقيق المستقل وسجل المصادر يستندان لهذه النسخة، لا تستبدل التاريخية."
     },
     {
       "page": 211,
