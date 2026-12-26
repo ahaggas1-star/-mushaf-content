@@ -22,7 +22,7 @@
       322,
       323
     ],
-    "stage": "independent_review",
+    "stage": "writer_closure",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -63,7 +63,7 @@
     "scope_notes": "Taha 20:38–135; Anbiya 21:1–24. Rub 20:55,20:83,20:111; no sajda. Arabic unnumbered Basmala before 21:1 (Nahfaz p322). Preserve verified historical context and established causes of revelation, distinction from author examples; no invented story; exact connected text, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T16:10:49.311Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 8,
+    "independent_reports_saved": 10,
     "closure_files_saved": 16,
     "final_pass": 6,
     "final_reports_saved": 6,
@@ -4923,9 +4923,11 @@
       "published": false,
       "files": [
         "pages/p0314/draft-v1.md",
-        "pages/p0314/sources-v1.md"
+        "pages/p0314/sources-v1.md",
+        "pages/p0314/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 315,
@@ -4934,9 +4936,11 @@
       "published": false,
       "files": [
         "pages/p0315/draft-v1.md",
-        "pages/p0315/sources-v1.md"
+        "pages/p0315/sources-v1.md",
+        "pages/p0315/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 316,
