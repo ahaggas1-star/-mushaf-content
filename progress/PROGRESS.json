@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:29:32.975Z",
+  "updated_at": "2026-12-26T06:32:27.356Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 13,
+    "closure_files_saved": 16,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -3388,7 +3388,7 @@
     },
     {
       "page": 227,
-      "status": "closure_correction_required",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3396,13 +3396,15 @@
         "pages/p0227/sources-v1.md",
         "pages/p0227/independent-review-v1.md",
         "pages/p0227/reviewed-v2.md",
-        "pages/p0227/verification-v2.md"
+        "pages/p0227/verification-v2.md",
+        "pages/p0227/verification-v3.md"
       ],
-      "verification_note": "verification-v2 archived historical only: erroneous page 224 source prefix, not valid for final check; require verification-v3 with own sources-v1 prefix."
+      "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
+      "authoritative_verification": "pages/p0227/verification-v3.md"
     },
     {
       "page": 228,
-      "status": "closure_correction_required",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3410,9 +3412,11 @@
         "pages/p0228/sources-v1.md",
         "pages/p0228/independent-review-v1.md",
         "pages/p0228/reviewed-v2.md",
-        "pages/p0228/verification-v2.md"
+        "pages/p0228/verification-v2.md",
+        "pages/p0228/verification-v3.md"
       ],
-      "verification_note": "verification-v2 archived historical only: erroneous page 224 source prefix, not valid for final check; require verification-v3 with own sources-v1 prefix."
+      "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
+      "authoritative_verification": "pages/p0228/verification-v3.md"
     },
     {
       "page": 229,
@@ -3456,7 +3460,7 @@
     },
     {
       "page": 232,
-      "status": "closure_correction_required",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3464,9 +3468,11 @@
         "pages/p0232/sources-v1.md",
         "pages/p0232/independent-review-v1.md",
         "pages/p0232/verification-v2.md",
-        "pages/p0232/reviewed-v2.md"
+        "pages/p0232/reviewed-v2.md",
+        "pages/p0232/verification-v3.md"
       ],
-      "verification_note": "verification-v2 historical; appendix repeats reversed meaning after explicit correction. Require v3 with single corrected appendix statement and unchanged source prefix."
+      "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
+      "authoritative_verification": "pages/p0232/verification-v3.md"
     },
     {
       "page": 233,
