@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T03:30:32.321Z",
+  "updated_at": "2026-12-26T03:35:34.544Z",
   "total_pages": 604,
   "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
-  "not_started": 392,
+  "not_started": 390,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 63,
     "scope_notes": "At-Tawbah 9:100–129 and Yunus 10:1–33; one unnumbered Basmala before 10:1, no sajda; rub 9:111, 9:122, 10:11, 10:26; historical context and repentance, no contemporary individual verdict or operational guidance, no forced scientific interpretation.",
     "started_at": "2026-12-26T03:16:50.018Z",
-    "draft_files_saved": 11,
+    "draft_files_saved": 14,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -3094,17 +3094,21 @@
     },
     {
       "page": 209,
-      "status": "not_started",
+      "status": "draft_in_progress",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0209/draft-v1.md"
+      ]
     },
     {
       "page": 210,
-      "status": "not_started",
+      "status": "draft_in_progress",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0210/draft-v1.md"
+      ]
     },
     {
       "page": 211,
@@ -3118,11 +3122,12 @@
     },
     {
       "page": 212,
-      "status": "draft_in_progress",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0212/draft-v1.md"
+        "pages/p0212/draft-v1.md",
+        "pages/p0212/sources-v1.md"
       ]
     },
     {
