@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:57:57.796Z",
+  "updated_at": "2026-12-26T07:00:44.294Z",
   "total_pages": 604,
-  "automated_final_check_passed": 232,
+  "automated_final_check_passed": 233,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 368,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 6,
-    "final_reports_saved": 8,
+    "final_pass": 7,
+    "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "additional_source_versions_saved": 1,
     "reviewer_lanes_dispatched": 5,
@@ -102,11 +102,13 @@
     "alternate_closure_lane": "6b2e822f-afd8-83eb-a3e8-60957671c804 for p223/224",
     "final_revise_pages": [
       227,
-      228
+      228,
+      230
     ],
     "final_supplemental_closure_dispatched": [
       227
-    ]
+    ],
+    "final_supplemental_closure_files_saved": 1
   },
   "pages": [
     {
@@ -3437,7 +3439,8 @@
         "pages/p0227/reviewed-v2.md",
         "pages/p0227/verification-v2.md",
         "pages/p0227/verification-v3.md",
-        "pages/p0227/final-check.md"
+        "pages/p0227/final-check.md",
+        "pages/p0227/reviewed-v3.md"
       ],
       "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
       "authoritative_verification": "pages/p0227/verification-v3.md",
@@ -3463,7 +3466,7 @@
     },
     {
       "page": 229,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3471,7 +3474,8 @@
         "pages/p0229/sources-v1.md",
         "pages/p0229/independent-review-v1.md",
         "pages/p0229/reviewed-v2.md",
-        "pages/p0229/verification-v2.md"
+        "pages/p0229/verification-v2.md",
+        "pages/p0229/final-check.md"
       ],
       "independent_decision": "Revise: M229-X01 and X02 excerpt glyphs only"
     },
@@ -3485,8 +3489,10 @@
         "pages/p0230/sources-v1.md",
         "pages/p0230/independent-review-v1.md",
         "pages/p0230/reviewed-v2.md",
-        "pages/p0230/verification-v2.md"
-      ]
+        "pages/p0230/verification-v2.md",
+        "pages/p0230/final-check.md"
+      ],
+      "stage": "supplemental_closure_awaiting_final_check"
     },
     {
       "page": 231,
