@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:37:34.916Z",
+  "updated_at": "2026-12-26T09:39:32.033Z",
   "total_pages": 604,
   "automated_final_check_passed": 252,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       252,
       253
     ],
-    "stage": "review_closure_and_final_check_in_progress",
+    "stage": "final_check_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -162,7 +162,8 @@
       "244/245": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "246/247": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
       "248/249": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "250/251": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "250/251": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "252/253": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
     },
     "final_confirmed_pairs": [
       [
@@ -180,6 +181,10 @@
       [
         250,
         251
+      ],
+      [
+        252,
+        253
       ]
     ]
   },
