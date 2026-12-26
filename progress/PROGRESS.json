@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:06:20.903Z",
+  "updated_at": "2026-12-26T04:12:51.335Z",
   "total_pages": 604,
   "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       211,
       212
     ],
-    "stage": "closure_dispatch_in_progress",
+    "stage": "closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -72,7 +72,14 @@
     "writer_lanes_dispatched": 5,
     "reviewer_lanes_dispatched": 5,
     "preflight_format_notes": "63 actual numbered verses (48 standard, 1 with rub outside brackets p206 9:122, 14 bold unbracketed p209/210); all 4 rub and one unnumbered Basmala present. Reviewer instructed to specify canonical wrapper corrections and verify p209/210 richness against original.",
-    "additional_draft_versions_saved": 2
+    "additional_draft_versions_saved": 2,
+    "closure_lanes_dispatched": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
   },
   "pages": [
     {
