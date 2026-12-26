@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:20:31.060Z",
+  "updated_at": "2026-12-26T16:21:29.558Z",
   "total_pages": 604,
   "automated_final_check_passed": 316,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 288,
+  "draft_awaiting_independent_review": 1,
+  "not_started": 287,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 122,
     "scope_notes": "Taha 20:38–135; Anbiya 21:1–24. Rub 20:55,20:83,20:111; no sajda. Arabic unnumbered Basmala before 21:1 (Nahfaz p322). Preserve verified historical context and established causes of revelation, distinction from author examples; no invented story; exact connected text, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T16:10:49.311Z",
-    "draft_files_saved": 2,
+    "draft_files_saved": 4,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4844,13 +4844,14 @@
     },
     {
       "page": 314,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0314/draft-v1.md"
+        "pages/p0314/draft-v1.md",
+        "pages/p0314/sources-v1.md"
       ],
-      "stage": "draft_saved_sources_pending"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 315,
@@ -4865,8 +4866,10 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0316/draft-v1.md"
+      ],
+      "stage": "draft_saved_sources_pending"
     },
     {
       "page": 317,
