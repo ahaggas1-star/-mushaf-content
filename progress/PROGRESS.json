@@ -1,87 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T04:35:30.854Z",
+  "updated_at": "2026-12-26T04:40:52.089Z",
   "total_pages": 604,
-  "automated_final_check_passed": 215,
+  "automated_final_check_passed": 216,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 388,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-021",
-    "pages": [
-      203,
-      204,
-      205,
-      206,
-      207,
-      208,
-      209,
-      210,
-      211,
-      212
-    ],
-    "stage": "final_check_in_progress",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e8205-a418-83ed-8bf6-c21512fae309",
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
-    ],
-    "lane_pages": [
-      [
-        203,
-        204
-      ],
-      [
-        205,
-        206
-      ],
-      [
-        207,
-        208
-      ],
-      [
-        209,
-        210
-      ],
-      [
-        211,
-        212
-      ]
-    ],
-    "expected_numbered_verses": 63,
-    "scope_notes": "At-Tawbah 9:100–129 and Yunus 10:1–33; one unnumbered Basmala before 10:1, no sajda; rub 9:111, 9:122, 10:11, 10:26; historical context and repentance, no contemporary individual verdict or operational guidance, no forced scientific interpretation.",
-    "started_at": "2026-12-26T03:16:50.018Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 9,
-    "final_reports_saved": 9,
-    "writer_lanes_dispatched": 5,
-    "reviewer_lanes_dispatched": 5,
-    "preflight_format_notes": "63 actual numbered verses (48 standard, 1 with rub outside brackets p206 9:122, 14 bold unbracketed p209/210); all 4 rub and one unnumbered Basmala present. Reviewer instructed to specify canonical wrapper corrections and verify p209/210 richness against original.",
-    "additional_draft_versions_saved": 2,
-    "closure_lanes_dispatched": [
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
-    "final_lanes_dispatched": 5
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -3056,11 +2983,11 @@
       "published": false,
       "files": [
         "pages/p0203/draft-v1.md",
-        "pages/p0203/sources-v1.md",
+        "pages/p0203/final-check.md",
         "pages/p0203/independent-review-v1.md",
         "pages/p0203/reviewed-v2.md",
-        "pages/p0203/verification-v2.md",
-        "pages/p0203/final-check.md"
+        "pages/p0203/sources-v1.md",
+        "pages/p0203/verification-v2.md"
       ]
     },
     {
@@ -3070,11 +2997,11 @@
       "published": false,
       "files": [
         "pages/p0204/draft-v1.md",
-        "pages/p0204/sources-v1.md",
+        "pages/p0204/final-check.md",
         "pages/p0204/independent-review-v1.md",
         "pages/p0204/reviewed-v2.md",
-        "pages/p0204/verification-v2.md",
-        "pages/p0204/final-check.md"
+        "pages/p0204/sources-v1.md",
+        "pages/p0204/verification-v2.md"
       ]
     },
     {
@@ -3084,11 +3011,11 @@
       "published": false,
       "files": [
         "pages/p0205/draft-v1.md",
-        "pages/p0205/sources-v1.md",
+        "pages/p0205/final-check.md",
         "pages/p0205/independent-review-v1.md",
         "pages/p0205/reviewed-v2.md",
-        "pages/p0205/verification-v2.md",
-        "pages/p0205/final-check.md"
+        "pages/p0205/sources-v1.md",
+        "pages/p0205/verification-v2.md"
       ]
     },
     {
@@ -3098,11 +3025,11 @@
       "published": false,
       "files": [
         "pages/p0206/draft-v1.md",
-        "pages/p0206/sources-v1.md",
+        "pages/p0206/final-check.md",
         "pages/p0206/independent-review-v1.md",
         "pages/p0206/reviewed-v2.md",
-        "pages/p0206/verification-v2.md",
-        "pages/p0206/final-check.md"
+        "pages/p0206/sources-v1.md",
+        "pages/p0206/verification-v2.md"
       ]
     },
     {
@@ -3111,12 +3038,12 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0207/sources-v1.md",
         "pages/p0207/draft-v1.md",
+        "pages/p0207/final-check.md",
         "pages/p0207/independent-review-v1.md",
         "pages/p0207/reviewed-v2.md",
-        "pages/p0207/verification-v2.md",
-        "pages/p0207/final-check.md"
+        "pages/p0207/sources-v1.md",
+        "pages/p0207/verification-v2.md"
       ]
     },
     {
@@ -3125,12 +3052,12 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0208/sources-v1.md",
         "pages/p0208/draft-v1.md",
+        "pages/p0208/final-check.md",
         "pages/p0208/independent-review-v1.md",
         "pages/p0208/reviewed-v2.md",
-        "pages/p0208/verification-v2.md",
-        "pages/p0208/final-check.md"
+        "pages/p0208/sources-v1.md",
+        "pages/p0208/verification-v2.md"
       ]
     },
     {
@@ -3140,27 +3067,28 @@
       "published": false,
       "files": [
         "pages/p0209/draft-v1.md",
-        "pages/p0209/sources-v1.md",
-        "pages/p0209/independent-review-v1.md",
         "pages/p0209/draft-v2.md",
+        "pages/p0209/final-check.md",
+        "pages/p0209/independent-review-v1.md",
         "pages/p0209/reviewed-v2.md",
-        "pages/p0209/verification-v2.md",
-        "pages/p0209/final-check.md"
+        "pages/p0209/sources-v1.md",
+        "pages/p0209/verification-v2.md"
       ],
       "authoritative_draft": "pages/p0209/draft-v2.md",
       "draft_version_note": "نسخة الكاتب المحدثة داخل Library بعد حفظ v1 التاريخية؛ التحقيق المستقل وسجل المصادر يستندان لهذه النسخة، لا تستبدل التاريخية."
     },
     {
       "page": 210,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0210/draft-v1.md",
-        "pages/p0210/sources-v1.md",
-        "pages/p0210/independent-review-v1.md",
         "pages/p0210/draft-v2.md",
+        "pages/p0210/final-check.md",
+        "pages/p0210/independent-review-v1.md",
         "pages/p0210/reviewed-v2.md",
+        "pages/p0210/sources-v1.md",
         "pages/p0210/verification-v2.md"
       ],
       "authoritative_draft": "pages/p0210/draft-v2.md",
@@ -3173,11 +3101,11 @@
       "published": false,
       "files": [
         "pages/p0211/draft-v1.md",
-        "pages/p0211/sources-v1.md",
+        "pages/p0211/final-check.md",
         "pages/p0211/independent-review-v1.md",
         "pages/p0211/reviewed-v2.md",
-        "pages/p0211/verification-v2.md",
-        "pages/p0211/final-check.md"
+        "pages/p0211/sources-v1.md",
+        "pages/p0211/verification-v2.md"
       ]
     },
     {
@@ -3187,11 +3115,11 @@
       "published": false,
       "files": [
         "pages/p0212/draft-v1.md",
-        "pages/p0212/sources-v1.md",
+        "pages/p0212/final-check.md",
         "pages/p0212/independent-review-v1.md",
         "pages/p0212/reviewed-v2.md",
-        "pages/p0212/verification-v2.md",
-        "pages/p0212/final-check.md"
+        "pages/p0212/sources-v1.md",
+        "pages/p0212/verification-v2.md"
       ]
     },
     {
