@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T05:30:35.127Z",
+  "updated_at": "2026-12-26T05:37:25.791Z",
   "total_pages": 604,
   "automated_final_check_passed": 216,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       221,
       222
     ],
-    "stage": "closure_ready_for_final_check",
+    "stage": "final_check_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -73,7 +73,8 @@
     "additional_draft_versions_saved": 2,
     "reviewer_lanes_dispatched": 5,
     "preflight_format_notes": "88 canonical numbered verses with correct sequence, four rub inside brackets, one unnumbered Basmala p221, no sajda. p213 and p219 authoritative v2, previous v1 preserved and reviewer instructed.",
-    "closure_lanes_dispatched": 5
+    "closure_lanes_dispatched": 5,
+    "final_lanes_dispatched": 5
   },
   "pages": [
     {
