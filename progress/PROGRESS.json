@@ -155,7 +155,8 @@
     "final_assignment": {
       "316/317": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "318/319": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "320/321": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+      "320/321": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "322/323": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     },
     "final_confirmed_pairs": [
       [
@@ -169,10 +170,14 @@
       [
         320,
         321
+      ],
+      [
+        322,
+        323
       ]
     ],
     "reviewer_retry": {
-      "314/315": "First submitted task was not present in project thread after reload and produced no files; resubmitted once; visible prompt and Stop at GPT-6 Extra High 2026-12-26T16:47Z.; second prompt missing on reload with no reports at 17:06 UTC; reassigned to idle existing project lane 6b2f7d74 after p318/319 finals completed; actual prompt and Stop confirmed at GPT-6 Extra High."
+      "314/315": "First submitted task was not present in project thread after reload and produced no files; resubmitted once; visible prompt and Stop at GPT-6 Extra High 2026-12-26T16:47Z.; second prompt missing on reload with no reports at 17:06 UTC; reassigned to idle existing project lane 6b2f7d74 after p318/319 finals completed; actual prompt and Stop confirmed at GPT-6 Extra High. Reopened lane at 17:12 UTC; prompt persisted, Stop and 6 Extra High, active research/verification visible."
     }
   },
   "pages": [
@@ -5041,7 +5046,7 @@
         "pages/p0322/reviewed-v2.md",
         "pages/p0322/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5056,7 +5061,7 @@
         "pages/p0323/reviewed-v2.md",
         "pages/p0323/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
