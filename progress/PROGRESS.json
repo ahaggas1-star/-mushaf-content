@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:36:17.816Z",
+  "updated_at": "2026-12-26T13:36:38.147Z",
   "total_pages": 604,
   "automated_final_check_passed": 286,
   "calibration_to_revisit": 0,
@@ -63,8 +63,8 @@
     "scope_notes": "Isra 17:18–111; Kahf 18:1–4. Rub 17:23,17:50,17:70,17:99; sajda 17:109 U+06E9, standalone Arabic Basmala between 17:111 and 18:1 Nahfaz page293 lines56/84. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T13:02:02.585Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 9,
-    "closure_files_saved": 6,
+    "independent_reports_saved": 10,
+    "closure_files_saved": 9,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -4461,7 +4461,8 @@
       "files": [
         "pages/p0287/draft-v1.md",
         "pages/p0287/sources-v1.md",
-        "pages/p0287/independent-review-v1.md"
+        "pages/p0287/independent-review-v1.md",
+        "pages/p0287/reviewed-v2.md"
       ],
       "stage": "writer_closure_in_progress",
       "independent_review": "Pass"
@@ -4474,9 +4475,11 @@
       "files": [
         "pages/p0288/draft-v1.md",
         "pages/p0288/sources-v1.md",
-        "pages/p0288/independent-review-v1.md"
+        "pages/p0288/independent-review-v1.md",
+        "pages/p0288/reviewed-v2.md",
+        "pages/p0288/verification-v2.md"
       ],
-      "stage": "writer_closure_in_progress",
+      "stage": "writer_closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -4538,9 +4541,11 @@
       "published": false,
       "files": [
         "pages/p0293/draft-v1.md",
-        "pages/p0293/sources-v1.md"
+        "pages/p0293/sources-v1.md",
+        "pages/p0293/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_pass_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 294,
