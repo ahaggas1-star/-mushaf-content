@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T02:11:05.515Z",
+  "updated_at": "2026-12-26T02:15:31.184Z",
   "total_pages": 604,
   "automated_final_check_passed": 196,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
-  "not_started": 400,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 398,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       201,
       202
     ],
-    "stage": "writer_in_progress",
+    "stage": "writer_drafts_complete",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -64,7 +64,7 @@
     "expected_numbered_verses": 63,
     "scope_notes": "At-Tawbah 9:37–99; no new basmala or sajda; rub 9:46,60,75,93. Historical Tabuk and Hijra context, no operational content, no contemporary group generalization or individual religious verdict; 9:60 Islamic sources and no personalized zakat fatwa; 9:75–77 assess weak Tha'laba report.",
     "started_at": "2026-12-26T02:01:51.122Z",
-    "draft_files_saved": 12,
+    "draft_files_saved": 20,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -2899,11 +2899,12 @@
     },
     {
       "page": 194,
-      "status": "writer_draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0194/draft-v1.md"
+        "pages/p0194/draft-v1.md",
+        "pages/p0194/sources-v1.md"
       ]
     },
     {
@@ -2918,10 +2919,13 @@
     },
     {
       "page": 196,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0196/draft-v1.md",
+        "pages/p0196/sources-v1.md"
+      ]
     },
     {
       "page": 197,
@@ -2935,11 +2939,12 @@
     },
     {
       "page": 198,
-      "status": "writer_draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0198/draft-v1.md"
+        "pages/p0198/draft-v1.md",
+        "pages/p0198/sources-v1.md"
       ]
     },
     {
@@ -2954,28 +2959,33 @@
     },
     {
       "page": 200,
-      "status": "writer_draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0200/draft-v1.md"
+        "pages/p0200/draft-v1.md",
+        "pages/p0200/sources-v1.md"
       ]
     },
     {
       "page": 201,
-      "status": "writer_draft_partially_saved",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0201/draft-v1.md"
+        "pages/p0201/draft-v1.md",
+        "pages/p0201/sources-v1.md"
       ]
     },
     {
       "page": 202,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0202/draft-v1.md",
+        "pages/p0202/sources-v1.md"
+      ]
     },
     {
       "page": 203,
