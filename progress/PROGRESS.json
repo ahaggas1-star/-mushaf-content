@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:55:26.094Z",
+  "updated_at": "2026-12-26T09:58:21.251Z",
   "total_pages": 604,
   "automated_final_check_passed": 256,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
-  "not_started": 344,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 340,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       262,
       263
     ],
-    "stage": "writer_dispatch_in_progress",
+    "stage": "writer_and_independent_review_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -61,12 +61,12 @@
     "expected_numbered_verses": 92,
     "scope_notes": "Ra'd 13:35–43, Ibrahim 14:1–52, Hijr 15:1–31. Three rub 13:35, 14:10, 14:28. Two unnumbered Basmalas 14:1 and 15:1; no sajda. Preserve religious evidence and natural Saudi white register; no speculative science, individual judgment, therapy or guarantees. All production inside existing project and no publication.",
     "started_at": "2026-12-26T09:46:37.425Z",
-    "draft_files_saved": 7,
+    "draft_files_saved": 15,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 4,
+    "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
         254,
@@ -83,23 +83,30 @@
       [
         260,
         261
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         262,
         263
       ]
     ],
+    "pending_writer_pairs": [],
     "writer_assignment": {
       "254/255": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "256/257": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "258/259": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "260/261": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "260/261": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "262/263": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
     },
-    "reviewers_confirmed_pairs": [],
-    "reviewer_lanes_dispatched": 0,
-    "reviewer_assignment": {},
+    "reviewers_confirmed_pairs": [
+      [
+        254,
+        255
+      ]
+    ],
+    "reviewer_lanes_dispatched": 1,
+    "reviewer_assignment": {
+      "254/255": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+    },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
@@ -3908,37 +3915,53 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0257/draft-v1.md"
+        "pages/p0257/draft-v1.md",
+        "pages/p0257/sources-v1.md"
+      ],
+      "stage": "writer_complete"
+    },
+    {
+      "page": 258,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0258/sources-v1.md",
+        "pages/p0258/draft-v1.md"
+      ],
+      "stage": "writer_complete"
+    },
+    {
+      "page": 259,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0259/draft-v1.md"
       ],
       "stage": "writer_partial"
     },
     {
-      "page": 258,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 259,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
       "page": 260,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0260/sources-v1.md",
+        "pages/p0260/draft-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 261,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0261/sources-v1.md",
+        "pages/p0261/draft-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 262,
