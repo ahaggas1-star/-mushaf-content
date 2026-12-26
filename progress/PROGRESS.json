@@ -131,7 +131,8 @@
     "closure_assignment": {
       "316/317": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "318/319": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "320/321": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "320/321": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "322/323": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
     "closure_confirmed_pairs": [
       [
@@ -145,10 +146,31 @@
       [
         320,
         321
+      ],
+      [
+        322,
+        323
       ]
     ],
-    "final_assignment": {},
-    "final_confirmed_pairs": [],
+    "final_assignment": {
+      "316/317": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "318/319": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "320/321": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+    },
+    "final_confirmed_pairs": [
+      [
+        316,
+        317
+      ],
+      [
+        318,
+        319
+      ],
+      [
+        320,
+        321
+      ]
+    ],
     "reviewer_retry": {
       "314/315": "First submitted task was not present in project thread after reload and produced no files; resubmitted once; visible prompt and Stop at GPT-6 Extra High 2026-12-26T16:47Z."
     }
@@ -4923,7 +4945,7 @@
         "pages/p0316/reviewed-v2.md",
         "pages/p0316/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4938,7 +4960,7 @@
         "pages/p0317/reviewed-v2.md",
         "pages/p0317/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -4953,7 +4975,7 @@
         "pages/p0318/reviewed-v2.md",
         "pages/p0318/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -4968,7 +4990,7 @@
         "pages/p0319/reviewed-v2.md",
         "pages/p0319/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -4983,7 +5005,7 @@
         "pages/p0320/reviewed-v2.md",
         "pages/p0320/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -4998,7 +5020,7 @@
         "pages/p0321/reviewed-v2.md",
         "pages/p0321/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5011,7 +5033,7 @@
         "pages/p0322/sources-v1.md",
         "pages/p0322/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -5024,7 +5046,7 @@
         "pages/p0323/sources-v1.md",
         "pages/p0323/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
