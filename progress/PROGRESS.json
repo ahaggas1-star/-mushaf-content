@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:49:49.151Z",
+  "updated_at": "2026-12-26T12:50:26.196Z",
   "total_pages": 604,
-  "automated_final_check_passed": 276,
+  "automated_final_check_passed": 277,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 9,
   "not_started": 318,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,9 +64,9 @@
     "started_at": "2026-12-26T12:06:44.259Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 16,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "closure_files_saved": 20,
+    "final_pass": 1,
+    "final_reports_saved": 1,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -4277,7 +4277,7 @@
     },
     {
       "page": 274,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_check_passed",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4285,10 +4285,12 @@
         "pages/p0274/sources-v1.md",
         "pages/p0274/independent-review-v1.md",
         "pages/p0274/reviewed-v2.md",
-        "pages/p0274/verification-v2.md"
+        "pages/p0274/verification-v2.md",
+        "pages/p0274/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "stage": "automated_final_check_passed",
+      "independent_review": "Pass",
+      "final_check": "Pass"
     },
     {
       "page": 275,
@@ -4403,9 +4405,11 @@
       "files": [
         "pages/p0282/draft-v1.md",
         "pages/p0282/sources-v1.md",
-        "pages/p0282/independent-review-v1.md"
+        "pages/p0282/independent-review-v1.md",
+        "pages/p0282/reviewed-v2.md",
+        "pages/p0282/verification-v2.md"
       ],
-      "stage": "writer_closure_in_progress",
+      "stage": "writer_closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -4416,9 +4420,11 @@
       "files": [
         "pages/p0283/draft-v1.md",
         "pages/p0283/sources-v1.md",
-        "pages/p0283/independent-review-v1.md"
+        "pages/p0283/independent-review-v1.md",
+        "pages/p0283/reviewed-v2.md",
+        "pages/p0283/verification-v2.md"
       ],
-      "stage": "writer_closure_in_progress",
+      "stage": "writer_closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
