@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 366,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
-  "not_started": 230,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 228,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       373,
       374
     ],
-    "stage": "writing",
+    "stage": "independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -60,8 +60,8 @@
     "expected_numbered_verses": 207,
     "scope_notes": "Al-Furqan 25:44–67; p366 already final checked in sample calibration, do not overwrite. Al-Shu'ara 26:1–183. Rub 25:53,26:52,26:111,26:181; sajda 25:60; standalone basmala p367 before 26:1 (Nahfaz p367). Preserve every numbered verse, original narrative context, established asbab, exact reader footer. No publication or human approval.",
     "started_at": "2026-12-26T23:00:49.499Z",
-    "draft_files_saved": 17,
-    "independent_reports_saved": 5,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 6,
     "closure_files_saved": 4,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -5748,9 +5748,11 @@
       "published": false,
       "files": [
         "pages/p0368/draft-v1.md",
-        "pages/p0368/sources-v1.md"
+        "pages/p0368/sources-v1.md",
+        "pages/p0368/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 369,
@@ -5802,19 +5804,25 @@
     },
     {
       "page": 373,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0373/draft-v1.md"
-      ]
+        "pages/p0373/draft-v1.md",
+        "pages/p0373/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 374,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0374/draft-v1.md",
+        "pages/p0374/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 375,
