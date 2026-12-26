@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:07:45.590Z",
+  "updated_at": "2026-12-26T06:10:30.055Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 5,
   "not_started": 368,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,7 +65,7 @@
     "scope_notes": "Hud 11:13–97; rub 11:24, 11:41, 11:61, 11:84; no sajda or new unnumbered Basmala (11:41 phrase part of verse). Stories of Noah, Hud, Salih, Ibrahim, Lut, Shuayb within historical context; no unsupported details, individual judgment or operational instruction. Honest trade and moral lessons contextualized.",
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 2,
+    "independent_reports_saved": 5,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -3346,13 +3346,14 @@
     },
     {
       "page": 224,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0224/draft-v1.md",
         "pages/p0224/sources-v1.md",
-        "pages/p0224/sources-v2.md"
+        "pages/p0224/sources-v2.md",
+        "pages/p0224/independent-review-v1.md"
       ],
       "authoritative_sources": "pages/p0224/sources-v2.md"
     },
@@ -3369,22 +3370,24 @@
     },
     {
       "page": 226,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0226/draft-v1.md",
-        "pages/p0226/sources-v1.md"
+        "pages/p0226/sources-v1.md",
+        "pages/p0226/independent-review-v1.md"
       ]
     },
     {
       "page": 227,
-      "status": "draft_awaiting_independent_review",
+      "status": "independent_review_saved",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0227/draft-v1.md",
-        "pages/p0227/sources-v1.md"
+        "pages/p0227/sources-v1.md",
+        "pages/p0227/independent-review-v1.md"
       ]
     },
     {
