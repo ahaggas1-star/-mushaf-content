@@ -1,191 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T10:37:30.146Z",
+  "updated_at": "2026-12-26T10:40:50.188Z",
   "total_pages": 604,
-  "automated_final_check_passed": 265,
+  "automated_final_check_passed": 266,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 0,
   "not_started": 338,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-026",
-    "pages": [
-      254,
-      255,
-      256,
-      257,
-      258,
-      259,
-      260,
-      261,
-      262,
-      263
-    ],
-    "stage": "final_check_in_progress",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
-    ],
-    "lane_pages": [
-      [
-        254,
-        255
-      ],
-      [
-        256,
-        257
-      ],
-      [
-        258,
-        259
-      ],
-      [
-        260,
-        261
-      ],
-      [
-        262,
-        263
-      ]
-    ],
-    "expected_numbered_verses": 92,
-    "scope_notes": "Ra'd 13:35–43, Ibrahim 14:1–52, Hijr 15:1–31. Three rub 13:35, 14:10, 14:28. Two unnumbered Basmalas 14:1 and 15:1; no sajda. Preserve religious evidence and natural Saudi white register; no speculative science, individual judgment, therapy or guarantees. All production inside existing project and no publication.",
-    "started_at": "2026-12-26T09:46:37.425Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 9,
-    "final_reports_saved": 9,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
-      [
-        254,
-        255
-      ],
-      [
-        256,
-        257
-      ],
-      [
-        258,
-        259
-      ],
-      [
-        260,
-        261
-      ],
-      [
-        262,
-        263
-      ]
-    ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "254/255": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "256/257": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "258/259": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "260/261": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "262/263": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
-    },
-    "reviewers_confirmed_pairs": [
-      [
-        254,
-        255
-      ],
-      [
-        256,
-        257
-      ],
-      [
-        258,
-        259
-      ],
-      [
-        260,
-        261
-      ],
-      [
-        262,
-        263
-      ]
-    ],
-    "reviewer_lanes_dispatched": 5,
-    "reviewer_assignment": {
-      "254/255": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "256/257": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "258/259": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "260/261": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "262/263": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    },
-    "closure_assignment": {
-      "254/255": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "258/259": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "256/257": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "260/261": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "262/263": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
-    },
-    "closure_confirmed_pairs": [
-      [
-        254,
-        255
-      ],
-      [
-        258,
-        259
-      ],
-      [
-        256,
-        257
-      ],
-      [
-        260,
-        261
-      ],
-      [
-        262,
-        263
-      ]
-    ],
-    "final_assignment": {
-      "254/255": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "258/259": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "256/257": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "260/261": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "262/263": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
-    },
-    "final_confirmed_pairs": [
-      [
-        254,
-        255
-      ],
-      [
-        258,
-        259
-      ],
-      [
-        256,
-        257
-      ],
-      [
-        260,
-        261
-      ],
-      [
-        262,
-        263
-      ]
-    ]
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -4096,7 +3919,7 @@
     },
     {
       "page": 263,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -4104,10 +3927,11 @@
         "pages/p0263/sources-v1.md",
         "pages/p0263/independent-review-v1.md",
         "pages/p0263/reviewed-v2.md",
-        "pages/p0263/verification-v2.md"
+        "pages/p0263/verification-v2.md",
+        "pages/p0263/final-check.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 264,
