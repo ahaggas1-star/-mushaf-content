@@ -1,136 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T07:37:48.098Z",
+  "updated_at": "2026-12-26T07:45:41.420Z",
   "total_pages": 604,
-  "automated_final_check_passed": 235,
+  "automated_final_check_passed": 236,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 368,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-023",
-    "pages": [
-      223,
-      224,
-      225,
-      226,
-      227,
-      228,
-      229,
-      230,
-      231,
-      232
-    ],
-    "stage": "second_supplemental_final_check_in_progress",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e8205-a418-83ed-8bf6-c21512fae309",
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
-    ],
-    "lane_pages": [
-      [
-        223,
-        224
-      ],
-      [
-        225,
-        226
-      ],
-      [
-        227,
-        228
-      ],
-      [
-        229,
-        230
-      ],
-      [
-        231,
-        232
-      ]
-    ],
-    "expected_numbered_verses": 85,
-    "scope_notes": "Hud 11:13–97; rub 11:24, 11:41, 11:61, 11:84; no sajda or new unnumbered Basmala (11:41 phrase part of verse). Stories of Noah, Hud, Salih, Ibrahim, Lut, Shuayb within historical context; no unsupported details, individual judgment or operational instruction. Honest trade and moral lessons contextualized.",
-    "started_at": "2026-12-26T05:47:06.557Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 9,
-    "final_reports_saved": 10,
-    "writer_lanes_dispatched": 5,
-    "additional_source_versions_saved": 1,
-    "reviewer_lanes_dispatched": 5,
-    "preflight_format_notes": "85 canonical numbered verses, four rub inside brackets (11:24,41,61,84), zero standalone Basmala/sajda. p224 authoritative sources-v2; reverse to historical v1 via s208/217/221 and appendix removal verified. p226 connected imala and Muslim 1342 verified, detailed independent check requested.",
-    "closure_lanes_dispatched": 5,
-    "invalid_closure_files_archived": 3,
-    "supplemental_closure_lanes_dispatched": 2,
-    "final_lanes_dispatched": 5,
-    "final_lane_pages": [
-      [
-        223,
-        224
-      ],
-      [
-        225,
-        226
-      ],
-      [
-        227,
-        228
-      ],
-      [
-        229,
-        230
-      ],
-      [
-        231,
-        232
-      ]
-    ],
-    "alternate_closure_lane": "6b2e822f-afd8-83eb-a3e8-60957671c804 for p223/224",
-    "final_revise_pages": [
-      227,
-      228,
-      230
-    ],
-    "final_supplemental_closure_dispatched": [
-      227,
-      228,
-      230
-    ],
-    "final_supplemental_closure_files_saved": 6,
-    "final_supplemental_reviewer_dispatched": [
-      227,
-      228,
-      230
-    ],
-    "final_supplemental_reports_saved": 3,
-    "final_supplemental_pass": 2,
-    "second_supplemental_revise_pages": [
-      227
-    ],
-    "second_supplemental_closure_dispatched": [
-      227
-    ],
-    "second_supplemental_closure_files_saved": 2,
-    "second_supplemental_reviewer_dispatched": [
-      227
-    ],
-    "second_supplemental_reviewer_lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-    "second_supplemental_reviewer_retry_note": "First alternate lane 2 did not retain prompt or response on thread and browser checks; resumed existing original reviewer lane 3, no duplicate output present."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -3450,7 +3328,7 @@
     },
     {
       "page": 227,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3465,11 +3343,13 @@
         "pages/p0227/verification-v4.md",
         "pages/p0227/final-check-v2.md",
         "pages/p0227/reviewed-v4.md",
-        "pages/p0227/verification-v5.md"
+        "pages/p0227/verification-v5.md",
+        "pages/p0227/final-check-v3.md"
       ],
-      "verification_note": "verification-v3 corrected as authority; v2 retained historical, not used for final check.",
-      "authoritative_verification": "pages/p0227/verification-v3.md",
-      "stage": "supplemental_closure_awaiting_final_check"
+      "verification_note": "v2 retained as historical invalid prefix; v3 corrected prefix, v4 and v5 append subsequent checks; v5 authoritative.",
+      "authoritative_verification": "pages/p0227/verification-v5.md",
+      "authoritative_reviewed": "pages/p0227/reviewed-v4.md",
+      "authoritative_final_check": "pages/p0227/final-check-v3.md"
     },
     {
       "page": 228,
