@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T11:05:30.098Z",
+  "updated_at": "2026-12-26T11:06:17.015Z",
   "total_pages": 604,
   "automated_final_check_passed": 266,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
-  "not_started": 330,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 328,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       272,
       273
     ],
-    "stage": "writer_and_review_in_progress",
+    "stage": "review_and_closure_in_progress",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -61,9 +61,9 @@
     "expected_numbered_verses": 132,
     "scope_notes": "Hijr 15:32–99, Nahl16:1–64. Rub 15:49,16:30,16:51; sajda 16:50; standalone unnumbered Basmala before 16:1. Preserve exact text, Sunni sources, religious depth and Saudi white register, no speculation or individual judgment. All production inside existing project and unpublished.",
     "started_at": "2026-12-26T10:41:28.450Z",
-    "draft_files_saved": 17,
-    "independent_reports_saved": 2,
-    "closure_files_saved": 0,
+    "draft_files_saved": 21,
+    "independent_reports_saved": 6,
+    "closure_files_saved": 1,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -4067,9 +4067,10 @@
         "pages/p0264/draft-v1.md",
         "pages/p0264/sources-v1.md",
         "pages/p0264/draft-v2.md",
-        "pages/p0264/independent-review-v1.md"
+        "pages/p0264/independent-review-v1.md",
+        "pages/p0264/reviewed-v2.md"
       ],
-      "stage": "independent_review_completed",
+      "stage": "reviewed_saved_verification_pending",
       "governing_draft": "draft-v2.md",
       "independent_decision": "Pass"
     },
@@ -4088,19 +4089,25 @@
     },
     {
       "page": 266,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "writer_in_progress"
+      "files": [
+        "pages/p0266/draft-v1.md",
+        "pages/p0266/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 267,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "writer_in_progress"
+      "files": [
+        "pages/p0267/draft-v1.md",
+        "pages/p0267/sources-v1.md"
+      ],
+      "stage": "writer_complete"
     },
     {
       "page": 268,
@@ -4109,9 +4116,11 @@
       "published": false,
       "files": [
         "pages/p0268/draft-v1.md",
-        "pages/p0268/sources-v1.md"
+        "pages/p0268/sources-v1.md",
+        "pages/p0268/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 269,
@@ -4120,9 +4129,11 @@
       "published": false,
       "files": [
         "pages/p0269/draft-v1.md",
-        "pages/p0269/sources-v1.md"
+        "pages/p0269/sources-v1.md",
+        "pages/p0269/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 270,
@@ -4131,9 +4142,11 @@
       "published": false,
       "files": [
         "pages/p0270/draft-v1.md",
-        "pages/p0270/sources-v1.md"
+        "pages/p0270/sources-v1.md",
+        "pages/p0270/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 271,
@@ -4142,9 +4155,11 @@
       "published": false,
       "files": [
         "pages/p0271/draft-v1.md",
-        "pages/p0271/sources-v1.md"
+        "pages/p0271/sources-v1.md",
+        "pages/p0271/independent-review-v1.md"
       ],
-      "stage": "writer_complete"
+      "stage": "independent_review_completed",
+      "independent_decision": "Pass"
     },
     {
       "page": 272,
