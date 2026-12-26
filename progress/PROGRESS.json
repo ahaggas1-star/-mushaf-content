@@ -67,8 +67,39 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 4,
+    "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
+      [
+        324,
+        325
+      ],
+      [
+        326,
+        327
+      ],
+      [
+        328,
+        329
+      ],
+      [
+        330,
+        331
+      ],
+      [
+        332,
+        333
+      ]
+    ],
+    "pending_writer_pairs": [],
+    "writer_assignment": {
+      "324/325": "6b2e822f-afd8-83eb-a3e8-60957671c804",
+      "326/327": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "332/333": "6b2e822f-afd8-83eb-a3e8-60957671c804"
+    },
+    "reviewer_lanes_dispatched": 4,
+    "reviewers_confirmed_pairs": [
       [
         324,
         325
@@ -86,21 +117,12 @@
         331
       ]
     ],
-    "pending_writer_pairs": [
-      [
-        332,
-        333
-      ]
-    ],
-    "writer_assignment": {
-      "324/325": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "326/327": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+    "reviewer_assignment": {
+      "324/325": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
+      "326/327": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "328/329": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "330/331": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
     },
-    "reviewer_lanes_dispatched": 0,
-    "reviewers_confirmed_pairs": [],
-    "reviewer_assignment": {},
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
@@ -5011,7 +5033,7 @@
         "pages/p0324/draft-v1.md",
         "pages/p0324/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 325,
@@ -5022,7 +5044,7 @@
         "pages/p0325/draft-v1.md",
         "pages/p0325/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 326,
@@ -5033,7 +5055,7 @@
         "pages/p0326/draft-v1.md",
         "pages/p0326/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 327,
@@ -5044,7 +5066,7 @@
         "pages/p0327/draft-v1.md",
         "pages/p0327/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 328,
@@ -5055,7 +5077,7 @@
         "pages/p0328/draft-v1.md",
         "pages/p0328/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 329,
@@ -5066,7 +5088,7 @@
         "pages/p0329/draft-v1.md",
         "pages/p0329/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 330,
@@ -5077,7 +5099,7 @@
         "pages/p0330/draft-v1.md",
         "pages/p0330/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 331,
@@ -5088,21 +5110,23 @@
         "pages/p0331/draft-v1.md",
         "pages/p0331/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 332,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "draft_in_progress"
     },
     {
       "page": 333,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "draft_in_progress"
     },
     {
       "page": 334,
