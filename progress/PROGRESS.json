@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T16:46:38.447Z",
+  "updated_at": "2026-12-26T16:48:52.699Z",
   "total_pages": 604,
   "automated_final_check_passed": 316,
   "calibration_to_revisit": 0,
@@ -64,7 +64,7 @@
     "started_at": "2026-12-26T16:10:49.311Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 6,
-    "closure_files_saved": 0,
+    "closure_files_saved": 3,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -148,7 +148,10 @@
       ]
     ],
     "final_assignment": {},
-    "final_confirmed_pairs": []
+    "final_confirmed_pairs": [],
+    "reviewer_retry": {
+      "314/315": "First submitted task was not present in project thread after reload and produced no files; resubmitted once; visible prompt and Stop at GPT-6 Extra High 2026-12-26T16:47Z."
+    }
   },
   "pages": [
     {
@@ -4916,9 +4919,11 @@
       "files": [
         "pages/p0316/draft-v1.md",
         "pages/p0316/sources-v1.md",
-        "pages/p0316/independent-review-v1.md"
+        "pages/p0316/independent-review-v1.md",
+        "pages/p0316/reviewed-v2.md",
+        "pages/p0316/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -4942,7 +4947,8 @@
       "files": [
         "pages/p0318/draft-v1.md",
         "pages/p0318/sources-v1.md",
-        "pages/p0318/independent-review-v1.md"
+        "pages/p0318/independent-review-v1.md",
+        "pages/p0318/reviewed-v2.md"
       ],
       "stage": "closure_in_progress",
       "independent_review": "Revise"
