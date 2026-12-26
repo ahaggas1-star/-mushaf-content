@@ -147,23 +147,15 @@
         329
       ]
     ],
-    "final_assignment": {
-      "324/325": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "326/327": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
-    },
-    "final_confirmed_pairs": [
-      [
-        324,
-        325
-      ],
-      [
-        326,
-        327
-      ]
-    ],
+    "final_assignment": {},
+    "final_confirmed_pairs": [],
     "reviewer_retry": {
-      "330/331": "Reassigned 18:21 UTC to proven existing project lane, actual prompt & Stop shown, GPT-6 Extra High. Verify persisted next wake.",
-      "332/333": "18:23 UTC reload showed old prior result and no new prompt or running state; retried same existing lane with actual prompt & Stop confirmed, GPT-6 Extra High; confirm persisted."
+      "330/331": "Reassigned 18:21 UTC to proven existing project lane, actual prompt & Stop shown, GPT-6 Extra High. Verify persisted next wake. Reopened 18:26 UTC: prompt persisted and Stop visible.",
+      "332/333": "18:23 UTC reload showed old prior result and no new prompt or running state; retried same existing lane with actual prompt & Stop confirmed, GPT-6 Extra High; confirm persisted. Reopened 18:26 UTC, again idle and no prompt, no output yet. Hold until active review returns; then use proven lane."
+    },
+    "final_retry": {
+      "324/325": "18:26 reload idle, no new prompt or file; retry after actual active job completes.",
+      "326/327": "18:27 reload idle, no new prompt or file; retry after active job completes."
     }
   },
   "pages": [
@@ -5074,7 +5066,7 @@
         "pages/p0324/reviewed-v2.md",
         "pages/p0324/verification-v2.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5089,7 +5081,7 @@
         "pages/p0325/reviewed-v2.md",
         "pages/p0325/verification-v2.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5104,7 +5096,7 @@
         "pages/p0326/reviewed-v2.md",
         "pages/p0326/verification-v2.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5119,7 +5111,7 @@
         "pages/p0327/reviewed-v2.md",
         "pages/p0327/verification-v2.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
