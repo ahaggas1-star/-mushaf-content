@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:20:31.680Z",
+  "updated_at": "2026-12-26T12:25:41.895Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       282,
       283
     ],
-    "stage": "writer_drafting",
+    "stage": "writer_drafting_and_independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -98,9 +98,31 @@
       "280/281": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "282/283": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
-    "reviewer_lanes_dispatched": 0,
-    "reviewers_confirmed_pairs": [],
-    "reviewer_assignment": {},
+    "reviewer_lanes_dispatched": 4,
+    "reviewers_confirmed_pairs": [
+      [
+        274,
+        275
+      ],
+      [
+        276,
+        277
+      ],
+      [
+        278,
+        279
+      ],
+      [
+        280,
+        281
+      ]
+    ],
+    "reviewer_assignment": {
+      "274/275": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "276/277": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "278/279": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "280/281": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
+    },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
@@ -4208,7 +4230,7 @@
         "pages/p0274/draft-v1.md",
         "pages/p0274/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 275,
@@ -4219,7 +4241,7 @@
         "pages/p0275/draft-v1.md",
         "pages/p0275/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 276,
@@ -4230,7 +4252,7 @@
         "pages/p0276/draft-v1.md",
         "pages/p0276/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 277,
@@ -4241,7 +4263,7 @@
         "pages/p0277/draft-v1.md",
         "pages/p0277/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 278,
@@ -4252,7 +4274,7 @@
         "pages/p0278/draft-v1.md",
         "pages/p0278/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 279,
@@ -4263,7 +4285,7 @@
         "pages/p0279/draft-v1.md",
         "pages/p0279/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 280,
@@ -4274,7 +4296,7 @@
         "pages/p0280/draft-v1.md",
         "pages/p0280/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 281,
@@ -4285,7 +4307,7 @@
         "pages/p0281/draft-v1.md",
         "pages/p0281/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 282,
