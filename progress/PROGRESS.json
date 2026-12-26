@@ -1,232 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:46:18.727Z",
+  "updated_at": "2026-12-26T08:50:48.648Z",
   "total_pages": 604,
-  "automated_final_check_passed": 244,
+  "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 358,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-024",
-    "pages": [
-      233,
-      234,
-      235,
-      236,
-      237,
-      238,
-      239,
-      240,
-      241,
-      243
-    ],
-    "stage": "final_checks_in_progress",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e8205-a418-83ed-8bf6-c21512fae309",
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
-    ],
-    "lane_pages": [
-      [
-        233,
-        234
-      ],
-      [
-        235,
-        236
-      ],
-      [
-        237,
-        238
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        241,
-        243
-      ]
-    ],
-    "expected_numbered_verses": 84,
-    "scope_notes": "Hud 11:98–123 and Yusuf 12:1–52, 64–69; p242 (12:53–63) already style-final checked; do not overwrite. One unnumbered Basmala before Yusuf 12:1; rub 11:108,12:7,12:30; no sajda. Contextualize 11:107–108, no individual judgment; Yusuf genealogy, dreams, unnamed person and coercion handled with dignity, no speculation.",
-    "started_at": "2026-12-26T07:46:45.929Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
-      [
-        233,
-        234
-      ],
-      [
-        235,
-        236
-      ],
-      [
-        237,
-        238
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        241,
-        243
-      ]
-    ],
-    "pending_writer_pairs": [],
-    "writer_dispatch_note": "Lane 1 and lane 4 failed to persist; reassigned missing pairs to completed existing writer lanes 2 and 3, both prompts persisted and working. No duplicate file.",
-    "alternative_writer_lanes": {
-      "233/234": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "239/240": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
-    },
-    "reviewers_confirmed_pairs": [
-      [
-        233,
-        234
-      ],
-      [
-        235,
-        236
-      ],
-      [
-        237,
-        238
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        241,
-        243
-      ]
-    ],
-    "reviewers_dispatched_pending_verification": [],
-    "alternative_reviewer_lanes": {
-      "235/236": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "233/234": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "239/240": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "closure_pairs_dispatched": [
-      [
-        237,
-        238
-      ],
-      [
-        241,
-        243
-      ],
-      [
-        233,
-        234
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        235,
-        236
-      ]
-    ],
-    "closure_lanes_confirmed": [
-      [
-        237,
-        238
-      ],
-      [
-        241,
-        243
-      ],
-      [
-        233,
-        234
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        235,
-        236
-      ]
-    ],
-    "closure_lanes_pending_verification": [],
-    "final_pairs_dispatched": [
-      [
-        237,
-        238
-      ],
-      [
-        241,
-        243
-      ],
-      [
-        233,
-        234
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        235,
-        236
-      ]
-    ],
-    "final_lanes_pending_verification": [
-      [
-        235,
-        236
-      ]
-    ],
-    "final_lanes_confirmed": [
-      [
-        233,
-        234
-      ],
-      [
-        241,
-        243
-      ],
-      [
-        239,
-        240
-      ],
-      [
-        237,
-        238
-      ]
-    ],
-    "final_reviewer_assignment": {
-      "237/238": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "241/243": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "233/234": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "239/240": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "235/236": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
-    },
-    "retired_reviewer_lane5": "6b2e7b19-fd8c-83eb-addb-e28b222b74d0: maximum conversation length. Replacement remains in project; initial 6 Medium stopped before artifact, full Extra High restart verified."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -3691,7 +3473,7 @@
     },
     {
       "page": 235,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3699,13 +3481,15 @@
         "pages/p0235/sources-v1.md",
         "pages/p0235/independent-review-v1.md",
         "pages/p0235/reviewed-v2.md",
-        "pages/p0235/verification-v2.md"
+        "pages/p0235/verification-v2.md",
+        "pages/p0235/final-check.md"
       ],
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 236,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3713,9 +3497,11 @@
         "pages/p0236/sources-v1.md",
         "pages/p0236/independent-review-v1.md",
         "pages/p0236/reviewed-v2.md",
-        "pages/p0236/verification-v2.md"
+        "pages/p0236/verification-v2.md",
+        "pages/p0236/final-check.md"
       ],
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 237,
