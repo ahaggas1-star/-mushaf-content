@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T06:21:39.136Z",
+  "updated_at": "2026-12-26T06:25:35.541Z",
   "total_pages": 604,
   "automated_final_check_passed": 226,
   "calibration_to_revisit": 0,
@@ -66,7 +66,7 @@
     "started_at": "2026-12-26T05:47:06.557Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 2,
+    "closure_files_saved": 14,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -3360,25 +3360,28 @@
     },
     {
       "page": 225,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0225/draft-v1.md",
         "pages/p0225/sources-v1.md",
         "pages/p0225/independent-review-v1.md",
-        "pages/p0225/reviewed-v2.md"
+        "pages/p0225/reviewed-v2.md",
+        "pages/p0225/verification-v2.md"
       ]
     },
     {
       "page": 226,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0226/draft-v1.md",
         "pages/p0226/sources-v1.md",
-        "pages/p0226/independent-review-v1.md"
+        "pages/p0226/independent-review-v1.md",
+        "pages/p0226/verification-v2.md",
+        "pages/p0226/reviewed-v2.md"
       ]
     },
     {
@@ -3389,7 +3392,8 @@
       "files": [
         "pages/p0227/draft-v1.md",
         "pages/p0227/sources-v1.md",
-        "pages/p0227/independent-review-v1.md"
+        "pages/p0227/independent-review-v1.md",
+        "pages/p0227/reviewed-v2.md"
       ]
     },
     {
@@ -3400,53 +3404,61 @@
       "files": [
         "pages/p0228/draft-v1.md",
         "pages/p0228/sources-v1.md",
-        "pages/p0228/independent-review-v1.md"
+        "pages/p0228/independent-review-v1.md",
+        "pages/p0228/reviewed-v2.md"
       ]
     },
     {
       "page": 229,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0229/draft-v1.md",
         "pages/p0229/sources-v1.md",
         "pages/p0229/independent-review-v1.md",
-        "pages/p0229/reviewed-v2.md"
+        "pages/p0229/reviewed-v2.md",
+        "pages/p0229/verification-v2.md"
       ],
       "independent_decision": "Revise: M229-X01 and X02 excerpt glyphs only"
     },
     {
       "page": 230,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0230/draft-v1.md",
         "pages/p0230/sources-v1.md",
-        "pages/p0230/independent-review-v1.md"
+        "pages/p0230/independent-review-v1.md",
+        "pages/p0230/reviewed-v2.md",
+        "pages/p0230/verification-v2.md"
       ]
     },
     {
       "page": 231,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0231/draft-v1.md",
         "pages/p0231/sources-v1.md",
-        "pages/p0231/independent-review-v1.md"
+        "pages/p0231/independent-review-v1.md",
+        "pages/p0231/reviewed-v2.md",
+        "pages/p0231/verification-v2.md"
       ]
     },
     {
       "page": 232,
-      "status": "closure_in_progress",
+      "status": "closure_awaiting_final_check",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0232/draft-v1.md",
         "pages/p0232/sources-v1.md",
-        "pages/p0232/independent-review-v1.md"
+        "pages/p0232/independent-review-v1.md",
+        "pages/p0232/verification-v2.md",
+        "pages/p0232/reviewed-v2.md"
       ]
     },
     {
