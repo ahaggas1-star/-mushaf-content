@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T11:06:17.015Z",
+  "updated_at": "2026-12-26T12:06:44.259Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
@@ -9,20 +9,20 @@
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-027",
+    "id": "batch-028",
     "pages": [
-      264,
-      265,
-      266,
-      267,
-      268,
-      269,
-      270,
-      271,
-      272,
-      273
+      274,
+      275,
+      276,
+      277,
+      278,
+      279,
+      280,
+      281,
+      282,
+      283
     ],
-    "stage": "all_final_checks_passed",
+    "stage": "writer_dispatch_pending",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -39,161 +39,66 @@
     ],
     "lane_pages": [
       [
-        264,
-        265
+        274,
+        275
       ],
       [
-        266,
-        267
+        276,
+        277
       ],
       [
-        268,
-        269
+        278,
+        279
       ],
       [
-        270,
-        271
+        280,
+        281
       ],
       [
-        272,
-        273
+        282,
+        283
       ]
     ],
-    "expected_numbered_verses": 132,
-    "scope_notes": "Hijr 15:32–99, Nahl16:1–64. Rub 15:49,16:30,16:51; sajda 16:50; standalone unnumbered Basmala before 16:1. Preserve exact text, Sunni sources, religious depth and Saudi white register, no speculation or individual judgment. All production inside existing project and unpublished.",
-    "started_at": "2026-12-26T10:41:28.450Z",
-    "draft_files_saved": 21,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 10,
-    "final_reports_saved": 10,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 81,
+    "scope_notes": "Nahl 16:65–128; Isra 17:1–17. Rub 16:75,16:90,16:111, standalone Arabic Basmala before 17:1 verified Nahfaz lines41/68, no sajda. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
+    "started_at": "2026-12-26T12:06:44.259Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        264,
-        265
+        274,
+        275
       ],
       [
-        266,
-        267
+        276,
+        277
       ],
       [
-        268,
-        269
+        278,
+        279
       ],
       [
-        270,
-        271
+        280,
+        281
       ],
       [
-        272,
-        273
+        282,
+        283
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "264/265": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "266/267": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "268/269": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "270/271": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "272/273": "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    },
-    "reviewers_confirmed_pairs": [
-      [
-        264,
-        265
-      ],
-      [
-        270,
-        271
-      ],
-      [
-        268,
-        269
-      ],
-      [
-        272,
-        273
-      ],
-      [
-        266,
-        267
-      ]
-    ],
-    "reviewer_lanes_dispatched": 5,
-    "reviewer_assignment": {
-      "264/265": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "270/271": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "268/269": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "272/273": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "266/267": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
-    },
-    "closure_assignment": {
-      "264/265": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "268/269": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "270/271": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "272/273": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "266/267": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
-    },
-    "closure_confirmed_pairs": [
-      [
-        264,
-        265
-      ],
-      [
-        268,
-        269
-      ],
-      [
-        270,
-        271
-      ],
-      [
-        272,
-        273
-      ],
-      [
-        266,
-        267
-      ]
-    ],
-    "final_assignment": {
-      "264/265": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "268/269": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "270/271": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "272/273": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "266/267": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
-    },
-    "final_confirmed_pairs": [
-      [
-        264,
-        265
-      ],
-      [
-        268,
-        269
-      ],
-      [
-        270,
-        271
-      ],
-      [
-        272,
-        273
-      ],
-      [
-        266,
-        267
-      ]
-    ],
-    "final_correction_assignment": {
-      "266": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
-    },
-    "final_correction_files_saved": 2,
-    "final_recheck_assignment": {
-      "266": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    },
-    "final_recheck_files_saved": 1
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
