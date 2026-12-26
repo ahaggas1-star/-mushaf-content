@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:58:21.251Z",
+  "updated_at": "2026-12-26T09:59:45.579Z",
   "total_pages": 604,
   "automated_final_check_passed": 256,
   "calibration_to_revisit": 0,
@@ -101,11 +101,16 @@
       [
         254,
         255
+      ],
+      [
+        256,
+        257
       ]
     ],
-    "reviewer_lanes_dispatched": 1,
+    "reviewer_lanes_dispatched": 2,
     "reviewer_assignment": {
-      "254/255": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6"
+      "254/255": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
+      "256/257": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
