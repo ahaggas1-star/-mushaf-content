@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:26:03.506Z",
+  "updated_at": "2026-12-26T13:26:27.741Z",
   "total_pages": 604,
   "automated_final_check_passed": 286,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 9,
-  "not_started": 309,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 308,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       292,
       293
     ],
-    "stage": "writer_drafting_and_independent_review",
+    "stage": "independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 98,
     "scope_notes": "Isra 17:18–111; Kahf 18:1–4. Rub 17:23,17:50,17:70,17:99; sajda 17:109 U+06E9, standalone Arabic Basmala between 17:111 and 18:1 Nahfaz page293 lines56/84. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T13:02:02.585Z",
-    "draft_files_saved": 19,
+    "draft_files_saved": 20,
     "independent_reports_saved": 3,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4488,13 +4488,14 @@
     },
     {
       "page": 293,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0293/draft-v1.md"
+        "pages/p0293/draft-v1.md",
+        "pages/p0293/sources-v1.md"
       ],
-      "stage": "draft_saved_sources_pending"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 294,
