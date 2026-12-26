@@ -1,94 +1,14 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T03:07:19.216Z",
+  "updated_at": "2026-12-26T03:15:41.013Z",
   "total_pages": 604,
-  "automated_final_check_passed": 204,
+  "automated_final_check_passed": 206,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 398,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-020",
-    "pages": [
-      193,
-      194,
-      195,
-      196,
-      197,
-      198,
-      199,
-      200,
-      201,
-      202
-    ],
-    "stage": "supplemental_final_check_in_progress",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2e8205-a418-83ed-8bf6-c21512fae309",
-      "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "6b2e8282-85c4-83eb-8044-2765c774afd2",
-      "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    ],
-    "reviewer_lanes": [
-      "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "6b2e7a33-15fc-83eb-ad0d-0d142c87c41d",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "6b2e7b19-fd8c-83eb-addb-e28b222b74d0"
-    ],
-    "lane_pages": [
-      [
-        193,
-        194
-      ],
-      [
-        195,
-        196
-      ],
-      [
-        197,
-        198
-      ],
-      [
-        199,
-        200
-      ],
-      [
-        201,
-        202
-      ]
-    ],
-    "expected_numbered_verses": 63,
-    "scope_notes": "At-Tawbah 9:37–99; no new basmala or sajda; rub 9:46,60,75,93. Historical Tabuk and Hijra context, no operational content, no contemporary group generalization or individual religious verdict; 9:60 Islamic sources and no personalized zakat fatwa; 9:75–77 assess weak Tha'laba report.",
-    "started_at": "2026-12-26T02:01:51.122Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 10,
-    "writer_lanes_dispatched": 5,
-    "reviewer_lanes_dispatched": 5,
-    "additional_draft_versions_saved": 1,
-    "closure_lanes_dispatched": [
-      1,
-      2,
-      3,
-      4,
-      5
-    ],
-    "final_lanes_dispatched": 5,
-    "supplemental_lanes_dispatched": [
-      3,
-      5
-    ],
-    "supplemental_closure_files_saved": 4,
-    "supplemental_final_lanes_dispatched": [
-      3
-    ]
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -2912,11 +2832,11 @@
       "published": false,
       "files": [
         "pages/p0193/draft-v1.md",
-        "pages/p0193/sources-v1.md",
+        "pages/p0193/final-check.md",
         "pages/p0193/independent-review-v1.md",
         "pages/p0193/reviewed-v2.md",
-        "pages/p0193/verification-v2.md",
-        "pages/p0193/final-check.md"
+        "pages/p0193/sources-v1.md",
+        "pages/p0193/verification-v2.md"
       ]
     },
     {
@@ -2926,11 +2846,11 @@
       "published": false,
       "files": [
         "pages/p0194/draft-v1.md",
-        "pages/p0194/sources-v1.md",
+        "pages/p0194/final-check.md",
         "pages/p0194/independent-review-v1.md",
         "pages/p0194/reviewed-v2.md",
-        "pages/p0194/verification-v2.md",
-        "pages/p0194/final-check.md"
+        "pages/p0194/sources-v1.md",
+        "pages/p0194/verification-v2.md"
       ]
     },
     {
@@ -2940,11 +2860,11 @@
       "published": false,
       "files": [
         "pages/p0195/draft-v1.md",
-        "pages/p0195/sources-v1.md",
+        "pages/p0195/final-check.md",
         "pages/p0195/independent-review-v1.md",
         "pages/p0195/reviewed-v2.md",
-        "pages/p0195/verification-v2.md",
-        "pages/p0195/final-check.md"
+        "pages/p0195/sources-v1.md",
+        "pages/p0195/verification-v2.md"
       ]
     },
     {
@@ -2954,28 +2874,30 @@
       "published": false,
       "files": [
         "pages/p0196/draft-v1.md",
-        "pages/p0196/sources-v1.md",
+        "pages/p0196/final-check.md",
         "pages/p0196/independent-review-v1.md",
         "pages/p0196/reviewed-v2.md",
-        "pages/p0196/verification-v2.md",
-        "pages/p0196/final-check.md"
+        "pages/p0196/sources-v1.md",
+        "pages/p0196/verification-v2.md"
       ]
     },
     {
       "page": 197,
-      "status": "supplemental_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0197/draft-v1.md",
-        "pages/p0197/sources-v1.md",
+        "pages/p0197/final-check-v2.md",
+        "pages/p0197/final-check.md",
         "pages/p0197/independent-review-v1.md",
         "pages/p0197/reviewed-v2.md",
-        "pages/p0197/verification-v2.md",
-        "pages/p0197/final-check.md",
         "pages/p0197/reviewed-v3.md",
+        "pages/p0197/sources-v1.md",
+        "pages/p0197/verification-v2.md",
         "pages/p0197/verification-v3.md"
-      ]
+      ],
+      "authoritative_reviewed": "pages/p0197/reviewed-v3.md"
     },
     {
       "page": 198,
@@ -2984,12 +2906,12 @@
       "published": false,
       "files": [
         "pages/p0198/draft-v1.md",
-        "pages/p0198/sources-v1.md",
         "pages/p0198/draft-v2.md",
+        "pages/p0198/final-check.md",
         "pages/p0198/independent-review-v1.md",
         "pages/p0198/reviewed-v2.md",
-        "pages/p0198/verification-v2.md",
-        "pages/p0198/final-check.md"
+        "pages/p0198/sources-v1.md",
+        "pages/p0198/verification-v2.md"
       ],
       "authoritative_draft": "pages/p0198/draft-v2.md",
       "draft_version_note": "v2 كاتب مصححة روائيًا في السطرين 40 و52 فقط؛ v1 محفوظة تاريخيًا، ومصادر v1 تتبع v2."
@@ -3001,11 +2923,11 @@
       "published": false,
       "files": [
         "pages/p0199/draft-v1.md",
-        "pages/p0199/sources-v1.md",
+        "pages/p0199/final-check.md",
         "pages/p0199/independent-review-v1.md",
         "pages/p0199/reviewed-v2.md",
-        "pages/p0199/verification-v2.md",
-        "pages/p0199/final-check.md"
+        "pages/p0199/sources-v1.md",
+        "pages/p0199/verification-v2.md"
       ]
     },
     {
@@ -3015,11 +2937,11 @@
       "published": false,
       "files": [
         "pages/p0200/draft-v1.md",
-        "pages/p0200/sources-v1.md",
+        "pages/p0200/final-check.md",
         "pages/p0200/independent-review-v1.md",
         "pages/p0200/reviewed-v2.md",
-        "pages/p0200/verification-v2.md",
-        "pages/p0200/final-check.md"
+        "pages/p0200/sources-v1.md",
+        "pages/p0200/verification-v2.md"
       ]
     },
     {
@@ -3029,28 +2951,30 @@
       "published": false,
       "files": [
         "pages/p0201/draft-v1.md",
-        "pages/p0201/sources-v1.md",
+        "pages/p0201/final-check.md",
         "pages/p0201/independent-review-v1.md",
         "pages/p0201/reviewed-v2.md",
-        "pages/p0201/verification-v2.md",
-        "pages/p0201/final-check.md"
+        "pages/p0201/sources-v1.md",
+        "pages/p0201/verification-v2.md"
       ]
     },
     {
       "page": 202,
-      "status": "supplemental_closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
         "pages/p0202/draft-v1.md",
-        "pages/p0202/sources-v1.md",
+        "pages/p0202/final-check-v2.md",
+        "pages/p0202/final-check.md",
         "pages/p0202/independent-review-v1.md",
         "pages/p0202/reviewed-v2.md",
-        "pages/p0202/verification-v2.md",
-        "pages/p0202/final-check.md",
         "pages/p0202/reviewed-v3.md",
+        "pages/p0202/sources-v1.md",
+        "pages/p0202/verification-v2.md",
         "pages/p0202/verification-v3.md"
-      ]
+      ],
+      "authoritative_reviewed": "pages/p0202/reviewed-v3.md"
     },
     {
       "page": 203,
@@ -5895,5 +5819,6 @@
       "published": false,
       "files": []
     }
-  ]
+  ],
+  "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر."
 }
