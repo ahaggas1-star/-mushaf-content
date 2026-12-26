@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T13:21:16.304Z",
+  "updated_at": "2026-12-26T13:24:25.556Z",
   "total_pages": 604,
   "automated_final_check_passed": 286,
   "calibration_to_revisit": 0,
@@ -98,7 +98,7 @@
       "290/291": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "292/293": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
-    "reviewer_lanes_dispatched": 2,
+    "reviewer_lanes_dispatched": 4,
     "reviewers_confirmed_pairs": [
       [
         284,
@@ -107,11 +107,21 @@
       [
         286,
         287
+      ],
+      [
+        288,
+        289
+      ],
+      [
+        290,
+        291
       ]
     ],
     "reviewer_assignment": {
       "284/285": "6b2e75b2-a52c-83eb-b065-65d6654fc3f6",
-      "286/287": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "286/287": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+      "288/289": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "290/291": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f"
     },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
@@ -4424,7 +4434,7 @@
         "pages/p0288/draft-v1.md",
         "pages/p0288/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 289,
@@ -4435,7 +4445,7 @@
         "pages/p0289/draft-v1.md",
         "pages/p0289/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 290,
@@ -4446,7 +4456,7 @@
         "pages/p0290/draft-v1.md",
         "pages/p0290/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 291,
@@ -4457,7 +4467,7 @@
         "pages/p0291/draft-v1.md",
         "pages/p0291/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 292,
