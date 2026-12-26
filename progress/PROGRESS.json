@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T14:12:42.484Z",
+  "updated_at": "2026-12-26T14:15:41.302Z",
   "total_pages": 604,
   "automated_final_check_passed": 296,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 308,
+  "draft_awaiting_independent_review": 1,
+  "not_started": 307,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 93,
     "scope_notes": "Kahf 18:5–97; rub 18:17,18:32,18:51,18:75; no standalone Basmala or sajda. Exact connected text, approved Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T14:06:34.605Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 3,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4521,11 +4521,14 @@
     },
     {
       "page": 294,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0294/draft-v1.md",
+        "pages/p0294/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 295,
@@ -4556,8 +4559,10 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0298/draft-v1.md"
+      ],
+      "stage": "draft_saved_sources_pending"
     },
     {
       "page": 299,
