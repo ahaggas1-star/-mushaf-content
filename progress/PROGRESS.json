@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T17:35:49.310Z",
+  "updated_at": "2026-12-26T19:15:57.763Z",
   "total_pages": 604,
-  "automated_final_check_passed": 334,
+  "automated_final_check_passed": 336,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 0,
   "not_started": 268,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-033",
+    "id": "batch-034",
     "pages": [
-      324,
-      325,
-      326,
-      327,
-      328,
-      329,
-      330,
-      331,
-      332,
-      333
+      334,
+      335,
+      336,
+      337,
+      338,
+      339,
+      340,
+      341,
+      342,
+      343
     ],
-    "stage": "final_check",
+    "stage": "writing",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -39,166 +39,67 @@
     ],
     "lane_pages": [
       [
-        324,
-        325
+        334,
+        335
       ],
       [
-        326,
-        327
+        336,
+        337
       ],
       [
-        328,
-        329
+        338,
+        339
       ],
       [
-        330,
-        331
+        340,
+        341
       ],
       [
-        332,
-        333
+        342,
+        343
       ]
     ],
-    "expected_numbered_verses": 103,
-    "scope_notes": "Anbiya 21:25–112; Hajj 22:1–15. Rub 21:29,21:51,21:83; no sajda; Arabic unnumbered Basmala before 22:1 (Nahfaz p332). Preserve verified historical context and established causes, distinguish transmitted history from cause of revelation and author example; no invented story; connected Quran exact, Sunni sources, no publication or human approval.",
-    "started_at": "2026-12-26T17:35:49.310Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 90,
+    "scope_notes": "Hajj 22:16–78; Mu'minun 23:1–27. Rub 22:19,22:38,22:60; sajda 22:18 and 22:77 inside verse brackets, standalone Basmala before 23:1. History and established asbab where applicable, distinguish opinions and examples. No publication or human approval.",
+    "started_at": "2026-12-26T19:15:57.763Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        324,
-        325
+        334,
+        335
       ],
       [
-        326,
-        327
+        336,
+        337
       ],
       [
-        328,
-        329
+        338,
+        339
       ],
       [
-        330,
-        331
+        340,
+        341
       ],
       [
-        332,
-        333
+        342,
+        343
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "324/325": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "326/327": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "332/333": "6b2e822f-afd8-83eb-a3e8-60957671c804"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        324,
-        325
-      ],
-      [
-        326,
-        327
-      ],
-      [
-        328,
-        329
-      ],
-      [
-        330,
-        331
-      ],
-      [
-        332,
-        333
-      ]
-    ],
-    "reviewer_assignment": {
-      "324/325": "6b2e7aea-6e24-83eb-8d27-ece09bb2814f",
-      "326/327": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "328/329": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
-      "330/331": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "332/333": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
-    },
-    "closure_assignment": {
-      "324/325": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "326/327": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "328/329": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "330/331": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "332/333": "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    },
-    "closure_confirmed_pairs": [
-      [
-        324,
-        325
-      ],
-      [
-        326,
-        327
-      ],
-      [
-        328,
-        329
-      ],
-      [
-        330,
-        331
-      ],
-      [
-        332,
-        333
-      ]
-    ],
-    "final_assignment": {
-      "324/325": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "326/327": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "328/329": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "330/331": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "332/333": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
-    },
-    "final_confirmed_pairs": [
-      [
-        324,
-        325
-      ],
-      [
-        326,
-        327
-      ],
-      [
-        328,
-        329
-      ],
-      [
-        330,
-        331
-      ],
-      [
-        332,
-        333
-      ]
-    ],
-    "reviewer_retry": {
-      "330/331": "Reassigned 18:21 UTC to proven existing project lane, actual prompt & Stop shown, GPT-6 Extra High. Verify persisted next wake. Reopened 18:26 UTC: prompt persisted and Stop visible.",
-      "332/333": "Reassigned to proven completed 330/331 reviewer at18:37 UTC, actual prompt/Stop confirmed and remained Working in its own tab while preparing separate closure tab. Check persistence next run. 18:42 reopened and confirmed actual progress on all files and Hadith 3168/3169 distinction, Stop visible; no duplicate."
-    },
-    "final_retry": {
-      "324/325": "18:42 UTC explicit maximum conversation length on old 6b2f7d74-a100-83eb-b313-bd0f0dec7b03; retired that lane and opened fixed replacement inside same project at 18:44 UTC, selected GPT-6 Extra High in project composer, actual prompt & Stop on new lane. Not separate outside project. Verify persistence. 18:46 reopened new lane, default unexpectedly showed 6 Medium despite project composer Extra High. Stopped at 1m45s before final reports; do not accept that attempt. Set 6 Extra High with two Right increments in model menu, verified selector, sent full recheck continuation of previous prompt/files, visible new prompt and Stop with 6 Extra High. Only new effort-confirmed result accepted.",
-      "326/327": "18:48 retried existing fixed reviewer 6b2e7b19-fd8c-83eb-addb-e28b222b74d0, actual prompt and Stop with 6 Extra High; verify persistence and explicit max length next wake. Reopened 18:57 old lane idle, no persisted prompt/reports. Replaced fixed lane in same project using readiness-only initial prompt; new lane defaulted to Medium, switched to 6 Extra High (4 of 4) BEFORE sending any content files/task. Actual final prompt and Stop with Extra High confirmed.",
-      "328/329": "19:03 reopened actual prompt, Stop, 6 Extra High and substantive source-check progress; running."
-    },
-    "closure_retry": {
-      "330/331": "18:42 reopened actual prompt and Stop, still running.",
-      "332/333": "19:01 reopened original writer idle with no persisted closure prompt or output; reassigned to recently successful existing writer/closure lane at19:02 UTC, actual prompt+Stop+6 Extra High confirmed."
-    }
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": [],
+    "reviewer_retry": {}
   },
   "pages": [
     {
@@ -5226,7 +5127,7 @@
     },
     {
       "page": 332,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5234,14 +5135,15 @@
         "pages/p0332/sources-v1.md",
         "pages/p0332/independent-review-v1.md",
         "pages/p0332/reviewed-v2.md",
-        "pages/p0332/verification-v2.md"
+        "pages/p0332/verification-v2.md",
+        "pages/p0332/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 333,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5249,10 +5151,11 @@
         "pages/p0333/sources-v1.md",
         "pages/p0333/independent-review-v1.md",
         "pages/p0333/reviewed-v2.md",
-        "pages/p0333/verification-v2.md"
+        "pages/p0333/verification-v2.md",
+        "pages/p0333/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 334,
