@@ -152,7 +152,8 @@
     ],
     "final_assignment": {
       "364/365": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "369/370": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
+      "369/370": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "367/368": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
     "final_confirmed_pairs": [
       [
@@ -162,6 +163,10 @@
       [
         369,
         370
+      ],
+      [
+        367,
+        368
       ]
     ]
   },
@@ -5762,7 +5767,7 @@
         "pages/p0367/reviewed-v2.md",
         "pages/p0367/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -5777,7 +5782,7 @@
         "pages/p0368/reviewed-v2.md",
         "pages/p0368/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
