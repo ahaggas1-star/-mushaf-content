@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:18:54.621Z",
+  "updated_at": "2026-12-26T12:20:31.680Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 322,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 320,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 81,
     "scope_notes": "Nahl 16:65–128; Isra 17:1–17. Rub 16:75,16:90,16:111, standalone Arabic Basmala before 17:1 verified Nahfaz lines41/68, no sajda. Exact connected text, Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T12:06:44.259Z",
-    "draft_files_saved": 12,
+    "draft_files_saved": 16,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4256,10 +4256,14 @@
     },
     {
       "page": 279,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0279/draft-v1.md",
+        "pages/p0279/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 280,
@@ -4274,10 +4278,14 @@
     },
     {
       "page": 281,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0281/draft-v1.md",
+        "pages/p0281/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 282,
