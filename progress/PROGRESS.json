@@ -4,8 +4,8 @@
   "total_pages": 604,
   "automated_final_check_passed": 356,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 242,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 240,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,9 +60,9 @@
     "expected_numbered_verses": 76,
     "scope_notes": "An-Nur 24:32–64; Al-Furqan 25:1–43. Rub 24:35,24:53,25:21; standalone Basmala p359 before 25:1; no sajda. Source-backed historical context and asbab; no invented scientific or contemporary claims, no individual fatwa. No publication or human approval.",
     "started_at": "2026-12-26T21:50:56.966Z",
-    "draft_files_saved": 12,
-    "independent_reports_saved": 2,
-    "closure_files_saved": 0,
+    "draft_files_saved": 16,
+    "independent_reports_saved": 4,
+    "closure_files_saved": 4,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -5515,9 +5515,11 @@
       "files": [
         "pages/p0354/draft-v1.md",
         "pages/p0354/sources-v1.md",
-        "pages/p0354/independent-review-v1.md"
+        "pages/p0354/independent-review-v1.md",
+        "pages/p0354/reviewed-v2.md",
+        "pages/p0354/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5528,9 +5530,11 @@
       "files": [
         "pages/p0355/draft-v1.md",
         "pages/p0355/sources-v1.md",
-        "pages/p0355/independent-review-v1.md"
+        "pages/p0355/independent-review-v1.md",
+        "pages/p0355/reviewed-v2.md",
+        "pages/p0355/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5540,9 +5544,11 @@
       "published": false,
       "files": [
         "pages/p0356/draft-v1.md",
-        "pages/p0356/sources-v1.md"
+        "pages/p0356/sources-v1.md",
+        "pages/p0356/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 357,
@@ -5551,9 +5557,11 @@
       "published": false,
       "files": [
         "pages/p0357/draft-v1.md",
-        "pages/p0357/sources-v1.md"
+        "pages/p0357/sources-v1.md",
+        "pages/p0357/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 358,
@@ -5579,17 +5587,25 @@
     },
     {
       "page": 360,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0360/draft-v1.md",
+        "pages/p0360/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 361,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0361/draft-v1.md",
+        "pages/p0361/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 362,
