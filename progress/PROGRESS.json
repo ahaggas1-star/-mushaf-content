@@ -65,9 +65,8 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 0,
-    "confirmed_writer_pairs": [],
-    "pending_writer_pairs": [
+    "writer_lanes_dispatched": 3,
+    "confirmed_writer_pairs": [
       [
         354,
         355
@@ -79,7 +78,9 @@
       [
         358,
         359
-      ],
+      ]
+    ],
+    "pending_writer_pairs": [
       [
         360,
         361
@@ -89,7 +90,11 @@
         363
       ]
     ],
-    "writer_assignment": {},
+    "writer_assignment": {
+      "354/355": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "356/357": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+      "358/359": "6b302653-a110-83eb-8c64-3a9728403ad7"
+    },
     "reviewer_lanes_dispatched": 0,
     "reviewers_confirmed_pairs": [],
     "reviewer_assignment": {},
