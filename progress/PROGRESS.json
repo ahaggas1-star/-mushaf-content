@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T12:16:35.535Z",
+  "updated_at": "2026-12-26T12:18:54.621Z",
   "total_pages": 604,
   "automated_final_check_passed": 276,
   "calibration_to_revisit": 0,
@@ -67,7 +67,7 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 4,
+    "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
         274,
@@ -84,19 +84,19 @@
       [
         280,
         281
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         282,
         283
       ]
     ],
+    "pending_writer_pairs": [],
     "writer_assignment": {
       "274/275": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "276/277": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
       "278/279": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "280/281": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "280/281": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "282/283": "6b2e822f-afd8-83eb-a3e8-60957671c804"
     },
     "reviewer_lanes_dispatched": 0,
     "reviewers_confirmed_pairs": [],
