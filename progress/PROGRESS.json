@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T15:13:07.882Z",
+  "updated_at": "2026-12-26T15:16:29.147Z",
   "total_pages": 604,
   "automated_final_check_passed": 306,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 298,
+  "draft_awaiting_independent_review": 1,
+  "not_started": 297,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 148,
     "scope_notes": "Kahf 18:98–110; Maryam 19:1–98; Taha 20:1–37. Rub 18:99,19:22,19:59; sajda 19:58 U+06E9 after وبكيا, two standalone Arabic Basmala before 19:1 and 20:1 (Nahfaz pages305,312). Exact connected text, approved Saudi white style, Sunni evidence, no publication or human approval.",
     "started_at": "2026-12-26T15:06:34.331Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 3,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -4681,11 +4681,14 @@
     },
     {
       "page": 304,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0304/draft-v1.md",
+        "pages/p0304/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 305,
@@ -4716,8 +4719,10 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "draft_in_progress"
+      "files": [
+        "pages/p0308/draft-v1.md"
+      ],
+      "stage": "draft_saved_sources_pending"
     },
     {
       "page": 309,
