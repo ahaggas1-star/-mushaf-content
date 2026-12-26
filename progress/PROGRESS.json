@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T09:25:39.160Z",
+  "updated_at": "2026-12-26T09:26:05.938Z",
   "total_pages": 604,
   "automated_final_check_passed": 246,
   "calibration_to_revisit": 0,
@@ -3769,9 +3769,13 @@
       "published": false,
       "files": [
         "pages/p0244/draft-v1.md",
-        "pages/p0244/sources-v1.md"
+        "pages/p0244/sources-v1.md",
+        "pages/p0244/independent-review-v1.md",
+        "pages/p0244/reviewed-v2.md",
+        "pages/p0244/verification-v2.md"
       ],
-      "stage": "writer_complete"
+      "stage": "closure_awaiting_final_check",
+      "independent_decision": "Pass"
     },
     {
       "page": 245,
@@ -3781,9 +3785,9 @@
       "files": [
         "pages/p0245/draft-v1.md",
         "pages/p0245/sources-v1.md",
-        "pages/p0244/independent-review-v1.md",
-        "pages/p0244/reviewed-v2.md",
-        "pages/p0244/verification-v2.md"
+        "pages/p0245/independent-review-v1.md",
+        "pages/p0245/reviewed-v2.md",
+        "pages/p0245/verification-v2.md"
       ],
       "stage": "closure_awaiting_final_check",
       "independent_decision": "Pass"
@@ -3796,12 +3800,11 @@
       "files": [
         "pages/p0246/draft-v1.md",
         "pages/p0246/sources-v1.md",
-        "pages/p0245/independent-review-v1.md",
-        "pages/p0245/reviewed-v2.md",
-        "pages/p0245/verification-v2.md"
+        "pages/p0246/independent-review-v1.md",
+        "pages/p0246/reviewed-v2.md"
       ],
-      "stage": "closure_awaiting_final_check",
-      "independent_decision": "Pass"
+      "stage": "reviewed_saved_verification_pending",
+      "independent_decision": "Revise"
     },
     {
       "page": 247,
@@ -3811,11 +3814,11 @@
       "files": [
         "pages/p0247/draft-v1.md",
         "pages/p0247/sources-v1.md",
-        "pages/p0246/independent-review-v1.md",
-        "pages/p0246/reviewed-v2.md"
+        "pages/p0247/independent-review-v1.md",
+        "pages/p0247/reviewed-v2.md"
       ],
       "stage": "reviewed_saved_verification_pending",
-      "independent_decision": "Revise"
+      "independent_decision": "Pass"
     },
     {
       "page": 248,
@@ -3825,10 +3828,9 @@
       "files": [
         "pages/p0248/draft-v1.md",
         "pages/p0248/sources-v1.md",
-        "pages/p0247/independent-review-v1.md",
-        "pages/p0247/reviewed-v2.md"
+        "pages/p0248/independent-review-v1.md"
       ],
-      "stage": "reviewed_saved_verification_pending",
+      "stage": "independent_review_completed",
       "independent_decision": "Pass"
     },
     {
@@ -3839,7 +3841,7 @@
       "files": [
         "pages/p0249/draft-v1.md",
         "pages/p0249/sources-v1.md",
-        "pages/p0248/independent-review-v1.md"
+        "pages/p0249/independent-review-v1.md"
       ],
       "stage": "independent_review_completed",
       "independent_decision": "Pass"
@@ -3852,7 +3854,7 @@
       "files": [
         "pages/p0250/draft-v1.md",
         "pages/p0250/sources-v1.md",
-        "pages/p0249/independent-review-v1.md"
+        "pages/p0250/independent-review-v1.md"
       ],
       "stage": "independent_review_completed",
       "independent_decision": "Pass"
@@ -3864,21 +3866,12 @@
       "published": false,
       "files": [
         "pages/p0251/draft-v1.md",
-        "pages/p0251/sources-v1.md",
-        "pages/p0250/independent-review-v1.md"
+        "pages/p0251/sources-v1.md"
       ],
-      "stage": "independent_review_completed",
-      "independent_decision": "Pass"
+      "stage": "writer_complete"
     },
     {
       "page": 252,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
-    },
-    {
-      "page": 253,
       "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
@@ -3889,7 +3882,7 @@
       "stage": "writer_complete"
     },
     {
-      "page": 254,
+      "page": 253,
       "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
@@ -3898,6 +3891,13 @@
         "pages/p0253/sources-v1.md"
       ],
       "stage": "writer_complete"
+    },
+    {
+      "page": 254,
+      "status": "not_started",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": []
     },
     {
       "page": 255,
