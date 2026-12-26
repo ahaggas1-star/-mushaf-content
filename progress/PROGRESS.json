@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T08:43:06.884Z",
+  "updated_at": "2026-12-26T08:45:26.893Z",
   "total_pages": 604,
-  "automated_final_check_passed": 241,
+  "automated_final_check_passed": 243,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 0,
   "not_started": 358,
@@ -67,8 +67,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 5,
-    "final_reports_saved": 5,
+    "final_pass": 7,
+    "final_reports_saved": 7,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -196,10 +196,6 @@
     ],
     "final_lanes_pending_verification": [
       [
-        237,
-        238
-      ],
-      [
         235,
         236
       ]
@@ -216,6 +212,10 @@
       [
         239,
         240
+      ],
+      [
+        237,
+        238
       ]
     ],
     "final_reviewer_assignment": {
@@ -3719,7 +3719,7 @@
     },
     {
       "page": 237,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3727,9 +3727,11 @@
         "pages/p0237/sources-v1.md",
         "pages/p0237/independent-review-v1.md",
         "pages/p0237/reviewed-v2.md",
-        "pages/p0237/verification-v2.md"
+        "pages/p0237/verification-v2.md",
+        "pages/p0237/final-check.md"
       ],
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 238,
@@ -3763,7 +3765,7 @@
     },
     {
       "page": 240,
-      "status": "closure_awaiting_final_check",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -3771,9 +3773,11 @@
         "pages/p0240/draft-v1.md",
         "pages/p0240/independent-review-v1.md",
         "pages/p0240/reviewed-v2.md",
-        "pages/p0240/verification-v2.md"
+        "pages/p0240/verification-v2.md",
+        "pages/p0240/final-check.md"
       ],
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 241,
