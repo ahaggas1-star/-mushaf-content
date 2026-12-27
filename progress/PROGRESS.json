@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:30:41.896Z",
+  "updated_at": "2026-12-27T12:38:36.726Z",
   "total_pages": 604,
   "automated_final_check_passed": 444,
   "calibration_to_revisit": 0,
@@ -176,7 +176,13 @@
     "closure_scope_notes": {
       "437/438": "R437-01..12 and R438-01..09 per reports §7. Verified all original substrings. R437-02 adds an exact Quran excerpt (all existing excerpts/ayat preserved); R437-01 adds book-title guillemets. Expected reader 15051 bytes. R438-01 must include the initial waw in old substring to avoid doubled waw. R438-03 old substring must include following phrase « الذي أنذرهم، مستدلين بآيات أخرى.» to prevent dangling clause when applying exact new text. These two scope adjustments solely eliminate grammatical artifacts; R438-02 literal. Expected p438 reader 14780 bytes. Document source substitutions/keys and updated paragraph fingerprints and new quotations; source-v2 only, not overwritten. Verify every added key with report §8 and use corrected source prefix."
     },
-    "final_correction_files_saved": 6
+    "final_correction_files_saved": 6,
+    "writer_recovery_assignment": {
+      "443": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "444": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
+    },
+    "writer_recovery_at": "2026-12-27T12:38:36.726Z",
+    "writer_recovery_note": "Previous joint task since 11:12 UTC remained without files after repeated interruption; resume endpoint showed 404 and unchanged progress for >12 minutes. Explicitly stopped, UI confirmed You stopped; verified no saved draft/source for either page. Restarted p443 only on original lane and p444 only on available project lane, both 6 Extra High + Stop, preserving full quality; archive individually as soon as present."
   },
   "pages": [
     {
@@ -7166,7 +7172,8 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [],
-      "stage": "drafting_in_progress"
+      "stage": "drafting_in_progress",
+      "writer_recovery_lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     {
       "page": 444,
@@ -7174,7 +7181,8 @@
       "human_sharia_approval": false,
       "published": false,
       "files": [],
-      "stage": "drafting_in_progress"
+      "stage": "drafting_in_progress",
+      "writer_recovery_lane": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
     },
     {
       "page": 445,
