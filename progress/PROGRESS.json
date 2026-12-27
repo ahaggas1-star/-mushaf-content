@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:38:21.164Z",
+  "updated_at": "2026-12-27T11:41:04.725Z",
   "total_pages": 604,
   "automated_final_check_passed": 436,
   "calibration_to_revisit": 0,
@@ -61,7 +61,7 @@
     "scope_notes": "Fatir 35:4–45 and Ya-Sin 36:1–70. Original lines 71319–73135; one independent basmala on page 440; verify rub and sajda directly. Preserve authenticated context, distinguish disputed narrations, refrain from operational or individualized rulings, preserve approved voice and sources.",
     "started_at": "2026-12-27T10:42:03.015Z",
     "draft_files_saved": 16,
-    "independent_reports_saved": 6,
+    "independent_reports_saved": 8,
     "closure_files_saved": 8,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -147,7 +147,10 @@
     "writer_revision_files_saved": 2,
     "persistent_final_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
     "persistent_final_lane_2": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-    "persistent_final_lane_3": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
+    "persistent_final_lane_3": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+    "closure_scope_notes": {
+      "437/438": "R437-01..12 and R438-01..09 per reports §7. Verified all original substrings. R437-02 adds an exact Quran excerpt (all existing excerpts/ayat preserved); R437-01 adds book-title guillemets. Expected reader 15051 bytes. R438-01 must include the initial waw in old substring to avoid doubled waw. R438-03 old substring must include following phrase « الذي أنذرهم، مستدلين بآيات أخرى.» to prevent dangling clause when applying exact new text. These two scope adjustments solely eliminate grammatical artifacts; R438-02 literal. Expected p438 reader 14780 bytes. Document source substitutions/keys and updated paragraph fingerprints and new quotations; source-v2 only, not overwritten. Verify every added key with report §8 and use corrected source prefix."
+    }
   },
   "pages": [
     {
@@ -6990,9 +6993,11 @@
       "published": false,
       "files": [
         "pages/p0437/draft-v1.md",
-        "pages/p0437/sources-v1.md"
+        "pages/p0437/sources-v1.md",
+        "pages/p0437/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 438,
@@ -7001,9 +7006,11 @@
       "published": false,
       "files": [
         "pages/p0438/draft-v1.md",
-        "pages/p0438/sources-v1.md"
+        "pages/p0438/sources-v1.md",
+        "pages/p0438/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 439,
