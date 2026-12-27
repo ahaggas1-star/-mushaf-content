@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:00:30.026Z",
+  "updated_at": "2026-12-27T07:01:17.779Z",
   "total_pages": 604,
-  "automated_final_check_passed": 422,
+  "automated_final_check_passed": 423,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
+  "draft_awaiting_independent_review": 3,
   "not_started": 178,
   "human_sharia_approved": 0,
   "published": 0,
@@ -65,8 +65,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 16,
-    "final_pass": 6,
-    "final_reports_saved": 6,
+    "final_pass": 7,
+    "final_reports_saved": 8,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6663,14 +6663,27 @@
         "pages/p0421/sources-v1.md",
         "pages/p0421/independent-review-v1.md",
         "pages/p0421/reviewed-v2.md",
-        "pages/p0421/verification-v2.md"
+        "pages/p0421/verification-v2.md",
+        "pages/p0421/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "stage": "final_review_revision_required",
+      "independent_review": "Pass",
+      "pending_corrections": [
+        {
+          "id": "M421-01",
+          "line": 12,
+          "paragraph": "P421-03",
+          "old": "في البخاري ومسلم عن أنس بن مالك أنه فاتته بدر",
+          "new": "في البخاري ومسلم عن أنس بن مالك أن عمَّه أنس بن النضر لم يشهد بدرًا",
+          "reason": "Disambiguate narrator Anas ibn Malik from his uncle Anas ibn al-Nadr (Bukhari 2805, Muslim 1903).",
+          "before_bytes": 13791,
+          "after_bytes": 13830
+        }
+      ]
     },
     {
       "page": 422,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6678,10 +6691,11 @@
         "pages/p0422/sources-v1.md",
         "pages/p0422/independent-review-v1.md",
         "pages/p0422/reviewed-v2.md",
-        "pages/p0422/verification-v2.md"
+        "pages/p0422/verification-v2.md",
+        "pages/p0422/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 423,
