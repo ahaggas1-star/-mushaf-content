@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:19:57.423Z",
+  "updated_at": "2026-12-27T01:20:31.885Z",
   "total_pages": 604,
   "automated_final_check_passed": 376,
   "calibration_to_revisit": 0,
@@ -60,7 +60,7 @@
     "scope_notes": "Al-Shu'ara 26:184–227; An-Naml 27:1–88. Rub 27:27,27:56,27:82; sajda 27:26; independent basmala before 27:1; internal basmala 27:30. No new basmala elsewhere; preserve context and established asbab; no publication or human approval. Avoid stalled reviewer lane 6b2e7ab9 unless genuinely restored.",
     "started_at": "2026-12-27T00:41:13.008Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
+    "independent_reports_saved": 8,
     "closure_files_saved": 8,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -5909,9 +5909,11 @@
       "published": false,
       "files": [
         "pages/p0377/draft-v1.md",
-        "pages/p0377/sources-v1.md"
+        "pages/p0377/sources-v1.md",
+        "pages/p0377/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 378,
@@ -5920,9 +5922,11 @@
       "published": false,
       "files": [
         "pages/p0378/draft-v1.md",
-        "pages/p0378/sources-v1.md"
+        "pages/p0378/sources-v1.md",
+        "pages/p0378/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 379,
