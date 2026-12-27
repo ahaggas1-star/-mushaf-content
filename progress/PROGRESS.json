@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:13:01.594Z",
+  "updated_at": "2026-12-27T10:14:26.621Z",
   "total_pages": 604,
   "automated_final_check_passed": 430,
   "calibration_to_revisit": 0,
@@ -64,7 +64,7 @@
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
     "final_pass": 4,
-    "final_reports_saved": 5,
+    "final_reports_saved": 6,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6813,14 +6813,56 @@
         "pages/p0426/verification-v2.md",
         "pages/p0426/reviewed-v2.md",
         "pages/p0426/sources-v2.md",
-        "pages/p0426/verification-v3.md"
+        "pages/p0426/verification-v3.md",
+        "pages/p0426/final-check.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "final_review_revision_required",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
       "authoritative_verification": "verification-v3",
-      "closure_documentation_note": "Writer v3 changes P426-08 reference key IK57→IK56, preserves sources-v2 prefix; final checker must scrutinize actual reference for 33:57 and erroneous zero LF counts in closure appendix; no change to reader."
+      "closure_documentation_note": "Writer v3 changes P426-08 reference key IK57→IK56, preserves sources-v2 prefix; final checker must scrutinize actual reference for 33:57 and erroneous zero LF counts in closure appendix; no change to reader.",
+      "pending_corrections": [
+        {
+          "id": "D426-S03",
+          "file": "sources-v2",
+          "line": 104,
+          "old": "SA57,IK56",
+          "new": "SA57,IK57"
+        },
+        {
+          "id": "D426-V01",
+          "file": "verification-v3",
+          "line": 388,
+          "old": "SA57,IK56",
+          "new": "SA57,IK57"
+        },
+        {
+          "id": "D426-V02",
+          "file": "verification-v3",
+          "line": 191,
+          "description": "Replace historical note with exact clarification in §7; preserve prior files."
+        },
+        {
+          "id": "D426-LF01..08",
+          "file": "verification-v3",
+          "lines": [
+            198,
+            205
+          ],
+          "values": [
+            64,
+            64,
+            185,
+            185,
+            103212,
+            172,
+            207,
+            49
+          ]
+        }
+      ],
+      "documentation_revision_note": "Use sources-v3 corrected exact line and verification-v4 with corrected prefix, exact 10 appendix replacements; append clear provenance for new IK57 direct source, retaining historical IK56 record and explicitly stating why new source is referenced. No reader change."
     },
     {
       "page": 427,
