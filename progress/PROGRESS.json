@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:29:40.169Z",
+  "updated_at": "2026-12-27T01:32:14.696Z",
   "total_pages": 604,
   "automated_final_check_passed": 378,
   "calibration_to_revisit": 0,
@@ -156,7 +156,7 @@
     ],
     "final_assignment": {
       "375/376": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "379/380": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+      "379/380": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "381/382": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "377/378": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
@@ -177,6 +177,18 @@
         377,
         378
       ]
+    ],
+    "final_reassignments": [
+      {
+        "pair": [
+          379,
+          380
+        ],
+        "from": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+        "to": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+        "reason": "Previous chat returned to old idle branch without submitted prompt or files, confirmed through UI and thread read.",
+        "at": "2026-12-27T01:32:14.696Z"
+      }
     ]
   },
   "pages": [
