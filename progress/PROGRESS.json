@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:40:34.522Z",
+  "updated_at": "2026-12-27T13:50:40.526Z",
   "total_pages": 604,
   "automated_final_check_passed": 446,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 158,
+  "draft_awaiting_independent_review": 5,
+  "not_started": 153,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -74,7 +74,7 @@
     "expected_numbered_verses": 221,
     "scope_notes": "Original lines 73136–75152; Ya-Sin 36:71–83, As-Saffat 37:1–182, Sad 38:1–26. Two independent basmala p446,p453. Verify rub/sajda (38:24). Single-page assignments for dense verses, preserving all stages, authentic context and non-operational historical explanation.",
     "started_at": "2026-12-27T13:31:41.271Z",
-    "draft_files_saved": 1,
+    "draft_files_saved": 10,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -7170,45 +7170,58 @@
     },
     {
       "page": 445,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
-    },
-    {
-      "page": 446,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0446/draft-v1.md"
+        "pages/p0445/draft-v1.md",
+        "pages/p0445/sources-v1.md"
       ],
-      "stage": "drafting_in_progress"
+      "stage": "draft_complete_awaiting_independent_review"
+    },
+    {
+      "page": 446,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0446/draft-v1.md",
+        "pages/p0446/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 447,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0447/draft-v1.md",
+        "pages/p0447/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 448,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0448/draft-v1.md",
+        "pages/p0448/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 449,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0449/draft-v1.md",
+        "pages/p0449/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 450,
