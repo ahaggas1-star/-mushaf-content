@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:44:52.333Z",
+  "updated_at": "2026-12-27T11:45:35.878Z",
   "total_pages": 604,
-  "automated_final_check_passed": 436,
+  "automated_final_check_passed": 438,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 6,
   "not_started": 160,
   "human_sharia_approved": 0,
   "published": 0,
@@ -63,8 +63,8 @@
     "draft_files_saved": 16,
     "independent_reports_saved": 8,
     "closure_files_saved": 8,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "final_pass": 2,
+    "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6962,7 +6962,7 @@
     },
     {
       "page": 435,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6971,16 +6971,20 @@
         "pages/p0435/sources-v2.md",
         "pages/p0435/independent-review-v1.md",
         "pages/p0435/reviewed-v2.md",
-        "pages/p0435/verification-v2.md"
+        "pages/p0435/verification-v2.md",
+        "pages/p0435/final-check.md"
       ],
-      "stage": "final_check_in_progress",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_verification": "verification-v2",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 436,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6989,12 +6993,16 @@
         "pages/p0436/sources-v2.md",
         "pages/p0436/independent-review-v1.md",
         "pages/p0436/reviewed-v2.md",
-        "pages/p0436/verification-v2.md"
+        "pages/p0436/verification-v2.md",
+        "pages/p0436/final-check.md"
       ],
-      "stage": "final_check_in_progress",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_verification": "verification-v2",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 437,
