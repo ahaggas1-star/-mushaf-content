@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:05:55.322Z",
+  "updated_at": "2026-12-27T07:07:27.078Z",
   "total_pages": 604,
   "automated_final_check_passed": 423,
   "calibration_to_revisit": 0,
@@ -133,7 +133,7 @@
       "421/422": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "419/420": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "423/424": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "415/416": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
+      "415/416": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "closure_confirmed_pairs": [
       [
@@ -200,7 +200,9 @@
     "closure_restarts": {
       "415/416": {
         "lane": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-        "disappearance_verified_at": "2026-12-27T07:05:55.322Z"
+        "disappearance_verified_at": "2026-12-27T07:05:55.322Z",
+        "reassigned_to": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+        "reassigned_at": "2026-12-27T07:07:27.078Z"
       }
     }
   },
