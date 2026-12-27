@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:27:37.754Z",
+  "updated_at": "2026-12-27T04:28:41.718Z",
   "total_pages": 604,
   "automated_final_check_passed": 404,
   "calibration_to_revisit": 0,
@@ -196,7 +196,8 @@
       }
     ],
     "documentation_correction_assignment": {
-      "402": "6b302653-a110-83eb-8c64-3a9728403ad7"
+      "402": "6b302653-a110-83eb-8c64-3a9728403ad7",
+      "404": "6b302653-a110-83eb-8c64-3a9728403ad7"
     },
     "documentation_correction_files_saved": 1,
     "documentation_recheck_assignment": {
@@ -6400,7 +6401,7 @@
         "pages/p0404/verification-v2.md",
         "pages/p0404/final-check.md"
       ],
-      "stage": "final_review_documentation_revision_required",
+      "stage": "documentation_correction_in_progress",
       "independent_review": "Pass",
       "final_decision": "Revise documentation only",
       "pending_corrections": [
