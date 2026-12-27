@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:19:36.467Z",
+  "updated_at": "2026-12-27T10:20:19.528Z",
   "total_pages": 604,
-  "automated_final_check_passed": 430,
+  "automated_final_check_passed": 431,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 5,
   "not_started": 168,
   "human_sharia_approved": 0,
   "published": 0,
@@ -63,8 +63,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 4,
-    "final_reports_saved": 6,
+    "final_pass": 5,
+    "final_reports_saved": 8,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6880,14 +6880,26 @@
         "pages/p0427/sources-v1.md",
         "pages/p0427/independent-review-v1.md",
         "pages/p0427/reviewed-v2.md",
-        "pages/p0427/verification-v2.md"
+        "pages/p0427/verification-v2.md",
+        "pages/p0427/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "stage": "final_review_revision_required",
+      "independent_review": "Revise",
+      "pending_corrections": [
+        {
+          "id": "S427-FNV01",
+          "file": "sources-v1",
+          "line": 41,
+          "old": "575a7f10ef3dcc2d",
+          "new": "1abbd86fd7524d6c",
+          "expected_bytes": 28284,
+          "expected_sha256": "0c09964cbe10b0b2242a30e222e0c99c84d84ddc61032eaffffb78477991c048"
+        }
+      ]
     },
     {
       "page": 428,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6895,10 +6907,11 @@
         "pages/p0428/sources-v1.md",
         "pages/p0428/independent-review-v1.md",
         "pages/p0428/reviewed-v2.md",
-        "pages/p0428/verification-v2.md"
+        "pages/p0428/verification-v2.md",
+        "pages/p0428/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 429,
