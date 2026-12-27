@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:47:32.180Z",
+  "updated_at": "2026-12-27T14:53:49.034Z",
   "total_pages": 604,
   "automated_final_check_passed": 450,
   "calibration_to_revisit": 0,
@@ -168,7 +168,10 @@
       "446": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "447": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "448": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "449": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
+      "449": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+      "450": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
+      "452": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "453": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
     },
     "closure_confirmed_pairs": [
       [
@@ -185,6 +188,15 @@
       ],
       [
         449
+      ],
+      [
+        450
+      ],
+      [
+        452
+      ],
+      [
+        453
       ]
     ],
     "final_assignment": {
@@ -215,7 +227,8 @@
     "final_correction_files_saved": 0,
     "closure_scope_notes": {
       "447": "M447-01 §8 s112 P447-27, exact +55 bytes; 19109→19164, line LF 671→726 SHA 245c70b77a059b447252447c2e9daf3cb0920b6c6664f8600e131e2f90a9d320. Add excerpt عِينٌۭ from connected 37:48 only, 12→13 excerpts; preserve all other bytes. Updated sources-v2 for new paragraph/source attribution and hashes; verification-v2 correct sources-v2 prefix. No overwrite.",
-      "449": "M449-01 s68, M449-02 s80, M449-03 s98 exact §6. Verified all old strings occur once and exact changes 137→177,166→227,137→521; +485 bytes, expected reader17125 /106 LF SHA 7d06bef3b8c7edf4133b2c23b78ac110039e2ffe88b444ee2ef90aeaf0213bc3. New sources-v2 historical prefix + updated source/hashes; verification-v2 starts complete sources-v2. No other changes."
+      "449": "M449-01 s68, M449-02 s80, M449-03 s98 exact §6. Verified all old strings occur once and exact changes 137→177,166→227,137→521; +485 bytes, expected reader17125 /106 LF SHA 7d06bef3b8c7edf4133b2c23b78ac110039e2ffe88b444ee2ef90aeaf0213bc3. New sources-v2 historical prefix + updated source/hashes; verification-v2 starts complete sources-v2. No other changes.",
+      "450": "M450-01 s48 P450-12 only; old 86→new96, 15142→15152 bytes/100 LF, SHA 26f944a4d5f7c618c0d7f18c7ed0f1f68564b89f2e101e95768c41ea1fd9e801, exact replacement and reverse checked. TAB107-ALT direct Tabari; updated separate sources-v2; verification starts full updated source, v1 historical."
     },
     "final_retry_446": {
       "lane": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
@@ -7376,7 +7389,7 @@
         "pages/p0450/sources-v1.md",
         "pages/p0450/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -7397,7 +7410,7 @@
         "pages/p0452/sources-v1.md",
         "pages/p0452/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -7410,7 +7423,7 @@
         "pages/p0453/sources-v1.md",
         "pages/p0453/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
