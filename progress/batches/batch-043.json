@@ -1,0 +1,282 @@
+{
+  "batch": "043",
+  "pages": [
+    {
+      "page": 425,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0425/draft-v1.md",
+        "pages/p0425/sources-v1.md",
+        "pages/p0425/independent-review-v1.md",
+        "pages/p0425/reviewed-v2.md",
+        "pages/p0425/sources-v2.md",
+        "pages/p0425/verification-v2.md",
+        "pages/p0425/final-check.md",
+        "pages/p0425/verification-v3.md",
+        "pages/p0425/reviewed-v3.md",
+        "pages/p0425/final-check-v2.md"
+      ],
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2",
+      "authoritative_reader": "reviewed-v3",
+      "authoritative_verification": "verification-v3",
+      "independent_decision": "Revise",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check-v2",
+      "closed_final_corrections": [
+        {
+          "id": "F425-01",
+          "line": 36,
+          "paragraph": "P425-12",
+          "old": "و﴿غَيْرَ نَـٰظِرِينَ إِنَىٰهُ﴾ تعني لا تجلسون تنتظرون وقت نضج الطعام، وتدخلون قبل الموعد من غير دعوة.",
+          "new": "و﴿غَيْرَ نَـٰظِرِينَ إِنَىٰهُ﴾ تعني لا تجلسون تنتظرون وقت نضج الطعام، ولا تدخلون قبل الموعد من غير دعوة.",
+          "old_bytes": 188,
+          "new_bytes": 193,
+          "expected_reader_bytes": 13442,
+          "expected_sha256": "ecbaec4f99ce75e9d02130841a6d04a81aa695ec14c7f02fba91797897f3e242"
+        }
+      ]
+    },
+    {
+      "page": 426,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0426/draft-v1.md",
+        "pages/p0426/sources-v1.md",
+        "pages/p0426/independent-review-v1.md",
+        "pages/p0426/verification-v2.md",
+        "pages/p0426/reviewed-v2.md",
+        "pages/p0426/sources-v2.md",
+        "pages/p0426/verification-v3.md",
+        "pages/p0426/final-check.md",
+        "pages/p0426/sources-v3.md",
+        "pages/p0426/verification-v4.md",
+        "pages/p0426/final-check-v2.md"
+      ],
+      "authoritative_sources": "sources-v3",
+      "authoritative_draft": "draft-v1",
+      "authoritative_verification": "verification-v4",
+      "closure_documentation_note": "Writer v3 changes P426-08 reference key IK57→IK56, preserves sources-v2 prefix; final checker must scrutinize actual reference for 33:57 and erroneous zero LF counts in closure appendix; no change to reader.",
+      "documentation_revision_note": "Use sources-v3 corrected exact line and verification-v4 with corrected prefix, exact 10 appendix replacements; append clear provenance for new IK57 direct source, retaining historical IK56 record and explicitly stating why new source is referenced. No reader change.",
+      "independent_decision": "Revise",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check-v2",
+      "closed_final_corrections": [
+        {
+          "id": "D426-S03",
+          "file": "sources-v2",
+          "line": 104,
+          "old": "SA57,IK56",
+          "new": "SA57,IK57"
+        },
+        {
+          "id": "D426-V01",
+          "file": "verification-v3",
+          "line": 388,
+          "old": "SA57,IK56",
+          "new": "SA57,IK57"
+        },
+        {
+          "id": "D426-V02",
+          "file": "verification-v3",
+          "line": 191,
+          "description": "Replace historical note with exact clarification in §7; preserve prior files."
+        },
+        {
+          "id": "D426-LF01..08",
+          "file": "verification-v3",
+          "lines": [
+            198,
+            205
+          ],
+          "values": [
+            64,
+            64,
+            185,
+            185,
+            103212,
+            172,
+            207,
+            49
+          ]
+        }
+      ]
+    },
+    {
+      "page": 427,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0427/draft-v1.md",
+        "pages/p0427/sources-v1.md",
+        "pages/p0427/independent-review-v1.md",
+        "pages/p0427/reviewed-v2.md",
+        "pages/p0427/verification-v2.md",
+        "pages/p0427/final-check.md",
+        "pages/p0427/sources-v2.md",
+        "pages/p0427/verification-v3.md",
+        "pages/p0427/final-check-v2.md"
+      ],
+      "authoritative_sources": "sources-v2",
+      "authoritative_verification": "verification-v3",
+      "independent_decision": "Revise",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check-v2",
+      "closed_final_corrections": [
+        {
+          "id": "S427-FNV01",
+          "file": "sources-v1",
+          "line": 41,
+          "old": "575a7f10ef3dcc2d",
+          "new": "1abbd86fd7524d6c",
+          "expected_bytes": 28284,
+          "expected_sha256": "0c09964cbe10b0b2242a30e222e0c99c84d84ddc61032eaffffb78477991c048"
+        }
+      ]
+    },
+    {
+      "page": 428,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0428/draft-v1.md",
+        "pages/p0428/sources-v1.md",
+        "pages/p0428/independent-review-v1.md",
+        "pages/p0428/reviewed-v2.md",
+        "pages/p0428/verification-v2.md",
+        "pages/p0428/final-check.md"
+      ],
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
+    },
+    {
+      "page": 429,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0429/draft-v1.md",
+        "pages/p0429/sources-v1.md",
+        "pages/p0429/independent-review-v1.md",
+        "pages/p0429/reviewed-v2.md",
+        "pages/p0429/verification-v2.md",
+        "pages/p0429/final-check.md"
+      ],
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
+    },
+    {
+      "page": 430,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0430/draft-v1.md",
+        "pages/p0430/sources-v1.md",
+        "pages/p0430/independent-review-v1.md",
+        "pages/p0430/sources-v2.md",
+        "pages/p0430/reviewed-v2.md",
+        "pages/p0430/verification-v2.md",
+        "pages/p0430/final-check.md"
+      ],
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
+    },
+    {
+      "page": 431,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0431/draft-v1.md",
+        "pages/p0431/sources-v1.md",
+        "pages/p0431/independent-review-v1.md",
+        "pages/p0431/sources-v2.md",
+        "pages/p0431/reviewed-v2.md",
+        "pages/p0431/verification-v2.md",
+        "pages/p0431/final-check.md"
+      ],
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
+    },
+    {
+      "page": 432,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0432/draft-v1.md",
+        "pages/p0432/sources-v1.md",
+        "pages/p0432/independent-review-v1.md",
+        "pages/p0432/sources-v2.md",
+        "pages/p0432/reviewed-v2.md",
+        "pages/p0432/verification-v2.md",
+        "pages/p0432/final-check.md"
+      ],
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
+    },
+    {
+      "page": 433,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0433/draft-v1.md",
+        "pages/p0433/sources-v1.md",
+        "pages/p0433/independent-review-v1.md",
+        "pages/p0433/reviewed-v2.md",
+        "pages/p0433/verification-v2.md",
+        "pages/p0433/final-check.md"
+      ],
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
+    },
+    {
+      "page": 434,
+      "status": "automated_final_checked",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0434/draft-v1.md",
+        "pages/p0434/sources-v1.md",
+        "pages/p0434/independent-review-v1.md",
+        "pages/p0434/reviewed-v2.md",
+        "pages/p0434/verification-v2.md",
+        "pages/p0434/final-check.md"
+      ],
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
+    }
+  ],
+  "status": "automated_final_checked",
+  "model": "GPT-6 Extra High",
+  "style": "Saudi white conversational approved",
+  "numbered_verses": 80,
+  "unchanged_verse_pairs": 80,
+  "corrected_verse_pairs": 0,
+  "corrected_wrappers": 0,
+  "excerpt_count": 87,
+  "other_guillemets": 18,
+  "unnumbered_basmala": 2,
+  "rub_count": 5,
+  "sajda_count": 0,
+  "started_at": "2026-12-27T07:41:01.664Z",
+  "completed_at": "2026-12-27T10:42:03.015Z",
+  "editorial_checks_ar": "الصفحات العشر اجتازت الكتابة والتحقيق والإغلاق والفحص الختامي بالجهد المعتمد. ٨٠ آية مرقمة ثابتة بايتيًا؛ ٨٧ مقتطفًا خارج الآيات والبسملات، ١٨ ظهورًا لعلامة فتح « (ليس عدد أحاديث)، خمسة أرباع وبسملتان ولا سجدة. ص425 أغلق تصحيح F425-01 للفظ النفي بعد الفحص الأول؛ ص426 وص427 أغلقت التصحيحات التوثيقية الختامية مع حفظ المتون، واجتازت الثلاث إعادة فحص مستقلة. ص428 تصحيحات مقتطفات حصراً؛ ص430–432 تصحيحات سجلات مصادر؛ حصر وعكس ومطابقة البادئات. ثلاثة فروق وقف مؤجلة: نوع واحد واثنان وجود. فرق عرض الربع ص433 مستقل، لا يُحسب وقفًا. 75 ملفًا محفوظًا ومطابقًا؛ لا نشر أو اعتماد بشري.",
+  "remaining_ar": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية",
+  "human_sharia_approved": 0,
+  "published": 0
+}
