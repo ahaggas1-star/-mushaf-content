@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:15:53.003Z",
+  "updated_at": "2026-12-27T11:20:32.743Z",
   "total_pages": 604,
   "automated_final_check_passed": 436,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 162,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 160,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 112,
     "scope_notes": "Fatir 35:4–45 and Ya-Sin 36:1–70. Original lines 71319–73135; one independent basmala on page 440; verify rub and sajda directly. Preserve authenticated context, distinguish disputed narrations, refrain from operational or individualized rulings, preserve approved voice and sources.",
     "started_at": "2026-12-27T10:42:03.015Z",
-    "draft_files_saved": 12,
+    "draft_files_saved": 16,
     "independent_reports_saved": 2,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -7000,19 +7000,25 @@
     },
     {
       "page": 441,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0441/draft-v1.md",
+        "pages/p0441/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 442,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0442/draft-v1.md",
+        "pages/p0442/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 443,
