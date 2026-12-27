@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:13:00.506Z",
+  "updated_at": "2026-12-27T11:14:36.550Z",
   "total_pages": 604,
   "automated_final_check_passed": 436,
   "calibration_to_revisit": 0,
@@ -96,15 +96,20 @@
       "441/442": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "443/444": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
-    "reviewer_lanes_dispatched": 1,
+    "reviewer_lanes_dispatched": 2,
     "reviewers_confirmed_pairs": [
       [
         435,
         436
+      ],
+      [
+        437,
+        438
       ]
     ],
     "reviewer_assignment": {
-      "435/436": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
+      "435/436": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
+      "437/438": "6b30def3-2aac-83ed-a891-285bfbe26073"
     },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
@@ -6953,7 +6958,7 @@
         "pages/p0437/draft-v1.md",
         "pages/p0437/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 438,
@@ -6964,7 +6969,7 @@
         "pages/p0438/draft-v1.md",
         "pages/p0438/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 439,
