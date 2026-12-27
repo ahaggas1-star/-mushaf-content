@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:42:05.565Z",
+  "updated_at": "2026-12-27T09:42:56.406Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       433,
       434
     ],
-    "stage": "investigation",
+    "stage": "final_check",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -62,7 +62,7 @@
     "started_at": "2026-12-27T07:41:01.664Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 18,
+    "closure_files_saved": 20,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -187,7 +187,7 @@
         "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
-    "writer_revision_files_saved": 4,
+    "writer_revision_files_saved": 5,
     "final_restarts": {
       "427/428": {
         "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
@@ -6761,10 +6761,15 @@
       "files": [
         "pages/p0426/draft-v1.md",
         "pages/p0426/sources-v1.md",
-        "pages/p0426/independent-review-v1.md"
+        "pages/p0426/independent-review-v1.md",
+        "pages/p0426/verification-v2.md",
+        "pages/p0426/reviewed-v2.md",
+        "pages/p0426/sources-v2.md"
       ],
-      "stage": "closure_in_progress",
-      "independent_review": "Revise"
+      "stage": "closure_complete_awaiting_final_check",
+      "independent_review": "Revise",
+      "authoritative_sources": "sources-v2",
+      "authoritative_draft": "draft-v1"
     },
     {
       "page": 427,
