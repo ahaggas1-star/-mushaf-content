@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:38:12.556Z",
+  "updated_at": "2026-12-27T09:42:05.565Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -163,12 +163,16 @@
       ]
     ],
     "final_assignment": {
+      "427": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "427/428": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
     },
     "final_confirmed_pairs": [
       [
         427,
         428
+      ],
+      [
+        427
       ]
     ],
     "reviewer_restarts": {
@@ -183,7 +187,14 @@
         "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
-    "writer_revision_files_saved": 4
+    "writer_revision_files_saved": 4,
+    "final_restarts": {
+      "427/428": {
+        "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+        "split_at": "2026-12-27T09:42:05.565Z",
+        "reason": "Pair prompt absent on reopening with no final reports; independent alternate lane confirmed single page 427 at Extra High."
+      }
+    }
   },
   "pages": [
     {
@@ -6782,7 +6793,7 @@
         "pages/p0428/reviewed-v2.md",
         "pages/p0428/verification-v2.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
