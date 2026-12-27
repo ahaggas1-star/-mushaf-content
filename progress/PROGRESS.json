@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:43:35.363Z",
+  "updated_at": "2026-12-27T08:45:48.924Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -61,8 +61,8 @@
     "scope_notes": "Al-Ahzab 33:51–73; Saba 34:1–54; Fatir 35:1–3. Original lines 69589–71318. Two independent basmalas at 428 and 434, no sajda expected, verify rub directly. Distinguish authenticated historical accounts and specific Prophetic rulings; no individualized fatwa, operational historical detail, or harm-blaming. Preserve approved voice and source integrity.",
     "started_at": "2026-12-27T07:41:01.664Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 4,
-    "closure_files_saved": 0,
+    "independent_reports_saved": 6,
+    "closure_files_saved": 4,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -6712,9 +6712,11 @@
       "files": [
         "pages/p0427/draft-v1.md",
         "pages/p0427/sources-v1.md",
-        "pages/p0427/independent-review-v1.md"
+        "pages/p0427/independent-review-v1.md",
+        "pages/p0427/reviewed-v2.md",
+        "pages/p0427/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -6725,9 +6727,11 @@
       "files": [
         "pages/p0428/draft-v1.md",
         "pages/p0428/sources-v1.md",
-        "pages/p0428/independent-review-v1.md"
+        "pages/p0428/independent-review-v1.md",
+        "pages/p0428/reviewed-v2.md",
+        "pages/p0428/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -6785,9 +6789,11 @@
       "published": false,
       "files": [
         "pages/p0433/draft-v1.md",
-        "pages/p0433/sources-v1.md"
+        "pages/p0433/sources-v1.md",
+        "pages/p0433/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 434,
@@ -6796,9 +6802,11 @@
       "published": false,
       "files": [
         "pages/p0434/draft-v1.md",
-        "pages/p0434/sources-v1.md"
+        "pages/p0434/sources-v1.md",
+        "pages/p0434/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 435,
