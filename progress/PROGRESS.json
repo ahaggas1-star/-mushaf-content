@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:11:45.668Z",
+  "updated_at": "2026-12-27T04:15:39.700Z",
   "total_pages": 604,
-  "automated_final_check_passed": 400,
+  "automated_final_check_passed": 401,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 5,
   "not_started": 198,
   "human_sharia_approved": 0,
   "published": 0,
@@ -61,9 +61,9 @@
     "started_at": "2026-12-27T03:05:54.411Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 16,
-    "final_pass": 4,
-    "final_reports_saved": 4,
+    "closure_files_saved": 20,
+    "final_pass": 5,
+    "final_reports_saved": 6,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6291,9 +6291,11 @@
       "files": [
         "pages/p0399/draft-v1.md",
         "pages/p0399/sources-v1.md",
-        "pages/p0399/independent-review-v1.md"
+        "pages/p0399/independent-review-v1.md",
+        "pages/p0399/reviewed-v2.md",
+        "pages/p0399/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -6304,14 +6306,16 @@
       "files": [
         "pages/p0400/draft-v1.md",
         "pages/p0400/sources-v1.md",
-        "pages/p0400/independent-review-v1.md"
+        "pages/p0400/independent-review-v1.md",
+        "pages/p0400/reviewed-v2.md",
+        "pages/p0400/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
       "page": 401,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6319,10 +6323,11 @@
         "pages/p0401/sources-v1.md",
         "pages/p0401/independent-review-v1.md",
         "pages/p0401/reviewed-v2.md",
-        "pages/p0401/verification-v2.md"
+        "pages/p0401/verification-v2.md",
+        "pages/p0401/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 402,
@@ -6334,10 +6339,16 @@
         "pages/p0402/sources-v1.md",
         "pages/p0402/independent-review-v1.md",
         "pages/p0402/reviewed-v2.md",
-        "pages/p0402/verification-v2.md"
+        "pages/p0402/verification-v2.md",
+        "pages/p0402/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "stage": "final_review_documentation_revision_required",
+      "independent_review": "Pass",
+      "final_decision": "Revise documentation only",
+      "pending_corrections": [
+        "D402-LOG01",
+        "D402-LOG02"
+      ]
     },
     {
       "page": 403,
