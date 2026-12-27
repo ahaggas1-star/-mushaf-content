@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:33:32.151Z",
+  "updated_at": "2026-12-27T14:34:15.411Z",
   "total_pages": 604,
   "automated_final_check_passed": 450,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
-  "not_started": 153,
+  "draft_awaiting_independent_review": 4,
+  "not_started": 150,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -75,7 +75,7 @@
     "expected_numbered_verses": 221,
     "scope_notes": "Original lines 73136–75152; Ya-Sin 36:71–83, As-Saffat 37:1–182, Sad 38:1–26. Two independent basmala p446,p453. Verify rub/sajda (38:24). Single-page assignments for dense verses, preserving all stages, authentic context and non-operational historical explanation.",
     "started_at": "2026-12-27T13:31:41.271Z",
-    "draft_files_saved": 11,
+    "draft_files_saved": 16,
     "independent_reports_saved": 5,
     "closure_files_saved": 12,
     "final_pass": 4,
@@ -7346,13 +7346,14 @@
     },
     {
       "page": 450,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0450/draft-v1.md"
+        "pages/p0450/draft-v1.md",
+        "pages/p0450/sources-v1.md"
       ],
-      "stage": "drafting_in_progress"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 451,
@@ -7364,19 +7365,25 @@
     },
     {
       "page": 452,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0452/draft-v1.md",
+        "pages/p0452/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 453,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0453/draft-v1.md",
+        "pages/p0453/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 454,
