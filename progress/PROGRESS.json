@@ -22,7 +22,7 @@
       373,
       374
     ],
-    "stage": "independent_review",
+    "stage": "writer_closure",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -61,7 +61,7 @@
     "scope_notes": "Al-Furqan 25:44–67; p366 already final checked in sample calibration, do not overwrite. Al-Shu'ara 26:1–183. Rub 25:53,26:52,26:111,26:181; sajda 25:60; standalone basmala p367 before 26:1 (Nahfaz p367). Preserve every numbered verse, original narrative context, established asbab, exact reader footer. No publication or human approval.",
     "started_at": "2026-12-26T23:00:49.499Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 8,
+    "independent_reports_saved": 10,
     "closure_files_saved": 16,
     "final_pass": 8,
     "final_reports_saved": 8,
@@ -5884,9 +5884,11 @@
       "published": false,
       "files": [
         "pages/p0373/draft-v1.md",
-        "pages/p0373/sources-v1.md"
+        "pages/p0373/sources-v1.md",
+        "pages/p0373/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 374,
@@ -5895,9 +5897,11 @@
       "published": false,
       "files": [
         "pages/p0374/draft-v1.md",
-        "pages/p0374/sources-v1.md"
+        "pages/p0374/sources-v1.md",
+        "pages/p0374/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 375,
