@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:53:07.220Z",
+  "updated_at": "2026-12-27T09:00:42.591Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -62,7 +62,7 @@
     "started_at": "2026-12-27T07:41:01.664Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 6,
-    "closure_files_saved": 4,
+    "closure_files_saved": 8,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -151,7 +151,8 @@
         "reassigned_lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
         "reassignment_reason": "The restarted prompt and its output were absent on re-opening at 08:41; existing alternate project conversation tested Extra High and confirmed task start."
       }
-    }
+    },
+    "writer_revision_files_saved": 1
   },
   "pages": [
     {
@@ -6752,9 +6753,11 @@
       "files": [
         "pages/p0429/draft-v1.md",
         "pages/p0429/sources-v1.md",
-        "pages/p0429/independent-review-v1.md"
+        "pages/p0429/independent-review-v1.md",
+        "pages/p0429/reviewed-v2.md",
+        "pages/p0429/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -6765,10 +6768,15 @@
       "files": [
         "pages/p0430/draft-v1.md",
         "pages/p0430/sources-v1.md",
-        "pages/p0430/independent-review-v1.md"
+        "pages/p0430/independent-review-v1.md",
+        "pages/p0430/sources-v2.md",
+        "pages/p0430/reviewed-v2.md",
+        "pages/p0430/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
-      "independent_review": "Revise"
+      "stage": "closure_complete_awaiting_final_check",
+      "independent_review": "Revise",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2"
     },
     {
       "page": 431,
