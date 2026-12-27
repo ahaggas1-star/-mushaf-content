@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:47:41.200Z",
+  "updated_at": "2026-12-27T07:55:26.573Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 178,
+  "draft_awaiting_independent_review": 2,
+  "not_started": 176,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 80,
     "scope_notes": "Al-Ahzab 33:51–73; Saba 34:1–54; Fatir 35:1–3. Original lines 69589–71318. Two independent basmalas at 428 and 434, no sajda expected, verify rub directly. Distinguish authenticated historical accounts and specific Prophetic rulings; no individualized fatwa, operational historical detail, or harm-blaming. Preserve approved voice and source integrity.",
     "started_at": "2026-12-27T07:41:01.664Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 4,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -6644,19 +6644,25 @@
     },
     {
       "page": 425,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0425/draft-v1.md",
+        "pages/p0425/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 426,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0426/draft-v1.md",
+        "pages/p0426/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 427,
