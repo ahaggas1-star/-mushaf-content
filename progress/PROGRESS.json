@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:38:33.055Z",
+  "updated_at": "2026-12-27T08:43:35.363Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -33,7 +33,7 @@
     "reviewer_lanes": [
       "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
+      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
     ],
     "lane_pages": [
       [
@@ -116,7 +116,7 @@
       ]
     ],
     "reviewer_assignment": {
-      "425/426": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+      "425/426": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "427/428": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "429/430": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "433/434": "6b2f828d-b064-83eb-aecd-1c01c803f664"
@@ -136,7 +136,10 @@
       "425/426": {
         "lane": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
         "restarted_at": "2026-12-27T08:23:15.796Z",
-        "reason": "No reports; confirmed prompt absent from reopened historical chat (writer 429/430 also absent despite saved files). Restarted once."
+        "reason": "No reports; confirmed prompt absent from reopened historical chat (writer 429/430 also absent despite saved files). Restarted once.",
+        "reassigned_at": "2026-12-27T08:43:35.363Z",
+        "reassigned_lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+        "reassignment_reason": "The restarted prompt and its output were absent on re-opening at 08:41; existing alternate project conversation tested Extra High and confirmed task start."
       }
     }
   },
