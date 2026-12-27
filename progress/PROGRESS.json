@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:15:37.029Z",
+  "updated_at": "2026-12-27T12:17:19.607Z",
   "total_pages": 604,
   "automated_final_check_passed": 442,
   "calibration_to_revisit": 0,
@@ -7137,7 +7137,7 @@
         "pages/p0442/sources-v3.md",
         "pages/p0442/verification-v3.md"
       ],
-      "stage": "final_correction_complete_awaiting_final_check",
+      "stage": "final_recheck_in_progress",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v3",
       "authoritative_draft": "draft-v1",
@@ -7149,7 +7149,8 @@
       "final_correction_lane": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "final_correction_scope": "F442-META-01 last line reviewed-v2 source link v1→v3 only; F442-META-02 first line sources-v2 title v1→v3 only. New reader-v3 and source-v3, all other bytes unchanged. New verification-v3 begins complete sources-v3, same 30280-byte historical tail from verification-v2, then addendum. No replacement; independent final check v2 pending.",
       "authoritative_reader": "reviewed-v3",
-      "authoritative_verification": "verification-v3"
+      "authoritative_verification": "verification-v3",
+      "final_recheck_lane": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
     },
     {
       "page": 443,
