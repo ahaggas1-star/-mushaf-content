@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:45:45.677Z",
+  "updated_at": "2026-12-27T09:48:53.161Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -164,7 +164,8 @@
     ],
     "final_assignment": {
       "427": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "427/428": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1"
+      "427/428": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "429/430": "6b30def3-2aac-83ed-a891-285bfbe26073"
     },
     "final_confirmed_pairs": [
       [
@@ -173,6 +174,10 @@
       ],
       [
         427
+      ],
+      [
+        429,
+        430
       ]
     ],
     "reviewer_restarts": {
@@ -194,7 +199,8 @@
         "split_at": "2026-12-27T09:42:05.565Z",
         "reason": "Pair prompt absent on reopening with no final reports; independent alternate lane confirmed single page 427 at Extra High."
       }
-    }
+    },
+    "persistent_final_lane": "6b30def3-2aac-83ed-a891-285bfbe26073"
   },
   "pages": [
     {
@@ -6816,7 +6822,7 @@
         "pages/p0429/reviewed-v2.md",
         "pages/p0429/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6832,7 +6838,7 @@
         "pages/p0430/reviewed-v2.md",
         "pages/p0430/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2"
