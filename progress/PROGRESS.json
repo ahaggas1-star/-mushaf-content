@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T00:54:22.564Z",
+  "updated_at": "2026-12-27T00:55:26.281Z",
   "total_pages": 604,
   "automated_final_check_passed": 376,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
-  "not_started": 226,
+  "draft_awaiting_independent_review": 5,
+  "not_started": 223,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -59,7 +59,7 @@
     "expected_numbered_verses": 132,
     "scope_notes": "Al-Shu'ara 26:184–227; An-Naml 27:1–88. Rub 27:27,27:56,27:82; sajda 27:26; independent basmala before 27:1; internal basmala 27:30. No new basmala elsewhere; preserve context and established asbab; no publication or human approval. Avoid stalled reviewer lane 6b2e7ab9 unless genuinely restored.",
     "started_at": "2026-12-27T00:41:13.008Z",
-    "draft_files_saved": 5,
+    "draft_files_saved": 11,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -5847,33 +5847,45 @@
     },
     {
       "page": 377,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0377/draft-v1.md"
-      ]
+        "pages/p0377/draft-v1.md",
+        "pages/p0377/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 378,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0378/draft-v1.md"
+      ]
     },
     {
       "page": 379,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0379/draft-v1.md",
+        "pages/p0379/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 380,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0380/draft-v1.md",
+        "pages/p0380/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 381,
