@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T05:35:51.112Z",
+  "updated_at": "2026-12-27T05:40:43.040Z",
   "total_pages": 604,
-  "automated_final_check_passed": 414,
+  "automated_final_check_passed": 416,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 0,
   "not_started": 188,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-041",
+    "id": "batch-042",
     "pages": [
-      405,
-      406,
-      407,
-      408,
-      409,
-      410,
-      411,
-      412,
-      413,
-      414
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      423,
+      424
     ],
-    "stage": "final_check",
+    "stage": "drafting",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -39,155 +39,66 @@
     ],
     "lane_pages": [
       [
-        405,
-        406
+        415,
+        416
       ],
       [
-        407,
-        408
+        417,
+        418
       ],
       [
-        409,
-        410
+        419,
+        420
       ],
       [
-        411,
-        412
+        421,
+        422
       ],
       [
-        413,
-        414
+        423,
+        424
       ]
     ],
-    "expected_numbered_verses": 89,
-    "scope_notes": "Ar-Rum 30:6–60, Luqman 31:1–34. One independent basmala before 31:1, no sajda. Verify visible rub independently. Original p407 splits 30:30 into two bold fragments; import one complete numbered verse. Original ranges 66131–67841; next surah headings excluded from preceding surah content. Same Sunni sourcing and approved Saudi conversational quality.",
-    "started_at": "2026-12-27T04:35:54.310Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 80,
+    "scope_notes": "As-Sajda 32:1–30 and Al-Ahzab 33:1–50. Two independent basmalas, one sajda 32:15; verify rub directly. Original lines 67842–69588; split bold fragments 33:19,33:33,33:35,33:37,33:50 import complete single numbered lines. Historical context high-level without tactical, weapon, casualty or attack timing detail; preserve Sunni sourcing and approved Saudi conversational style.",
+    "started_at": "2026-12-27T05:40:43.040Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        405,
-        406
+        415,
+        416
       ],
       [
-        407,
-        408
+        417,
+        418
       ],
       [
-        409,
-        410
+        419,
+        420
       ],
       [
-        411,
-        412
+        421,
+        422
       ],
       [
-        413,
-        414
+        423,
+        424
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "405/406": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "407/408": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "409/410": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "411/412": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "413/414": "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        405,
-        406
-      ],
-      [
-        407,
-        408
-      ],
-      [
-        409,
-        410
-      ],
-      [
-        411,
-        412
-      ],
-      [
-        413,
-        414
-      ]
-    ],
-    "reviewer_assignment": {
-      "405/406": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "407/408": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "409/410": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "411/412": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "413/414": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
-    },
-    "closure_assignment": {
-      "405/406": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "409/410": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "411/412": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "407/408": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "413/414": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
-    },
-    "closure_confirmed_pairs": [
-      [
-        405,
-        406
-      ],
-      [
-        409,
-        410
-      ],
-      [
-        411,
-        412
-      ],
-      [
-        407,
-        408
-      ],
-      [
-        413,
-        414
-      ]
-    ],
-    "final_assignment": {
-      "405/406": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "411/412": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "409/410": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "407/408": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "413/414": "6b302653-a110-83eb-8c64-3a9728403ad7"
-    },
-    "final_confirmed_pairs": [
-      [
-        405,
-        406
-      ],
-      [
-        411,
-        412
-      ],
-      [
-        409,
-        410
-      ],
-      [
-        407,
-        408
-      ],
-      [
-        413,
-        414
-      ]
-    ],
-    "writer_revision_files_saved": 2,
-    "closure_source_revisions_saved": 2
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
@@ -6530,7 +6441,7 @@
     },
     {
       "page": 413,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6538,14 +6449,15 @@
         "pages/p0413/sources-v1.md",
         "pages/p0413/independent-review-v1.md",
         "pages/p0413/reviewed-v2.md",
-        "pages/p0413/verification-v2.md"
+        "pages/p0413/verification-v2.md",
+        "pages/p0413/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 414,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6553,10 +6465,11 @@
         "pages/p0414/sources-v1.md",
         "pages/p0414/independent-review-v1.md",
         "pages/p0414/reviewed-v2.md",
-        "pages/p0414/verification-v2.md"
+        "pages/p0414/verification-v2.md",
+        "pages/p0414/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 415,
