@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:20:46.788Z",
+  "updated_at": "2026-12-27T04:25:35.357Z",
   "total_pages": 604,
-  "automated_final_check_passed": 401,
+  "automated_final_check_passed": 404,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
+  "draft_awaiting_independent_review": 2,
   "not_started": 198,
   "human_sharia_approved": 0,
   "published": 0,
@@ -62,8 +62,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 5,
-    "final_reports_saved": 6,
+    "final_pass": 8,
+    "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -197,7 +197,8 @@
     ],
     "documentation_correction_assignment": {
       "402": "6b302653-a110-83eb-8c64-3a9728403ad7"
-    }
+    },
+    "documentation_correction_files_saved": 1
   },
   "pages": [
     {
@@ -6298,7 +6299,7 @@
     },
     {
       "page": 399,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6306,14 +6307,15 @@
         "pages/p0399/sources-v1.md",
         "pages/p0399/independent-review-v1.md",
         "pages/p0399/reviewed-v2.md",
-        "pages/p0399/verification-v2.md"
+        "pages/p0399/verification-v2.md",
+        "pages/p0399/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 400,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6321,10 +6323,11 @@
         "pages/p0400/sources-v1.md",
         "pages/p0400/independent-review-v1.md",
         "pages/p0400/reviewed-v2.md",
-        "pages/p0400/verification-v2.md"
+        "pages/p0400/verification-v2.md",
+        "pages/p0400/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 401,
@@ -6353,19 +6356,21 @@
         "pages/p0402/independent-review-v1.md",
         "pages/p0402/reviewed-v2.md",
         "pages/p0402/verification-v2.md",
-        "pages/p0402/final-check.md"
+        "pages/p0402/final-check.md",
+        "pages/p0402/verification-v3.md"
       ],
-      "stage": "documentation_correction_in_progress",
+      "stage": "documentation_corrected_awaiting_final_recheck",
       "independent_review": "Pass",
       "final_decision": "Revise documentation only",
       "pending_corrections": [
         "D402-LOG01",
         "D402-LOG02"
-      ]
+      ],
+      "authoritative_verification": "verification-v3"
     },
     {
       "page": 403,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6373,10 +6378,11 @@
         "pages/p0403/sources-v1.md",
         "pages/p0403/independent-review-v1.md",
         "pages/p0403/reviewed-v2.md",
-        "pages/p0403/verification-v2.md"
+        "pages/p0403/verification-v2.md",
+        "pages/p0403/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 404,
@@ -6388,10 +6394,15 @@
         "pages/p0404/sources-v1.md",
         "pages/p0404/independent-review-v1.md",
         "pages/p0404/reviewed-v2.md",
-        "pages/p0404/verification-v2.md"
+        "pages/p0404/verification-v2.md",
+        "pages/p0404/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "stage": "final_review_documentation_revision_required",
+      "independent_review": "Pass",
+      "final_decision": "Revise documentation only",
+      "pending_corrections": [
+        "D404-LOG01"
+      ]
     },
     {
       "page": 405,
