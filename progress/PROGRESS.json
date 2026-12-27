@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:58:54.427Z",
+  "updated_at": "2026-12-27T01:59:29.557Z",
   "total_pages": 604,
   "automated_final_check_passed": 386,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
-  "not_started": 216,
+  "draft_awaiting_independent_review": 3,
+  "not_started": 215,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -59,7 +59,7 @@
     "expected_numbered_verses": 82,
     "scope_notes": "An-Naml 27:89–93; Al-Qasas 28:1–77. Rub 28:12,28:29,28:51,28:76; basmala before 28:1 on page 385; no sajda. Preserve context, established asbab, natural Saudi white explanation and full meanings; no publication or human approval. Use reliable lanes only.",
     "started_at": "2026-12-27T01:45:40.543Z",
-    "draft_files_saved": 5,
+    "draft_files_saved": 7,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -5985,20 +5985,23 @@
     },
     {
       "page": 385,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0385/draft-v1.md"
+        "pages/p0385/draft-v1.md",
+        "pages/p0385/sources-v1.md"
       ],
-      "stage": "drafting_in_progress"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 386,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
+      "files": [
+        "pages/p0386/draft-v1.md"
+      ],
       "stage": "drafting_in_progress"
     },
     {
