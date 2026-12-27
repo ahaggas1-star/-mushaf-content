@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:19:28.602Z",
+  "updated_at": "2026-12-27T04:20:46.788Z",
   "total_pages": 604,
   "automated_final_check_passed": 401,
   "calibration_to_revisit": 0,
@@ -194,7 +194,10 @@
         "reason": "Idle conversation, prior prompt absent, no completed files; restarted at verified Extra High.",
         "at": "2026-12-27T03:33:42.303Z"
       }
-    ]
+    ],
+    "documentation_correction_assignment": {
+      "402": "6b302653-a110-83eb-8c64-3a9728403ad7"
+    }
   },
   "pages": [
     {
@@ -6352,7 +6355,7 @@
         "pages/p0402/verification-v2.md",
         "pages/p0402/final-check.md"
       ],
-      "stage": "final_review_documentation_revision_required",
+      "stage": "documentation_correction_in_progress",
       "independent_review": "Pass",
       "final_decision": "Revise documentation only",
       "pending_corrections": [
