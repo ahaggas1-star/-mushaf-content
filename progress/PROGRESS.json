@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:09:04.603Z",
+  "updated_at": "2026-12-27T12:10:42.188Z",
   "total_pages": 604,
-  "automated_final_check_passed": 441,
+  "automated_final_check_passed": 442,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 2,
   "not_started": 160,
   "human_sharia_approved": 0,
   "published": 0,
@@ -63,8 +63,8 @@
     "draft_files_saved": 16,
     "independent_reports_saved": 8,
     "closure_files_saved": 19,
-    "final_pass": 5,
-    "final_reports_saved": 6,
+    "final_pass": 6,
+    "final_reports_saved": 8,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -7021,7 +7021,7 @@
     },
     {
       "page": 437,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -7030,12 +7030,13 @@
         "pages/p0437/independent-review-v1.md",
         "pages/p0437/reviewed-v2.md",
         "pages/p0437/verification-v2.md",
-        "pages/p0437/sources-v2.md"
+        "pages/p0437/sources-v2.md",
+        "pages/p0437/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
-      "authoritative_draft": "draft-v1"
+      "authoritative_draft": "draft-v1",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 438,
@@ -7048,12 +7049,17 @@
         "pages/p0438/independent-review-v1.md",
         "pages/p0438/reviewed-v2.md",
         "pages/p0438/verification-v2.md",
-        "pages/p0438/sources-v2.md"
+        "pages/p0438/sources-v2.md",
+        "pages/p0438/final-check.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "final_review_revision_required",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
-      "authoritative_draft": "draft-v1"
+      "authoritative_draft": "draft-v1",
+      "final_decision": "Revise",
+      "pending_final_corrections": [
+        "F438-01"
+      ]
     },
     {
       "page": 439,
