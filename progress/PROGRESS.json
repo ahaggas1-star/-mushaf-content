@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:55:03.294Z",
+  "updated_at": "2026-12-27T04:55:44.107Z",
   "total_pages": 604,
   "automated_final_check_passed": 406,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 7,
-  "not_started": 191,
+  "draft_awaiting_independent_review": 8,
+  "not_started": 190,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,7 +62,7 @@
     "expected_numbered_verses": 89,
     "scope_notes": "Ar-Rum 30:6–60, Luqman 31:1–34. One independent basmala before 31:1, no sajda. Verify visible rub independently. Original p407 splits 30:30 into two bold fragments; import one complete numbered verse. Original ranges 66131–67841; next surah headings excluded from preceding surah content. Same Sunni sourcing and approved Saudi conversational quality.",
     "started_at": "2026-12-27T04:35:54.310Z",
-    "draft_files_saved": 15,
+    "draft_files_saved": 16,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -6408,13 +6408,14 @@
     },
     {
       "page": 412,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0412/draft-v1.md"
+        "pages/p0412/draft-v1.md",
+        "pages/p0412/sources-v1.md"
       ],
-      "stage": "drafting_in_progress"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 413,
