@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:42:56.406Z",
+  "updated_at": "2026-12-27T09:45:45.677Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -187,7 +187,7 @@
         "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
-    "writer_revision_files_saved": 5,
+    "writer_revision_files_saved": 6,
     "final_restarts": {
       "427/428": {
         "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
@@ -6764,12 +6764,15 @@
         "pages/p0426/independent-review-v1.md",
         "pages/p0426/verification-v2.md",
         "pages/p0426/reviewed-v2.md",
-        "pages/p0426/sources-v2.md"
+        "pages/p0426/sources-v2.md",
+        "pages/p0426/verification-v3.md"
       ],
       "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
-      "authoritative_draft": "draft-v1"
+      "authoritative_draft": "draft-v1",
+      "authoritative_verification": "verification-v3",
+      "closure_documentation_note": "Writer v3 changes P426-08 reference key IK57→IK56, preserves sources-v2 prefix; final checker must scrutinize actual reference for 33:57 and erroneous zero LF counts in closure appendix; no change to reader."
     },
     {
       "page": 427,
