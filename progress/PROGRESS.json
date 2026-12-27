@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:35:54.310Z",
+  "updated_at": "2026-12-27T04:39:38.469Z",
   "total_pages": 604,
   "automated_final_check_passed": 406,
   "calibration_to_revisit": 0,
@@ -67,9 +67,8 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 0,
-    "confirmed_writer_pairs": [],
-    "pending_writer_pairs": [
+    "writer_lanes_dispatched": 4,
+    "confirmed_writer_pairs": [
       [
         405,
         406
@@ -85,13 +84,20 @@
       [
         411,
         412
-      ],
+      ]
+    ],
+    "pending_writer_pairs": [
       [
         413,
         414
       ]
     ],
-    "writer_assignment": {},
+    "writer_assignment": {
+      "405/406": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "407/408": "6b302653-a110-83eb-8c64-3a9728403ad7",
+      "409/410": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "411/412": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
+    },
     "reviewer_lanes_dispatched": 0,
     "reviewers_confirmed_pairs": [],
     "reviewer_assignment": {},
@@ -6306,56 +6312,64 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 406,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 407,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 408,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 409,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 410,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 411,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 412,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 413,
