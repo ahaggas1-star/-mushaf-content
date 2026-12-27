@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:55:44.107Z",
+  "updated_at": "2026-12-27T05:00:30.441Z",
   "total_pages": 604,
   "automated_final_check_passed": 406,
   "calibration_to_revisit": 0,
@@ -63,7 +63,7 @@
     "scope_notes": "Ar-Rum 30:6–60, Luqman 31:1–34. One independent basmala before 31:1, no sajda. Verify visible rub independently. Original p407 splits 30:30 into two bold fragments; import one complete numbered verse. Original ranges 66131–67841; next surah headings excluded from preceding surah content. Same Sunni sourcing and approved Saudi conversational quality.",
     "started_at": "2026-12-27T04:35:54.310Z",
     "draft_files_saved": 16,
-    "independent_reports_saved": 0,
+    "independent_reports_saved": 4,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -6332,9 +6332,11 @@
       "published": false,
       "files": [
         "pages/p0405/draft-v1.md",
-        "pages/p0405/sources-v1.md"
+        "pages/p0405/sources-v1.md",
+        "pages/p0405/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 406,
@@ -6343,9 +6345,11 @@
       "published": false,
       "files": [
         "pages/p0406/draft-v1.md",
-        "pages/p0406/sources-v1.md"
+        "pages/p0406/sources-v1.md",
+        "pages/p0406/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 407,
@@ -6376,9 +6380,11 @@
       "published": false,
       "files": [
         "pages/p0409/draft-v1.md",
-        "pages/p0409/sources-v1.md"
+        "pages/p0409/sources-v1.md",
+        "pages/p0409/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 410,
@@ -6387,9 +6393,11 @@
       "published": false,
       "files": [
         "pages/p0410/draft-v1.md",
-        "pages/p0410/sources-v1.md"
+        "pages/p0410/sources-v1.md",
+        "pages/p0410/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 411,
