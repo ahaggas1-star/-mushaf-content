@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:20:51.396Z",
+  "updated_at": "2026-12-27T14:24:29.363Z",
   "total_pages": 604,
   "automated_final_check_passed": 448,
   "calibration_to_revisit": 0,
@@ -80,7 +80,7 @@
     "closure_files_saved": 12,
     "final_pass": 2,
     "final_reports_saved": 2,
-    "writer_lanes_dispatched": 7,
+    "writer_lanes_dispatched": 9,
     "confirmed_writer_pairs": [
       [
         445
@@ -102,15 +102,15 @@
       ],
       [
         451
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         452
       ],
       [
         453
-      ],
+      ]
+    ],
+    "pending_writer_pairs": [
       [
         454
       ]
@@ -122,7 +122,9 @@
       "448": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "449": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
       "450": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "451": "6b302653-a110-83eb-8c64-3a9728403ad7"
+      "451": "6b302653-a110-83eb-8c64-3a9728403ad7",
+      "452": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "453": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
     },
     "reviewer_lanes_dispatched": 5,
     "reviewers_confirmed_pairs": [
@@ -177,7 +179,8 @@
       "445": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "446": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "447": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "448": "6b30def3-2aac-83ed-a891-285bfbe26073"
+      "448": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "449": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
     },
     "final_confirmed_pairs": [
       [
@@ -191,6 +194,9 @@
       ],
       [
         446
+      ],
+      [
+        449
       ]
     ],
     "writer_revision_files_saved": 0,
@@ -7327,7 +7333,7 @@
         "pages/p0449/verification-v2.md",
         "pages/p0449/sources-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
@@ -7355,14 +7361,16 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 453,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 454,
