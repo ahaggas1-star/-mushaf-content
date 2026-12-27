@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:16:04.462Z",
+  "updated_at": "2026-12-27T14:18:32.264Z",
   "total_pages": 604,
   "automated_final_check_passed": 446,
   "calibration_to_revisit": 0,
@@ -30,7 +30,8 @@
       "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "6b30def3-2aac-83ed-a891-285bfbe26073",
       "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "6b30f83d-1b28-83ed-9a44-539220de6a8d"
+      "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+      "6b302653-a110-83eb-8c64-3a9728403ad7"
     ],
     "reviewer_lanes": [
       "6b300e25-ade0-83eb-8441-365aa16fdb5b",
@@ -79,7 +80,7 @@
     "closure_files_saved": 9,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 5,
+    "writer_lanes_dispatched": 7,
     "confirmed_writer_pairs": [
       [
         445
@@ -95,15 +96,15 @@
       ],
       [
         449
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         450
       ],
       [
         451
-      ],
+      ]
+    ],
+    "pending_writer_pairs": [
       [
         452
       ],
@@ -119,7 +120,9 @@
       "446": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "447": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "448": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "449": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
+      "449": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+      "450": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "451": "6b302653-a110-83eb-8c64-3a9728403ad7"
     },
     "reviewer_lanes_dispatched": 5,
     "reviewers_confirmed_pairs": [
@@ -172,6 +175,7 @@
     ],
     "final_assignment": {
       "445": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
+      "446": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "447": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "448": "6b30def3-2aac-83ed-a891-285bfbe26073"
     },
@@ -184,6 +188,9 @@
       ],
       [
         448
+      ],
+      [
+        446
       ]
     ],
     "writer_revision_files_saved": 0,
@@ -7259,7 +7266,7 @@
         "pages/p0446/reviewed-v2.md",
         "pages/p0446/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass",
       "authoritative_reader": "reviewed-v2",
       "authoritative_verification": "verification-v2",
@@ -7321,14 +7328,16 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 451,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 452,
