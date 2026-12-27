@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T02:36:12.730Z",
+  "updated_at": "2026-12-27T02:40:34.735Z",
   "total_pages": 604,
   "automated_final_check_passed": 390,
   "calibration_to_revisit": 0,
@@ -60,8 +60,8 @@
     "scope_notes": "An-Naml 27:89–93; Al-Qasas 28:1–77. Rub 28:12,28:29,28:51,28:76; basmala before 28:1 on page 385; no sajda. Preserve context, established asbab, natural Saudi white explanation and full meanings; no publication or human approval. Use reliable lanes only.",
     "started_at": "2026-12-27T01:45:40.543Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 8,
-    "closure_files_saved": 15,
+    "independent_reports_saved": 10,
+    "closure_files_saved": 16,
     "final_pass": 4,
     "final_reports_saved": 4,
     "writer_lanes_dispatched": 5,
@@ -6093,9 +6093,10 @@
         "pages/p0388/draft-v1.md",
         "pages/p0388/sources-v1.md",
         "pages/p0388/independent-review-v1.md",
-        "pages/p0388/reviewed-v2.md"
+        "pages/p0388/reviewed-v2.md",
+        "pages/p0388/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -6167,9 +6168,11 @@
       "published": false,
       "files": [
         "pages/p0393/draft-v1.md",
-        "pages/p0393/sources-v1.md"
+        "pages/p0393/sources-v1.md",
+        "pages/p0393/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 394,
@@ -6178,9 +6181,11 @@
       "published": false,
       "files": [
         "pages/p0394/draft-v1.md",
-        "pages/p0394/sources-v1.md"
+        "pages/p0394/sources-v1.md",
+        "pages/p0394/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 395,
