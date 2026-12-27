@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:59:23.411Z",
+  "updated_at": "2026-12-27T08:03:16.946Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -22,7 +22,7 @@
       433,
       434
     ],
-    "stage": "drafting",
+    "stage": "writing_and_investigation",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -65,7 +65,7 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 4,
+    "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
         425,
@@ -82,23 +82,30 @@
       [
         431,
         432
-      ]
-    ],
-    "pending_writer_pairs": [
+      ],
       [
         433,
         434
       ]
     ],
+    "pending_writer_pairs": [],
     "writer_assignment": {
       "425/426": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "427/428": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "429/430": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "431/432": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "431/432": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "433/434": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
-    "reviewer_lanes_dispatched": 0,
-    "reviewers_confirmed_pairs": [],
-    "reviewer_assignment": {},
+    "reviewer_lanes_dispatched": 1,
+    "reviewers_confirmed_pairs": [
+      [
+        425,
+        426
+      ]
+    ],
+    "reviewer_assignment": {
+      "425/426": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
+    },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
@@ -6652,7 +6659,7 @@
         "pages/p0425/draft-v1.md",
         "pages/p0425/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 426,
@@ -6663,7 +6670,7 @@
         "pages/p0426/draft-v1.md",
         "pages/p0426/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 427,
@@ -6730,14 +6737,16 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 434,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 435,
