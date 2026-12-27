@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:25:35.924Z",
+  "updated_at": "2026-12-27T06:30:52.588Z",
   "total_pages": 604,
   "automated_final_check_passed": 416,
   "calibration_to_revisit": 0,
@@ -129,16 +129,33 @@
       "423/424": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "closure_assignment": {
-      "417/418": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
+      "417/418": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+      "421/422": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+      "419/420": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "closure_confirmed_pairs": [
       [
         417,
         418
+      ],
+      [
+        421,
+        422
+      ],
+      [
+        419,
+        420
       ]
     ],
-    "final_assignment": {},
-    "final_confirmed_pairs": [],
+    "final_assignment": {
+      "417/418": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+    },
+    "final_confirmed_pairs": [
+      [
+        417,
+        418
+      ]
+    ],
     "reviewer_restarts": {
       "415/416": {
         "lane": "6b302653-a110-83eb-8c64-3a9728403ad7",
@@ -6552,7 +6569,7 @@
         "pages/p0417/reviewed-v2.md",
         "pages/p0417/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -6567,7 +6584,7 @@
         "pages/p0418/reviewed-v2.md",
         "pages/p0418/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6580,7 +6597,7 @@
         "pages/p0419/sources-v1.md",
         "pages/p0419/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6593,7 +6610,7 @@
         "pages/p0420/sources-v1.md",
         "pages/p0420/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6606,7 +6623,7 @@
         "pages/p0421/sources-v1.md",
         "pages/p0421/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6619,7 +6636,7 @@
         "pages/p0422/sources-v1.md",
         "pages/p0422/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
