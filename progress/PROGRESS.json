@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:17:34.447Z",
+  "updated_at": "2026-12-27T10:19:36.467Z",
   "total_pages": 604,
   "automated_final_check_passed": 430,
   "calibration_to_revisit": 0,
@@ -168,7 +168,8 @@
       "427": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "427/428": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "429/430": "6b30def3-2aac-83ed-a891-285bfbe26073",
-      "431/432": "6b30def3-2aac-83ed-a891-285bfbe26073"
+      "431/432": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "433/434": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
     },
     "final_confirmed_pairs": [
       [
@@ -195,6 +196,10 @@
       [
         427,
         428
+      ],
+      [
+        433,
+        434
       ]
     ],
     "reviewer_restarts": {
@@ -6980,7 +6985,7 @@
         "pages/p0433/reviewed-v2.md",
         "pages/p0433/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6995,7 +7000,7 @@
         "pages/p0434/reviewed-v2.md",
         "pages/p0434/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
