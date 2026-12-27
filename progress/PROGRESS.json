@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T00:44:59.999Z",
+  "updated_at": "2026-12-27T00:50:32.982Z",
   "total_pages": 604,
   "automated_final_check_passed": 376,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 228,
+  "draft_awaiting_independent_review": 2,
+  "not_started": 226,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -59,7 +59,7 @@
     "expected_numbered_verses": 132,
     "scope_notes": "Al-Shu'ara 26:184–227; An-Naml 27:1–88. Rub 27:27,27:56,27:82; sajda 27:26; independent basmala before 27:1; internal basmala 27:30. No new basmala elsewhere; preserve context and established asbab; no publication or human approval. Avoid stalled reviewer lane 6b2e7ab9 unless genuinely restored.",
     "started_at": "2026-12-27T00:41:13.008Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 4,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -5817,17 +5817,25 @@
     },
     {
       "page": 375,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0375/draft-v1.md",
+        "pages/p0375/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 376,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0376/draft-v1.md",
+        "pages/p0376/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 377,
