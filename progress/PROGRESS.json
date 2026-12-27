@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:02:49.603Z",
+  "updated_at": "2026-12-27T04:05:49.801Z",
   "total_pages": 604,
   "automated_final_check_passed": 400,
   "calibration_to_revisit": 0,
@@ -60,8 +60,8 @@
     "scope_notes": "Al-Qasas 28:78–88; Al-Ankabut 29:1–69; Ar-Rum 30:1–5. Basmala before 29:1 (p396) and 30:1 (p404), no sajda. Rub 29:26 and 29:46 visible, verify whether 29:1 and 30:1 division marks are displayed at surah openings, do not add unsupported glyph. Preserve Sunni sources, historical context, natural Saudi white conversational style, no publication or human sharia approval.",
     "started_at": "2026-12-27T03:05:54.411Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 8,
-    "closure_files_saved": 8,
+    "independent_reports_saved": 10,
+    "closure_files_saved": 12,
     "final_pass": 4,
     "final_reports_saved": 4,
     "writer_lanes_dispatched": 5,
@@ -6280,9 +6280,11 @@
       "published": false,
       "files": [
         "pages/p0399/draft-v1.md",
-        "pages/p0399/sources-v1.md"
+        "pages/p0399/sources-v1.md",
+        "pages/p0399/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 400,
@@ -6291,9 +6293,11 @@
       "published": false,
       "files": [
         "pages/p0400/draft-v1.md",
-        "pages/p0400/sources-v1.md"
+        "pages/p0400/sources-v1.md",
+        "pages/p0400/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 401,
@@ -6303,9 +6307,11 @@
       "files": [
         "pages/p0401/draft-v1.md",
         "pages/p0401/sources-v1.md",
-        "pages/p0401/independent-review-v1.md"
+        "pages/p0401/independent-review-v1.md",
+        "pages/p0401/reviewed-v2.md",
+        "pages/p0401/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise"
     },
     {
@@ -6316,9 +6322,11 @@
       "files": [
         "pages/p0402/draft-v1.md",
         "pages/p0402/sources-v1.md",
-        "pages/p0402/independent-review-v1.md"
+        "pages/p0402/independent-review-v1.md",
+        "pages/p0402/reviewed-v2.md",
+        "pages/p0402/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
