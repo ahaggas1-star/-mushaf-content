@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:13:20.700Z",
+  "updated_at": "2026-12-27T01:15:33.610Z",
   "total_pages": 604,
   "automated_final_check_passed": 376,
   "calibration_to_revisit": 0,
@@ -60,8 +60,8 @@
     "scope_notes": "Al-Shu'ara 26:184–227; An-Naml 27:1–88. Rub 27:27,27:56,27:82; sajda 27:26; independent basmala before 27:1; internal basmala 27:30. No new basmala elsewhere; preserve context and established asbab; no publication or human approval. Avoid stalled reviewer lane 6b2e7ab9 unless genuinely restored.",
     "started_at": "2026-12-27T00:41:13.008Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 4,
-    "closure_files_saved": 3,
+    "independent_reports_saved": 6,
+    "closure_files_saved": 8,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -5874,9 +5874,10 @@
         "pages/p0376/draft-v1.md",
         "pages/p0376/sources-v1.md",
         "pages/p0376/independent-review-v1.md",
-        "pages/p0376/reviewed-v2.md"
+        "pages/p0376/reviewed-v2.md",
+        "pages/p0376/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5909,9 +5910,11 @@
       "files": [
         "pages/p0379/draft-v1.md",
         "pages/p0379/sources-v1.md",
-        "pages/p0379/independent-review-v1.md"
+        "pages/p0379/independent-review-v1.md",
+        "pages/p0379/reviewed-v2.md",
+        "pages/p0379/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5922,9 +5925,11 @@
       "files": [
         "pages/p0380/draft-v1.md",
         "pages/p0380/sources-v1.md",
-        "pages/p0380/independent-review-v1.md"
+        "pages/p0380/independent-review-v1.md",
+        "pages/p0380/reviewed-v2.md",
+        "pages/p0380/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -5934,9 +5939,11 @@
       "published": false,
       "files": [
         "pages/p0381/draft-v1.md",
-        "pages/p0381/sources-v1.md"
+        "pages/p0381/sources-v1.md",
+        "pages/p0381/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 382,
@@ -5945,9 +5952,11 @@
       "published": false,
       "files": [
         "pages/p0382/draft-v1.md",
-        "pages/p0382/sources-v1.md"
+        "pages/p0382/sources-v1.md",
+        "pages/p0382/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 383,
