@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:38:02.068Z",
+  "updated_at": "2026-12-27T14:42:47.097Z",
   "total_pages": 604,
   "automated_final_check_passed": 450,
   "calibration_to_revisit": 0,
@@ -221,6 +221,11 @@
       "lane": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "at": "2026-12-27T14:38:02.068Z",
       "reason": "Prior Stop confirmation did not persist to conversation; loaded idle lane and verified last message was historical p415/416, no p446 report in Library. Re-submitted with duplicate guard at same Extra High."
+    },
+    "writer_retry_451": {
+      "lane": "6b302653-a110-83eb-8c64-3a9728403ad7",
+      "at": "2026-12-27T14:42:47.097Z",
+      "reason": "The prior Stop confirmation did not persist; reopened idle lane, last request p413/414 and p451 absent. No p451 files in Library. Resubmitted with duplicate guard at 6 Extra High."
     }
   },
   "pages": [
