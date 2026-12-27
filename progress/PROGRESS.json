@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:45:35.878Z",
+  "updated_at": "2026-12-27T11:46:47.802Z",
   "total_pages": 604,
   "automated_final_check_passed": 438,
   "calibration_to_revisit": 0,
@@ -146,12 +146,17 @@
       ]
     ],
     "final_assignment": {
-      "435/436": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
+      "435/436": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+      "439/440": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
     },
     "final_confirmed_pairs": [
       [
         435,
         436
+      ],
+      [
+        439,
+        440
       ]
     ],
     "writer_revision_files_saved": 2,
@@ -7042,7 +7047,7 @@
         "pages/p0439/reviewed-v2.md",
         "pages/p0439/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -7057,7 +7062,7 @@
         "pages/p0440/reviewed-v2.md",
         "pages/p0440/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
