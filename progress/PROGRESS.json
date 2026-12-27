@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:30:34.603Z",
+  "updated_at": "2026-12-27T13:31:16.985Z",
   "total_pages": 604,
   "automated_final_check_passed": 446,
   "calibration_to_revisit": 0,
@@ -8,206 +8,7 @@
   "not_started": 158,
   "human_sharia_approved": 0,
   "published": 0,
-  "active_batch": {
-    "id": "batch-044",
-    "pages": [
-      435,
-      436,
-      437,
-      438,
-      439,
-      440,
-      441,
-      442,
-      443,
-      444
-    ],
-    "stage": "drafting",
-    "model": "GPT-6 Extra High",
-    "style": "Saudi white conversational approved",
-    "writer_lanes": [
-      "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "6b30def3-2aac-83ed-a891-285bfbe26073"
-    ],
-    "reviewer_lanes": [
-      "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
-    ],
-    "lane_pages": [
-      [
-        435,
-        436
-      ],
-      [
-        437,
-        438
-      ],
-      [
-        439,
-        440
-      ],
-      [
-        441,
-        442
-      ],
-      [
-        443,
-        444
-      ]
-    ],
-    "expected_numbered_verses": 112,
-    "scope_notes": "Fatir 35:4–45 and Ya-Sin 36:1–70. Original lines 71319–73135; one independent basmala on page 440; verify rub and sajda directly. Preserve authenticated context, distinguish disputed narrations, refrain from operational or individualized rulings, preserve approved voice and sources.",
-    "started_at": "2026-12-27T10:42:03.015Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 23,
-    "final_pass": 10,
-    "final_reports_saved": 12,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
-      [
-        435,
-        436
-      ],
-      [
-        437,
-        438
-      ],
-      [
-        439,
-        440
-      ],
-      [
-        441,
-        442
-      ],
-      [
-        443,
-        444
-      ]
-    ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "435/436": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "437/438": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "439/440": "6b30def3-2aac-83ed-a891-285bfbe26073",
-      "441/442": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "443/444": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
-    },
-    "reviewer_lanes_dispatched": 6,
-    "reviewers_confirmed_pairs": [
-      [
-        435,
-        436
-      ],
-      [
-        437,
-        438
-      ],
-      [
-        439,
-        440
-      ],
-      [
-        441,
-        442
-      ],
-      [
-        443
-      ],
-      [
-        444
-      ]
-    ],
-    "reviewer_assignment": {
-      "443": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "444": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
-      "435/436": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "437/438": "6b30def3-2aac-83ed-a891-285bfbe26073",
-      "439/440": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "441/442": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
-    },
-    "closure_assignment": {
-      "443": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "444": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "435/436": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "439/440": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "441/442": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "437/438": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
-    },
-    "closure_confirmed_pairs": [
-      [
-        435,
-        436
-      ],
-      [
-        439,
-        440
-      ],
-      [
-        441,
-        442
-      ],
-      [
-        437,
-        438
-      ],
-      [
-        444
-      ],
-      [
-        443
-      ]
-    ],
-    "final_assignment": {
-      "443": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
-      "444": "6b30def3-2aac-83ed-a891-285bfbe26073",
-      "435/436": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
-      "439/440": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
-      "437/438": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "441/442": "6b30def3-2aac-83ed-a891-285bfbe26073"
-    },
-    "final_confirmed_pairs": [
-      [
-        435,
-        436
-      ],
-      [
-        439,
-        440
-      ],
-      [
-        437,
-        438
-      ],
-      [
-        441,
-        442
-      ],
-      [
-        444
-      ],
-      [
-        443
-      ]
-    ],
-    "writer_revision_files_saved": 2,
-    "persistent_final_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
-    "persistent_final_lane_2": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-    "persistent_final_lane_3": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
-    "closure_scope_notes": {
-      "437/438": "R437-01..12 and R438-01..09 per reports §7. Verified all original substrings. R437-02 adds an exact Quran excerpt (all existing excerpts/ayat preserved); R437-01 adds book-title guillemets. Expected reader 15051 bytes. R438-01 must include the initial waw in old substring to avoid doubled waw. R438-03 old substring must include following phrase « الذي أنذرهم، مستدلين بآيات أخرى.» to prevent dangling clause when applying exact new text. These two scope adjustments solely eliminate grammatical artifacts; R438-02 literal. Expected p438 reader 14780 bytes. Document source substitutions/keys and updated paragraph fingerprints and new quotations; source-v2 only, not overwritten. Verify every added key with report §8 and use corrected source prefix."
-    },
-    "final_correction_files_saved": 6,
-    "writer_recovery_assignment": {
-      "443": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "444": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
-    },
-    "writer_recovery_at": "2026-12-27T12:38:36.726Z",
-    "writer_recovery_note": "Previous joint task since 11:12 UTC remained without files after repeated interruption; resume endpoint showed 404 and unchanged progress for >12 minutes. Explicitly stopped, UI confirmed You stopped; verified no saved draft/source for either page. Restarted p443 only on original lane and p444 only on available project lane, both 6 Extra High + Stop, preserving full quality; archive individually as soon as present."
-  },
+  "active_batch": null,
   "pages": [
     {
       "page": 1,
@@ -7067,7 +6868,10 @@
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
       "independent_decision": "Revise",
-      "final_decision": "Pass"
+      "final_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_verification": "verification-v2",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 438,
@@ -7119,7 +6923,8 @@
       "authoritative_reader": "reviewed-v2",
       "authoritative_sources": "sources-v1",
       "authoritative_verification": "verification-v2",
-      "authoritative_final_report": "final-check"
+      "authoritative_final_report": "final-check",
+      "authoritative_draft": "draft-v1"
     },
     {
       "page": 440,
@@ -7139,7 +6944,8 @@
       "authoritative_reader": "reviewed-v2",
       "authoritative_sources": "sources-v1",
       "authoritative_verification": "verification-v2",
-      "authoritative_final_report": "final-check"
+      "authoritative_final_report": "final-check",
+      "authoritative_draft": "draft-v1"
     },
     {
       "page": 441,
@@ -7155,7 +6961,12 @@
         "pages/p0441/final-check.md"
       ],
       "independent_decision": "Pass",
-      "final_decision": "Pass"
+      "final_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1",
+      "authoritative_verification": "verification-v2",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 442,
@@ -7205,7 +7016,12 @@
       ],
       "writer_recovery_lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "independent_decision": "Pass",
-      "final_decision": "Pass"
+      "final_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1",
+      "authoritative_verification": "verification-v2",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 444,
@@ -7222,7 +7038,12 @@
       ],
       "writer_recovery_lane": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "independent_decision": "Pass",
-      "final_decision": "Pass"
+      "final_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1",
+      "authoritative_verification": "verification-v2",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 445,
