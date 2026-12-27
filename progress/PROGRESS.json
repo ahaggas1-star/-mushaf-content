@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:59:58.144Z",
+  "updated_at": "2026-12-27T10:00:50.800Z",
   "total_pages": 604,
   "automated_final_check_passed": 428,
   "calibration_to_revisit": 0,
@@ -64,7 +64,7 @@
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
     "final_pass": 2,
-    "final_reports_saved": 2,
+    "final_reports_saved": 3,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6762,12 +6762,26 @@
         "pages/p0425/independent-review-v1.md",
         "pages/p0425/reviewed-v2.md",
         "pages/p0425/sources-v2.md",
-        "pages/p0425/verification-v2.md"
+        "pages/p0425/verification-v2.md",
+        "pages/p0425/final-check.md"
       ],
-      "stage": "final_check_in_progress",
+      "stage": "final_review_revision_required",
       "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v2"
+      "authoritative_sources": "sources-v2",
+      "pending_corrections": [
+        {
+          "id": "F425-01",
+          "line": 36,
+          "paragraph": "P425-12",
+          "old": "و﴿غَيْرَ نَـٰظِرِينَ إِنَىٰهُ﴾ تعني لا تجلسون تنتظرون وقت نضج الطعام، وتدخلون قبل الموعد من غير دعوة.",
+          "new": "و﴿غَيْرَ نَـٰظِرِينَ إِنَىٰهُ﴾ تعني لا تجلسون تنتظرون وقت نضج الطعام، ولا تدخلون قبل الموعد من غير دعوة.",
+          "old_bytes": 188,
+          "new_bytes": 193,
+          "expected_reader_bytes": 13442,
+          "expected_sha256": "ecbaec4f99ce75e9d02130841a6d04a81aa695ec14c7f02fba91797897f3e242"
+        }
+      ]
     },
     {
       "page": 426,
