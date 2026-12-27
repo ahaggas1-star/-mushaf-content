@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:00:30.926Z",
+  "updated_at": "2026-12-27T03:05:54.411Z",
   "total_pages": 604,
-  "automated_final_check_passed": 394,
+  "automated_final_check_passed": 396,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 0,
   "not_started": 208,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-039",
+    "id": "batch-040",
     "pages": [
-      385,
-      386,
-      387,
-      388,
-      389,
-      390,
-      391,
-      392,
-      393,
-      394
+      395,
+      396,
+      397,
+      398,
+      399,
+      400,
+      401,
+      402,
+      403,
+      404
     ],
-    "stage": "independent_review",
+    "stage": "drafting",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -36,165 +36,66 @@
     ],
     "lane_pages": [
       [
-        385,
-        386
+        395,
+        396
       ],
       [
-        387,
-        388
+        397,
+        398
       ],
       [
-        389,
-        390
+        399,
+        400
       ],
       [
-        391,
-        392
+        401,
+        402
       ],
       [
-        393,
-        394
+        403,
+        404
       ]
     ],
-    "expected_numbered_verses": 82,
-    "scope_notes": "An-Naml 27:89–93; Al-Qasas 28:1–77. Rub 28:12,28:29,28:51,28:76; basmala before 28:1 on page 385; no sajda. Preserve context, established asbab, natural Saudi white explanation and full meanings; no publication or human approval. Use reliable lanes only.",
-    "started_at": "2026-12-27T01:45:40.543Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 85,
+    "scope_notes": "Al-Qasas 28:78–88; Al-Ankabut 29:1–69; Ar-Rum 30:1–5. Basmala before 29:1 (p396) and 30:1 (p404), no sajda. Rub 29:26 and 29:46 visible, verify whether 29:1 and 30:1 division marks are displayed at surah openings, do not add unsupported glyph. Preserve Sunni sources, historical context, natural Saudi white conversational style, no publication or human sharia approval.",
+    "started_at": "2026-12-27T03:05:54.411Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        385,
-        386
+        395,
+        396
       ],
       [
-        387,
-        388
+        397,
+        398
       ],
       [
-        389,
-        390
+        399,
+        400
       ],
       [
-        391,
-        392
+        401,
+        402
       ],
       [
-        393,
-        394
+        403,
+        404
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "385/386": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "387/388": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "389/390": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "391/392": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "393/394": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        389,
-        390
-      ],
-      [
-        385,
-        386
-      ],
-      [
-        387,
-        388
-      ],
-      [
-        391,
-        392
-      ],
-      [
-        393,
-        394
-      ]
-    ],
-    "reviewer_assignment": {
-      "389/390": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "385/386": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "387/388": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "391/392": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "393/394": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
-    },
-    "closure_assignment": {
-      "389/390": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "385/386": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "387/388": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "391/392": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "393/394": "6b302653-a110-83eb-8c64-3a9728403ad7"
-    },
-    "closure_confirmed_pairs": [
-      [
-        389,
-        390
-      ],
-      [
-        385,
-        386
-      ],
-      [
-        387,
-        388
-      ],
-      [
-        391,
-        392
-      ],
-      [
-        393,
-        394
-      ]
-    ],
-    "final_assignment": {
-      "389/390": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "385/386": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "387/388": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "391/392": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "393/394": "6b2f828d-b064-83eb-aecd-1c01c803f664"
-    },
-    "final_confirmed_pairs": [
-      [
-        389,
-        390
-      ],
-      [
-        385,
-        386
-      ],
-      [
-        387,
-        388
-      ],
-      [
-        391,
-        392
-      ],
-      [
-        393,
-        394
-      ]
-    ],
-    "final_reassignment_notes": [
-      {
-        "pair": [
-          391,
-          392
-        ],
-        "from": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-        "to": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-        "reason": "No result saved and previous prompt absent in idle conversation after 14 minutes; re-dispatched at verified Extra High.",
-        "at": "2026-12-27T02:57:24.030Z"
-      }
-    ]
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
@@ -6167,7 +6068,7 @@
     },
     {
       "page": 391,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6175,14 +6076,15 @@
         "pages/p0391/sources-v1.md",
         "pages/p0391/independent-review-v1.md",
         "pages/p0391/reviewed-v2.md",
-        "pages/p0391/verification-v2.md"
+        "pages/p0391/verification-v2.md",
+        "pages/p0391/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 392,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6190,10 +6092,11 @@
         "pages/p0392/sources-v1.md",
         "pages/p0392/independent-review-v1.md",
         "pages/p0392/reviewed-v2.md",
-        "pages/p0392/verification-v2.md"
+        "pages/p0392/verification-v2.md",
+        "pages/p0392/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 393,
