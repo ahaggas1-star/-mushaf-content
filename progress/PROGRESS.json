@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:01:30.452Z",
+  "updated_at": "2026-12-27T01:05:38.458Z",
   "total_pages": 604,
   "automated_final_check_passed": 376,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
-  "not_started": 220,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 218,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       383,
       384
     ],
-    "stage": "drafting",
+    "stage": "independent_review",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -59,8 +59,8 @@
     "expected_numbered_verses": 132,
     "scope_notes": "Al-Shu'ara 26:184–227; An-Naml 27:1–88. Rub 27:27,27:56,27:82; sajda 27:26; independent basmala before 27:1; internal basmala 27:30. No new basmala elsewhere; preserve context and established asbab; no publication or human approval. Avoid stalled reviewer lane 6b2e7ab9 unless genuinely restored.",
     "started_at": "2026-12-27T00:41:13.008Z",
-    "draft_files_saved": 16,
-    "independent_reports_saved": 2,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 4,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -5883,9 +5883,11 @@
       "published": false,
       "files": [
         "pages/p0379/draft-v1.md",
-        "pages/p0379/sources-v1.md"
+        "pages/p0379/sources-v1.md",
+        "pages/p0379/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 380,
@@ -5894,9 +5896,11 @@
       "published": false,
       "files": [
         "pages/p0380/draft-v1.md",
-        "pages/p0380/sources-v1.md"
+        "pages/p0380/sources-v1.md",
+        "pages/p0380/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 381,
@@ -5922,17 +5926,25 @@
     },
     {
       "page": 383,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0383/draft-v1.md",
+        "pages/p0383/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 384,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0384/draft-v1.md",
+        "pages/p0384/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 385,
