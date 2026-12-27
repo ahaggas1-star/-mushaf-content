@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:08:57.539Z",
+  "updated_at": "2026-12-27T10:09:33.892Z",
   "total_pages": 604,
-  "automated_final_check_passed": 428,
+  "automated_final_check_passed": 430,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 6,
   "not_started": 168,
   "human_sharia_approved": 0,
   "published": 0,
@@ -63,8 +63,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 2,
-    "final_reports_saved": 3,
+    "final_pass": 4,
+    "final_reports_saved": 5,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -205,7 +205,7 @@
         "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
-    "writer_revision_files_saved": 6,
+    "writer_revision_files_saved": 8,
     "final_restarts": {
       "427/428": {
         "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
@@ -6770,9 +6770,11 @@
         "pages/p0425/reviewed-v2.md",
         "pages/p0425/sources-v2.md",
         "pages/p0425/verification-v2.md",
-        "pages/p0425/final-check.md"
+        "pages/p0425/final-check.md",
+        "pages/p0425/verification-v3.md",
+        "pages/p0425/reviewed-v3.md"
       ],
-      "stage": "final_revision_in_progress",
+      "stage": "final_revision_complete_awaiting_recheck",
       "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2",
@@ -6788,7 +6790,9 @@
           "expected_reader_bytes": 13442,
           "expected_sha256": "ecbaec4f99ce75e9d02130841a6d04a81aa695ec14c7f02fba91797897f3e242"
         }
-      ]
+      ],
+      "authoritative_reader": "reviewed-v3",
+      "authoritative_verification": "verification-v3"
     },
     {
       "page": 426,
@@ -6878,7 +6882,7 @@
     },
     {
       "page": 431,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6887,16 +6891,17 @@
         "pages/p0431/independent-review-v1.md",
         "pages/p0431/sources-v2.md",
         "pages/p0431/reviewed-v2.md",
-        "pages/p0431/verification-v2.md"
+        "pages/p0431/verification-v2.md",
+        "pages/p0431/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v2"
+      "authoritative_sources": "sources-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 432,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6905,12 +6910,13 @@
         "pages/p0432/independent-review-v1.md",
         "pages/p0432/sources-v2.md",
         "pages/p0432/reviewed-v2.md",
-        "pages/p0432/verification-v2.md"
+        "pages/p0432/verification-v2.md",
+        "pages/p0432/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v2"
+      "authoritative_sources": "sources-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 433,
