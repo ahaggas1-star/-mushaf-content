@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T02:02:31.013Z",
+  "updated_at": "2026-12-27T02:05:37.897Z",
   "total_pages": 604,
   "automated_final_check_passed": 386,
   "calibration_to_revisit": 0,
@@ -60,7 +60,7 @@
     "scope_notes": "An-Naml 27:89–93; Al-Qasas 28:1–77. Rub 28:12,28:29,28:51,28:76; basmala before 28:1 on page 385; no sajda. Preserve context, established asbab, natural Saudi white explanation and full meanings; no publication or human approval. Use reliable lanes only.",
     "started_at": "2026-12-27T01:45:40.543Z",
     "draft_files_saved": 8,
-    "independent_reports_saved": 0,
+    "independent_reports_saved": 2,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -6033,9 +6033,11 @@
       "published": false,
       "files": [
         "pages/p0389/draft-v1.md",
-        "pages/p0389/sources-v1.md"
+        "pages/p0389/sources-v1.md",
+        "pages/p0389/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 390,
@@ -6044,9 +6046,11 @@
       "published": false,
       "files": [
         "pages/p0390/draft-v1.md",
-        "pages/p0390/sources-v1.md"
+        "pages/p0390/sources-v1.md",
+        "pages/p0390/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 391,
