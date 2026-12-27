@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T01:45:40.543Z",
+  "updated_at": "2026-12-27T01:49:20.579Z",
   "total_pages": 604,
   "automated_final_check_passed": 386,
   "calibration_to_revisit": 0,
@@ -64,9 +64,8 @@
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
-    "writer_lanes_dispatched": 0,
-    "confirmed_writer_pairs": [],
-    "pending_writer_pairs": [
+    "writer_lanes_dispatched": 3,
+    "confirmed_writer_pairs": [
       [
         385,
         386
@@ -78,7 +77,9 @@
       [
         389,
         390
-      ],
+      ]
+    ],
+    "pending_writer_pairs": [
       [
         391,
         392
@@ -88,7 +89,11 @@
         394
       ]
     ],
-    "writer_assignment": {},
+    "writer_assignment": {
+      "385/386": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+      "387/388": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "389/390": "6b302653-a110-83eb-8c64-3a9728403ad7"
+    },
     "reviewer_lanes_dispatched": 0,
     "reviewers_confirmed_pairs": [],
     "reviewer_assignment": {},
@@ -5975,42 +5980,48 @@
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 386,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 387,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 388,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 389,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 390,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [],
+      "stage": "drafting_in_progress"
     },
     {
       "page": 391,
