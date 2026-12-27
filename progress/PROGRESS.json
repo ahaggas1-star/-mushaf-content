@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T02:21:51.882Z",
+  "updated_at": "2026-12-27T02:25:29.065Z",
   "total_pages": 604,
-  "automated_final_check_passed": 386,
+  "automated_final_check_passed": 388,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 10,
+  "draft_awaiting_independent_review": 8,
   "not_started": 208,
   "human_sharia_approved": 0,
   "published": 0,
@@ -62,8 +62,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 8,
     "closure_files_saved": 8,
-    "final_pass": 0,
-    "final_reports_saved": 0,
+    "final_pass": 2,
+    "final_reports_saved": 2,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6075,7 +6075,7 @@
     },
     {
       "page": 389,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6083,14 +6083,15 @@
         "pages/p0389/sources-v1.md",
         "pages/p0389/independent-review-v1.md",
         "pages/p0389/reviewed-v2.md",
-        "pages/p0389/verification-v2.md"
+        "pages/p0389/verification-v2.md",
+        "pages/p0389/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 390,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6098,10 +6099,11 @@
         "pages/p0390/sources-v1.md",
         "pages/p0390/independent-review-v1.md",
         "pages/p0390/reviewed-v2.md",
-        "pages/p0390/verification-v2.md"
+        "pages/p0390/verification-v2.md",
+        "pages/p0390/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 391,
