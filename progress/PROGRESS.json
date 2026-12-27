@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:05:39.704Z",
+  "updated_at": "2026-12-27T09:09:03.104Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -99,10 +99,6 @@
     "reviewer_lanes_dispatched": 5,
     "reviewers_confirmed_pairs": [
       [
-        425,
-        426
-      ],
-      [
         427,
         428
       ],
@@ -117,9 +113,13 @@
       [
         431,
         432
+      ],
+      [
+        425
       ]
     ],
     "reviewer_assignment": {
+      "425": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "425/426": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "427/428": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "429/430": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
@@ -154,7 +154,9 @@
         "reason": "No reports; confirmed prompt absent from reopened historical chat (writer 429/430 also absent despite saved files). Restarted once.",
         "reassigned_at": "2026-12-27T08:43:35.363Z",
         "reassigned_lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-        "reassignment_reason": "The restarted prompt and its output were absent on re-opening at 08:41; existing alternate project conversation tested Extra High and confirmed task start."
+        "reassignment_reason": "The restarted prompt and its output were absent on re-opening at 08:41; existing alternate project conversation tested Extra High and confirmed task start.",
+        "split_at": "2026-12-27T09:09:03.104Z",
+        "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
     "writer_revision_files_saved": 1
@@ -6718,7 +6720,7 @@
         "pages/p0426/draft-v1.md",
         "pages/p0426/sources-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 427,
