@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:25:35.115Z",
+  "updated_at": "2026-12-27T12:30:41.896Z",
   "total_pages": 604,
-  "automated_final_check_passed": 443,
+  "automated_final_check_passed": 444,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 1,
+  "draft_awaiting_independent_review": 0,
   "not_started": 160,
   "human_sharia_approved": 0,
   "published": 0,
@@ -63,8 +63,8 @@
     "draft_files_saved": 16,
     "independent_reports_saved": 8,
     "closure_files_saved": 19,
-    "final_pass": 7,
-    "final_reports_saved": 9,
+    "final_pass": 8,
+    "final_reports_saved": 10,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -7041,7 +7041,7 @@
     },
     {
       "page": 438,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -7054,21 +7054,22 @@
         "pages/p0438/final-check.md",
         "pages/p0438/reviewed-v3.md",
         "pages/p0438/sources-v3.md",
-        "pages/p0438/verification-v3.md"
+        "pages/p0438/verification-v3.md",
+        "pages/p0438/final-check-v2.md"
       ],
-      "stage": "final_recheck_in_progress",
-      "independent_review": "Revise",
       "authoritative_sources": "sources-v3",
       "authoritative_draft": "draft-v1",
-      "final_decision": "Revise",
-      "pending_final_corrections": [
-        "F438-01"
-      ],
+      "final_decision": "Pass",
       "final_correction_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "final_correction_scope": "F438-01 §7 exact substitution verified once, 149→529 bytes, reviewed-v3 15160 bytes / 66 LF SHA 32274e632c793ae660037f42cfa11ade1a5fc3406a0c276075d64cffd06abefa. 3 exact §7.1 rows verified present; sources-v3 expected 30579 bytes before any necessary explicit quote-count update. 5 guillemets versus 3, 10 Quran excerpts and 8 ayat unchanged. verification-v3 correct new prefix + original 36028-byte verification-v2 tail + addendum. No old files changed.",
       "authoritative_reader": "reviewed-v3",
       "authoritative_verification": "verification-v3",
-      "final_recheck_lane": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "final_recheck_lane": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "independent_decision": "Revise",
+      "authoritative_final_report": "final-check-v2",
+      "closed_final_corrections": [
+        "F438-01"
+      ]
     },
     {
       "page": 439,
