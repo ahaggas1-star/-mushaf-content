@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T04:28:41.718Z",
+  "updated_at": "2026-12-27T04:30:31.578Z",
   "total_pages": 604,
   "automated_final_check_passed": 404,
   "calibration_to_revisit": 0,
@@ -199,7 +199,7 @@
       "402": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "404": "6b302653-a110-83eb-8c64-3a9728403ad7"
     },
-    "documentation_correction_files_saved": 1,
+    "documentation_correction_files_saved": 2,
     "documentation_recheck_assignment": {
       "402": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     }
@@ -6399,14 +6399,16 @@
         "pages/p0404/independent-review-v1.md",
         "pages/p0404/reviewed-v2.md",
         "pages/p0404/verification-v2.md",
-        "pages/p0404/final-check.md"
+        "pages/p0404/final-check.md",
+        "pages/p0404/verification-v3.md"
       ],
-      "stage": "documentation_correction_in_progress",
+      "stage": "documentation_corrected_awaiting_final_recheck",
       "independent_review": "Pass",
       "final_decision": "Revise documentation only",
       "pending_corrections": [
         "D404-LOG01"
-      ]
+      ],
+      "authoritative_verification": "verification-v3"
     },
     {
       "page": 405,
