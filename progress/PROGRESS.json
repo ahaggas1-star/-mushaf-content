@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:20:36.034Z",
+  "updated_at": "2026-12-27T13:22:24.725Z",
   "total_pages": 604,
   "automated_final_check_passed": 445,
   "calibration_to_revisit": 0,
@@ -162,6 +162,7 @@
       ]
     ],
     "final_assignment": {
+      "443": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
       "444": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "435/436": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
       "439/440": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
@@ -187,6 +188,9 @@
       ],
       [
         444
+      ],
+      [
+        443
       ]
     ],
     "writer_revision_files_saved": 2,
@@ -7198,7 +7202,7 @@
         "pages/p0443/reviewed-v2.md",
         "pages/p0443/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "writer_recovery_lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "independent_review": "Pass"
     },
