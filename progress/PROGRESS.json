@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:09:53.481Z",
+  "updated_at": "2026-12-27T03:20:33.111Z",
   "total_pages": 604,
   "automated_final_check_passed": 396,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 208,
+  "draft_awaiting_independent_review": 4,
+  "not_started": 204,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -59,7 +59,7 @@
     "expected_numbered_verses": 85,
     "scope_notes": "Al-Qasas 28:78–88; Al-Ankabut 29:1–69; Ar-Rum 30:1–5. Basmala before 29:1 (p396) and 30:1 (p404), no sajda. Rub 29:26 and 29:46 visible, verify whether 29:1 and 30:1 division marks are displayed at surah openings, do not add unsupported glyph. Preserve Sunni sources, historical context, natural Saudi white conversational style, no publication or human sharia approval.",
     "started_at": "2026-12-27T03:05:54.411Z",
-    "draft_files_saved": 0,
+    "draft_files_saved": 8,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -6137,35 +6137,47 @@
     },
     {
       "page": 395,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0395/draft-v1.md",
+        "pages/p0395/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 396,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0396/draft-v1.md",
+        "pages/p0396/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 397,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0397/draft-v1.md",
+        "pages/p0397/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 398,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0398/draft-v1.md",
+        "pages/p0398/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 399,
