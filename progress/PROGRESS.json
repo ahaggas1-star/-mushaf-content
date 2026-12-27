@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:47:49.010Z",
+  "updated_at": "2026-12-27T06:48:20.184Z",
   "total_pages": 604,
   "automated_final_check_passed": 418,
   "calibration_to_revisit": 0,
@@ -63,7 +63,7 @@
     "scope_notes": "As-Sajda 32:1–30 and Al-Ahzab 33:1–50. Two independent basmalas, one sajda 32:15; verify rub directly. Original lines 67842–69588; split bold fragments 33:19,33:33,33:35,33:37,33:50 import complete single numbered lines. Historical context high-level without tactical, weapon, casualty or attack timing detail; preserve Sunni sourcing and approved Saudi conversational style.",
     "started_at": "2026-12-27T05:40:43.040Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 9,
+    "independent_reports_saved": 10,
     "closure_files_saved": 16,
     "final_pass": 2,
     "final_reports_saved": 2,
@@ -6573,9 +6573,11 @@
       "published": false,
       "files": [
         "pages/p0416/draft-v1.md",
-        "pages/p0416/sources-v1.md"
+        "pages/p0416/sources-v1.md",
+        "pages/p0416/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 417,
