@@ -124,7 +124,7 @@
       "367/368": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "369/370": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "371/372": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "373/374": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1"
+      "373/374": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "closure_assignment": {
       "364/365": "6b302653-a110-83eb-8c64-3a9728403ad7",
@@ -183,6 +183,16 @@
         "time": "2026-12-26T23:54:40Z",
         "lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
         "reason": "Prior send confirmed Stop at 23:37 but both reports absent at 23:54 and exact conversation reopened idle with latest visible prior task, search did not surface prior prompt; resumed same lane with explicit skip existing files. Do not double count."
+      },
+      {
+        "pair": [
+          373,
+          374
+        ],
+        "time": "2026-12-27T00:12:57.694Z",
+        "failed_lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
+        "lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+        "reason": "Previous lane twice confirmed Stop then reopened idle, no reports, latest visible 360/361. Different fixed reviewer lane sent, confirmed Stop at 6 Extra High; explicitly skip previously saved reports."
       }
     ]
   },
