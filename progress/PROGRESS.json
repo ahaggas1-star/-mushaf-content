@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:30:36.576Z",
+  "updated_at": "2026-12-27T03:33:42.303Z",
   "total_pages": 604,
   "automated_final_check_passed": 396,
   "calibration_to_revisit": 0,
@@ -91,7 +91,7 @@
     "writer_assignment": {
       "395/396": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "397/398": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "399/400": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+      "399/400": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "401/402": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "403/404": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     },
@@ -113,7 +113,19 @@
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
-    "final_confirmed_pairs": []
+    "final_confirmed_pairs": [],
+    "writer_reassignment_notes": [
+      {
+        "pair": [
+          399,
+          400
+        ],
+        "from": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
+        "to": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+        "reason": "Idle conversation, prior prompt absent, no completed files; restarted at verified Extra High.",
+        "at": "2026-12-27T03:33:42.303Z"
+      }
+    ]
   },
   "pages": [
     {
