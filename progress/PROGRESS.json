@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:50:40.526Z",
+  "updated_at": "2026-12-27T13:55:27.241Z",
   "total_pages": 604,
   "automated_final_check_passed": 446,
   "calibration_to_revisit": 0,
@@ -121,9 +121,31 @@
       "448": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "449": "6b30f83d-1b28-83ed-9a44-539220de6a8d"
     },
-    "reviewer_lanes_dispatched": 0,
-    "reviewers_confirmed_pairs": [],
-    "reviewer_assignment": {},
+    "reviewer_lanes_dispatched": 5,
+    "reviewers_confirmed_pairs": [
+      [
+        445
+      ],
+      [
+        446
+      ],
+      [
+        447
+      ],
+      [
+        448
+      ],
+      [
+        449
+      ]
+    ],
+    "reviewer_assignment": {
+      "445": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "446": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "447": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
+      "448": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+      "449": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
+    },
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
@@ -7177,7 +7199,7 @@
         "pages/p0445/draft-v1.md",
         "pages/p0445/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 446,
@@ -7188,7 +7210,7 @@
         "pages/p0446/draft-v1.md",
         "pages/p0446/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 447,
@@ -7199,7 +7221,7 @@
         "pages/p0447/draft-v1.md",
         "pages/p0447/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 448,
@@ -7210,7 +7232,7 @@
         "pages/p0448/draft-v1.md",
         "pages/p0448/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 449,
@@ -7221,7 +7243,7 @@
         "pages/p0449/draft-v1.md",
         "pages/p0449/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 450,
