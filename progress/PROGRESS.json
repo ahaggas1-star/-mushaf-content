@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T13:02:49.189Z",
+  "updated_at": "2026-12-27T13:05:40.743Z",
   "total_pages": 604,
   "automated_final_check_passed": 444,
   "calibration_to_revisit": 0,
@@ -61,7 +61,7 @@
     "scope_notes": "Fatir 35:4–45 and Ya-Sin 36:1–70. Original lines 71319–73135; one independent basmala on page 440; verify rub and sajda directly. Preserve authenticated context, distinguish disputed narrations, refrain from operational or individualized rulings, preserve approved voice and sources.",
     "started_at": "2026-12-27T10:42:03.015Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 9,
+    "independent_reports_saved": 10,
     "closure_files_saved": 19,
     "final_pass": 8,
     "final_reports_saved": 10,
@@ -7185,10 +7185,12 @@
       "published": false,
       "files": [
         "pages/p0443/draft-v1.md",
-        "pages/p0443/sources-v1.md"
+        "pages/p0443/sources-v1.md",
+        "pages/p0443/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress",
-      "writer_recovery_lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
+      "stage": "independent_review_complete_awaiting_closure",
+      "writer_recovery_lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "independent_review": "Pass"
     },
     {
       "page": 444,
