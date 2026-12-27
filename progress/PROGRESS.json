@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:49:03.799Z",
+  "updated_at": "2026-12-27T08:53:07.220Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -127,12 +127,17 @@
       "431/432": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "closure_assignment": {
-      "427/428": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
+      "427/428": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
+      "429/430": "6b2f828d-b064-83eb-aecd-1c01c803f664"
     },
     "closure_confirmed_pairs": [
       [
         427,
         428
+      ],
+      [
+        429,
+        430
       ]
     ],
     "final_assignment": {},
@@ -6749,7 +6754,7 @@
         "pages/p0429/sources-v1.md",
         "pages/p0429/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -6762,7 +6767,7 @@
         "pages/p0430/sources-v1.md",
         "pages/p0430/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
