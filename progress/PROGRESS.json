@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T06:03:05.263Z",
+  "updated_at": "2026-12-27T06:10:36.376Z",
   "total_pages": 604,
   "automated_final_check_passed": 416,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
-  "not_started": 180,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 178,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -62,8 +62,8 @@
     "expected_numbered_verses": 80,
     "scope_notes": "As-Sajda 32:1–30 and Al-Ahzab 33:1–50. Two independent basmalas, one sajda 32:15; verify rub directly. Original lines 67842–69588; split bold fragments 33:19,33:33,33:35,33:37,33:50 import complete single numbered lines. Historical context high-level without tactical, weapon, casualty or attack timing detail; preserve Sunni sourcing and approved Saudi conversational style.",
     "started_at": "2026-12-27T05:40:43.040Z",
-    "draft_files_saved": 16,
-    "independent_reports_saved": 0,
+    "draft_files_saved": 20,
+    "independent_reports_saved": 4,
     "closure_files_saved": 0,
     "final_pass": 0,
     "final_reports_saved": 0,
@@ -6523,9 +6523,11 @@
       "published": false,
       "files": [
         "pages/p0417/draft-v1.md",
-        "pages/p0417/sources-v1.md"
+        "pages/p0417/sources-v1.md",
+        "pages/p0417/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Revise"
     },
     {
       "page": 418,
@@ -6534,9 +6536,11 @@
       "published": false,
       "files": [
         "pages/p0418/draft-v1.md",
-        "pages/p0418/sources-v1.md"
+        "pages/p0418/sources-v1.md",
+        "pages/p0418/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 419,
@@ -6545,9 +6549,11 @@
       "published": false,
       "files": [
         "pages/p0419/draft-v1.md",
-        "pages/p0419/sources-v1.md"
+        "pages/p0419/sources-v1.md",
+        "pages/p0419/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 420,
@@ -6556,9 +6562,11 @@
       "published": false,
       "files": [
         "pages/p0420/draft-v1.md",
-        "pages/p0420/sources-v1.md"
+        "pages/p0420/sources-v1.md",
+        "pages/p0420/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 421,
@@ -6584,19 +6592,25 @@
     },
     {
       "page": 423,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0423/draft-v1.md",
+        "pages/p0423/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 424,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0424/draft-v1.md",
+        "pages/p0424/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 425,
