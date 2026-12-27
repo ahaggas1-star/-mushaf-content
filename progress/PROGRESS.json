@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:10:01.512Z",
+  "updated_at": "2026-12-27T07:15:46.789Z",
   "total_pages": 604,
-  "automated_final_check_passed": 423,
+  "automated_final_check_passed": 424,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 2,
   "not_started": 178,
   "human_sharia_approved": 0,
   "published": 0,
@@ -64,9 +64,9 @@
     "started_at": "2026-12-27T05:40:43.040Z",
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
-    "closure_files_saved": 16,
-    "final_pass": 7,
-    "final_reports_saved": 8,
+    "closure_files_saved": 20,
+    "final_pass": 8,
+    "final_reports_saved": 9,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -211,7 +211,8 @@
     },
     "final_recheck_confirmed": [
       "421"
-    ]
+    ],
+    "writer_revision_files_saved": 1
   },
   "pages": [
     {
@@ -6592,9 +6593,11 @@
       "files": [
         "pages/p0415/draft-v1.md",
         "pages/p0415/sources-v1.md",
-        "pages/p0415/independent-review-v1.md"
+        "pages/p0415/independent-review-v1.md",
+        "pages/p0415/reviewed-v2.md",
+        "pages/p0415/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -6605,10 +6608,14 @@
       "files": [
         "pages/p0416/draft-v1.md",
         "pages/p0416/sources-v1.md",
-        "pages/p0416/independent-review-v1.md"
+        "pages/p0416/independent-review-v1.md",
+        "pages/p0416/reviewed-v2.md",
+        "pages/p0416/verification-v2.md",
+        "pages/p0416/sources-v2.md"
       ],
-      "stage": "closure_in_progress",
-      "independent_review": "Revise"
+      "stage": "closure_complete_awaiting_final_check",
+      "independent_review": "Revise",
+      "authoritative_sources": "sources-v2"
     },
     {
       "page": 417,
@@ -6676,7 +6683,7 @@
     },
     {
       "page": 421,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6687,24 +6694,14 @@
         "pages/p0421/verification-v2.md",
         "pages/p0421/final-check.md",
         "pages/p0421/reviewed-v3.md",
-        "pages/p0421/verification-v3.md"
-      ],
-      "stage": "final_recheck_in_progress",
-      "independent_review": "Pass",
-      "pending_corrections": [
-        {
-          "id": "M421-01",
-          "line": 12,
-          "paragraph": "P421-03",
-          "old": "في البخاري ومسلم عن أنس بن مالك أنه فاتته بدر",
-          "new": "في البخاري ومسلم عن أنس بن مالك أن عمَّه أنس بن النضر لم يشهد بدرًا",
-          "reason": "Disambiguate narrator Anas ibn Malik from his uncle Anas ibn al-Nadr (Bukhari 2805, Muslim 1903).",
-          "before_bytes": 13791,
-          "after_bytes": 13830
-        }
+        "pages/p0421/verification-v3.md",
+        "pages/p0421/final-check-v2.md"
       ],
       "authoritative_reviewed": "reviewed-v3",
-      "authoritative_verification": "verification-v3"
+      "authoritative_verification": "verification-v3",
+      "independent_decision": "Pass",
+      "final_decision": "Pass",
+      "authoritative_final": "final-check-v2"
     },
     {
       "page": 422,
