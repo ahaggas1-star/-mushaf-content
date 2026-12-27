@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T03:59:03.768Z",
+  "updated_at": "2026-12-27T04:00:29.982Z",
   "total_pages": 604,
-  "automated_final_check_passed": 398,
+  "automated_final_check_passed": 400,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 8,
+  "draft_awaiting_independent_review": 6,
   "not_started": 198,
   "human_sharia_approved": 0,
   "published": 0,
@@ -62,8 +62,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 8,
     "closure_files_saved": 8,
-    "final_pass": 2,
-    "final_reports_saved": 2,
+    "final_pass": 4,
+    "final_reports_saved": 4,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6206,7 +6206,7 @@
     },
     {
       "page": 395,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6214,14 +6214,15 @@
         "pages/p0395/sources-v1.md",
         "pages/p0395/independent-review-v1.md",
         "pages/p0395/reviewed-v2.md",
-        "pages/p0395/verification-v2.md"
+        "pages/p0395/verification-v2.md",
+        "pages/p0395/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 396,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6229,10 +6230,11 @@
         "pages/p0396/sources-v1.md",
         "pages/p0396/independent-review-v1.md",
         "pages/p0396/reviewed-v2.md",
-        "pages/p0396/verification-v2.md"
+        "pages/p0396/verification-v2.md",
+        "pages/p0396/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Pass"
+      "independent_decision": "Pass",
+      "final_decision": "Pass"
     },
     {
       "page": 397,
