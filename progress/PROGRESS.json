@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:55:36.826Z",
+  "updated_at": "2026-12-27T11:00:42.960Z",
   "total_pages": 604,
   "automated_final_check_passed": 436,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 0,
-  "not_started": 168,
+  "draft_awaiting_independent_review": 2,
+  "not_started": 166,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 112,
     "scope_notes": "Fatir 35:4–45 and Ya-Sin 36:1–70. Original lines 71319–73135; one independent basmala on page 440; verify rub and sajda directly. Preserve authenticated context, distinguish disputed narrations, refrain from operational or individualized rulings, preserve approved voice and sources.",
     "started_at": "2026-12-27T10:42:03.015Z",
-    "draft_files_saved": 2,
+    "draft_files_saved": 4,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -102,7 +102,7 @@
     "closure_confirmed_pairs": [],
     "final_assignment": {},
     "final_confirmed_pairs": [],
-    "writer_revision_files_saved": 0,
+    "writer_revision_files_saved": 2,
     "persistent_final_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
     "persistent_final_lane_2": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
   },
@@ -6906,23 +6906,31 @@
     },
     {
       "page": 435,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0435/draft-v1.md"
+        "pages/p0435/draft-v1.md",
+        "pages/p0435/sources-v1.md",
+        "pages/p0435/sources-v2.md"
       ],
-      "stage": "drafting_in_progress"
+      "stage": "draft_complete_awaiting_independent_review",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2"
     },
     {
       "page": 436,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
       "files": [
-        "pages/p0436/draft-v1.md"
+        "pages/p0436/draft-v1.md",
+        "pages/p0436/sources-v1.md",
+        "pages/p0436/sources-v2.md"
       ],
-      "stage": "drafting_in_progress"
+      "stage": "draft_complete_awaiting_independent_review",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v2"
     },
     {
       "page": 437,
