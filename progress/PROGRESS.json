@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:24:29.363Z",
+  "updated_at": "2026-12-27T14:30:41.023Z",
   "total_pages": 604,
-  "automated_final_check_passed": 448,
+  "automated_final_check_passed": 450,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 1,
   "not_started": 153,
   "human_sharia_approved": 0,
   "published": 0,
@@ -75,11 +75,11 @@
     "expected_numbered_verses": 221,
     "scope_notes": "Original lines 73136–75152; Ya-Sin 36:71–83, As-Saffat 37:1–182, Sad 38:1–26. Two independent basmala p446,p453. Verify rub/sajda (38:24). Single-page assignments for dense verses, preserving all stages, authentic context and non-operational historical explanation.",
     "started_at": "2026-12-27T13:31:41.271Z",
-    "draft_files_saved": 10,
+    "draft_files_saved": 11,
     "independent_reports_saved": 5,
     "closure_files_saved": 12,
-    "final_pass": 2,
-    "final_reports_saved": 2,
+    "final_pass": 4,
+    "final_reports_saved": 4,
     "writer_lanes_dispatched": 9,
     "confirmed_writer_pairs": [
       [
@@ -7282,7 +7282,7 @@
     },
     {
       "page": 447,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -7291,14 +7291,16 @@
         "pages/p0447/independent-review-v1.md",
         "pages/p0447/reviewed-v2.md",
         "pages/p0447/verification-v2.md",
-        "pages/p0447/sources-v2.md"
+        "pages/p0447/sources-v2.md",
+        "pages/p0447/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 448,
@@ -7322,7 +7324,7 @@
     },
     {
       "page": 449,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -7331,21 +7333,25 @@
         "pages/p0449/independent-review-v1.md",
         "pages/p0449/reviewed-v2.md",
         "pages/p0449/verification-v2.md",
-        "pages/p0449/sources-v2.md"
+        "pages/p0449/sources-v2.md",
+        "pages/p0449/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "independent_decision": "Revise",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 450,
       "status": "not_started",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
+      "files": [
+        "pages/p0450/draft-v1.md"
+      ],
       "stage": "drafting_in_progress"
     },
     {
