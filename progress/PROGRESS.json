@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:50:38.450Z",
+  "updated_at": "2026-12-27T12:53:51.418Z",
   "total_pages": 604,
   "automated_final_check_passed": 444,
   "calibration_to_revisit": 0,
@@ -96,7 +96,7 @@
       "441/442": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "443/444": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
-    "reviewer_lanes_dispatched": 4,
+    "reviewer_lanes_dispatched": 6,
     "reviewers_confirmed_pairs": [
       [
         435,
@@ -113,9 +113,17 @@
       [
         441,
         442
+      ],
+      [
+        443
+      ],
+      [
+        444
       ]
     ],
     "reviewer_assignment": {
+      "443": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "444": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
       "435/436": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "437/438": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "439/440": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
@@ -7175,7 +7183,7 @@
         "pages/p0443/draft-v1.md",
         "pages/p0443/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review",
+      "stage": "independent_review_in_progress",
       "writer_recovery_lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     {
@@ -7187,7 +7195,7 @@
         "pages/p0444/draft-v1.md",
         "pages/p0444/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review",
+      "stage": "independent_review_in_progress",
       "writer_recovery_lane": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
     },
     {
