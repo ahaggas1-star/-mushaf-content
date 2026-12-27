@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T02:29:31.538Z",
+  "updated_at": "2026-12-27T02:31:57.962Z",
   "total_pages": 604,
   "automated_final_check_passed": 388,
   "calibration_to_revisit": 0,
@@ -95,7 +95,7 @@
       "391/392": "6b302653-a110-83eb-8c64-3a9728403ad7",
       "393/394": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
     },
-    "reviewer_lanes_dispatched": 4,
+    "reviewer_lanes_dispatched": 5,
     "reviewers_confirmed_pairs": [
       [
         389,
@@ -112,13 +112,18 @@
       [
         391,
         392
+      ],
+      [
+        393,
+        394
       ]
     ],
     "reviewer_assignment": {
       "389/390": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "385/386": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
       "387/388": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "391/392": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
+      "391/392": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+      "393/394": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
     "closure_assignment": {
       "389/390": "6b302653-a110-83eb-8c64-3a9728403ad7",
@@ -6155,7 +6160,7 @@
         "pages/p0393/draft-v1.md",
         "pages/p0393/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 394,
@@ -6166,7 +6171,7 @@
         "pages/p0394/draft-v1.md",
         "pages/p0394/sources-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review"
+      "stage": "independent_review_in_progress"
     },
     {
       "page": 395,
