@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:28:15.293Z",
+  "updated_at": "2026-12-27T10:28:55.780Z",
   "total_pages": 604,
-  "automated_final_check_passed": 433,
+  "automated_final_check_passed": 434,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 2,
   "not_started": 168,
   "human_sharia_approved": 0,
   "published": 0,
@@ -63,8 +63,8 @@
     "draft_files_saved": 20,
     "independent_reports_saved": 10,
     "closure_files_saved": 20,
-    "final_pass": 7,
-    "final_reports_saved": 10,
+    "final_pass": 8,
+    "final_reports_saved": 11,
     "writer_lanes_dispatched": 5,
     "confirmed_writer_pairs": [
       [
@@ -6777,7 +6777,7 @@
     },
     {
       "page": 425,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -6789,13 +6789,17 @@
         "pages/p0425/verification-v2.md",
         "pages/p0425/final-check.md",
         "pages/p0425/verification-v3.md",
-        "pages/p0425/reviewed-v3.md"
+        "pages/p0425/reviewed-v3.md",
+        "pages/p0425/final-check-v2.md"
       ],
-      "stage": "final_recheck_in_progress",
-      "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2",
-      "pending_corrections": [
+      "authoritative_reader": "reviewed-v3",
+      "authoritative_verification": "verification-v3",
+      "independent_decision": "Revise",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check-v2",
+      "closed_final_corrections": [
         {
           "id": "F425-01",
           "line": 36,
@@ -6807,9 +6811,7 @@
           "expected_reader_bytes": 13442,
           "expected_sha256": "ecbaec4f99ce75e9d02130841a6d04a81aa695ec14c7f02fba91797897f3e242"
         }
-      ],
-      "authoritative_reader": "reviewed-v3",
-      "authoritative_verification": "verification-v3"
+      ]
     },
     {
       "page": 426,
