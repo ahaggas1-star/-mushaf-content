@@ -1,28 +1,28 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-26T23:00:49.499Z",
+  "updated_at": "2026-12-27T00:41:13.008Z",
   "total_pages": 604,
-  "automated_final_check_passed": 374,
+  "automated_final_check_passed": 376,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 2,
+  "draft_awaiting_independent_review": 0,
   "not_started": 228,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
-    "id": "batch-037",
+    "id": "batch-038",
     "pages": [
-      364,
-      365,
-      367,
-      368,
-      369,
-      370,
-      371,
-      372,
-      373,
-      374
+      375,
+      376,
+      377,
+      378,
+      379,
+      380,
+      381,
+      382,
+      383,
+      384
     ],
-    "stage": "final_check",
+    "stage": "drafting",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -32,179 +32,70 @@
     ],
     "reviewer_lanes": [
       "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
       "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     ],
     "lane_pages": [
       [
-        364,
-        365
+        375,
+        376
       ],
       [
-        367,
-        368
+        377,
+        378
       ],
       [
-        369,
-        370
+        379,
+        380
       ],
       [
-        371,
-        372
+        381,
+        382
       ],
       [
-        373,
-        374
+        383,
+        384
       ]
     ],
-    "expected_numbered_verses": 207,
-    "scope_notes": "Al-Furqan 25:44–67; p366 already final checked in sample calibration, do not overwrite. Al-Shu'ara 26:1–183. Rub 25:53,26:52,26:111,26:181; sajda 25:60; standalone basmala p367 before 26:1 (Nahfaz p367). Preserve every numbered verse, original narrative context, established asbab, exact reader footer. No publication or human approval.",
-    "started_at": "2026-12-26T23:00:49.499Z",
-    "draft_files_saved": 20,
-    "independent_reports_saved": 10,
-    "closure_files_saved": 20,
-    "final_pass": 8,
-    "final_reports_saved": 8,
-    "writer_lanes_dispatched": 5,
-    "confirmed_writer_pairs": [
+    "expected_numbered_verses": 132,
+    "scope_notes": "Al-Shu'ara 26:184–227; An-Naml 27:1–88. Rub 27:27,27:56,27:82; sajda 27:26; independent basmala before 27:1; internal basmala 27:30. No new basmala elsewhere; preserve context and established asbab; no publication or human approval. Avoid stalled reviewer lane 6b2e7ab9 unless genuinely restored.",
+    "started_at": "2026-12-27T00:41:13.008Z",
+    "draft_files_saved": 0,
+    "independent_reports_saved": 0,
+    "closure_files_saved": 0,
+    "final_pass": 0,
+    "final_reports_saved": 0,
+    "writer_lanes_dispatched": 0,
+    "confirmed_writer_pairs": [],
+    "pending_writer_pairs": [
       [
-        364,
-        365
+        375,
+        376
       ],
       [
-        367,
-        368
+        377,
+        378
       ],
       [
-        369,
-        370
+        379,
+        380
       ],
       [
-        371,
-        372
+        381,
+        382
       ],
       [
-        373,
-        374
+        383,
+        384
       ]
     ],
-    "pending_writer_pairs": [],
-    "writer_assignment": {
-      "364/365": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "367/368": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "369/370": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "371/372": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "373/374": "6b2e82ad-0bf0-83eb-a546-bae1c7525970"
-    },
-    "reviewer_lanes_dispatched": 5,
-    "reviewers_confirmed_pairs": [
-      [
-        364,
-        365
-      ],
-      [
-        367,
-        368
-      ],
-      [
-        369,
-        370
-      ],
-      [
-        371,
-        372
-      ],
-      [
-        373,
-        374
-      ]
-    ],
-    "reviewer_assignment": {
-      "364/365": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "367/368": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-      "369/370": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "371/372": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "373/374": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
-    },
-    "closure_assignment": {
-      "364/365": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "369/370": "6b302653-a110-83eb-8c64-3a9728403ad7",
-      "367/368": "6b2f828d-b064-83eb-aecd-1c01c803f664",
-      "371/372": "6b2e82ad-0bf0-83eb-a546-bae1c7525970",
-      "373/374": "6b302653-a110-83eb-8c64-3a9728403ad7"
-    },
-    "closure_confirmed_pairs": [
-      [
-        364,
-        365
-      ],
-      [
-        369,
-        370
-      ],
-      [
-        367,
-        368
-      ],
-      [
-        371,
-        372
-      ],
-      [
-        373,
-        374
-      ]
-    ],
-    "final_assignment": {
-      "364/365": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "369/370": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-      "367/368": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "371/372": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "373/374": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
-    },
-    "final_confirmed_pairs": [
-      [
-        364,
-        365
-      ],
-      [
-        369,
-        370
-      ],
-      [
-        367,
-        368
-      ],
-      [
-        371,
-        372
-      ],
-      [
-        373,
-        374
-      ]
-    ],
-    "reviewer_retry_notes": [
-      {
-        "pair": [
-          373,
-          374
-        ],
-        "time": "2026-12-26T23:54:40Z",
-        "lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-        "reason": "Prior send confirmed Stop at 23:37 but both reports absent at 23:54 and exact conversation reopened idle with latest visible prior task, search did not surface prior prompt; resumed same lane with explicit skip existing files. Do not double count."
-      },
-      {
-        "pair": [
-          373,
-          374
-        ],
-        "time": "2026-12-27T00:12:57.694Z",
-        "failed_lane": "6b2e7ab9-f5dc-83eb-aac0-8cae9a0abca1",
-        "lane": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
-        "reason": "Previous lane twice confirmed Stop then reopened idle, no reports, latest visible 360/361. Different fixed reviewer lane sent, confirmed Stop at 6 Extra High; explicitly skip previously saved reports."
-      }
-    ]
+    "writer_assignment": {},
+    "reviewer_lanes_dispatched": 0,
+    "reviewers_confirmed_pairs": [],
+    "reviewer_assignment": {},
+    "closure_assignment": {},
+    "closure_confirmed_pairs": [],
+    "final_assignment": {},
+    "final_confirmed_pairs": []
   },
   "pages": [
     {
@@ -5889,7 +5780,7 @@
     },
     {
       "page": 373,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5897,14 +5788,15 @@
         "pages/p0373/sources-v1.md",
         "pages/p0373/independent-review-v1.md",
         "pages/p0373/reviewed-v2.md",
-        "pages/p0373/verification-v2.md"
+        "pages/p0373/verification-v2.md",
+        "pages/p0373/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 374,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -5912,10 +5804,11 @@
         "pages/p0374/sources-v1.md",
         "pages/p0374/independent-review-v1.md",
         "pages/p0374/reviewed-v2.md",
-        "pages/p0374/verification-v2.md"
+        "pages/p0374/verification-v2.md",
+        "pages/p0374/final-check.md"
       ],
-      "stage": "final_check_in_progress",
-      "independent_review": "Revise"
+      "independent_decision": "Revise",
+      "final_decision": "Pass"
     },
     {
       "page": 375,
