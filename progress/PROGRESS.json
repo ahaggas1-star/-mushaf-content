@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:09:33.892Z",
+  "updated_at": "2026-12-27T10:13:01.594Z",
   "total_pages": 604,
   "automated_final_check_passed": 430,
   "calibration_to_revisit": 0,
@@ -165,8 +165,8 @@
     "final_assignment": {
       "425": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "426": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "427": "6b2e822f-afd8-83eb-a3e8-60957671c804",
-      "427/428": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
+      "427": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "427/428": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "429/430": "6b30def3-2aac-83ed-a891-285bfbe26073",
       "431/432": "6b30def3-2aac-83ed-a891-285bfbe26073"
     },
@@ -191,6 +191,10 @@
       ],
       [
         426
+      ],
+      [
+        427,
+        428
       ]
     ],
     "reviewer_restarts": {
@@ -210,7 +214,10 @@
       "427/428": {
         "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
         "split_at": "2026-12-27T09:42:05.565Z",
-        "reason": "Pair prompt absent on reopening with no final reports; independent alternate lane confirmed single page 427 at Extra High."
+        "reason": "Pair prompt absent on reopening with no final reports; independent alternate lane confirmed single page 427 at Extra High.",
+        "reassigned_at": "2026-12-27T10:13:01.594Z",
+        "reassigned_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
+        "reassignment_reason": "Historical single 427 lane produced no report after 30 minutes; newer persistent lane completed 429–432, and Extra High pair 427/428 now confirmed started."
       }
     },
     "persistent_final_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
@@ -6842,7 +6849,7 @@
         "pages/p0428/reviewed-v2.md",
         "pages/p0428/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise"
     },
     {
