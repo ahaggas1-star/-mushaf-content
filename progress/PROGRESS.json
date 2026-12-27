@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T05:08:12.233Z",
+  "updated_at": "2026-12-27T05:10:36.663Z",
   "total_pages": 604,
   "automated_final_check_passed": 406,
   "calibration_to_revisit": 0,
@@ -63,8 +63,8 @@
     "scope_notes": "Ar-Rum 30:6–60, Luqman 31:1–34. One independent basmala before 31:1, no sajda. Verify visible rub independently. Original p407 splits 30:30 into two bold fragments; import one complete numbered verse. Original ranges 66131–67841; next surah headings excluded from preceding surah content. Same Sunni sourcing and approved Saudi conversational quality.",
     "started_at": "2026-12-27T04:35:54.310Z",
     "draft_files_saved": 20,
-    "independent_reports_saved": 6,
-    "closure_files_saved": 1,
+    "independent_reports_saved": 8,
+    "closure_files_saved": 4,
     "final_pass": 0,
     "final_reports_saved": 0,
     "writer_lanes_dispatched": 5,
@@ -6356,9 +6356,10 @@
         "pages/p0405/draft-v1.md",
         "pages/p0405/sources-v1.md",
         "pages/p0405/independent-review-v1.md",
-        "pages/p0405/reviewed-v2.md"
+        "pages/p0405/reviewed-v2.md",
+        "pages/p0405/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -6369,9 +6370,11 @@
       "files": [
         "pages/p0406/draft-v1.md",
         "pages/p0406/sources-v1.md",
-        "pages/p0406/independent-review-v1.md"
+        "pages/p0406/independent-review-v1.md",
+        "pages/p0406/reviewed-v2.md",
+        "pages/p0406/verification-v2.md"
       ],
-      "stage": "closure_in_progress",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Pass"
     },
     {
@@ -6435,11 +6438,13 @@
         "pages/p0411/draft-v1.md",
         "pages/p0411/sources-v1.md",
         "pages/p0411/draft-v2.md",
-        "pages/p0411/sources-v2.md"
+        "pages/p0411/sources-v2.md",
+        "pages/p0411/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress",
+      "stage": "independent_review_complete_awaiting_closure",
       "authoritative_draft": "draft-v2",
-      "authoritative_sources": "sources-v2"
+      "authoritative_sources": "sources-v2",
+      "independent_review": "Pass"
     },
     {
       "page": 412,
@@ -6448,9 +6453,11 @@
       "published": false,
       "files": [
         "pages/p0412/draft-v1.md",
-        "pages/p0412/sources-v1.md"
+        "pages/p0412/sources-v1.md",
+        "pages/p0412/independent-review-v1.md"
       ],
-      "stage": "independent_review_in_progress"
+      "stage": "independent_review_complete_awaiting_closure",
+      "independent_review": "Pass"
     },
     {
       "page": 413,
