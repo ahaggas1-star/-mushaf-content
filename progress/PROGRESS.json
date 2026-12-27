@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:10:42.188Z",
+  "updated_at": "2026-12-27T12:13:49.936Z",
   "total_pages": 604,
   "automated_final_check_passed": 442,
   "calibration_to_revisit": 0,
@@ -7052,14 +7052,16 @@
         "pages/p0438/sources-v2.md",
         "pages/p0438/final-check.md"
       ],
-      "stage": "final_review_revision_required",
+      "stage": "final_correction_in_progress",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
       "final_decision": "Revise",
       "pending_final_corrections": [
         "F438-01"
-      ]
+      ],
+      "final_correction_lane": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "final_correction_scope": "F438-01 §7 exact substitution verified once, 149→529 bytes, reviewed-v3 15160 bytes / 66 LF SHA 32274e632c793ae660037f42cfa11ade1a5fc3406a0c276075d64cffd06abefa. 3 exact §7.1 rows verified present; sources-v3 expected 30579 bytes before any necessary explicit quote-count update. 5 guillemets versus 3, 10 Quran excerpts and 8 ayat unchanged. verification-v3 correct new prefix + original 36028-byte verification-v2 tail + addendum. No old files changed."
     },
     {
       "page": 439,
