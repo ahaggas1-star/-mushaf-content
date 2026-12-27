@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T14:00:46.208Z",
+  "updated_at": "2026-12-27T14:05:24.038Z",
   "total_pages": 604,
   "automated_final_check_passed": 446,
   "calibration_to_revisit": 0,
@@ -146,13 +146,33 @@
       "448": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
       "449": "6b300e25-ade0-83eb-8441-365aa16fdb5b"
     },
-    "closure_assignment": {},
-    "closure_confirmed_pairs": [],
+    "closure_assignment": {
+      "445": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
+      "446": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "447": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "448": "6b30dfc7-1b90-83ed-8f97-73569a98f42f"
+    },
+    "closure_confirmed_pairs": [
+      [
+        445
+      ],
+      [
+        446
+      ],
+      [
+        447
+      ],
+      [
+        448
+      ]
+    ],
     "final_assignment": {},
     "final_confirmed_pairs": [],
     "writer_revision_files_saved": 0,
     "final_correction_files_saved": 0,
-    "closure_scope_notes": {}
+    "closure_scope_notes": {
+      "447": "M447-01 §8 s112 P447-27, exact +55 bytes; 19109→19164, line LF 671→726 SHA 245c70b77a059b447252447c2e9daf3cb0920b6c6664f8600e131e2f90a9d320. Add excerpt عِينٌۭ from connected 37:48 only, 12→13 excerpts; preserve all other bytes. Updated sources-v2 for new paragraph/source attribution and hashes; verification-v2 correct sources-v2 prefix. No overwrite."
+    }
   },
   "pages": [
     {
@@ -7200,7 +7220,7 @@
         "pages/p0445/sources-v1.md",
         "pages/p0445/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -7213,7 +7233,7 @@
         "pages/p0446/sources-v1.md",
         "pages/p0446/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -7226,7 +7246,7 @@
         "pages/p0447/sources-v1.md",
         "pages/p0447/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Revise"
     },
     {
@@ -7239,7 +7259,7 @@
         "pages/p0448/sources-v1.md",
         "pages/p0448/independent-review-v1.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_in_progress",
       "independent_review": "Pass"
     },
     {
