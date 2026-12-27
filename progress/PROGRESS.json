@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:33:09.204Z",
+  "updated_at": "2026-12-27T10:33:46.410Z",
   "total_pages": 604,
   "automated_final_check_passed": 434,
   "calibration_to_revisit": 0,
@@ -214,7 +214,7 @@
         "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
-    "writer_revision_files_saved": 10,
+    "writer_revision_files_saved": 12,
     "final_restarts": {
       "427/428": {
         "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
@@ -6890,9 +6890,11 @@
         "pages/p0427/independent-review-v1.md",
         "pages/p0427/reviewed-v2.md",
         "pages/p0427/verification-v2.md",
-        "pages/p0427/final-check.md"
+        "pages/p0427/final-check.md",
+        "pages/p0427/sources-v2.md",
+        "pages/p0427/verification-v3.md"
       ],
-      "stage": "final_revision_in_progress",
+      "stage": "final_revision_complete_awaiting_recheck",
       "independent_review": "Revise",
       "pending_corrections": [
         {
@@ -6904,7 +6906,9 @@
           "expected_bytes": 28284,
           "expected_sha256": "0c09964cbe10b0b2242a30e222e0c99c84d84ddc61032eaffffb78477991c048"
         }
-      ]
+      ],
+      "authoritative_sources": "sources-v2",
+      "authoritative_verification": "verification-v3"
     },
     {
       "page": 428,
