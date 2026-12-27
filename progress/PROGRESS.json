@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:06:57.390Z",
+  "updated_at": "2026-12-27T12:09:04.603Z",
   "total_pages": 604,
   "automated_final_check_passed": 441,
   "calibration_to_revisit": 0,
@@ -7125,7 +7125,7 @@
         "pages/p0442/sources-v2.md",
         "pages/p0442/final-check.md"
       ],
-      "stage": "final_review_revision_required",
+      "stage": "final_correction_in_progress",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1",
@@ -7133,7 +7133,9 @@
       "pending_final_corrections": [
         "F442-META-01",
         "F442-META-02"
-      ]
+      ],
+      "final_correction_lane": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
+      "final_correction_scope": "F442-META-01 last line reviewed-v2 source link v1→v3 only; F442-META-02 first line sources-v2 title v1→v3 only. New reader-v3 and source-v3, all other bytes unchanged. New verification-v3 begins complete sources-v3, same 30280-byte historical tail from verification-v2, then addendum. No replacement; independent final check v2 pending."
     },
     {
       "page": 443,
