@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:20:51.727Z",
+  "updated_at": "2026-12-27T08:23:15.796Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
@@ -119,7 +119,14 @@
     "closure_assignment": {},
     "closure_confirmed_pairs": [],
     "final_assignment": {},
-    "final_confirmed_pairs": []
+    "final_confirmed_pairs": [],
+    "reviewer_restarts": {
+      "425/426": {
+        "lane": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+        "restarted_at": "2026-12-27T08:23:15.796Z",
+        "reason": "No reports; confirmed prompt absent from reopened historical chat (writer 429/430 also absent despite saved files). Restarted once."
+      }
+    }
   },
   "pages": [
     {
