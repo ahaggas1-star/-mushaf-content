@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T08:03:16.946Z",
+  "updated_at": "2026-12-27T08:15:39.295Z",
   "total_pages": 604,
   "automated_final_check_passed": 426,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 172,
+  "draft_awaiting_independent_review": 10,
+  "not_started": 168,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -22,7 +22,7 @@
       433,
       434
     ],
-    "stage": "writing_and_investigation",
+    "stage": "investigation",
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "writer_lanes": [
@@ -60,7 +60,7 @@
     "expected_numbered_verses": 80,
     "scope_notes": "Al-Ahzab 33:51–73; Saba 34:1–54; Fatir 35:1–3. Original lines 69589–71318. Two independent basmalas at 428 and 434, no sajda expected, verify rub directly. Distinguish authenticated historical accounts and specific Prophetic rulings; no individualized fatwa, operational historical detail, or harm-blaming. Preserve approved voice and source integrity.",
     "started_at": "2026-12-27T07:41:01.664Z",
-    "draft_files_saved": 12,
+    "draft_files_saved": 20,
     "independent_reports_saved": 0,
     "closure_files_saved": 0,
     "final_pass": 0,
@@ -6718,35 +6718,47 @@
     },
     {
       "page": 431,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0431/draft-v1.md",
+        "pages/p0431/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 432,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0432/draft-v1.md",
+        "pages/p0432/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 433,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0433/draft-v1.md",
+        "pages/p0433/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 434,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": [],
-      "stage": "drafting_in_progress"
+      "files": [
+        "pages/p0434/draft-v1.md",
+        "pages/p0434/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 435,
