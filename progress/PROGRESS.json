@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T12:13:49.936Z",
+  "updated_at": "2026-12-27T12:15:37.029Z",
   "total_pages": 604,
   "automated_final_check_passed": 442,
   "calibration_to_revisit": 0,
@@ -175,7 +175,8 @@
     "persistent_final_lane_3": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
     "closure_scope_notes": {
       "437/438": "R437-01..12 and R438-01..09 per reports §7. Verified all original substrings. R437-02 adds an exact Quran excerpt (all existing excerpts/ayat preserved); R437-01 adds book-title guillemets. Expected reader 15051 bytes. R438-01 must include the initial waw in old substring to avoid doubled waw. R438-03 old substring must include following phrase « الذي أنذرهم، مستدلين بآيات أخرى.» to prevent dangling clause when applying exact new text. These two scope adjustments solely eliminate grammatical artifacts; R438-02 literal. Expected p438 reader 14780 bytes. Document source substitutions/keys and updated paragraph fingerprints and new quotations; source-v2 only, not overwritten. Verify every added key with report §8 and use corrected source prefix."
-    }
+    },
+    "final_correction_files_saved": 3
   },
   "pages": [
     {
@@ -7131,11 +7132,14 @@
         "pages/p0442/reviewed-v2.md",
         "pages/p0442/verification-v2.md",
         "pages/p0442/sources-v2.md",
-        "pages/p0442/final-check.md"
+        "pages/p0442/final-check.md",
+        "pages/p0442/reviewed-v3.md",
+        "pages/p0442/sources-v3.md",
+        "pages/p0442/verification-v3.md"
       ],
-      "stage": "final_correction_in_progress",
+      "stage": "final_correction_complete_awaiting_final_check",
       "independent_review": "Revise",
-      "authoritative_sources": "sources-v2",
+      "authoritative_sources": "sources-v3",
       "authoritative_draft": "draft-v1",
       "final_decision": "Revise",
       "pending_final_corrections": [
@@ -7143,7 +7147,9 @@
         "F442-META-02"
       ],
       "final_correction_lane": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
-      "final_correction_scope": "F442-META-01 last line reviewed-v2 source link v1→v3 only; F442-META-02 first line sources-v2 title v1→v3 only. New reader-v3 and source-v3, all other bytes unchanged. New verification-v3 begins complete sources-v3, same 30280-byte historical tail from verification-v2, then addendum. No replacement; independent final check v2 pending."
+      "final_correction_scope": "F442-META-01 last line reviewed-v2 source link v1→v3 only; F442-META-02 first line sources-v2 title v1→v3 only. New reader-v3 and source-v3, all other bytes unchanged. New verification-v3 begins complete sources-v3, same 30280-byte historical tail from verification-v2, then addendum. No replacement; independent final check v2 pending.",
+      "authoritative_reader": "reviewed-v3",
+      "authoritative_verification": "verification-v3"
     },
     {
       "page": 443,
