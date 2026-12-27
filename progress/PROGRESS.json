@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T11:54:12.791Z",
+  "updated_at": "2026-12-27T11:55:42.054Z",
   "total_pages": 604,
   "automated_final_check_passed": 438,
   "calibration_to_revisit": 0,
@@ -148,7 +148,8 @@
     "final_assignment": {
       "435/436": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
       "439/440": "6b30f83d-1b28-83ed-9a44-539220de6a8d",
-      "437/438": "6b2f828d-b064-83eb-aecd-1c01c803f664"
+      "437/438": "6b2f828d-b064-83eb-aecd-1c01c803f664",
+      "441/442": "6b30def3-2aac-83ed-a891-285bfbe26073"
     },
     "final_confirmed_pairs": [
       [
@@ -162,6 +163,10 @@
       [
         437,
         438
+      ],
+      [
+        441,
+        442
       ]
     ],
     "writer_revision_files_saved": 2,
@@ -7092,7 +7097,7 @@
         "pages/p0441/reviewed-v2.md",
         "pages/p0441/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Pass"
     },
     {
@@ -7108,7 +7113,7 @@
         "pages/p0442/verification-v2.md",
         "pages/p0442/sources-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise",
       "authoritative_sources": "sources-v2",
       "authoritative_draft": "draft-v1"
