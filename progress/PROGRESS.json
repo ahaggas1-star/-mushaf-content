@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T09:55:35.212Z",
+  "updated_at": "2026-12-27T09:59:58.144Z",
   "total_pages": 604,
   "automated_final_check_passed": 428,
   "calibration_to_revisit": 0,
@@ -166,7 +166,8 @@
       "425": "6b30dfc7-1b90-83ed-8f97-73569a98f42f",
       "427": "6b2e822f-afd8-83eb-a3e8-60957671c804",
       "427/428": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
-      "429/430": "6b30def3-2aac-83ed-a891-285bfbe26073"
+      "429/430": "6b30def3-2aac-83ed-a891-285bfbe26073",
+      "431/432": "6b30def3-2aac-83ed-a891-285bfbe26073"
     },
     "final_confirmed_pairs": [
       [
@@ -182,6 +183,10 @@
       ],
       [
         425
+      ],
+      [
+        431,
+        432
       ]
     ],
     "reviewer_restarts": {
@@ -6863,7 +6868,7 @@
         "pages/p0431/reviewed-v2.md",
         "pages/p0431/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2"
@@ -6881,7 +6886,7 @@
         "pages/p0432/reviewed-v2.md",
         "pages/p0432/verification-v2.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
+      "stage": "final_check_in_progress",
       "independent_review": "Revise",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2"
