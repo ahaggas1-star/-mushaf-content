@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T10:23:07.719Z",
+  "updated_at": "2026-12-27T10:24:20.006Z",
   "total_pages": 604,
   "automated_final_check_passed": 431,
   "calibration_to_revisit": 0,
@@ -214,7 +214,7 @@
         "split_reason": "Alternate pair prompt also absent after 20 minutes, no reports. Single page 425 confirmed started in reliable project lane at same Extra High level; 426 pending single-page dispatch. Do not repeat pair."
       }
     },
-    "writer_revision_files_saved": 8,
+    "writer_revision_files_saved": 10,
     "final_restarts": {
       "427/428": {
         "lane": "6b2ed1d0-a840-83eb-80b4-f13e5f05ecf1",
@@ -6823,13 +6823,15 @@
         "pages/p0426/reviewed-v2.md",
         "pages/p0426/sources-v2.md",
         "pages/p0426/verification-v3.md",
-        "pages/p0426/final-check.md"
+        "pages/p0426/final-check.md",
+        "pages/p0426/sources-v3.md",
+        "pages/p0426/verification-v4.md"
       ],
-      "stage": "final_revision_in_progress",
+      "stage": "final_revision_complete_awaiting_recheck",
       "independent_review": "Revise",
-      "authoritative_sources": "sources-v2",
+      "authoritative_sources": "sources-v3",
       "authoritative_draft": "draft-v1",
-      "authoritative_verification": "verification-v3",
+      "authoritative_verification": "verification-v4",
       "closure_documentation_note": "Writer v3 changes P426-08 reference key IK57→IK56, preserves sources-v2 prefix; final checker must scrutinize actual reference for 33:57 and erroneous zero LF counts in closure appendix; no change to reader.",
       "pending_corrections": [
         {
