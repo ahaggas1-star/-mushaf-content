@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-27T07:18:09.511Z",
+  "updated_at": "2026-12-27T07:34:18.178Z",
   "total_pages": 604,
   "automated_final_check_passed": 424,
   "calibration_to_revisit": 0,
@@ -162,7 +162,7 @@
       "421/422": "6b300e25-ade0-83eb-8441-365aa16fdb5b",
       "419/420": "6b2f828d-b064-83eb-aecd-1c01c803f664",
       "423/424": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
-      "415/416": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03"
+      "415/416": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2"
     },
     "final_confirmed_pairs": [
       [
@@ -217,7 +217,15 @@
     "final_recheck_confirmed": [
       "421"
     ],
-    "writer_revision_files_saved": 1
+    "writer_revision_files_saved": 1,
+    "final_restarts": {
+      "415/416": {
+        "lane": "6b2f7d74-a100-83eb-b313-bd0f0dec7b03",
+        "reason": "Confirmed prompt absent on reopened historical chat and no reports saved",
+        "reassigned_to": "6b300aeb-8db0-83eb-91c3-3a357b08d3c2",
+        "reassigned_at": "2026-12-27T07:34:18.178Z"
+      }
+    }
   },
   "pages": [
     {
