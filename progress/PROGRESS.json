@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T18:32:30.793Z",
+  "updated_at": "2026-12-28T18:46:07.426Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10495,7 +10495,7 @@
     "human_approval": false,
     "published": false,
     "editor": {
-      "stage": "B07_complete",
+      "stage": "B08_complete",
       "covered_pages": [
         1,
         2,
@@ -10635,24 +10635,44 @@
         136,
         137,
         138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
         531,
         532,
         603,
         604
       ],
-      "coverage": 142,
-      "keep": 96,
-      "flagged_pages": 46,
-      "flags": 60,
+      "coverage": 162,
+      "keep": 101,
+      "flagged_pages": 61,
+      "flags": 76,
       "calibration_file": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
-      "latest_batch": "B07",
+      "latest_batch": "B08",
       "last_batch_files": [
-        "style-audit/B07/mushaf-style-audit-B07-editor-review.md",
-        "style-audit/B07/mushaf-style-audit-B07-coverage.json"
+        "style-audit/B08/mushaf-style-audit-B08-editor-review.md",
+        "style-audit/B08/mushaf-style-audit-B08-coverage.json"
       ],
-      "next_page": 139,
-      "display_only_flags": 46,
-      "display_only_flag_pages": 37
+      "next_page": 159,
+      "display_only_flags": 62,
+      "display_only_flag_pages": 52
     },
     "auditor": {
       "stage": "A04_complete",
@@ -10797,6 +10817,6 @@
       "A04_exact_partition_verified": true
     },
     "dual_reviewed_pages": 106,
-    "any_reviewed_pages": 146
+    "any_reviewed_pages": 166
   }
 }
