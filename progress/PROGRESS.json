@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:27:59.713Z",
+  "updated_at": "2026-12-28T15:38:20.617Z",
   "total_pages": 604,
   "automated_final_check_passed": 593,
   "calibration_to_revisit": 0,
@@ -10292,13 +10292,16 @@
       "files": [
         "pages/p0596/draft-v1.md",
         "pages/p0596/independent-review-v1.md",
-        "pages/p0596/sources-v1.md"
+        "pages/p0596/sources-v1.md",
+        "pages/p0596/reviewed-v2.md",
+        "pages/p0596/sources-v2.md"
       ],
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v1",
+      "authoritative_sources": "sources-v2",
       "independent_decision": "Revise",
-      "stage": "independent_review_complete_awaiting_closure",
-      "independent_review": "Revise"
+      "stage": "closure_in_progress_verification_pending",
+      "independent_review": "Revise",
+      "authoritative_reader": "reviewed-v2"
     },
     {
       "page": 597,
