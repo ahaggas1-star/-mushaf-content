@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "7819246572fe33d28d24afb2960b8c5a7a41c486",
+  "source_archive_commit": "04fb582085e9a98355477077a1018f1c0c4d086d",
   "coverage": {
-    "auditor": 310,
+    "auditor": 335,
     "editor": 302,
     "both": 302,
-    "any": 310,
+    "any": 335,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 254,
     "اختياري": 18,
-    "تكرار وإيقاع": 66,
+    "تكرار وإيقاع": 77,
     "نثر": 42
   },
   "items": [
@@ -13553,6 +13553,738 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A13-P0303",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        303
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          186,
+          186
+        ],
+        "verbatim_report": "- **ص303 — Flag، الأسطر 37, 63:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 303,
+            "line": 37,
+            "type": "طبقات العرض/التوثيق",
+            "literal_quote": "طبقة الكلمات المرئية",
+            "reader_line_context": "ثم قال الله إنه أحاط بما لدى ذي القرنين خبرًا. مهما بلغ ملك الإنسان وسلطانه، فالله يعلم ما لديه، وما يفكر فيه، وما يجري معه في سفره وحكمه. وفي طبقة الكلمات المرئية علامة وقف بعد «كَذَٰلِكَ»، بينما المتصل الذي اعتمدناه لا يعرضها هناك؛ هذا فرق **ظهور علامة** لا نصححه بنقل الوقف من طبقة إلى أخرى.",
+            "reason": "هذه العبارة تدخل تسمية طبقة مقارنة الوقف داخل الشرح؛ فرق الوقف بين المتصل والكلمات مهم يجب صونه في السجل دون تسوية.",
+            "source": "pages/p0303/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 84,
+                "last_verse": 97
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 91
+            },
+            "start_byte0": 6074,
+            "end_byte0": 6112,
+            "sha256": "8aff9b4f0c67c94ee0e3d5fda8d46a5d5941eb3b0baf3ac9e53fc14f3024194c",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          },
+          {
+            "page": 303,
+            "line": 63,
+            "type": "لغة إدارة الصفحة",
+            "literal_quote": "ونصها الكامل لم ندخله في هذه الصفحة",
+            "reader_line_context": "وبهذا نقف عند آخر الصفحة، وما نُكمل جواب ذي القرنين من عندنا؛ في الصفحة التالية تأتي كلمته بعد الإنجاز: إنه رحمة من ربه، وإن وعد الله سيأتي. فمهما كانت القوة عظيمة، ما يصح نجعلها مستقلة عن مشيئة الله أو نعتمد على بناء مادي كما لو كان ضمانًا أبديًّا. هذا الربط بالآية التالية تمهيد فقط، ونصها الكامل لم ندخله في هذه الصفحة.",
+            "reason": "التمهيد لمعنى 18:98 نافع، أما تصريح عدم إدراج نص الآية فهو إجراء إنتاج لا تفسير.)",
+            "source": "pages/p0303/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 84,
+                "last_verse": 97
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 97
+            },
+            "start_byte0": 11552,
+            "end_byte0": 11616,
+            "sha256": "a832ecc7f8f891400251f728225a3644ea7f3bf2fe3fda2f47a332493e2b13a3",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          37,
+          63
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0304",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        304
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          187,
+          187
+        ],
+        "verbatim_report": "- **ص304 — Flag، الأسطر 69:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 304,
+            "line": 69,
+            "type": "وصف إجراء التحرير",
+            "literal_quote": "هذه وصلة تحريرية بين قصص السورة",
+            "reader_line_context": "تُختم الكهف بأن النبي ﷺ بشر يوحى إليه؛ ليس إلهًا، ولا يملك خزائن الغيب، لكنه مفضّل بالوحي الذي يبلّغه عن الله. وأعظم ما يبلّغنا هنا أن إلهنا إله واحد. فالخاتمة ترجع بكل القصص التي قرأتها إلى التوحيد: أصحاب الكهف ثبتوا عليه، وموسى تعلّم التواضع أمام علم الله، وذو القرنين ردّ نعمته إلى ربه. هذه وصلة تحريرية بين قصص السورة، وليست حديثًا أو نصًا تفسيريًا مسندًا بهذه الصياغة.",
+            "reason": "ربط أصحاب الكهف وموسى وذي القرنين بالتوحيد معقول؛ وصف الربط بأنه وصلة تحريرية يخرج من مخاطبة القارئ إلى شرح عمل الكاتب.",
+            "source": "pages/p0304/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 98,
+                "last_verse": 110
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 110
+            },
+            "start_byte0": 13810,
+            "end_byte0": 13867,
+            "sha256": "3a58b21e6394a8082d5e1b16b1c63bfe2b1c5cdae5ff3bcea04adb5a94704d35",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          69
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0305",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        305
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          188,
+          188
+        ],
+        "verbatim_report": "- **ص305 — Flag، الأسطر 57, 61:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 305,
+            "line": 57,
+            "type": "توثيق طبقات العرض داخل الشرح",
+            "literal_quote": "وسنحتاج لاحقًا إلى مقابلتها بالمصحف المطبوع وبخط التطبيق",
+            "reader_line_context": "انتبه لعلامة الوقف بعد كلمة «آية» في مريم ١٠: في العرض العثماني المتصل ظهرت `ۚ`، وفي الكلمات المرئية على Quran.com ظهرت `ۖ`. هذا اختلاف **نوع وقف بين طبقتين**، وليس سببًا لإصلاح إحداهما من الأخرى. أبقينا علامة المتصل حرفيًا في الآية، وسنحتاج لاحقًا إلى مقابلتها بالمصحف المطبوع وبخط التطبيق؛ فلا يختلط شرح المعنى بضبط الطبقات.",
+            "reason": "اختلاف الوقف في مريم 19:10 دليل ضبط مهم لا يحذف؛ لكن وعد المقابلة بالطباعة والتطبيق من إجراءات المشروع لا المعنى التفسيري.",
+            "source": "pages/p0305/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 19,
+                "name": "مريم",
+                "first_verse": 1,
+                "last_verse": 11
+              }
+            ],
+            "context_surah": {
+              "number": 19,
+              "name": "مريم",
+              "verse": 10
+            },
+            "start_byte0": 11698,
+            "end_byte0": 11803,
+            "sha256": "a2331b15fb45031ad56504a4e571cb0f46ee105a2498960a14074836ff3ecb8c",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          },
+          {
+            "page": 305,
+            "line": 61,
+            "type": "لغة تحديد نهاية الإنتاج",
+            "literal_quote": "نقف عند الآية الحادية عشرة ولا نستبق ما يأتي في الصفحة التالية",
+            "reader_line_context": "خرج زكريا على قومه من المحراب، فأوحى إليهم أن يسبحوا بكرة وعشيًا. الوحي هنا بمعنى الإشارة والإعلام الخفي، مو وحي نبوة نزل عليهم؛ وفي التفسير قول إنه أشار إليهم، وذكر بعض السلف احتمال الكتابة. فجمع بين انقطاع كلامه عن الناس وقدرته على دلالتهم إلى التسبيح، فصار الفرح بالبشارة ذكرًا وشكرًا. والآيات ما ذكرت تفاصيل الحمل أو الولادة بعد، ولذلك نقف عند الآية الحادية عشرة ولا نستبق ما يأتي في الصفحة التالية.",
+            "reason": "شرح وحْي الإشارة وتوجيه زكريا للتسبيح واضح؛ منع استباق الصفحة التالية حجز نص إنتاجي.",
+            "source": "pages/p0305/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 19,
+                "name": "مريم",
+                "first_verse": 1,
+                "last_verse": 11
+              }
+            ],
+            "context_surah": {
+              "number": 19,
+              "name": "مريم",
+              "verse": 11
+            },
+            "start_byte0": 12699,
+            "end_byte0": 12812,
+            "sha256": "ec0c064086e3a3013ea9e3ae7240659d450d1938a68e7b36eac4c624e85a58c7",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          57,
+          61
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0308",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        308
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          191,
+          191
+        ],
+        "verbatim_report": "- **ص308 — Flag، الأسطر 72:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 308,
+            "line": 72,
+            "type": "وصف إجراءات النسخ مع القراءات",
+            "literal_quote": "لكن لا نُدخل ضبط القراءة الأخرى داخل الآية المحفوظة",
+            "reader_line_context": "ثم انتقل الخطاب إلى موسى عليه السلام، فوصفه بأنه مُخلَص ورسول نبي. **قراءة حفص في المتصل: «مُخْلَصًا» بفتح اللام**، أي اصطفاه الله واختاره. وذكر السعدي أيضًا قراءة «مُخلِصًا» بالكسر، أي أخلص لله عمله، وربط المعنيين؛ لكن لا نُدخل ضبط القراءة الأخرى داخل الآية المحفوظة. وكونه نبيًّا يعني أن الله أوحى إليه، وكونه رسولًا يعني أنه بُلِّغ رسالة أمره الله بتبليغها. أما أين ناداه ربه وقرّبه، فهذه بداية الصفحة القادمة، وليس في هذه الصفحة آية النداء.",
+            "reason": "التمييز بين مُخْلَصًا حفص ومُخلِصًا المنقولة واجب؛ صياغة عدم إدخال الضبط وصف للعمل التحريري لا لمعنى القراءة.",
+            "source": "pages/p0308/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 19,
+                "name": "مريم",
+                "first_verse": 39,
+                "last_verse": 51
+              }
+            ],
+            "context_surah": {
+              "number": 19,
+              "name": "مريم",
+              "verse": 51
+            },
+            "start_byte0": 15660,
+            "end_byte0": 15754,
+            "sha256": "1e6b9f165e0291caeddf13911782458a57f6378ad61f8b3e77107203f4a314da",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          72
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0309",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        309
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          192,
+          192
+        ],
+        "verbatim_report": "- **ص309 — Flag، الأسطر 52, 80:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 309,
+            "line": 52,
+            "type": "توثيق علامة الربع بأسلوب تقني",
+            "literal_quote": "داخل قوسها علامة تقسيم",
+            "reader_line_context": "وبعد إضاعة الصلاة ذكر أنهم ﴿وَٱتَّبَعُوا۟ ٱلشَّهَوَٰتِ ۖ﴾. يعني قدّموا الرغبات المحرّمة على طاعة الله. مو معنى هذا أن كل رغبة في الراحة أو الطعام أو اللعب مذمومة؛ وإنما الخطر لما تصير الرغبة سببًا متكررًا لترك واجب أو فعل محرم. وختم الوعيد بقوله: ﴿فَسَوْفَ يَلْقَوْنَ غَيًّا﴾. فُسّر الغي بالخسران والشرّ، وروى بعض المفسرين وصفًا له بوادي في جهنم، ولا نجزم بتفاصيل الغيب التي لم تثبت بدليل صالح. والربع `۞` في أول هذه الآية قبل «فَخَلَفَ» داخل قوسها علامة تقسيم لا علامة سجدة ولا كلمة تُقرأ.",
+            "reason": "الربع ۞ في مريم 19:59 محفوظ داخل الآية، وليس سجدة أو كلمة؛ الإشارة إلى القوس توثيق عرض يتخلل نثر التفسير.",
+            "source": "pages/p0309/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 19,
+                "name": "مريم",
+                "first_verse": 52,
+                "last_verse": 64
+              }
+            ],
+            "context_surah": {
+              "number": 19,
+              "name": "مريم",
+              "verse": 59
+            },
+            "start_byte0": 11597,
+            "end_byte0": 11638,
+            "sha256": "13bbad352ebaca2d039c37fe1ebd644cb1f86c6991243e9f2b9fe337c55acc9d",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          },
+          {
+            "page": 309,
+            "line": 80,
+            "type": "لغة منع ضم آية الصفحة اللاحقة",
+            "literal_quote": "فلا ندخل آيتها هنا",
+            "reader_line_context": "ثم: ﴿لَهُۥ مَا بَيْنَ أَيْدِينَا وَمَا خَلْفَنَا وَمَا بَيْنَ ذَٰلِكَ ۚ﴾. المفسرون ذكروا في الجمل أوجهًا، ومنها أحوال الزمان وما يستقبل وما مضى وما بينهما؛ كلها ملك لله لا يخرج عن علمه وتدبيره. وختمها: ﴿وَمَا كَانَ رَبُّكَ نَسِيًّۭا﴾. الله لا ينسى نبيه ولا شيئًا من أمر خلقه. قد يتأخر نزول الوحي لحكمة لا نعلم تفصيلها، وليس بسبب نسيان من الله. وفي حياتنا إذا طال انتظار إجابة دعاء فهذه الآية تذكّرنا بكمال علم الله، لكن **لا تعطينا موعدًا محددًا للفرج ولا تشخّص حكمة تأخره**. وتبدأ الصفحة التالية من قوله تعالى في مريم 65: رب السماوات والأرض وما بينهما؛ فلا ندخل آيتها هنا.",
+            "reason": "معنى ما كان ربك نسيا لا يستدعي تعليمات منع ضم مريم 19:65 إلى الصفحة الحالية.",
+            "source": "pages/p0309/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 19,
+                "name": "مريم",
+                "first_verse": 52,
+                "last_verse": 64
+              }
+            ],
+            "context_surah": {
+              "number": 19,
+              "name": "مريم",
+              "verse": 64
+            },
+            "start_byte0": 18114,
+            "end_byte0": 18147,
+            "sha256": "979c7e9b366c02db1d1741755d604fa5a376bd0752c2e78006d3317a11e638b6",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          52,
+          80
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0312",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        312
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          195,
+          195
+        ],
+        "verbatim_report": "- **ص312 — Flag، الأسطر 77:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 312,
+            "line": 77,
+            "type": "لغة إدارة تقسيم المتن",
+            "literal_quote": "لا نضم نص الآية التالية إلى هذا المتن",
+            "reader_line_context": "وأول ما سيأتي في الصفحة القادمة بعد هذا النداء أن الله اختار موسى وأمره أن يستمع للوحي. في الصفحة ٣١٢ نقف عند الآية ١٢ فقط؛ لا نضم نص الآية التالية إلى هذا المتن، حتى يظل موضع انتقال الصفحتين واضحًا للقارئ.",
+            "reason": "التمهيد لاستكمال قصة موسى مناسب، لكن جملة عدم إدراج آية طه 20:13 تعليمات لإغلاق الصفحة، لا شرح 20:12.",
+            "source": "pages/p0312/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 20,
+                "name": "طه",
+                "first_verse": 1,
+                "last_verse": 12
+              }
+            ],
+            "context_surah": {
+              "number": 20,
+              "name": "طه",
+              "verse": 12
+            },
+            "start_byte0": 11766,
+            "end_byte0": 11833,
+            "sha256": "5a8c0b9a364d2dfc2a98d9913231937b4e10f508ccf5e8a2090180ff2348b3d5",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          77
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": [
+          19
+        ]
+      }
+    },
+    {
+      "id": "A13-P0313",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        313
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          196,
+          196
+        ],
+        "verbatim_report": "- **ص313 — Flag، الأسطر 87:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 313,
+            "line": 87,
+            "type": "قالب إنهاء صفحة الإنتاج",
+            "literal_quote": "هنا تنتهي الصفحة عند الآية ٣٧",
+            "reader_line_context": "وجاء الجواب لموسى: أعطاه الله ما سأل. ثم ذكّره بنعمة أخرى قديمة سبقت هذا اللقاء والوحي، تعود إلى وقت طفولته. هنا تنتهي الصفحة عند الآية ٣٧، والصفحة التالية تبدأ بذكر ما أوحاه الله إلى أمه، فلا نسبق قصته بتفاصيل من خارج هذا النطاق.",
+            "reason": "وعد موسى وتذكيره بنعمة طفولته يعالج السياق، أما تحديد أين ينتهي الملف فهو قالب عمل. لا تُسقط الصلة بما بعده.",
+            "source": "pages/p0313/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 20,
+                "name": "طه",
+                "first_verse": 13,
+                "last_verse": 37
+              }
+            ],
+            "context_surah": {
+              "number": 20,
+              "name": "طه",
+              "verse": 37
+            },
+            "start_byte0": 11287,
+            "end_byte0": 11340,
+            "sha256": "2ca4d9f1d5043ad1f2b7e10c868e9ac465290ef28d5c3d6cbb76968efb9ceecd",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          87
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0314",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        314
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          197,
+          197
+        ],
+        "verbatim_report": "- **ص314 — Flag، الأسطر 74:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 314,
+            "line": 74,
+            "type": "لغة استيراد آيات/إدارة الملفات",
+            "literal_quote": "فلا نستورد الآية ٥٢ إلى متن ص٣١٤",
+            "reader_line_context": "ثم انتقل فرعون إلى السؤال عن القرون الأولى، وهذا انتقال من الدليل إلى سؤال عن مصير السابقين. سيأتي جواب موسى في أول الصفحة التالية، فلا نستورد الآية ٥٢ إلى متن ص٣١٤. ولأن علم المصائر إلى الله، لا نستخرج من هذه المحاورة حكمًا على أشخاص في زماننا أو على أمة بعينها.",
+            "reason": "سؤال فرعون عن القرون الأولى وترك العلم بمصائرهم لله معنى مقصود؛ لفظ الاستيراد واسم ص٣١٤ إداري.",
+            "source": "pages/p0314/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 20,
+                "name": "طه",
+                "first_verse": 38,
+                "last_verse": 51
+              }
+            ],
+            "context_surah": {
+              "number": 20,
+              "name": "طه",
+              "verse": 51
+            },
+            "start_byte0": 13460,
+            "end_byte0": 13518,
+            "sha256": "4b78096b7dff1a2da76a82d4e6602c05aac36e6f40a2a2375fef5c0045ed5c74",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          74
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0315",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        315
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          198,
+          198
+        ],
+        "verbatim_report": "- **ص315 — Flag، الأسطر 60:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 315,
+            "line": 60,
+            "type": "توثيق طبقة حفص داخل متن التفسير",
+            "literal_quote": "في طبقة حفص المتصلة التي نعتمدها",
+            "reader_line_context": "وانتبه للرسم: في طبقة حفص المتصلة التي نعتمدها جاءت «إِنْ هَـٰذَٰنِ لَسَـٰحِرَٰنِ». وفي كتب القراءات والتفسير صيغ أخرى للآية، يشرح الطبري وابن كثير وجوهها العربية. نحفظ قراءة المتصل بحروفها وحركاتها ولا نستبدلها بقراءة أخرى، ولا نخلط نقاش اللغة بنص المصحف المعتمد.",
+            "reason": "حفظ رسم طه 20:63 وشرح اختلاف القراءات ضرورة علمية؛ تسمية طبقة النسخة المعتمدة اصطلاح تحقق تقني، يفصل تحريريا دون تبديل القراءة.",
+            "source": "pages/p0315/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 20,
+                "name": "طه",
+                "first_verse": 52,
+                "last_verse": 64
+              }
+            ],
+            "context_surah": {
+              "number": 20,
+              "name": "طه",
+              "verse": 63
+            },
+            "start_byte0": 10085,
+            "end_byte0": 10144,
+            "sha256": "8427ddd47b45f19de73de047087d459dca77be0f97090589e57552f0c1fd79b8",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          60
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0319",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        319
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          202,
+          202
+        ],
+        "verbatim_report": "- **ص319 — Flag، الأسطر 86:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 319,
+            "line": 86,
+            "type": "حجز نص الآية التالية",
+            "literal_quote": "نتركها في ص٣٢٠، ونحفظ هنا ختام الآية ١١٣ كاملًا",
+            "reader_line_context": "فربط السورة واضح: أنباء موسى للعبرة، ثم مسؤولية من يعرض عن الذكر، ثم الحساب الذي لا ظلم فيه، ثم العودة إلى القرآن نفسه. وإذا انتهت هذه الصفحة تبدأ الآية التالية بتوجيه للنبي ﷺ في تلقي الوحي؛ نتركها في ص٣٢٠، ونحفظ هنا ختام الآية ١١٣ كاملًا.",
+            "reason": "ربط أخبار موسى بالقرآن والبعث حسن؛ النص يصف أين يخزن/يوزع رقم الآية بين ملفات الإنتاج.",
+            "source": "pages/p0319/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 20,
+                "name": "طه",
+                "first_verse": 99,
+                "last_verse": 113
+              }
+            ],
+            "context_surah": {
+              "number": 20,
+              "name": "طه",
+              "verse": 113
+            },
+            "start_byte0": 17166,
+            "end_byte0": 17252,
+            "sha256": "32da825fd264faa8b01808c1b2ded2d182c9bbbdec7593c388d6114fbd11f1c9",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          86
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A13-P0321",
+      "batch": "A13",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        321
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
+      "details": {
+        "report_lines": [
+          204,
+          204
+        ],
+        "verbatim_report": "- **ص321 — Flag، الأسطر 74:** رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "رصد تسرب لغة التوثيق أو ضبط ملفات الإنتاج إلى شرح القارئ؛ الدليل العلمي باقٍ، ولا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 321,
+            "line": 74,
+            "type": "الإشارة إلى بنية ملفات الصفحات",
+            "literal_quote": "عنوان سورة الأنبياء بعد ذلك يبدأ صفحة جديدة",
+            "reader_line_context": "وهنا انتهت طه عند الآية ١٣٥. عنوان سورة الأنبياء بعد ذلك يبدأ صفحة جديدة، وليس آية إضافية ولا بسملة من هذا النطاق.",
+            "reason": "انتهاء طه 20:135 صحيح؛ عبارة عنوان السورة وبداية صفحة جديدة توثيق حدود العمل لا تفسير الآية.",
+            "source": "pages/p0321/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 20,
+                "name": "طه",
+                "first_verse": 126,
+                "last_verse": 135
+              }
+            ],
+            "context_surah": {
+              "number": 20,
+              "name": "طه",
+              "verse": 135
+            },
+            "start_byte0": 15013,
+            "end_byte0": 15092,
+            "sha256": "d876b1c9377760878b278544a6e485741a846511f045615e3ea8da6ff7e18660",
+            "reference_kind": "human-review editorial Flag; this is NOT a Quran verse edit, source mutation or Sharia judgment"
+          }
+        ],
+        "witness_lines": [
+          74
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -19263,6 +19995,484 @@
       "item_ids": [],
       "auditor_reviewed": true
     },
+    "303": {
+      "page": 303,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 84,
+          "last_verse": 97
+        }
+      ],
+      "reader": "pages/p0303/reviewed-v2.md",
+      "reader_git_blob": "8f4ae319117772d360550516d53df021ab226f2d",
+      "final_report": "pages/p0303/final-check.md",
+      "verification": "pages/p0303/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0303"
+      ],
+      "auditor_reviewed": true
+    },
+    "304": {
+      "page": 304,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 98,
+          "last_verse": 110
+        }
+      ],
+      "reader": "pages/p0304/reviewed-v2.md",
+      "reader_git_blob": "d83eb1bd2d67070f9b7793776c761f7a397d666c",
+      "final_report": "pages/p0304/final-check.md",
+      "verification": "pages/p0304/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0304"
+      ],
+      "auditor_reviewed": true
+    },
+    "305": {
+      "page": 305,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 1,
+          "last_verse": 11
+        }
+      ],
+      "reader": "pages/p0305/reviewed-v2.md",
+      "reader_git_blob": "c927aa70d78cb2ee93138d66b48ef3528fdf66cd",
+      "final_report": "pages/p0305/final-check.md",
+      "verification": "pages/p0305/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0305"
+      ],
+      "auditor_reviewed": true
+    },
+    "306": {
+      "page": 306,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 12,
+          "last_verse": 25
+        }
+      ],
+      "reader": "pages/p0306/reviewed-v2.md",
+      "reader_git_blob": "b7459e61e480841b03fd27b5152dc63dec383705",
+      "final_report": "pages/p0306/final-check.md",
+      "verification": "pages/p0306/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "307": {
+      "page": 307,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 26,
+          "last_verse": 38
+        }
+      ],
+      "reader": "pages/p0307/reviewed-v2.md",
+      "reader_git_blob": "bb1ff42779e2abbb9359add39880d09843a9c859",
+      "final_report": "pages/p0307/final-check.md",
+      "verification": "pages/p0307/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "308": {
+      "page": 308,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 39,
+          "last_verse": 51
+        }
+      ],
+      "reader": "pages/p0308/reviewed-v2.md",
+      "reader_git_blob": "7ac2ed8e877adbf97b9c29d2b3b9fd803be977da",
+      "final_report": "pages/p0308/final-check.md",
+      "verification": "pages/p0308/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0308"
+      ],
+      "auditor_reviewed": true
+    },
+    "309": {
+      "page": 309,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 52,
+          "last_verse": 64
+        }
+      ],
+      "reader": "pages/p0309/reviewed-v2.md",
+      "reader_git_blob": "3d7fe0da592d26c0590831241b93d2dbb95b5ab6",
+      "final_report": "pages/p0309/final-check.md",
+      "verification": "pages/p0309/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0309"
+      ],
+      "auditor_reviewed": true
+    },
+    "310": {
+      "page": 310,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 65,
+          "last_verse": 76
+        }
+      ],
+      "reader": "pages/p0310/reviewed-v2.md",
+      "reader_git_blob": "4ba53caf5a8229eb0942a994c99df72ede8edb1f",
+      "final_report": "pages/p0310/final-check.md",
+      "verification": "pages/p0310/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "311": {
+      "page": 311,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 77,
+          "last_verse": 95
+        }
+      ],
+      "reader": "pages/p0311/reviewed-v2.md",
+      "reader_git_blob": "a25df56fd8ed3679d8809cd82f3bad2acf7b997b",
+      "final_report": "pages/p0311/final-check.md",
+      "verification": "pages/p0311/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "312": {
+      "page": 312,
+      "surahs": [
+        {
+          "number": 19,
+          "name": "مريم",
+          "first_verse": 96,
+          "last_verse": 98
+        },
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 1,
+          "last_verse": 12
+        }
+      ],
+      "reader": "pages/p0312/reviewed-v2.md",
+      "reader_git_blob": "11294804f953ae80faf66d4ef934a3faf6fcce48",
+      "final_report": "pages/p0312/final-check.md",
+      "verification": "pages/p0312/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0312"
+      ],
+      "auditor_reviewed": true
+    },
+    "313": {
+      "page": 313,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 13,
+          "last_verse": 37
+        }
+      ],
+      "reader": "pages/p0313/reviewed-v2.md",
+      "reader_git_blob": "f61b3c25adf48645e44d518472b7470098519f67",
+      "final_report": "pages/p0313/final-check.md",
+      "verification": "pages/p0313/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0313"
+      ],
+      "auditor_reviewed": true
+    },
+    "314": {
+      "page": 314,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 38,
+          "last_verse": 51
+        }
+      ],
+      "reader": "pages/p0314/reviewed-v2.md",
+      "reader_git_blob": "e8f4dfc155fadee6c2de2eb5ffae900812140aeb",
+      "final_report": "pages/p0314/final-check.md",
+      "verification": "pages/p0314/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0314"
+      ],
+      "auditor_reviewed": true
+    },
+    "315": {
+      "page": 315,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 52,
+          "last_verse": 64
+        }
+      ],
+      "reader": "pages/p0315/reviewed-v2.md",
+      "reader_git_blob": "a863f9d0891c4ab51666be45e320fc9b0640137f",
+      "final_report": "pages/p0315/final-check.md",
+      "verification": "pages/p0315/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0315"
+      ],
+      "auditor_reviewed": true
+    },
+    "316": {
+      "page": 316,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 65,
+          "last_verse": 76
+        }
+      ],
+      "reader": "pages/p0316/reviewed-v2.md",
+      "reader_git_blob": "040e0339bb3f22777bd7f34575a50b2f6a62a6df",
+      "final_report": "pages/p0316/final-check.md",
+      "verification": "pages/p0316/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "317": {
+      "page": 317,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 77,
+          "last_verse": 87
+        }
+      ],
+      "reader": "pages/p0317/reviewed-v2.md",
+      "reader_git_blob": "53b04c916dff28e59830432285914d416a341633",
+      "final_report": "pages/p0317/final-check.md",
+      "verification": "pages/p0317/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "318": {
+      "page": 318,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 88,
+          "last_verse": 98
+        }
+      ],
+      "reader": "pages/p0318/reviewed-v2.md",
+      "reader_git_blob": "ee569ded718a4915a05ad613420a65711f8125cc",
+      "final_report": "pages/p0318/final-check.md",
+      "verification": "pages/p0318/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "319": {
+      "page": 319,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 99,
+          "last_verse": 113
+        }
+      ],
+      "reader": "pages/p0319/reviewed-v2.md",
+      "reader_git_blob": "b9d9a14cf800bd924b7003297aa2969855f94163",
+      "final_report": "pages/p0319/final-check.md",
+      "verification": "pages/p0319/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0319"
+      ],
+      "auditor_reviewed": true
+    },
+    "320": {
+      "page": 320,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 114,
+          "last_verse": 125
+        }
+      ],
+      "reader": "pages/p0320/reviewed-v2.md",
+      "reader_git_blob": "569de807c47743c85a0ab6239a8d12d99817f209",
+      "final_report": "pages/p0320/final-check.md",
+      "verification": "pages/p0320/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "321": {
+      "page": 321,
+      "surahs": [
+        {
+          "number": 20,
+          "name": "طه",
+          "first_verse": 126,
+          "last_verse": 135
+        }
+      ],
+      "reader": "pages/p0321/reviewed-v2.md",
+      "reader_git_blob": "c6b4504ca7906142f304194a580f3b4aff90e093",
+      "final_report": "pages/p0321/final-check.md",
+      "verification": "pages/p0321/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A13-P0321"
+      ],
+      "auditor_reviewed": true
+    },
+    "322": {
+      "page": 322,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 1,
+          "last_verse": 10
+        }
+      ],
+      "reader": "pages/p0322/reviewed-v2.md",
+      "reader_git_blob": "6d30ca24d77775df55c5bec40981459244e2d3fc",
+      "final_report": "pages/p0322/final-check.md",
+      "verification": "pages/p0322/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "323": {
+      "page": 323,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 11,
+          "last_verse": 24
+        }
+      ],
+      "reader": "pages/p0323/reviewed-v2.md",
+      "reader_git_blob": "ac08d80b0fe82b5a80e0b3d7140f7260e9af8afe",
+      "final_report": "pages/p0323/final-check.md",
+      "verification": "pages/p0323/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "324": {
+      "page": 324,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 25,
+          "last_verse": 35
+        }
+      ],
+      "reader": "pages/p0324/reviewed-v2.md",
+      "reader_git_blob": "87f73c0c618c0395ac0d4ab7cf2e59c7b88b2666",
+      "final_report": "pages/p0324/final-check.md",
+      "verification": "pages/p0324/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "325": {
+      "page": 325,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 36,
+          "last_verse": 44
+        }
+      ],
+      "reader": "pages/p0325/reviewed-v2.md",
+      "reader_git_blob": "15d444274a6ddd63432a8c18a50e68dae0e87d25",
+      "final_report": "pages/p0325/final-check.md",
+      "verification": "pages/p0325/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "326": {
+      "page": 326,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 45,
+          "last_verse": 57
+        }
+      ],
+      "reader": "pages/p0326/reviewed-v2.md",
+      "reader_git_blob": "a4d6caf7ed3e2ecf69b7b43f34e38122ceb0edbd",
+      "final_report": "pages/p0326/final-check.md",
+      "verification": "pages/p0326/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "327": {
+      "page": 327,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 58,
+          "last_verse": 72
+        }
+      ],
+      "reader": "pages/p0327/reviewed-v2.md",
+      "reader_git_blob": "3a814559cf3d0db289fe912d055741c252f01c9b",
+      "final_report": "pages/p0327/final-check.md",
+      "verification": "pages/p0327/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
     "531": {
       "page": 531,
       "surahs": [
@@ -19426,6 +20636,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A12 / B15",
+  "latest_batch": "A13 / B15",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
