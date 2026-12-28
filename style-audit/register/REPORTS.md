@@ -1,0 +1,44 @@
+# التقارير الأصلية وسجلات التحقق
+
+التقارير كاملة محفوظة دون استبدال. هذه الروابط تشمل المعايرة والملاحظات المنهجية والقيم الإحصائية والشواهد التي لم تُعد أخطاء، إضافة إلى ملاحظات السجل الموحد.
+
+- [A00/mushaf-style-audit-A00-fixtures-v2.json](../A00/mushaf-style-audit-A00-fixtures-v2.json) · 608005 بايت
+- [A00/mushaf-style-audit-A00-fixtures.json](../A00/mushaf-style-audit-A00-fixtures.json) · 599830 بايت
+- [A00/mushaf-style-audit-A00-metrics.csv](../A00/mushaf-style-audit-A00-metrics.csv) · 2042 بايت
+- [A00/mushaf-style-audit-A00-preflight-v2.md](../A00/mushaf-style-audit-A00-preflight-v2.md) · 38440 بايت
+- [A00/mushaf-style-audit-A00-preflight.md](../A00/mushaf-style-audit-A00-preflight.md) · 36637 بايت
+- [A01/mushaf-style-audit-A01-data.json](../A01/mushaf-style-audit-A01-data.json) · 1562288 بايت
+- [A01/mushaf-style-audit-A01-report.md](../A01/mushaf-style-audit-A01-report.md) · 24452 بايت
+- [A02/mushaf-style-audit-A02-data.json](../A02/mushaf-style-audit-A02-data.json) · 2328710 بايت
+- [A02/mushaf-style-audit-A02-report.md](../A02/mushaf-style-audit-A02-report.md) · 25989 بايت
+- [A03/DATA-ARCHIVE.json](../A03/DATA-ARCHIVE.json) · 805 بايت
+- [A03/mushaf-style-audit-A03-data.json.gz](../A03/mushaf-style-audit-A03-data.json.gz) · 1525162 بايت
+- [A03/mushaf-style-audit-A03-report.md](../A03/mushaf-style-audit-A03-report.md) · 25323 بايت
+- [A04/mushaf-style-audit-A04-data.json](../A04/mushaf-style-audit-A04-data.json) · 2187229 بايت
+- [A04/mushaf-style-audit-A04-report.md](../A04/mushaf-style-audit-A04-report.md) · 28300 بايت
+- [A05/mushaf-style-audit-A05-data.json](../A05/mushaf-style-audit-A05-data.json) · 2226919 بايت
+- [A05/mushaf-style-audit-A05-report.md](../A05/mushaf-style-audit-A05-report.md) · 12809 بايت
+- [A06/mushaf-style-audit-A06-data.json](../A06/mushaf-style-audit-A06-data.json) · 2177518 بايت
+- [A06/mushaf-style-audit-A06-report.md](../A06/mushaf-style-audit-A06-report.md) · 16046 بايت
+- [B00/mushaf-style-audit-B00-editor-calibration.md](../B00/mushaf-style-audit-B00-editor-calibration.md) · 32946 بايت
+- [B01/mushaf-style-audit-B01-coverage.json](../B01/mushaf-style-audit-B01-coverage.json) · 26501 بايت
+- [B01/mushaf-style-audit-B01-editor-review.md](../B01/mushaf-style-audit-B01-editor-review.md) · 20360 بايت
+- [B02/mushaf-style-audit-B02-coverage.json](../B02/mushaf-style-audit-B02-coverage.json) · 47104 بايت
+- [B02/mushaf-style-audit-B02-editor-review.md](../B02/mushaf-style-audit-B02-editor-review.md) · 27250 بايت
+- [B03/mushaf-style-audit-B03-coverage.json](../B03/mushaf-style-audit-B03-coverage.json) · 52451 بايت
+- [B03/mushaf-style-audit-B03-editor-review.md](../B03/mushaf-style-audit-B03-editor-review.md) · 30372 بايت
+- [B04/mushaf-style-audit-B04-coverage.json](../B04/mushaf-style-audit-B04-coverage.json) · 36577 بايت
+- [B04/mushaf-style-audit-B04-editor-review.md](../B04/mushaf-style-audit-B04-editor-review.md) · 16121 بايت
+- [B05/mushaf-style-audit-B05-coverage.json](../B05/mushaf-style-audit-B05-coverage.json) · 43556 بايت
+- [B05/mushaf-style-audit-B05-editor-review.md](../B05/mushaf-style-audit-B05-editor-review.md) · 22184 بايت
+- [B06/management-verification-addendum.json](../B06/management-verification-addendum.json) · 1118 بايت
+- [B06/mushaf-style-audit-B06-coverage.json](../B06/mushaf-style-audit-B06-coverage.json) · 68174 بايت
+- [B06/mushaf-style-audit-B06-editor-review.md](../B06/mushaf-style-audit-B06-editor-review.md) · 20440 بايت
+- [B07/mushaf-style-audit-B07-coverage.json](../B07/mushaf-style-audit-B07-coverage.json) · 71067 بايت
+- [B07/mushaf-style-audit-B07-editor-review.md](../B07/mushaf-style-audit-B07-editor-review.md) · 37417 بايت
+- [B08/mushaf-style-audit-B08-coverage.json](../B08/mushaf-style-audit-B08-coverage.json) · 66202 بايت
+- [B08/mushaf-style-audit-B08-editor-review.md](../B08/mushaf-style-audit-B08-editor-review.md) · 39519 بايت
+- [B09/mushaf-style-audit-B09-coverage.json](../B09/mushaf-style-audit-B09-coverage.json) · 68054 بايت
+- [B09/mushaf-style-audit-B09-editor-review.md](../B09/mushaf-style-audit-B09-editor-review.md) · 24511 بايت
+- [B10/mushaf-style-audit-B10-coverage.json](../B10/mushaf-style-audit-B10-coverage.json) · 81589 بايت
+- [B10/mushaf-style-audit-B10-editor-review.md](../B10/mushaf-style-audit-B10-editor-review.md) · 43307 بايت
