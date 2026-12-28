@@ -2,20 +2,20 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "0ee0ac34cae008207eaede815261257978d28151",
+  "source_archive_commit": "94b6c7fe9ac93448a51680d9ab5047da945a6b57",
   "coverage": {
     "auditor": 435,
-    "editor": 362,
-    "both": 362,
+    "editor": 382,
+    "both": 382,
     "any": 435,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 364,
+    "عرض فقط": 386,
     "اختياري": 19,
     "تكرار وإيقاع": 93,
-    "نثر": 50
+    "نثر": 52
   },
   "items": [
     {
@@ -19777,6 +19777,944 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "B19-D359-003",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        359
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D359-003",
+        "page": 359,
+        "line": 3,
+        "reader_path": "pages/p0359/reviewed-v2.md",
+        "reader_git_blob_sha1": "3fe4c9f7fa641c849ad53cc9b1837589056624e0",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "shared_page_metadata_not_a_narrative_verse",
+        "surah_numbers": [
+          24,
+          25
+        ],
+        "source_old_exact": "النور ٦٢–٦٤، ثم الفرقان ١–٢ · الدفعة ٠٣٦ · مسودة إنتاج جديد غير معتمدة للنشر",
+        "old_exact": "النور ٦٢–٦٤، ثم الفرقان ١–٢ · الدفعة ٠٣٦ · مسودة إنتاج جديد غير معتمدة للنشر",
+        "reason": "هذا رأس يمزج اسمَي السورتين ونطاقيهما الحقيقيين ببيانات حالة مسودة ودفعة تاريخية؛ أداة العرض يمكن أن تفصل بيانات الإنتاج عن نطاق القراءة.",
+        "ui_presentation_proposal": "إبقاء النور ٢٤:٦٢–٦٤ والفرقان ٢٥:١–٢ على مستوى الصفحة وإبقاء بسملة الفرقان مستقلة؛ بيانات المسودة والدفعة تُعرض في واجهة التوثيق لا داخل شرح القارئ إن كانت ظاهرة.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          24,
+          25
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B19-D359-075",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        359
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D359-075",
+        "page": 359,
+        "line": 75,
+        "reader_path": "pages/p0359/reviewed-v2.md",
+        "reader_git_blob_sha1": "3fe4c9f7fa641c849ad53cc9b1837589056624e0",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "shared_page_metadata_not_a_narrative_verse",
+        "surah_numbers": [
+          24,
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة ٣٥٩](p0359-sources-v1.md) · مسودة إنتاج جديد للتحقيق المستقل؛ غير منشورة وغير معتمدة شرعيًا. فحص المطبوع والخط والمراجعة البشرية باقية.",
+        "old_exact": "[سجل مصادر الصفحة ٣٥٩](p0359-sources-v1.md) · مسودة إنتاج جديد للتحقيق المستقل؛ غير منشورة وغير معتمدة شرعيًا. فحص المطبوع والخط والمراجعة البشرية باقية.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          24,
+          25
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B19-D360-066",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        360
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D360-066",
+        "page": 360,
+        "line": 66,
+        "reader_path": "pages/p0360/reviewed-v2.md",
+        "reader_git_blob_sha1": "64836e173f4d969a752a7e1f2235ee9d2271cbd1",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 360](p0360-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 360](p0360-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D361-064",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        361
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D361-064",
+        "page": 361,
+        "line": 64,
+        "reader_path": "pages/p0361/reviewed-v2.md",
+        "reader_git_blob_sha1": "8237c2cd9acc8a6f7cdfc1065b8060762f233f64",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 361](p0361-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 361](p0361-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D362-097",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        362
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D362-097",
+        "page": 362,
+        "line": 97,
+        "reader_path": "pages/p0362/reviewed-v2.md",
+        "reader_git_blob_sha1": "627ad299be77afd40756de6375270377b76df72b",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 362](p0362-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 362](p0362-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D363-087",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        363
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D363-087",
+        "page": 363,
+        "line": 87,
+        "reader_path": "pages/p0363/reviewed-v2.md",
+        "reader_git_blob_sha1": "532e486261352e78d4b29f86f84319e3cfae5aff",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 363](p0363-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 363](p0363-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D364-070",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        364
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D364-070",
+        "page": 364,
+        "line": 70,
+        "reader_path": "pages/p0364/reviewed-v2.md",
+        "reader_git_blob_sha1": "e6e699f8a9b6c7df7928cc2024b890398464e101",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 364](p0364-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 364](p0364-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D365-068",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        365
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D365-068",
+        "page": 365,
+        "line": 68,
+        "reader_path": "pages/p0365/reviewed-v2.md",
+        "reader_git_blob_sha1": "86a1521065a7d0dc6b1a29be56fbb37f878c0fa3",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          25
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 365](p0365-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 365](p0365-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D367-098",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        367
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D367-098",
+        "page": 367,
+        "line": 98,
+        "reader_path": "pages/p0367/reviewed-v2.md",
+        "reader_git_blob_sha1": "b43dcfe45bc3e2b8f63439e17be1843dd80e8f33",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 367](p0367-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 367](p0367-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-N367-038-01",
+      "batch": "B19",
+      "category": "نثر",
+      "pages": [
+        367
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "page": 367,
+        "line": 38,
+        "surah_number": 26,
+        "verse_number": 5,
+        "verse_context": "الشعراء (٢٦) آيات ٥–٦",
+        "title": "لفظ فعلي غير مستقيم في سياق الإعراض والتكذيب",
+        "old_exact": "لاحظ الفرق بين واحد ما فهم فيسأل، وبين واحد يرفض أصل الكلام قبل ما يسمعه. الآيات تتحدث عن قوم كانوا يعرضون ويتكذّبون، وما تعطيك وسيلة تحكم بها على قلب شخص معيّن اليوم. المطلوب أن نراجع موقفنا من الحق إذا جاءنا، لا أن نتتبع نيّات الناس.",
+        "replace_old_span": "ويتكذّبون",
+        "replace_new_span": "ويكذّبون",
+        "reason": "«يتكذّبون» تركيب لفظي غير مناسب لمعنى رفض الوحي والتكذيب المتعمد، ويثقل الجملة على القارئ؛ «يكذّبون» يوافق لفظ المعنى في السياق ويحافظ على نبرة المحادثة.",
+        "meaning_and_evidence_impact": "لا يغيّر الفارق بين السؤال رغبةً في الفهم والتكذيب مع الإعراض الوارد في الشعراء ٢٦:٥–٦، ولا يُسقط الاحتراز من الحكم على النيات أو حديثًا أو اقتباسًا قرآنيًا؛ إصلاح لفظ واحد في النثر فقط.",
+        "id": "B19-N367-038-01",
+        "reader_path": "pages/p0367/reviewed-v2.md",
+        "reader_git_blob_sha1": "b43dcfe45bc3e2b8f63439e17be1843dd80e8f33",
+        "new_proposed_full_line": "لاحظ الفرق بين واحد ما فهم فيسأل، وبين واحد يرفض أصل الكلام قبل ما يسمعه. الآيات تتحدث عن قوم كانوا يعرضون ويكذّبون، وما تعطيك وسيلة تحكم بها على قلب شخص معيّن اليوم. المطلوب أن نراجع موقفنا من الحق إذا جاءنا، لا أن نتتبع نيّات الناس.",
+        "class": "NARRATIVE",
+        "applied": false,
+        "quran_hadith_quotes_untouched": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D368-100",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        368
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D368-100",
+        "page": 368,
+        "line": 100,
+        "reader_path": "pages/p0368/reviewed-v2.md",
+        "reader_git_blob_sha1": "cafe2e9ba97b3c4be73ca8da2a4fbe2355998672",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 368](p0368-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 368](p0368-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D369-002",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        369
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D369-002",
+        "page": 369,
+        "line": 2,
+        "reader_path": "pages/p0369/reviewed-v2.md",
+        "reader_git_blob_sha1": "489900c47ac19737ac6ef7fab3df539e9bf22b2a",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "الآيات ٤٠–٦٠ · الدفعة ٠٣٧ · مسودة إنتاج جديد غير معتمدة للنشر",
+        "old_exact": "الآيات ٤٠–٦٠ · الدفعة ٠٣٧ · مسودة إنتاج جديد غير معتمدة للنشر",
+        "reason": "هذا رأس يمزج نطاق الآيات النافع مع رقم الدفعة وحالة المسودة التاريخية؛ توحيد واجهة العرض لا يعني حذف الآيات أو العنوان.",
+        "ui_presentation_proposal": "إظهار نطاق الآيات والسورة ورقم الصفحة كما هي، مع نقل وصف الدفعة/المسودة إلى طبقة التحرير عند ظهورها؛ لا حذف أو تغيير للرأس التاريخي.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D369-075",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        369
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D369-075",
+        "page": 369,
+        "line": 75,
+        "reader_path": "pages/p0369/reviewed-v2.md",
+        "reader_git_blob_sha1": "489900c47ac19737ac6ef7fab3df539e9bf22b2a",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 369](p0369-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 369](p0369-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D370-002",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        370
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D370-002",
+        "page": 370,
+        "line": 2,
+        "reader_path": "pages/p0370/reviewed-v2.md",
+        "reader_git_blob_sha1": "a2ff9526287dda9e661c902d12759f2d211117f9",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "الآيات ٦١–٨٣ · الدفعة ٠٣٧ · مسودة إنتاج جديد غير معتمدة للنشر",
+        "old_exact": "الآيات ٦١–٨٣ · الدفعة ٠٣٧ · مسودة إنتاج جديد غير معتمدة للنشر",
+        "reason": "هذا رأس يمزج نطاق الآيات النافع مع رقم الدفعة وحالة المسودة التاريخية؛ توحيد واجهة العرض لا يعني حذف الآيات أو العنوان.",
+        "ui_presentation_proposal": "إظهار نطاق الآيات والسورة ورقم الصفحة كما هي، مع نقل وصف الدفعة/المسودة إلى طبقة التحرير عند ظهورها؛ لا حذف أو تغيير للرأس التاريخي.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D370-091",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        370
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D370-091",
+        "page": 370,
+        "line": 91,
+        "reader_path": "pages/p0370/reviewed-v2.md",
+        "reader_git_blob_sha1": "a2ff9526287dda9e661c902d12759f2d211117f9",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 370](p0370-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 370](p0370-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D371-091",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        371
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D371-091",
+        "page": 371,
+        "line": 91,
+        "reader_path": "pages/p0371/reviewed-v2.md",
+        "reader_git_blob_sha1": "74e12666ceef25db398e7389536d036afc42502f",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 371](p0371-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 371](p0371-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D372-081",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        372
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D372-081",
+        "page": 372,
+        "line": 81,
+        "reader_path": "pages/p0372/reviewed-v2.md",
+        "reader_git_blob_sha1": "c86ec0738fd1c784a95b5566c92659714d813200",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 372](p0372-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 372](p0372-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D373-093",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        373
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D373-093",
+        "page": 373,
+        "line": 93,
+        "reader_path": "pages/p0373/reviewed-v2.md",
+        "reader_git_blob_sha1": "543e0e9b3740e901f148fa8f1f4bcd214efeb6c7",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة ٣٧٣](p0373-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة ٣٧٣](p0373-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D374-093",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        374
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D374-093",
+        "page": 374,
+        "line": 93,
+        "reader_path": "pages/p0374/reviewed-v2.md",
+        "reader_git_blob_sha1": "31bf3af36446ea92fc59a017a0a7b4ebe42fdfe6",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة ٣٧٤](p0374-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة ٣٧٤](p0374-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D375-092",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        375
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D375-092",
+        "page": 375,
+        "line": 92,
+        "reader_path": "pages/p0375/reviewed-v2.md",
+        "reader_git_blob_sha1": "783b953165f690008f40139a9ddc94c181b2a22c",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 375](p0375-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 375](p0375-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D376-088",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        376
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D376-088",
+        "page": 376,
+        "line": 88,
+        "reader_path": "pages/p0376/reviewed-v2.md",
+        "reader_git_blob_sha1": "5a55e1c3e79758a55eadbe9da16f4e896c62a15b",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          26
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 376](p0376-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 376](p0376-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D377-070",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        377
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D377-070",
+        "page": 377,
+        "line": 70,
+        "reader_path": "pages/p0377/reviewed-v2.md",
+        "reader_git_blob_sha1": "0a4427c7d31e3b16519e9286f6986a11e529a230",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          27
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 377](p0377-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 377](p0377-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          27
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-N377-012-01",
+      "batch": "B19",
+      "category": "نثر",
+      "pages": [
+        377
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "page": 377,
+        "line": 12,
+        "surah_number": 27,
+        "verse_number": 1,
+        "verse_context": "النمل (٢٧) الآية ١، افتتاح «طس»",
+        "title": "النصب بعد «نقرأ» وصيغة تلاوة الحرفين",
+        "old_exact": "أول ما نقرأ حرفان مقطّعان: «طا، سين»، يُتليان كما جاءا، ولا نُلزمك بمعنى تفصيلي لم يثبت. المفسرون ذكروا فيها أقوالًا، ومن أسلم المواقف ألّا نجزم بشيء دون دليل. ثم تأتي ﴿تِلْكَ ءَايَـٰتُ ٱلْقُرْءَانِ﴾، ومعها «كتاب مبين». القرآن هو هذا الكتاب نفسه؛ يُتلى ويُكتب، وهو واضح في هدايته وبيانه. فالكلام من بدايته يعظّم الكتاب الذي بين يديك، بدل أن يشغلك بتخمين سرّ الحروف.",
+        "replace_old_span": "حرفان مقطّعان: «طا، سين»، يُتليان كما جاءا",
+        "replace_new_span": "حرفين مقطّعين: «طا، سين»، ونتلوهما كما جاءا",
+        "reason": "«نقرأ» يتعدّى إلى مفعول منصوب، والصواب «حرفين مقطّعين». وصيغة «ونتلوهما» أوضح وأكثر طبيعية من «يُتليان» في سياق تقديم الحروف المقطعة، دون الإيحاء بمعنى غيبي محدد للحروف.",
+        "meaning_and_evidence_impact": "يحفظ الحرفين «طا، سين» كما نقلا توضيحًا صوتيًا، ويحفظ مقتطف ﴿تِلْكَ ءَايَـٰتُ ٱلْقُرْءَانِ﴾ وما حوله، ويمتنع عن اختراع تفسير للحروف. لا مساس بسطر قرآن النمل ٢٧:١ أو البسملة أو حكم التفسير.",
+        "id": "B19-N377-012-01",
+        "reader_path": "pages/p0377/reviewed-v2.md",
+        "reader_git_blob_sha1": "0a4427c7d31e3b16519e9286f6986a11e529a230",
+        "new_proposed_full_line": "أول ما نقرأ حرفين مقطّعين: «طا، سين»، ونتلوهما كما جاءا، ولا نُلزمك بمعنى تفصيلي لم يثبت. المفسرون ذكروا فيها أقوالًا، ومن أسلم المواقف ألّا نجزم بشيء دون دليل. ثم تأتي ﴿تِلْكَ ءَايَـٰتُ ٱلْقُرْءَانِ﴾، ومعها «كتاب مبين». القرآن هو هذا الكتاب نفسه؛ يُتلى ويُكتب، وهو واضح في هدايته وبيانه. فالكلام من بدايته يعظّم الكتاب الذي بين يديك، بدل أن يشغلك بتخمين سرّ الحروف.",
+        "class": "NARRATIVE",
+        "applied": false,
+        "quran_hadith_quotes_untouched": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          27
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B19-D378-068",
+      "batch": "B19",
+      "category": "عرض فقط",
+      "pages": [
+        378
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+      "details": {
+        "id": "B19-D378-068",
+        "page": 378,
+        "line": 68,
+        "reader_path": "pages/p0378/reviewed-v2.md",
+        "reader_git_blob_sha1": "c9237dedb0cb89b77d6d7694660c1aa32574fc62",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_editorial_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_numbers": [
+          27
+        ],
+        "source_old_exact": "[سجل مصادر الصفحة 378](p0378-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 378](p0378-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "التذييل رابط توثيقي وتاريخ مسودة/دفعة قديمة وليس شرحًا لمعنى آية؛ شرط العرض في واجهة القارئ لا مساس بالأرشيف.",
+        "ui_presentation_proposal": "إن ظهرت في واجهة القارئ، أظهر رابط سجل المصادر ضمن الملاحة/بيانات التوثيق منفصلًا عن ختام الشرح، دون مساس بالتذييل الحاكم أو حالته التاريخية.",
+        "meaning_and_evidence_impact": "مشروط بظهور البيانات للقارئ؛ لا تغيير لقرآن أو حديث أو دليل أو نطاق سورة أو بسملة أو وقف أو ربع أو سجدة أو التذييل التاريخي نفسه.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          27
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -26716,8 +27654,11 @@
       "final_report": "pages/p0359/final-check.md",
       "verification": "pages/p0359/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D359-003",
+        "B19-D359-075"
+      ]
     },
     "360": {
       "page": 360,
@@ -26734,8 +27675,10 @@
       "final_report": "pages/p0360/final-check.md",
       "verification": "pages/p0360/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D360-066"
+      ]
     },
     "361": {
       "page": 361,
@@ -26752,8 +27695,10 @@
       "final_report": "pages/p0361/final-check.md",
       "verification": "pages/p0361/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D361-064"
+      ]
     },
     "362": {
       "page": 362,
@@ -26770,8 +27715,10 @@
       "final_report": "pages/p0362/final-check.md",
       "verification": "pages/p0362/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D362-097"
+      ]
     },
     "363": {
       "page": 363,
@@ -26788,9 +27735,10 @@
       "final_report": "pages/p0363/final-check.md",
       "verification": "pages/p0363/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A15-P0363"
+        "A15-P0363",
+        "B19-D363-087"
       ]
     },
     "364": {
@@ -26808,8 +27756,10 @@
       "final_report": "pages/p0364/final-check.md",
       "verification": "pages/p0364/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D364-070"
+      ]
     },
     "365": {
       "page": 365,
@@ -26826,8 +27776,10 @@
       "final_report": "pages/p0365/final-check.md",
       "verification": "pages/p0365/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D365-068"
+      ]
     },
     "366": {
       "page": 366,
@@ -26844,7 +27796,7 @@
       "final_report": "pages/p0366/style-final-check.md",
       "verification": "pages/p0366/style-verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": []
     },
     "367": {
@@ -26862,8 +27814,11 @@
       "final_report": "pages/p0367/final-check.md",
       "verification": "pages/p0367/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D367-098",
+        "B19-N367-038-01"
+      ]
     },
     "368": {
       "page": 368,
@@ -26880,9 +27835,10 @@
       "final_report": "pages/p0368/final-check.md",
       "verification": "pages/p0368/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A15-P0368"
+        "A15-P0368",
+        "B19-D368-100"
       ]
     },
     "369": {
@@ -26900,9 +27856,11 @@
       "final_report": "pages/p0369/final-check.md",
       "verification": "pages/p0369/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A15-P0369"
+        "A15-P0369",
+        "B19-D369-002",
+        "B19-D369-075"
       ]
     },
     "370": {
@@ -26920,8 +27878,11 @@
       "final_report": "pages/p0370/final-check.md",
       "verification": "pages/p0370/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D370-002",
+        "B19-D370-091"
+      ]
     },
     "371": {
       "page": 371,
@@ -26938,8 +27899,10 @@
       "final_report": "pages/p0371/final-check.md",
       "verification": "pages/p0371/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D371-091"
+      ]
     },
     "372": {
       "page": 372,
@@ -26956,9 +27919,10 @@
       "final_report": "pages/p0372/final-check.md",
       "verification": "pages/p0372/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A15-P0372"
+        "A15-P0372",
+        "B19-D372-081"
       ]
     },
     "373": {
@@ -26976,8 +27940,10 @@
       "final_report": "pages/p0373/final-check.md",
       "verification": "pages/p0373/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D373-093"
+      ]
     },
     "374": {
       "page": 374,
@@ -26994,9 +27960,10 @@
       "final_report": "pages/p0374/final-check.md",
       "verification": "pages/p0374/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A15-P0374"
+        "A15-P0374",
+        "B19-D374-093"
       ]
     },
     "375": {
@@ -27014,8 +27981,10 @@
       "final_report": "pages/p0375/final-check.md",
       "verification": "pages/p0375/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D375-092"
+      ]
     },
     "376": {
       "page": 376,
@@ -27032,8 +28001,10 @@
       "final_report": "pages/p0376/final-check.md",
       "verification": "pages/p0376/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D376-088"
+      ]
     },
     "377": {
       "page": 377,
@@ -27050,8 +28021,11 @@
       "final_report": "pages/p0377/final-check.md",
       "verification": "pages/p0377/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D377-070",
+        "B19-N377-012-01"
+      ]
     },
     "378": {
       "page": 378,
@@ -27068,8 +28042,10 @@
       "final_report": "pages/p0378/final-check.md",
       "verification": "pages/p0378/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B19-D378-068"
+      ]
     },
     "379": {
       "page": 379,
@@ -28146,6 +29122,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A17 / B18",
+  "latest_batch": "A17 / B19",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
