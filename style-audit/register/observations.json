@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "16cce321b48322673b837265ebba8d006e446aac",
+  "source_archive_commit": "cec79be25289ae2619ef1d9969beb010fdaf0165",
   "coverage": {
-    "auditor": 260,
+    "auditor": 285,
     "editor": 262,
-    "both": 256,
-    "any": 266,
+    "both": 262,
+    "any": 285,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 192,
     "اختياري": 18,
-    "تكرار وإيقاع": 48,
+    "تكرار وإيقاع": 56,
     "نثر": 35
   },
   "items": [
@@ -9514,6 +9514,59 @@
       }
     },
     {
+      "id": "A11-P0257",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        257
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          193,
+          193
+        ],
+        "verbatim_report": "- **ص257 — Flag، السطر/الأسطر 56:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 257,
+            "line": 56,
+            "type": "إجرائي: حجز نص الصفحة التالية",
+            "literal_quote": "من غير أن نستبق نصها هنا",
+            "reader_line_context": "ثم جاء الختام الذي لا يصح نغفله: لا يقدرون مما كسبوا على شيء؛ فالشيء الذي حسبوه رصيدًا لهم لا يجدون له ثوابًا ينفعهم في الآخرة. وسمّى الله هذا الضلال البعيد؛ لأنه بُني على غير هدى واستقامة، وابتعد عن الطريق الذي يوصل إلى رضاه. بهذا ينتهي المقطع عند الآية ١٨، والصفحة التالية تبدأ بذكر خلق السماوات والأرض بالحق، من غير أن نستبق نصها هنا.",
+            "reason": "الوصل من مثل الرماد إلى خلق السماوات في إبراهيم 14:19 طبيعي؛ المنع من استباق متن الصفحة التالية تعليمات توزيع النص لا معنى الآية.",
+            "source": "pages/p0257/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 14,
+                "name": "إبراهيم",
+                "first_verse": 11,
+                "last_verse": 18
+              }
+            ],
+            "start_byte0": 12291,
+            "end_byte0": 12334,
+            "sha256": "886d3ee8b124deb0c83ce551d53527f9bee198c39497b193ad426d38f75c3b7a"
+          }
+        ],
+        "witness_lines": [
+          56
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
       "id": "B13-D257-062",
       "batch": "B13",
       "category": "عرض فقط",
@@ -9617,6 +9670,502 @@
         "kind": "local",
         "local_surahs": [
           14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0259",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        259
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          195,
+          195
+        ],
+        "verbatim_report": "- **ص259 — Flag، السطر/الأسطر 46, 52, 84:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 259,
+            "line": 46,
+            "type": "إجرائي: طبقة عرض العلامة",
+            "literal_quote": "داخل القوس قبل",
+            "reader_line_context": "انتبه لأول الآية: الربع `۞` علامة تقسيم داخل القوس قبل ﴿أَلَمْ تَرَ إِلَى ٱلَّذِينَ﴾، وليست كلمة من القرآن ولا وقفًا. هنا ينتقل الكلام من أصل الكلمة الطيبة والخبيثة إلى قوم بدّلوا نعمة الله كفرًا، وأوصلوا قومهم إلى دار البوار. والبوار هو الهلاك؛ وهذا وصف للعاقبة في سياق الشرك والتكذيب، لا ترخيص لأحد أن يَصِف أسرة أو بلدًا من أهل زماننا بأنه من أهل الهلاك.",
+            "reason": "تمييز ربع الحزب عن لفظ القرآن ضروري، لكن وصف موضعه داخل القوس وصف لطبقة العرض لا لمعنى إبراهيم 14:28.",
+            "source": "pages/p0259/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 14,
+                "name": "إبراهيم",
+                "first_verse": 25,
+                "last_verse": 33
+              }
+            ],
+            "start_byte0": 10188,
+            "end_byte0": 10214,
+            "sha256": "966da9cd3e1a014d26b4ba802794315be2bc9125f14fd7cff6846e2ef0c5e3bd"
+          },
+          {
+            "page": 259,
+            "line": 52,
+            "type": "إجرائي: نسبة التشبيه إلى عمل المؤلف",
+            "literal_quote": "ربط تحريري من الكاتب",
+            "reader_line_context": "ثم فُسّرت دار البوار بنفس السياق: ﴿جَهَنَّمَ يَصْلَوْنَهَا ۖ وَبِئْسَ ٱلْقَرَارُ﴾. هذا وعيد أخروي للمكذبين المذكورين، ولفظ القرار هنا بمعنى المستقر؛ لكنه مستقر سوء. تذكر الشجرة الخبيثة التي لم يكن لها قرار في الآية 26؟ ارتباط اللفظين يقرّب المقابلة، لكنه ربط تحريري من الكاتب، وليس قولًا مسندًا لمفسر إلا إذا نُسب إليه.",
+            "reason": "تمييز المقابلة التأملية عن المنقول عن المفسرين احتراز مطلوب؛ وصفها بأنها «ربط تحريري من الكاتب» يقحم عملية التحرير في النص.",
+            "source": "pages/p0259/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 14,
+                "name": "إبراهيم",
+                "first_verse": 25,
+                "last_verse": 33
+              }
+            ],
+            "start_byte0": 12037,
+            "end_byte0": 12074,
+            "sha256": "0d4e8b25239d95e9cd5008c8c4ec3d225c84c21e0e576d6dbd864686bf9f2f51"
+          },
+          {
+            "page": 259,
+            "line": 84,
+            "type": "إجرائي: حدود إدراج الآية",
+            "literal_quote": "لكن نصها ليس من هذه الصفحة",
+            "reader_line_context": "وتنتهي الصفحة عند هذا التعداد: سماء وأرض وماء وثمر وسفن وأنهار وشمس وقمر وليل ونهار. الآية التالية في الصفحة 260 ستفتح سؤالًا عن إحصاء النعم، لكن نصها ليس من هذه الصفحة. مثل الشجرة الذي بدأ في ص258 اكتمل هنا، وبعده رأيت كيف تكون كلمة الإيمان ثباتًا وعملًا، ثم كيف يوجّهك القرآن إلى الصلاة والإنفاق وشكر النعم.",
+            "reason": "الانتقال من تعداد النعم إلى شكرها مفيد، لكن تحديد أن نص إبراهيم 14:34 غير مدرج بهذه الصفحة إجراء إنتاجي.",
+            "source": "pages/p0259/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 14,
+                "name": "إبراهيم",
+                "first_verse": 25,
+                "last_verse": 33
+              }
+            ],
+            "start_byte0": 19903,
+            "end_byte0": 19950,
+            "sha256": "6d2fa36e304b15228c66f3725d70280718f04da2d8b0316bcd957ddb6fe3d7c4"
+          }
+        ],
+        "witness_lines": [
+          46,
+          52,
+          84
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0261",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        261
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          197,
+          197
+        ],
+        "verbatim_report": "- **ص261 — Flag، السطر/الأسطر 66:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 261,
+            "line": 66,
+            "type": "إجرائي: تحديد ملف المتن",
+            "literal_quote": "ولا ندخلها في هذه الصفحة",
+            "reader_line_context": "تذكر كيف بدأت هذه الصفحات بتعداد نعم الله، ثم بدعوات إبراهيم، وبعدها بالإمهال والحساب واليوم الآخر. كل هذه المعاني ترجع في نهاية السورة إلى أمرين: أن تعرف ربك الواحد، وأن تستجيب لما بلّغك قبل أن تطلب مهلة لا تعود. وهنا تنتهي السورة فعلًا عند الآية الثانية والخمسين؛ أما افتتاح سورة الحجر وبسملتها ففي الصفحة التالية، ولا ندخلها في هذه الصفحة.",
+            "reason": "ختام إبراهيم 14:52 وابتداء الحجر وبسملتها حد قرآني مهم؛ أما صيغة «لا ندخلها» فتشرح قواعد إنشاء الملف.",
+            "source": "pages/p0261/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 14,
+                "name": "إبراهيم",
+                "first_verse": 43,
+                "last_verse": 52
+              }
+            ],
+            "start_byte0": 14211,
+            "end_byte0": 14255,
+            "sha256": "c1539efc3acd81944135edec6a8b28dfb356b3e9465aca007cef330cbf4a6639"
+          }
+        ],
+        "witness_lines": [
+          66
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0265",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        265
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          201,
+          201
+        ],
+        "verbatim_report": "- **ص265 — Flag، السطر/الأسطر 81:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 265,
+            "line": 81,
+            "type": "إجرائي: منع استباق آية في ملف",
+            "literal_quote": "لا نضيف هنا جواب لوط الذي سيأتي بعد الآية ٧٠ في الصفحة التالية",
+            "reader_line_context": "كان جوابهم: أولم ننهك عن العالمين؟ فسره ابن كثير والسعدي بأنهم كانوا ينهونه عن استضافة أحد من الناس. وهذا يبلغ بك إلى آخر الصفحة: نبيّ يدعوهم إلى تقوى الله وإكرام ضيفه، وهم يعاتبونه لأنه لم يترك هذا الخلق الكريم. لا نضيف هنا جواب لوط الذي سيأتي بعد الآية ٧٠ في الصفحة التالية، ولا نجعل القصة حكمًا على أناس بسبب نسبهم أو هويتهم.",
+            "reason": "خبر لوط واتصال جوابه في 15:71 مهم، لكن حجز نص الردّ للملف التالي ليس شرحًا لموقف النبي.",
+            "source": "pages/p0265/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 15,
+                "name": "الحجر",
+                "first_verse": 52,
+                "last_verse": 70
+              }
+            ],
+            "start_byte0": 12356,
+            "end_byte0": 12468,
+            "sha256": "d268ea8ac3f33df6540da56b10be2cb8711bab6493a04290ec4ec5d28e1ad030"
+          }
+        ],
+        "witness_lines": [
+          81
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          15
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0269",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        269
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          205,
+          205
+        ],
+        "verbatim_report": "- **ص269 — Flag، السطر/الأسطر 60, 68:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 269,
+            "line": 60,
+            "type": "إجرائي: إعلان طبقة التأمل",
+            "literal_quote": "هي مقارنة تحريرية بين الموضعين",
+            "reader_line_context": "والنهاية ﴿أَلَا سَآءَ مَا يَزِرُونَ﴾: بئس ما يحملون من أوزار. تذكّر في الصفحة السابقة كيف كانت الدواب تحمل أثقال السفر، أما هذا حمل معنوّي من فعل الإنسان نفسه، لا ترفعه عنه دابة ولا يتخلص منه بإلقاء اللوم على الناس. هي مقارنة تحريرية بين الموضعين، لا تفسير لفظي مرويّ.",
+            "reason": "المقارنة بين حمل الأنعام وحمل الأوزار نافعة؛ التفريق بينها وبين التفسير المنقول صحيح، والملاحظة على عبارة «تحريرية».",
+            "source": "pages/p0269/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 15,
+                "last_verse": 26
+              }
+            ],
+            "start_byte0": 12562,
+            "end_byte0": 12618,
+            "sha256": "06b071eeb92b15a23770a77130f8f90ee2cdbc0a837ebf6180dfe777269b44f4"
+          },
+          {
+            "page": 269,
+            "line": 68,
+            "type": "إجرائي: حجز نص صفحة أخرى",
+            "literal_quote": "من غير أن ندخل آياته هنا",
+            "reader_line_context": "وتقف الصفحة عند هذا التحذير؛ ثم ينتقل الكلام في الصفحة التالية إلى موقف الحساب يوم القيامة، من غير أن ندخل آياته هنا. النعم التي بدأت بها السورة تقود إلى سؤال العبادة والشكر، ثم يظهر خطر الاستكبار والتكذيب وإضلال الآخرين. والمطلوب أن تنظر إلى مسؤوليتك أنت في قبول الحق ونقل الخير، لا أن تجعل هذه الآيات وسيلة للحكم على الناس.",
+            "reason": "وصل استكبار المكذبين بمشهد الحساب في النحل 16:27 مفيد، أما عدم إدخال الآيات في ملف آخر فهو إجراء إنتاج.",
+            "source": "pages/p0269/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 15,
+                "last_verse": 26
+              }
+            ],
+            "start_byte0": 14491,
+            "end_byte0": 14534,
+            "sha256": "dcbca8d430e2f64cd2545d710263c95c535bb3bebc8097b2f2731bfa9d4c3003"
+          }
+        ],
+        "witness_lines": [
+          60,
+          68
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          16
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0271",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        271
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          207,
+          207
+        ],
+        "verbatim_report": "- **ص271 — Flag، السطر/الأسطر 62:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 271,
+            "line": 62,
+            "type": "إجرائي: صيغة الوقوف عند رقم الآية",
+            "literal_quote": "فنقف هنا عند تمام الآية الثانية والأربعين",
+            "reader_line_context": "وتوكلهم معناه اعتماد القلب على الله مع فعل ما أُمروا به من أسباب. المهاجرون أنفسهم خرجوا وانتقلوا وبحثوا عما تقوم به حياتهم، ما جلسوا يتركون الأسباب باسم التوكل. وإذا قابلت نهاية هذه الصفحة ببدايتها، اتضح الفرق: المشركون جعلوا القدر عذرًا لترك الطاعة، والمؤمنون أخذوا بالأسباب وصبروا وتوكلوا على ربهم. وفي الآية اللي بعدها تبدأ السورة كلامًا جديدًا عن الرسل والوحي، فنقف هنا عند تمام الآية الثانية والأربعين.",
+            "reason": "المقابلة بين احتجاج المشركين بالقدر وتوكل المهاجرين موفقة؛ وصف الوقوف عند رقم الآية حدّ ملفي لا دلالة تفسيرية.",
+            "source": "pages/p0271/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 35,
+                "last_verse": 42
+              }
+            ],
+            "start_byte0": 14108,
+            "end_byte0": 14184,
+            "sha256": "58d1f360279ce50bed99951792523d2922ca1a81fc62e8f90853929270b6c149"
+          }
+        ],
+        "witness_lines": [
+          62
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          16
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0272",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        272
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          208,
+          208
+        ],
+        "verbatim_report": "- **ص272 — Flag، السطر/الأسطر 58, 64, 76:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 272,
+            "line": 58,
+            "type": "إجرائي: الإشارة إلى آلية إثبات السجدة",
+            "literal_quote": "أثبتناها داخل قوس النص كما في المتصل",
+            "reader_line_context": "هؤلاء الملائكة يخافون ربهم من فوقهم ويفعلون ما يؤمرون. نثبت علو الله كما جاء في النص وعلى الوجه اللائق بجلاله، بلا تمثيل بخلقه ولا تخيّل كيفية لا نعلمها. وانظر إلى اجتماع الخوف والطاعة: مكانتهم عند الله ما جعلتهم يتركون أمره أو يتكبرون. وعند نهاية هذه الآية تظهر علامة سجدة التلاوة في المصحف؛ أثبتناها داخل قوس النص كما في المتصل، وبيان الأحكام العملية لسجود التلاوة يرجع للمراجعة الفقهية المتخصصة، مو فتوى لهذا القارئ أو ذاك.",
+            "reason": "علامة السجدة في النحل 16:50 موضع حقيقي موثق، ولا يجوز إسقاطه؛ الحديث عن طريقة إثباتها في القوس لغة تحقق تقني.",
+            "source": "pages/p0272/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 43,
+                "last_verse": 54
+              }
+            ],
+            "start_byte0": 11873,
+            "end_byte0": 11939,
+            "sha256": "30a64b2df5b1c9411468b748656e430c60ad1a2ff086adc5cbd5d6d6ecfcd823"
+          },
+          {
+            "page": 272,
+            "line": 58,
+            "type": "إجرائي: إحالة إجراء المراجعة",
+            "literal_quote": "يرجع للمراجعة الفقهية المتخصصة",
+            "reader_line_context": "هؤلاء الملائكة يخافون ربهم من فوقهم ويفعلون ما يؤمرون. نثبت علو الله كما جاء في النص وعلى الوجه اللائق بجلاله، بلا تمثيل بخلقه ولا تخيّل كيفية لا نعلمها. وانظر إلى اجتماع الخوف والطاعة: مكانتهم عند الله ما جعلتهم يتركون أمره أو يتكبرون. وعند نهاية هذه الآية تظهر علامة سجدة التلاوة في المصحف؛ أثبتناها داخل قوس النص كما في المتصل، وبيان الأحكام العملية لسجود التلاوة يرجع للمراجعة الفقهية المتخصصة، مو فتوى لهذا القارئ أو ذاك.",
+            "reason": "عدم إصدار فتوى شخصية في سجدة التلاوة احتراز مشروع، لكن تسمية مسار المراجعة الفقهية للمنتج في متن القارئ صياغة إجرائية.",
+            "source": "pages/p0272/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 43,
+                "last_verse": 54
+              }
+            ],
+            "start_byte0": 12009,
+            "end_byte0": 12066,
+            "sha256": "941546d635bcfc7486e384ba098e69d76b949eee9ffe4352e72521201fd0e856"
+          },
+          {
+            "page": 272,
+            "line": 64,
+            "type": "إجرائي: وصف طبقة الشرح",
+            "literal_quote": "وليس جزءًا من نثر الشرح",
+            "reader_line_context": "وبعد ما رأيت خضوع المخلوقات جميعها، تسمع النهي المباشر: لا تتخذوا إلهين اثنين. لفظ اثنين يؤكد أنه حتى تعدد الآلهة إلى اثنين باطل، فكيف بما يزيد عليها؟ ليس هناك إلا إله واحد يستحق العبادة، ولهذا ختم الله الجملة بأن تكون الرهبة منه وحده. والربع المطبوع عند أول هذه الآية علامة مصحفية محفوظة في موضعها، وليس جزءًا من نثر الشرح.",
+            "reason": "وجوب فصل علامة الربع عن ألفاظ الآية صحيح، لكن العبارة تتناول تصنيف طبقة العرض بدل شرح التوحيد في النحل 16:51.",
+            "source": "pages/p0272/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 43,
+                "last_verse": 54
+              }
+            ],
+            "start_byte0": 12951,
+            "end_byte0": 12993,
+            "sha256": "48d19c383ac3d8b9e3bebec2ac528a5d834107094dd32d19f430b94dd9389ab3"
+          },
+          {
+            "page": 272,
+            "line": 76,
+            "type": "إجرائي: إنهاء نطاق ملفي",
+            "literal_quote": "فنقف هنا عند نهاية الآية الرابعة والخمسين",
+            "reader_line_context": "فاللافت أن الله قال: إذا فريق منكم بربهم يشركون. **فريق**، مو كل الناس؛ بعضهم إذا زال الضر رجع إلى شركه وجحوده. أما غيرهم فيثبت على شكر الله. وما يصح أن نقول لكل مبتلى يدعو: أنت ما تذكرت ربك إلا لأنك مذنب، أو أن زوال الشدة ضمان على دوام حاله. الآية تصف هذا السلوك المذموم وتدعونا إلى دوام التوحيد في حالتي العسر واليسر. وفي أول الصفحة التالية تواصل السورة الحديث عن عاقبة هذا الجحود، فنقف هنا عند نهاية الآية الرابعة والخمسين.",
+            "reason": "فرق الفريق الذي عاد إلى الشرك عن غيره معنى يجب إبقاؤه؛ ختمه بتحديد حدّ الصفحة أداء إجرائي.",
+            "source": "pages/p0272/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 43,
+                "last_verse": 54
+              }
+            ],
+            "start_byte0": 15379,
+            "end_byte0": 15455,
+            "sha256": "019010e578eb88260208d9cafb2124e3cad32c38bf880869c3a3215ced7b11ea"
+          }
+        ],
+        "witness_lines": [
+          58,
+          64,
+          76
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          16
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A11-P0273",
+      "batch": "A11",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        273
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
+      "details": {
+        "report_lines": [
+          209,
+          209
+        ],
+        "verbatim_report": "- **ص273 — Flag، السطر/الأسطر 68:** عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "decision": "Flag",
+        "reason": "عبارات إجرائية/تكرار انتقالات في مواضع محددة، للمراجعة التحريرية البشرية فقط دون حذف آلي.",
+        "flag_evidence": [
+          {
+            "page": 273,
+            "line": 68,
+            "type": "إجرائي: حدّ الوقوف عند الآيات",
+            "literal_quote": "نقف عند تمام الآية الرابعة والستين",
+            "reader_line_context": "وإذا تقرأ الصفحتين معًا تشوف كيف انتقل الكلام من الاعتراض على بشرية الرسول إلى الحاجة إلى علمه وبيانه، ثم إلى سلوك المشركين حين ينسبون لله ما ليس له، ثم إلى القرآن الذي يكشف فساد أقوالهم ويهدي المؤمنين. وخاتمة هذه الآية تحفظ طرفي الرسالة: بيان يزيل الالتباس، ورحمة تحرك الإنسان إلى الخير. نقف عند تمام الآية الرابعة والستين، والصفحة التالية تكمل دلائل النعم في الخلق.",
+            "reason": "ترابط بيان الرسول والوحي بين صفحتين واضح؛ صيغة الوقوف عند الرقم أقرب لتعليمات توزيع النص من إفادة تفسيرية.",
+            "source": "pages/p0273/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 55,
+                "last_verse": 64
+              }
+            ],
+            "start_byte0": 14805,
+            "end_byte0": 14868,
+            "sha256": "36f8ed74f7d5b97b3258cf32121734237c22017bdf9c265a9c171c08bbc4486b"
+          }
+        ],
+        "witness_lines": [
+          68
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          16
         ],
         "reference_surahs": []
       }
@@ -14500,7 +15049,7 @@
       "reader_git_blob": "c63912f9473f251f06ed51cde97a498501f97e41",
       "final_report": "pages/p0253/final-check.md",
       "verification": "pages/p0253/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B13-D253-066"
@@ -14520,7 +15069,7 @@
       "reader_git_blob": "6a099d72d73324e41bbc96e1509f0461043d3097",
       "final_report": "pages/p0254/final-check.md",
       "verification": "pages/p0254/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B13-D254-002",
@@ -14547,7 +15096,7 @@
       "reader_git_blob": "413ecf05e3273aae3b1113a0c262b02b6804d6f0",
       "final_report": "pages/p0255/final-check.md",
       "verification": "pages/p0255/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B13-D255-002",
@@ -14568,7 +15117,7 @@
       "reader_git_blob": "81153ca10cb82e48c9ddab1bad8d173275e6a589",
       "final_report": "pages/p0256/final-check.md",
       "verification": "pages/p0256/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B13-N256-032",
@@ -14589,10 +15138,11 @@
       "reader_git_blob": "b279d9f8a990d3b6cdab600d89c54904ccb1683c",
       "final_report": "pages/p0257/final-check.md",
       "verification": "pages/p0257/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B13-D257-062"
+        "B13-D257-062",
+        "A11-P0257"
       ]
     },
     "258": {
@@ -14609,12 +15159,374 @@
       "reader_git_blob": "cca3783f97f9b2e151e8cf96f9a1e2e297035c84",
       "final_report": "pages/p0258/final-check.md",
       "verification": "pages/p0258/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B13-D258-002",
         "B13-D258-072"
       ]
+    },
+    "259": {
+      "page": 259,
+      "surahs": [
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 25,
+          "last_verse": 33
+        }
+      ],
+      "reader": "pages/p0259/reviewed-v2.md",
+      "reader_git_blob": "fd457f72c0ba9e1db5aac01d7eaf7fc0a7b8e621",
+      "final_report": "pages/p0259/final-check.md",
+      "verification": "pages/p0259/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0259"
+      ]
+    },
+    "260": {
+      "page": 260,
+      "surahs": [
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 34,
+          "last_verse": 42
+        }
+      ],
+      "reader": "pages/p0260/reviewed-v2.md",
+      "reader_git_blob": "6e7a27d9e17496506104fe284d36b3c0ec6e4cdc",
+      "final_report": "pages/p0260/final-check.md",
+      "verification": "pages/p0260/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "261": {
+      "page": 261,
+      "surahs": [
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 43,
+          "last_verse": 52
+        }
+      ],
+      "reader": "pages/p0261/reviewed-v2.md",
+      "reader_git_blob": "143696030635cf065f100b52b0b9072d117d65a4",
+      "final_report": "pages/p0261/final-check.md",
+      "verification": "pages/p0261/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0261"
+      ]
+    },
+    "262": {
+      "page": 262,
+      "surahs": [
+        {
+          "number": 15,
+          "name": "الحجر",
+          "first_verse": 1,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0262/reviewed-v2.md",
+      "reader_git_blob": "edc78489211e8df56a9abb8f35ba34ffa20f0d65",
+      "final_report": "pages/p0262/final-check.md",
+      "verification": "pages/p0262/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "263": {
+      "page": 263,
+      "surahs": [
+        {
+          "number": 15,
+          "name": "الحجر",
+          "first_verse": 16,
+          "last_verse": 31
+        }
+      ],
+      "reader": "pages/p0263/reviewed-v2.md",
+      "reader_git_blob": "c14220c4becbea45253ef93c34403ddefe4e9123",
+      "final_report": "pages/p0263/final-check.md",
+      "verification": "pages/p0263/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "264": {
+      "page": 264,
+      "surahs": [
+        {
+          "number": 15,
+          "name": "الحجر",
+          "first_verse": 32,
+          "last_verse": 51
+        }
+      ],
+      "reader": "pages/p0264/reviewed-v2.md",
+      "reader_git_blob": "63801e0bb5aa31c976367c021b109081c460bf35",
+      "final_report": "pages/p0264/final-check.md",
+      "verification": "pages/p0264/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "265": {
+      "page": 265,
+      "surahs": [
+        {
+          "number": 15,
+          "name": "الحجر",
+          "first_verse": 52,
+          "last_verse": 70
+        }
+      ],
+      "reader": "pages/p0265/reviewed-v2.md",
+      "reader_git_blob": "5f6b4371de98015871c55dd2f4aa14a03fcad3d9",
+      "final_report": "pages/p0265/final-check.md",
+      "verification": "pages/p0265/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0265"
+      ]
+    },
+    "266": {
+      "page": 266,
+      "surahs": [
+        {
+          "number": 15,
+          "name": "الحجر",
+          "first_verse": 71,
+          "last_verse": 90
+        }
+      ],
+      "reader": "pages/p0266/reviewed-v3.md",
+      "reader_git_blob": "24f10f6bde75da63c866c49d75753f0bbd6f3ec8",
+      "final_report": "pages/p0266/final-check-v2.md",
+      "verification": "pages/p0266/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "267": {
+      "page": 267,
+      "surahs": [
+        {
+          "number": 15,
+          "name": "الحجر",
+          "first_verse": 91,
+          "last_verse": 99
+        },
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 1,
+          "last_verse": 6
+        }
+      ],
+      "reader": "pages/p0267/reviewed-v2.md",
+      "reader_git_blob": "104ad8c79c06655e7aa06c11178b1d7f8daa6709",
+      "final_report": "pages/p0267/final-check.md",
+      "verification": "pages/p0267/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "268": {
+      "page": 268,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 7,
+          "last_verse": 14
+        }
+      ],
+      "reader": "pages/p0268/reviewed-v2.md",
+      "reader_git_blob": "fec06243f241e3b64e6063205933fde8dddd05f3",
+      "final_report": "pages/p0268/final-check.md",
+      "verification": "pages/p0268/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "269": {
+      "page": 269,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 15,
+          "last_verse": 26
+        }
+      ],
+      "reader": "pages/p0269/reviewed-v2.md",
+      "reader_git_blob": "99f61121fe33a2e8edf24bc5b610c93ef7f021ab",
+      "final_report": "pages/p0269/final-check.md",
+      "verification": "pages/p0269/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0269"
+      ]
+    },
+    "270": {
+      "page": 270,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 27,
+          "last_verse": 34
+        }
+      ],
+      "reader": "pages/p0270/reviewed-v2.md",
+      "reader_git_blob": "e70d41b0f6efcef61ca5fa5e268520b4d4ef9c44",
+      "final_report": "pages/p0270/final-check.md",
+      "verification": "pages/p0270/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "271": {
+      "page": 271,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 35,
+          "last_verse": 42
+        }
+      ],
+      "reader": "pages/p0271/reviewed-v2.md",
+      "reader_git_blob": "6be98b431ad81257b98da62e90a9c54e13f764d1",
+      "final_report": "pages/p0271/final-check.md",
+      "verification": "pages/p0271/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0271"
+      ]
+    },
+    "272": {
+      "page": 272,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 43,
+          "last_verse": 54
+        }
+      ],
+      "reader": "pages/p0272/reviewed-v2.md",
+      "reader_git_blob": "54f99589752ccc6827b2bd9d0888b9113f3d9b12",
+      "final_report": "pages/p0272/final-check.md",
+      "verification": "pages/p0272/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0272"
+      ]
+    },
+    "273": {
+      "page": 273,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 55,
+          "last_verse": 64
+        }
+      ],
+      "reader": "pages/p0273/reviewed-v2.md",
+      "reader_git_blob": "60fe776c4e60d83e7a9dab364e667a234a698011",
+      "final_report": "pages/p0273/final-check.md",
+      "verification": "pages/p0273/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A11-P0273"
+      ]
+    },
+    "274": {
+      "page": 274,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 65,
+          "last_verse": 72
+        }
+      ],
+      "reader": "pages/p0274/reviewed-v2.md",
+      "reader_git_blob": "3ab39cd71b5ecad76e6e9e01226c6aef182386fc",
+      "final_report": "pages/p0274/final-check.md",
+      "verification": "pages/p0274/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "275": {
+      "page": 275,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 73,
+          "last_verse": 79
+        }
+      ],
+      "reader": "pages/p0275/reviewed-v2.md",
+      "reader_git_blob": "c00de73d36b3e4970b1f5f9f245163cf1dffbfba",
+      "final_report": "pages/p0275/final-check.md",
+      "verification": "pages/p0275/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "276": {
+      "page": 276,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 80,
+          "last_verse": 87
+        }
+      ],
+      "reader": "pages/p0276/reviewed-v2.md",
+      "reader_git_blob": "ffc2c71d8427282efab943f4ed02e63d4f52e459",
+      "final_report": "pages/p0276/final-check.md",
+      "verification": "pages/p0276/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "277": {
+      "page": 277,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 88,
+          "last_verse": 93
+        }
+      ],
+      "reader": "pages/p0277/reviewed-v2.md",
+      "reader_git_blob": "9d341a6943d7300550897cc44964359c285d4f6a",
+      "final_report": "pages/p0277/final-check.md",
+      "verification": "pages/p0277/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
     },
     "531": {
       "page": 531,
@@ -14779,6 +15691,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A10/B13",
+  "latest_batch": "A11/B13",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }

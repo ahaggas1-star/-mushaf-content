@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T20:11:43.112Z",
+  "updated_at": "2026-12-28T20:21:35.957Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10775,7 +10775,7 @@
       "display_only_flag_pages": 115
     },
     "auditor": {
-      "stage": "A10_complete",
+      "stage": "A11_complete",
       "covered_pages": [
         1,
         2,
@@ -11029,6 +11029,31 @@
         250,
         251,
         252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
         531,
         532,
         558,
@@ -11038,22 +11063,22 @@
         603,
         604
       ],
-      "coverage": 260,
-      "keep": 212,
-      "flagged_pages": 48,
+      "coverage": 285,
+      "keep": 229,
+      "flagged_pages": 56,
       "calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md",
       "fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures-v2.json",
       "metrics": "style-audit/A00/mushaf-style-audit-A00-metrics.csv",
       "historical_calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight.md",
       "historical_fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures.json",
-      "writer_words": 310275,
+      "writer_words": 339251,
       "protected_spans_exact_verified_by_management": true,
-      "latest_batch": "A10",
+      "latest_batch": "A11",
       "last_batch_files": [
-        "style-audit/A10/mushaf-style-audit-A10-report.md",
-        "style-audit/A10/mushaf-style-audit-A10-data.json"
+        "style-audit/A11/mushaf-style-audit-A11-report.md",
+        "style-audit/A11/mushaf-style-audit-A11-data.json"
       ],
-      "next_page": 253,
+      "next_page": 278,
       "A01_protected_spans_verified": 325,
       "A01_writer_segments_verified": 515,
       "A02_protected_spans_verified": 254,
@@ -11082,9 +11107,12 @@
       "A09_exact_partition_verified": true,
       "A10_protected_spans_verified": 729,
       "A10_writer_segments_verified": 886,
-      "A10_exact_partition_verified": true
+      "A10_exact_partition_verified": true,
+      "A11_protected_spans_verified": 696,
+      "A11_writer_segments_verified": 758,
+      "A11_exact_partition_verified": true
     },
-    "dual_reviewed_pages": 256,
-    "any_reviewed_pages": 266
+    "dual_reviewed_pages": 262,
+    "any_reviewed_pages": 285
   }
 }
