@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:47:24.174Z",
+  "updated_at": "2026-12-28T15:53:26.286Z",
   "total_pages": 604,
-  "automated_final_check_passed": 595,
+  "automated_final_check_passed": 596,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 3,
-  "not_started": 6,
+  "not_started": 5,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -10285,7 +10285,7 @@
     },
     {
       "page": 596,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10294,15 +10294,16 @@
         "pages/p0596/sources-v1.md",
         "pages/p0596/reviewed-v2.md",
         "pages/p0596/sources-v2.md",
-        "pages/p0596/verification-v2.md"
+        "pages/p0596/verification-v2.md",
+        "pages/p0596/final-check.md"
       ],
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2",
       "independent_decision": "Revise",
-      "stage": "closure_complete_awaiting_final_check",
-      "independent_review": "Revise",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 597,
@@ -10312,13 +10313,17 @@
       "files": [
         "pages/p0597/draft-v1.md",
         "pages/p0597/sources-v1.md",
-        "pages/p0597/independent-review-v1.md"
+        "pages/p0597/independent-review-v1.md",
+        "pages/p0597/reviewed-v2.md",
+        "pages/p0597/verification-v2.md"
       ],
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_complete_awaiting_final_check",
       "independent_review": "Revise",
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_verification": "verification-v2"
     },
     {
       "page": 598,
@@ -10335,10 +10340,16 @@
     },
     {
       "page": 599,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0599/draft-v1.md",
+        "pages/p0599/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1"
     },
     {
       "page": 600,
