@@ -62,3 +62,5 @@
 - [B14/mushaf-style-audit-B14-coverage.json](../B14/mushaf-style-audit-B14-coverage.json) · 106816 بايت
 
 - A12 — الصفحات 278–302؛ 25 صفحة، 15 Keep و10 Flag. [التقرير](../A12/mushaf-style-audit-A12-report.md) (38915 بايت) · [بيانات التدقيق](../A12/mushaf-style-audit-A12-data.json) (1945002 بايت).
+
+- B15 — الصفحات 279–298؛ 20 صفحة، 2 Keep و18 Flag منها 15 عرض فقط و3 نثرية. [التقرير](../B15/mushaf-style-audit-B15-editor-review.md) (86533 بايت) · [بيانات التدقيق](../B15/mushaf-style-audit-B15-coverage.json) (122333 بايت).
