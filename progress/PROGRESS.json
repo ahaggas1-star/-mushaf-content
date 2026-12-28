@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:11:02.108Z",
+  "updated_at": "2026-12-28T16:15:25.838Z",
   "total_pages": 604,
   "automated_final_check_passed": 596,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 4,
-  "not_started": 4,
+  "draft_awaiting_independent_review": 5,
+  "not_started": 3,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -10355,11 +10355,14 @@
       "published": false,
       "files": [
         "pages/p0599/draft-v1.md",
-        "pages/p0599/sources-v1.md"
+        "pages/p0599/sources-v1.md",
+        "pages/p0599/independent-review-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review",
+      "stage": "independent_review_complete_awaiting_closure",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v1"
+      "authoritative_sources": "sources-v1",
+      "independent_review": "Revise",
+      "independent_decision": "Revise"
     },
     {
       "page": 600,
@@ -10368,18 +10371,27 @@
       "published": false,
       "files": [
         "pages/p0600/draft-v1.md",
-        "pages/p0600/sources-v1.md"
+        "pages/p0600/sources-v1.md",
+        "pages/p0600/independent-review-v1.md"
+      ],
+      "stage": "independent_review_complete_awaiting_closure",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1",
+      "independent_review": "Revise",
+      "independent_decision": "Revise"
+    },
+    {
+      "page": 601,
+      "status": "draft_awaiting_independent_review",
+      "human_sharia_approval": false,
+      "published": false,
+      "files": [
+        "pages/p0601/draft-v1.md",
+        "pages/p0601/sources-v1.md"
       ],
       "stage": "draft_complete_awaiting_independent_review",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1"
-    },
-    {
-      "page": 601,
-      "status": "not_started",
-      "human_sharia_approval": false,
-      "published": false,
-      "files": []
     },
     {
       "page": 602,
