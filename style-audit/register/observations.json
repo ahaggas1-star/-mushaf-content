@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "9df38d2d38c74dbd1e282bc913ef7efc3f67b53b",
+  "source_archive_commit": "dcf6399880a553232ed4938a0a49bf89f6f7c136",
   "coverage": {
-    "auditor": 285,
+    "auditor": 310,
     "editor": 282,
-    "both": 281,
-    "any": 286,
+    "both": 282,
+    "any": 310,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 220,
     "اختياري": 18,
-    "تكرار وإيقاع": 56,
+    "تكرار وإيقاع": 66,
     "نثر": 38
   },
   "items": [
@@ -11497,6 +11497,684 @@
         ],
         "note": "الملاحظة في سياق السورة المحددة، والصفحة مشتركة."
       }
+    },
+    {
+      "id": "A12-P0279",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        279
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          181,
+          181
+        ],
+        "verbatim_report": "- **ص279 — Flag، السطر/الأسطر 64:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 279,
+            "line": 64,
+            "type": "إجرائي: انتهاء نطاق الصفحة",
+            "literal_quote": "نوقف هنا عند آخر الآية 110",
+            "reader_line_context": "وهكذا تمشي مع الآيات من اتهام النبي ﷺ بالافتراء، إلى بيان الفرق بين من اختار الكفر ومن أُكره وقلبه ثابت، ثم تنتهي بذكر المستضعفين والمغفرة. في الصفحة الجاية يبدأ مشهد آخر من الحساب، لكن نوقف هنا عند آخر الآية 110، وعند الرحمة التي ختم الله بها هذا المقطع.",
+            "reason": "وصل حكم الإكراه بالرحمة المقصودة صحيح؛ قول «نوقف هنا» يتحدث عن موضع توقف إعداد الصفحة لا معنى الآية.",
+            "source": "pages/p0279/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 103,
+                "last_verse": 110
+              }
+            ],
+            "context_surah": {
+              "number": 16,
+              "name": "النحل",
+              "verse": 110
+            },
+            "start_byte0": 14369,
+            "end_byte0": 14413,
+            "sha256": "9551ac245dd2f2d71f4bfe4854538ad4a077dadf33aa03e2b721d2d8db9c9b4e"
+          }
+        ],
+        "witness_lines": [
+          64
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          16
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0281",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        281
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          183,
+          183
+        ],
+        "verbatim_report": "- **ص281 — Flag، السطر/الأسطر 82:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 281,
+            "line": 82,
+            "type": "إجرائي: منع إدراج بسملة الصفحة التالية",
+            "literal_quote": "ولا نُدخل بسملة الإسراء ولا آيتها الأولى في هذه الصفحة",
+            "reader_line_context": "ومن الجميل أن السورة بدأت بأمر الناس بتقوى الله، وختمت بفضل من يتقيه ويحسن. ومرّ بنا فيها مَن كفر بنعمة الأمن والرزق، ثم إبراهيم الذي شكر أنعم الله، ثم آيات الدعوة والصبر. هذه معانٍ تصحب القارئ وهو يقلب الصفحة، لكننا نقف هنا عند تمام النحل، ولا نُدخل بسملة الإسراء ولا آيتها الأولى في هذه الصفحة.",
+            "reason": "حفظ بداية الإسراء مستقلة واجب في بيانات المصحف؛ صيغة «لا نُدخل» تصف عمل المحرر لا تفسير خاتمة النحل.",
+            "source": "pages/p0281/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 16,
+                "name": "النحل",
+                "first_verse": 119,
+                "last_verse": 128
+              }
+            ],
+            "context_surah": {
+              "number": 16,
+              "name": "النحل",
+              "verse": 128
+            },
+            "start_byte0": 16372,
+            "end_byte0": 16471,
+            "sha256": "6eb2d35172664253a016248d02fe4447a2bb81e1075c24485c509de7599d0691"
+          }
+        ],
+        "witness_lines": [
+          82
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          16
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0283",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        283
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          185,
+          185
+        ],
+        "verbatim_report": "- **ص283 — Flag، السطر/الأسطر 51:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 283,
+            "line": 51,
+            "type": "إجرائي: ظهور آلية الاعتماد الشرعي في متن القارئ",
+            "literal_quote": "هذا موضع يحتاج إلى مراجعة شرعية بشرية متخصصة قبل أي اعتماد",
+            "reader_line_context": "وسُئل النبي ﷺ عن أطفال المشركين، ففي البخاري ١٣٨٣ رواية ابن عباس، وفي مسلم ٢٦٦٠ رواية أبي هريرة، وكلتاهما تردّ العلم بما كانوا سيعملونه إلى الله. لفظ الحديثين ليس واحدًا بالحرف، فنحفظ الفصل بينهما، ولا نجعل السؤال نفسه دليلًا على حكم قاطع بالجنة أو النار لكل طفل بعينه. هذا موضع يحتاج إلى مراجعة شرعية بشرية متخصصة قبل أي اعتماد.",
+            "reason": "التوقف عن الجزم بمصير أطفال المشركين واجب علمي محفوظ، لكن تسمية إجراء «قبل أي اعتماد» من مراحل الإنتاج لا من بيان الحديث للقارئ.",
+            "source": "pages/p0283/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 8,
+                "last_verse": 17
+              }
+            ],
+            "context_surah": {
+              "number": 17,
+              "name": "الإسراء",
+              "verse": 15
+            },
+            "start_byte0": 11058,
+            "end_byte0": 11164,
+            "sha256": "82a4cd0d329dd6670cc1e0b35ac5af13bd4301bdf836bfb471fe3fe4933c9046"
+          }
+        ],
+        "witness_lines": [
+          51
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          17
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0285",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        285
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          187,
+          187
+        ],
+        "verbatim_report": "- **ص285 — Flag، السطر/الأسطر 62:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 285,
+            "line": 62,
+            "type": "إجرائي: تحديد حد النص بالرسم",
+            "literal_quote": "ونقف عند الإسراء ٣٨",
+            "reader_line_context": "ونقف عند الإسراء ٣٨. الصفحة التالية تصف هذه الوصايا بأنها مما أوحاه الله من الحكمة، فلا نستبقها هنا. والأصل أن يفهم القارئ الحكمة في كل وصية ويعمل بها، لا أن يتحوّل النص إلى قائمة اتهامات للآخرين.",
+            "reason": "الرابط بالآية 17:39 التي تشرح الحكمة نافع؛ لفظ الوقوف عند رقم الصفحة/الآية يعمل كتعليمات توزيع متن.",
+            "source": "pages/p0285/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 28,
+                "last_verse": 38
+              }
+            ],
+            "context_surah": {
+              "number": 17,
+              "name": "الإسراء",
+              "verse": 38
+            },
+            "start_byte0": 14744,
+            "end_byte0": 14779,
+            "sha256": "44b1a8479d9dc7a9c6839439c3190023789057dd045ca9d2da364f118e464d87"
+          }
+        ],
+        "witness_lines": [
+          62
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          17
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0289",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        289
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          191,
+          191
+        ],
+        "verbatim_report": "- **ص289 — Flag، السطر/الأسطر 67:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 289,
+            "line": 67,
+            "type": "إجرائي: ذكر حالة المسودة وعدم إدراج نص آخر",
+            "literal_quote": "ولا ندخله في هذه المسودة",
+            "reader_line_context": "وأجمل ما تختم به هذه الصفحة هو سؤال العون من الله. إذا كان النبي ﷺ يخاطبه ربه بالتثبيت، فالعبد أولى أن يلجأ إلى ربه ليعينه على الحق، ويستفيد من النصيحة والعلم والعمل الصالح. والثبات مو أنك ما تتعرض لضغط أو خوف، بل أن تستعين بالله وتعمل بما تستطيع من أسباب الخير. وهنا نقف عند الآية 75؛ أمّا كلام الصفحة التالية فله موضعه ولا ندخله في هذه المسودة.",
+            "reason": "دعاء الثبات في 17:75 معنى باقٍ؛ «هذه المسودة» وإدخال نص الصفحة التالية مفردات حالة إنتاجية لا مخاطبة القارئ.",
+            "source": "pages/p0289/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 67,
+                "last_verse": 75
+              }
+            ],
+            "context_surah": {
+              "number": 17,
+              "name": "الإسراء",
+              "verse": 75
+            },
+            "start_byte0": 15590,
+            "end_byte0": 15634,
+            "sha256": "e2fe05ef09b52926f2369da6b99185aa08b0031d601cb38b3e7abb91e6415dc5"
+          }
+        ],
+        "witness_lines": [
+          67
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          17
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0291",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        291
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          193,
+          193
+        ],
+        "verbatim_report": "- **ص291 — Flag، السطر/الأسطر 58:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 291,
+            "line": 58,
+            "type": "إجرائي: منع نسخ آيات الصفحة التالية",
+            "literal_quote": "فلا ننقل آياتها إلى هذه الصفحة",
+            "reader_line_context": "ومن أول الصفحة إلى آخرها خيط واضح: بقاء القرآن رحمة، والقرآن نفسه الحجة التي تحدّى الله بها الخلق، ثم جاء بيان عجز مطالب المعاندين عن تغيير وظيفة الرسول. والصفحة التالية ستنتقل إلى الهداية والجزاء؛ فلا ننقل آياتها إلى هذه الصفحة، ولا نغلق هنا سؤال الهداية بجواب مبتور عن سياقه.",
+            "reason": "اتصال الحجة والهداية مع الجزاء في الصفحة التالية مقصود؛ جملة «فلا ننقل» تعلّم آلية ضبط الملف.",
+            "source": "pages/p0291/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 87,
+                "last_verse": 96
+              }
+            ],
+            "context_surah": {
+              "number": 17,
+              "name": "الإسراء",
+              "verse": 96
+            },
+            "start_byte0": 12098,
+            "end_byte0": 12153,
+            "sha256": "7f6f74c5fffc26b939f930a08886ea1d0857cee226060fb0113b630616751659"
+          }
+        ],
+        "witness_lines": [
+          58
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          17
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0293",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        293
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          195,
+          195
+        ],
+        "verbatim_report": "- **ص293 — Flag، السطر/الأسطر 31, 63, 75:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 293,
+            "line": 31,
+            "type": "إجرائي: وصف طبقة إدراج علامة السجدة",
+            "literal_quote": "العلامة محفوظة داخل قوس الآية، كما ظهرت في Quran.com",
+            "reader_line_context": "وفي آخر هذه الآية توجد علامة السجدة في النص المتصل. هذه علامة تتعلق بموضع سجدة التلاوة، وليست حرفًا من الكلمة ولا علامة وقف من جنس ج أو صلى. أحكام سجود التلاوة فيها تفصيل عند أهل الفقه، ولذلك نكتفي هنا ببيان الموضع والمعنى دون فتوى لشخص في حالته. العلامة محفوظة داخل قوس الآية، كما ظهرت في Quran.com.",
+            "reason": "مكان السجدة 17:109 حقيقي موثق، ولا يجوز إسقاطه؛ الإشارة إلى القوس وظهوره في المنصة تقرير تحقق تقني داخل شرح القارئ.",
+            "source": "pages/p0293/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 105,
+                "last_verse": 111
+              },
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 1,
+                "last_verse": 4
+              }
+            ],
+            "context_surah": {
+              "number": 17,
+              "name": "الإسراء",
+              "verse": 109
+            },
+            "start_byte0": 6151,
+            "end_byte0": 6238,
+            "sha256": "6d9b0e0f7381138de654ec63f73777ee88fd2f76e306dd32afa249aa7fa10727"
+          },
+          {
+            "page": 293,
+            "line": 63,
+            "type": "إجرائي: وصف البايتات في شرح علامة السكت",
+            "literal_quote": "أما في الملف فهي محفوظة بايتًا ببايت بعد الكلمة وقبل قوس الآية ورقمها",
+            "reader_line_context": "وبعد كلمة عِوَجَا في النص المتصل علامة صغيرة تشبه رأس السين، وهي `ۜ` ورمزها `U+06DC`. هذه علامة سكت لطيف في طبقة الرسم والضبط، وليست من جسم الكلمة ولا من علامات الوقف المعتادة. لا نبدلها بإشارة أخرى ولا نحذفها، وأحكام أدائها تُراجع مع أهل القراءة وخط المصحف؛ أما في الملف فهي محفوظة بايتًا ببايت بعد الكلمة وقبل قوس الآية ورقمها.",
+            "reason": "السكت ۜ U+06DC ملاصق لآخر «عِوَجَا» في الكهف 18:1، وهو تنبيه أداء مهم يجب صونه؛ وصف الملف والبايتات وقوس الآية إجراءات ضبط ينبغي فصلها عن الشرح.",
+            "source": "pages/p0293/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 105,
+                "last_verse": 111
+              },
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 1,
+                "last_verse": 4
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 1
+            },
+            "start_byte0": 13652,
+            "end_byte0": 13778,
+            "sha256": "84dcf78e81711f0e2028ea2de0e2451fdac1858c5f095a121f4869da25dbbcd0"
+          },
+          {
+            "page": 293,
+            "line": 75,
+            "type": "إجرائي: حجز نص الآية التالية",
+            "literal_quote": "فلا ننقل نصها إلى هذه الصفحة",
+            "reader_line_context": "بعد الإنذار العام، خصّ الله بالإنذار الذين قالوا إنه اتخذ ولدًا؛ لأن القول يناقض توحيده وكماله. وانظر الصلة بخاتمة الإسراء: هناك نفيٌ للولد عن الله وحمدٌ له على كماله، وهنا إنذار لمن نسب إليه الولد. وفي كتب التفسير ذُكرت جماعات قالت هذا القول في التاريخ، ولا يصحّ أن نحوله إلى تنقيص من أي إنسان بسبب هويته، أو إلى حكم على باطن أفراد اليوم؛ الكلام عن القول المخالف للتوحيد وحجته الشرعية. والآية التالية ستكمل الرد، فلا ننقل نصها إلى هذه الصفحة.",
+            "reason": "اتصال نفي الولد في آخر الإسراء بأول الكهف صحيح؛ عدم نقل نص 18:5 إلى الملف الحالي ليس تفسيرًا للإنذار في 18:4.",
+            "source": "pages/p0293/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 17,
+                "name": "الإسراء",
+                "first_verse": 105,
+                "last_verse": 111
+              },
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 1,
+                "last_verse": 4
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 4
+            },
+            "start_byte0": 16123,
+            "end_byte0": 16174,
+            "sha256": "9d428707bdbc02f682639bf5ddddfe3cfcbc791005b8f185cea12e7faa4cd91d"
+          }
+        ],
+        "witness_lines": [
+          31,
+          63,
+          75
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          17,
+          18
+        ],
+        "reference_surahs": [],
+        "note": "ص293: السطر 31 في الإسراء 17:109، والسطران 63 و75 في الكهف 18:1 و18:4؛ السجل المجمّع للصفحة يُحسب مرة واحدة."
+      }
+    },
+    {
+      "id": "A12-P0294",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        294
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          196,
+          196
+        ],
+        "verbatim_report": "- **ص294 — Flag، السطر/الأسطر 68:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 294,
+            "line": 68,
+            "type": "إجرائي: استعمال رقم ملف الصفحة في متن الشرح",
+            "literal_quote": "وهكذا تنتهي ص٢٩٤ عند موقفهم من عقيدة قومهم",
+            "reader_line_context": "وهكذا تنتهي ص٢٩٤ عند موقفهم من عقيدة قومهم، قبل أن نرى ما قاله بعضهم لبعض عن الاعتزال والكهف في الصفحة التالية. وفي القصة تسلسل واضح: إيمان، فدعاء، فحفظ من الله، ثم بيان لثباتهم وحجتهم. ونقف عند الآية الخامسة عشرة؛ ما نضيف لها أسماءً أو صراعًا سياسيًا أو تفاصيل ما جاء بها نص صحيح.",
+            "reason": "ترتيب إيمان الفتية ودعائهم وثباتهم معنى مهم؛ تسمية رقم ص294 وموضع انتهاء الملف صياغة إنتاجية قابلة للمراجعة.",
+            "source": "pages/p0294/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 5,
+                "last_verse": 15
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 15
+            },
+            "start_byte0": 14777,
+            "end_byte0": 14854,
+            "sha256": "a0ed705511360ad2b37e0f89a70d5072bed8231fc44bfc361f3f60be2fe5c870"
+          }
+        ],
+        "witness_lines": [
+          68
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0295",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        295
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          197,
+          197
+        ],
+        "verbatim_report": "- **ص295 — Flag، السطر/الأسطر 46:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 295,
+            "line": 46,
+            "type": "إجرائي: إنهاء سرد عند رقم الآية",
+            "literal_quote": "ونقف عند الآية العشرين",
+            "reader_line_context": "ونقف عند الآية العشرين. لم يذكر الله هنا هل استطاع المرسل شراء الطعام، ولا ما حدث حين وصل المدينة؛ ذلك يأتي بعد هذه الصفحة. اجتمع في هذه الآيات حفظ الله، وقيام الفتية من نومهم، ومحدودية علمهم بالمدة، وسعيهم في حاجتهم مع تذكر الفتنة. ومهما كان المشهد عجيبًا، تبقى العبرة بالإيمان والرجوع إلى الله والثبات على الحق؛ لا بتسمية مكان لم يسمّه القرآن أو تحويل القصة إلى تعليمات للناس اليوم.",
+            "reason": "الحذر من اختراع نهاية قصة الفتية مطلوب؛ صيغة «نقف عند» تحدّ نطاق صفحة الإنتاج، وليست تفصيلًا قرآنيًا.",
+            "source": "pages/p0295/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 16,
+                "last_verse": 20
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 20
+            },
+            "start_byte0": 11569,
+            "end_byte0": 11610,
+            "sha256": "73f0080a1ec73dbed37caff37ea1227cfbdf5997c3696b1ede1b04efd05c351b"
+          }
+        ],
+        "witness_lines": [
+          46
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A12-P0299",
+      "batch": "A12",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        299
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
+      "details": {
+        "report_lines": [
+          201,
+          201
+        ],
+        "verbatim_report": "- **ص299 — Flag، السطر/الأسطر 60, 74:** تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "decision": "Flag",
+        "reason": "تسرّب لغة المراجعة والإدارة التقنية إلى شرح القارئ؛ لا حذف أو إحلال آلي.",
+        "flag_evidence": [
+          {
+            "page": 299,
+            "line": 60,
+            "type": "إجرائي: وصف طبقة الربع ورمز Unicode",
+            "literal_quote": "وعلامة الربع U+06DE في صدر هذه الآية من علامات تقسيم المصحف داخل القوس",
+            "reader_line_context": "ثم ﴿وَمَا كُنتُ مُتَّخِذَ ٱلْمُضِلِّينَ عَضُدًۭا﴾. «العضد» في الكلام مَن يعين غيره ويقوّيه، مأخوذ من عضد اليد. الله غني عن كل معين، فليس للمضلين مشاركة في الخلق ولا نصرة لله. وعلامة الربع U+06DE في صدر هذه الآية من علامات تقسيم المصحف داخل القوس، وليست لفظًا نتلوه ولا سجدة.",
+            "reason": "الربع ۞ في الكهف 18:51 ثابت ويجب الحفاظ عليه؛ ترميز U+06DE وعبارة «داخل القوس» دليل عرض تقني يتخلل شرح معنى العضد.",
+            "source": "pages/p0299/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 46,
+                "last_verse": 53
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 51
+            },
+            "start_byte0": 13393,
+            "end_byte0": 13515,
+            "sha256": "909e336f5210d3899e5c174ca2bf5f6becea0a72f7768acdcfbbd4267df043f1"
+          },
+          {
+            "page": 299,
+            "line": 74,
+            "type": "إجرائي: تحديد انتهاء الصفحة برقم الآية",
+            "literal_quote": "وتنتهي الصفحة عند الآية 53",
+            "reader_line_context": "وختم الله الآية: ﴿وَلَمْ يَجِدُوا۟ عَنْهَا مَصْرِفًۭا﴾. لا يجدون طريقًا ينصرفون به عنها. تذكر صاحب الجنتين حين كان يظن أن الساعة لن تقوم؛ هنا من أنكر الوعد صار يرى الحساب بعينه. هذه عبرة لنا عن الاستعداد بالأعمال الصالحة، **لا حكم على ميت معيّن** ولا إذن لأحد أن يقرر مصير غيره. وتنتهي الصفحة عند الآية 53، والكلام عن تصريف الأمثال في القرآن سيأتي في الصفحة التالية.",
+            "reason": "ارتباط مشهد الحساب بمثل الجنتين مفيد، لكن تحديد نهاية ملف القارئ عند آية برقمها وصف إنتاجي قابل للمراجعة.",
+            "source": "pages/p0299/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 18,
+                "name": "الكهف",
+                "first_verse": 46,
+                "last_verse": 53
+              }
+            ],
+            "context_surah": {
+              "number": 18,
+              "name": "الكهف",
+              "verse": 53
+            },
+            "start_byte0": 16239,
+            "end_byte0": 16285,
+            "sha256": "661999405428cff6d6a7427afff4204148997c65bc75b323e8e3075788a59cc4"
+          }
+        ],
+        "witness_lines": [
+          60,
+          74
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -16695,12 +17373,470 @@
       "reader_git_blob": "4d3e9b32e99c02056003c561905e8a7598ef2aa2",
       "final_report": "pages/p0278/final-check.md",
       "verification": "pages/p0278/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B14-D278-002",
         "B14-D278-076"
       ]
+    },
+    "279": {
+      "page": 279,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 103,
+          "last_verse": 110
+        }
+      ],
+      "reader": "pages/p0279/reviewed-v2.md",
+      "reader_git_blob": "7182a3c364a0bb43e96de167bca272b5f520d379",
+      "final_report": "pages/p0279/final-check.md",
+      "verification": "pages/p0279/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0279"
+      ],
+      "auditor_reviewed": true
+    },
+    "280": {
+      "page": 280,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 111,
+          "last_verse": 118
+        }
+      ],
+      "reader": "pages/p0280/reviewed-v2.md",
+      "reader_git_blob": "8198ba896c3abde8930d2700a5e52bcc5763d1fe",
+      "final_report": "pages/p0280/final-check.md",
+      "verification": "pages/p0280/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "281": {
+      "page": 281,
+      "surahs": [
+        {
+          "number": 16,
+          "name": "النحل",
+          "first_verse": 119,
+          "last_verse": 128
+        }
+      ],
+      "reader": "pages/p0281/reviewed-v2.md",
+      "reader_git_blob": "85b974d4139309a4952e0bb6c812783b687246e8",
+      "final_report": "pages/p0281/final-check.md",
+      "verification": "pages/p0281/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0281"
+      ],
+      "auditor_reviewed": true
+    },
+    "282": {
+      "page": 282,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 1,
+          "last_verse": 7
+        }
+      ],
+      "reader": "pages/p0282/reviewed-v2.md",
+      "reader_git_blob": "a17bced766aba5ff1c58c9224b6411160d03468c",
+      "final_report": "pages/p0282/final-check.md",
+      "verification": "pages/p0282/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "283": {
+      "page": 283,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 8,
+          "last_verse": 17
+        }
+      ],
+      "reader": "pages/p0283/reviewed-v2.md",
+      "reader_git_blob": "cfb3e919e0a1c4547c2a3684e06e8e37080c4425",
+      "final_report": "pages/p0283/final-check.md",
+      "verification": "pages/p0283/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0283"
+      ],
+      "auditor_reviewed": true
+    },
+    "284": {
+      "page": 284,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 18,
+          "last_verse": 27
+        }
+      ],
+      "reader": "pages/p0284/reviewed-v2.md",
+      "reader_git_blob": "6ecfda2bef89a3f2962efb621798f3fcaed6a13c",
+      "final_report": "pages/p0284/final-check.md",
+      "verification": "pages/p0284/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "285": {
+      "page": 285,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 28,
+          "last_verse": 38
+        }
+      ],
+      "reader": "pages/p0285/reviewed-v2.md",
+      "reader_git_blob": "4cdda41cdae4cd7948b435c1c9e3fd964dccad3c",
+      "final_report": "pages/p0285/final-check.md",
+      "verification": "pages/p0285/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0285"
+      ],
+      "auditor_reviewed": true
+    },
+    "286": {
+      "page": 286,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 39,
+          "last_verse": 49
+        }
+      ],
+      "reader": "pages/p0286/reviewed-v2.md",
+      "reader_git_blob": "d4a59f089c1333e70d8beb8ddbe32a5b3b1d02e0",
+      "final_report": "pages/p0286/final-check.md",
+      "verification": "pages/p0286/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "287": {
+      "page": 287,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 50,
+          "last_verse": 58
+        }
+      ],
+      "reader": "pages/p0287/reviewed-v2.md",
+      "reader_git_blob": "e9d8dca0960b6259ab23527b7f639e99e3b99ea9",
+      "final_report": "pages/p0287/final-check.md",
+      "verification": "pages/p0287/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "288": {
+      "page": 288,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 59,
+          "last_verse": 66
+        }
+      ],
+      "reader": "pages/p0288/reviewed-v2.md",
+      "reader_git_blob": "29362c13f3414641281c2538f8943bfac2907da5",
+      "final_report": "pages/p0288/final-check.md",
+      "verification": "pages/p0288/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "289": {
+      "page": 289,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 67,
+          "last_verse": 75
+        }
+      ],
+      "reader": "pages/p0289/reviewed-v2.md",
+      "reader_git_blob": "e594302251fb031f363850dba07b8887d6295e3a",
+      "final_report": "pages/p0289/final-check.md",
+      "verification": "pages/p0289/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0289"
+      ],
+      "auditor_reviewed": true
+    },
+    "290": {
+      "page": 290,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 76,
+          "last_verse": 86
+        }
+      ],
+      "reader": "pages/p0290/reviewed-v2.md",
+      "reader_git_blob": "5d0597d5a688ad88f02cae971eff9f51e24942d6",
+      "final_report": "pages/p0290/final-check.md",
+      "verification": "pages/p0290/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "291": {
+      "page": 291,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 87,
+          "last_verse": 96
+        }
+      ],
+      "reader": "pages/p0291/reviewed-v2.md",
+      "reader_git_blob": "1176d306567b6cecab12ecf25f8307638c96bcfd",
+      "final_report": "pages/p0291/final-check.md",
+      "verification": "pages/p0291/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0291"
+      ],
+      "auditor_reviewed": true
+    },
+    "292": {
+      "page": 292,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 97,
+          "last_verse": 104
+        }
+      ],
+      "reader": "pages/p0292/reviewed-v2.md",
+      "reader_git_blob": "c4ff985ea87da7393d166f511eed3d22e4610c27",
+      "final_report": "pages/p0292/final-check.md",
+      "verification": "pages/p0292/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "293": {
+      "page": 293,
+      "surahs": [
+        {
+          "number": 17,
+          "name": "الإسراء",
+          "first_verse": 105,
+          "last_verse": 111
+        },
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 1,
+          "last_verse": 4
+        }
+      ],
+      "reader": "pages/p0293/reviewed-v2.md",
+      "reader_git_blob": "6bddcc58b0d2edc0ca433eb6faeb865fa81ee3b7",
+      "final_report": "pages/p0293/final-check.md",
+      "verification": "pages/p0293/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0293"
+      ],
+      "auditor_reviewed": true
+    },
+    "294": {
+      "page": 294,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 5,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0294/reviewed-v2.md",
+      "reader_git_blob": "5a214bceff677faf0984b1271ee9b2fc36b9b88f",
+      "final_report": "pages/p0294/final-check.md",
+      "verification": "pages/p0294/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0294"
+      ],
+      "auditor_reviewed": true
+    },
+    "295": {
+      "page": 295,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 16,
+          "last_verse": 20
+        }
+      ],
+      "reader": "pages/p0295/reviewed-v2.md",
+      "reader_git_blob": "d5b04c399c4de403752c7a4223e187822b95e8cc",
+      "final_report": "pages/p0295/final-check.md",
+      "verification": "pages/p0295/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0295"
+      ],
+      "auditor_reviewed": true
+    },
+    "296": {
+      "page": 296,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 21,
+          "last_verse": 27
+        }
+      ],
+      "reader": "pages/p0296/reviewed-v2.md",
+      "reader_git_blob": "b68aac338b505771081cd0b8b3f3ceb48117bc4a",
+      "final_report": "pages/p0296/final-check.md",
+      "verification": "pages/p0296/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "297": {
+      "page": 297,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 28,
+          "last_verse": 34
+        }
+      ],
+      "reader": "pages/p0297/reviewed-v2.md",
+      "reader_git_blob": "243118b9cf64afaa5ff8854d70a3fdb9da82ca1a",
+      "final_report": "pages/p0297/final-check.md",
+      "verification": "pages/p0297/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "298": {
+      "page": 298,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 35,
+          "last_verse": 45
+        }
+      ],
+      "reader": "pages/p0298/reviewed-v2.md",
+      "reader_git_blob": "8b1e2f7910a661887b52c405d8ec735c539ab964",
+      "final_report": "pages/p0298/final-check.md",
+      "verification": "pages/p0298/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "299": {
+      "page": 299,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 46,
+          "last_verse": 53
+        }
+      ],
+      "reader": "pages/p0299/reviewed-v2.md",
+      "reader_git_blob": "a3c348dfb4a1b0e530bec05d2de1c05637a92d06",
+      "final_report": "pages/p0299/final-check.md",
+      "verification": "pages/p0299/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [
+        "A12-P0299"
+      ],
+      "auditor_reviewed": true
+    },
+    "300": {
+      "page": 300,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 54,
+          "last_verse": 61
+        }
+      ],
+      "reader": "pages/p0300/reviewed-v2.md",
+      "reader_git_blob": "7f31da5ef5c135e8be8fdd3e7cdcd21b2a47777c",
+      "final_report": "pages/p0300/final-check.md",
+      "verification": "pages/p0300/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "301": {
+      "page": 301,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 62,
+          "last_verse": 74
+        }
+      ],
+      "reader": "pages/p0301/reviewed-v2.md",
+      "reader_git_blob": "ff33ae127016be34f7035457f8738c25c1ac93a9",
+      "final_report": "pages/p0301/final-check.md",
+      "verification": "pages/p0301/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
+    },
+    "302": {
+      "page": 302,
+      "surahs": [
+        {
+          "number": 18,
+          "name": "الكهف",
+          "first_verse": 75,
+          "last_verse": 83
+        }
+      ],
+      "reader": "pages/p0302/reviewed-v2.md",
+      "reader_git_blob": "6d024052bd515804abdaf0d3dfe0c11d310e18a3",
+      "final_report": "pages/p0302/final-check.md",
+      "verification": "pages/p0302/verification-v2.md",
+      "editor_reviewed": false,
+      "item_ids": [],
+      "auditor_reviewed": true
     },
     "531": {
       "page": 531,
@@ -16865,6 +18001,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A11/B14",
+  "latest_batch": "A12 / B14",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
