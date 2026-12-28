@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "6589b1478f00a4cf8cd57d47373db5bf0266b9e7",
+  "source_archive_commit": "0ee0ac34cae008207eaede815261257978d28151",
   "coverage": {
-    "auditor": 410,
+    "auditor": 435,
     "editor": 362,
     "both": 362,
-    "any": 410,
+    "any": 435,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 364,
     "اختياري": 19,
-    "تكرار وإيقاع": 90,
+    "تكرار وإيقاع": 93,
     "نثر": 50
   },
   "items": [
@@ -19574,6 +19574,209 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A17-P0403",
+      "batch": "A17",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        403
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A17/mushaf-style-audit-A17-report.md",
+      "details": {
+        "report_lines": [
+          199,
+          199
+        ],
+        "verbatim_report": "| 403 | العنكبوت 29:53–63 | 981 | 15 | 21 | 11 | 3 | 3 | 0 | 0 | 0 | 6 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 403,
+            "line": 60,
+            "type": "لغة إغلاق الصفحة بدل بيان المعنى",
+            "literal_quote": "انتهت الصفحة عند المطر والرزق",
+            "reader_line_context": "وإذا سألتهم: مَن نزّل المطر وأحيا به الأرض بعد يبسها؟ رجعوا واعترفوا أنه الله. انظر كيف تستخدم الآيات شيئًا يراه الإنسان بعينه ليصل إلى معنى التوحيد: الذي يحيي الأرض بالماء هو وحده المستحق للعبادة والشكر. ولهذا أمر الله نبيه ﷺ أن يحمده، ثم بيّن أن كثيرًا منهم لا يعقلون هذه الحجة حقّ عقلها. انتهت الصفحة عند المطر والرزق، والصفحة القادمة تفتح معنى أكبر: كيف ننظر إلى هذه الحياة كلها أمام الحياة الآخرة؟",
+            "reason": "الفقرة تدعو للتوحيد من مشهد المطر والرزق، ثم تعلن نقطة قطع الصفحة بوصفها جزءًا من الشرح. التمهيد لمعنى الآخرة مفيد؛ موضع المراجعة الجملة الإجرائية عن انتهاء الصفحة، لا الدليل القرآني.",
+            "source": "pages/p0403/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 29,
+                "name": "العنكبوت",
+                "first_verse": 53,
+                "last_verse": 63
+              }
+            ],
+            "context_surah": {
+              "number": 29,
+              "name": "العنكبوت",
+              "verse": 63
+            },
+            "start_byte0": 12523,
+            "end_byte0": 12577,
+            "sha256": "0cf0ea5e61637521c8fe9daa52694eb9dde60519e8a69ce0e46e040c123ca8e1",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          60
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          29
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A17-P0406",
+      "batch": "A17",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        406
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A17/mushaf-style-audit-A17-report.md",
+      "details": {
+        "report_lines": [
+          202,
+          202
+        ],
+        "verbatim_report": "| 406 | الروم 30:16–24 | 846 | 15 | 19 | 9 | 3 | 1 | 0 | 0 | 0 | 0 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 406,
+            "line": 43,
+            "type": "تسرب إجراء حفظ النص المتصل",
+            "literal_quote": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى",
+            "reader_line_context": "وفي آخر الآية قرأ حفص ﴿لِّلْعَـٰلِمِينَ﴾ بكسر اللام، أي أهل العلم الذين ينتبهون لهذه الدلالات؛ وذُكرت قراءة أخرى بفتح اللام في بعض كتب القراءات والتفسير. ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى، والتفصيل موثّق في سجل الصفحة. والمعنى العملي أن الإنسان كلما ازداد علمًا وتأملًا صار أحرى بأن يعرف قيمة هذه الآيات.",
+            "reason": "تمييز قراءة حفص عن غيرها وبيان دلالة «للعالمين» علمي مطلوب؛ لكن صيغة ما غيّرنا تسرد عمل المحرر على ملف النص لا معنى الآية في الروم 30:22.",
+            "source": "pages/p0406/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 30,
+                "name": "الروم",
+                "first_verse": 16,
+                "last_verse": 24
+              }
+            ],
+            "context_surah": {
+              "number": 30,
+              "name": "الروم",
+              "verse": 22
+            },
+            "start_byte0": 8101,
+            "end_byte0": 8185,
+            "sha256": "2c2c15a09e3b8d1b533a39e69546cda7e7aeae6055f878fa8d8b01a2468d31c0",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          },
+          {
+            "page": 406,
+            "line": 43,
+            "type": "إحالة إلى سجل التحقق الإداري",
+            "literal_quote": "التفصيل موثّق في سجل الصفحة",
+            "reader_line_context": "وفي آخر الآية قرأ حفص ﴿لِّلْعَـٰلِمِينَ﴾ بكسر اللام، أي أهل العلم الذين ينتبهون لهذه الدلالات؛ وذُكرت قراءة أخرى بفتح اللام في بعض كتب القراءات والتفسير. ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى، والتفصيل موثّق في سجل الصفحة. والمعنى العملي أن الإنسان كلما ازداد علمًا وتأملًا صار أحرى بأن يعرف قيمة هذه الآيات.",
+            "reason": "الآية والقراءة الأخرى يجب توثيقهما في مصادر التحقيق، لكن إحالة القارئ إلى سجل الصفحة الإداري من لغة إجراءات الإنتاج، لا شرحًا تعبديًا. لا يُحذف توثيق القراءة ولا تتغير الآية.",
+            "source": "pages/p0406/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 30,
+                "name": "الروم",
+                "first_verse": 16,
+                "last_verse": 24
+              }
+            ],
+            "context_surah": {
+              "number": 30,
+              "name": "الروم",
+              "verse": 22
+            },
+            "start_byte0": 8190,
+            "end_byte0": 8240,
+            "sha256": "4dfd82038739ad51e47f294fc2a95350caed8a19fb4f74ce5abeadc1ef62c7a0",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          43
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          30
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A17-P0407",
+      "batch": "A17",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        407
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A17/mushaf-style-audit-A17-report.md",
+      "details": {
+        "report_lines": [
+          203,
+          203
+        ],
+        "verbatim_report": "| 407 | الروم 30:25–32 | 1,291 | 20 | 27 | 8 | 2 | 3 | 2 | 0 | 0 | 5 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 407,
+            "line": 63,
+            "type": "إعلان حد الصفحة في خاتمة تفسيرية",
+            "literal_quote": "لاحظ كيف انتهت الصفحة",
+            "reader_line_context": "لاحظ كيف انتهت الصفحة: بدأت بآيات تدعوك إلى التفكر في الخلق والبعث، ثم ذكرت أن الهوى يحجب الإنسان عن الحق، وأمرتك بالرجوع إلى الفطرة والإنابة، وحذّرت من الفرح المتعصب بما عند الجماعة. والصفحة التالية ستريك فرقًا بين مَن يرجع إلى الله طول حياته ومَن لا يتذكره إلا حين ينزل به الضر.",
+            "reason": "خلاصة الفطرة والإنابة والموقف من التعصب تؤدي وظيفة تفسيرية، ولكن افتتاحها بإعلان كيف انتهت الصفحة يحيل إلى تخطيط النص لا المعنى نفسه؛ تتم مراجعة هذا اللفظ وحده دون تعديل تلقائي.",
+            "source": "pages/p0407/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 30,
+                "name": "الروم",
+                "first_verse": 25,
+                "last_verse": 32
+              }
+            ],
+            "context_surah": {
+              "number": 30,
+              "name": "الروم",
+              "verse": 32
+            },
+            "start_byte0": 15103,
+            "end_byte0": 15142,
+            "sha256": "a25c6e2b0af8c4f2477b5314d58ca7d2c590242e9ca22f7c622d028c8c74579d",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          63
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          30
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -27318,6 +27521,468 @@
       "editor_reviewed": false,
       "item_ids": []
     },
+    "403": {
+      "page": 403,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 53,
+          "last_verse": 63
+        }
+      ],
+      "reader": "pages/p0403/reviewed-v2.md",
+      "reader_git_blob": "84378561dd9f61149f9ea17d493c766fe1d4de63",
+      "final_report": "pages/p0403/final-check.md",
+      "verification": "pages/p0403/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A17-P0403"
+      ]
+    },
+    "404": {
+      "page": 404,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 64,
+          "last_verse": 69
+        },
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 1,
+          "last_verse": 5
+        }
+      ],
+      "reader": "pages/p0404/reviewed-v2.md",
+      "reader_git_blob": "12661d7417ca1726e05b8ee8fe551bdd864915f9",
+      "final_report": "pages/p0404/final-check-v2.md",
+      "verification": "pages/p0404/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "405": {
+      "page": 405,
+      "surahs": [
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 6,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0405/reviewed-v2.md",
+      "reader_git_blob": "21a8ffb8065323cc08448370b847eb2d84a20b02",
+      "final_report": "pages/p0405/final-check.md",
+      "verification": "pages/p0405/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "406": {
+      "page": 406,
+      "surahs": [
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 16,
+          "last_verse": 24
+        }
+      ],
+      "reader": "pages/p0406/reviewed-v2.md",
+      "reader_git_blob": "16a213067c586dfc902accc9ea1ad4bd7c321135",
+      "final_report": "pages/p0406/final-check.md",
+      "verification": "pages/p0406/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A17-P0406"
+      ]
+    },
+    "407": {
+      "page": 407,
+      "surahs": [
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 25,
+          "last_verse": 32
+        }
+      ],
+      "reader": "pages/p0407/reviewed-v2.md",
+      "reader_git_blob": "08269a8ea2ca6a0ddf9708207763db0115af91cc",
+      "final_report": "pages/p0407/final-check.md",
+      "verification": "pages/p0407/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A17-P0407"
+      ]
+    },
+    "408": {
+      "page": 408,
+      "surahs": [
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 33,
+          "last_verse": 41
+        }
+      ],
+      "reader": "pages/p0408/reviewed-v2.md",
+      "reader_git_blob": "002fa551b1786eeedf42f4722971ca1361799123",
+      "final_report": "pages/p0408/final-check.md",
+      "verification": "pages/p0408/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "409": {
+      "page": 409,
+      "surahs": [
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 42,
+          "last_verse": 50
+        }
+      ],
+      "reader": "pages/p0409/reviewed-v2.md",
+      "reader_git_blob": "a1ca3cb90108b2332fed8afe2827bd950e8f5857",
+      "final_report": "pages/p0409/final-check.md",
+      "verification": "pages/p0409/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "410": {
+      "page": 410,
+      "surahs": [
+        {
+          "number": 30,
+          "name": "الروم",
+          "first_verse": 51,
+          "last_verse": 60
+        }
+      ],
+      "reader": "pages/p0410/reviewed-v2.md",
+      "reader_git_blob": "819993321c3d56fdd80809c67ee2536fe890d69d",
+      "final_report": "pages/p0410/final-check.md",
+      "verification": "pages/p0410/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "411": {
+      "page": 411,
+      "surahs": [
+        {
+          "number": 31,
+          "name": "لقمان",
+          "first_verse": 1,
+          "last_verse": 11
+        }
+      ],
+      "reader": "pages/p0411/reviewed-v2.md",
+      "reader_git_blob": "fd2e96f9917d188f865207bcbd707d8d67d557b3",
+      "final_report": "pages/p0411/final-check.md",
+      "verification": "pages/p0411/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "412": {
+      "page": 412,
+      "surahs": [
+        {
+          "number": 31,
+          "name": "لقمان",
+          "first_verse": 12,
+          "last_verse": 19
+        }
+      ],
+      "reader": "pages/p0412/reviewed-v2.md",
+      "reader_git_blob": "3ad8f9f27bed0543bfc6efaefcb51533705e2e02",
+      "final_report": "pages/p0412/final-check.md",
+      "verification": "pages/p0412/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "413": {
+      "page": 413,
+      "surahs": [
+        {
+          "number": 31,
+          "name": "لقمان",
+          "first_verse": 20,
+          "last_verse": 28
+        }
+      ],
+      "reader": "pages/p0413/reviewed-v2.md",
+      "reader_git_blob": "fe27c18a3547911761fff339c0596e1b27df04b6",
+      "final_report": "pages/p0413/final-check.md",
+      "verification": "pages/p0413/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "414": {
+      "page": 414,
+      "surahs": [
+        {
+          "number": 31,
+          "name": "لقمان",
+          "first_verse": 29,
+          "last_verse": 34
+        }
+      ],
+      "reader": "pages/p0414/reviewed-v2.md",
+      "reader_git_blob": "4803090e952013d97d8e9c7b132d1da522fc7ea3",
+      "final_report": "pages/p0414/final-check.md",
+      "verification": "pages/p0414/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "415": {
+      "page": 415,
+      "surahs": [
+        {
+          "number": 32,
+          "name": "السجدة",
+          "first_verse": 1,
+          "last_verse": 11
+        }
+      ],
+      "reader": "pages/p0415/reviewed-v2.md",
+      "reader_git_blob": "5f3aac9e951b67562885b79305146dfab79427c2",
+      "final_report": "pages/p0415/final-check.md",
+      "verification": "pages/p0415/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "416": {
+      "page": 416,
+      "surahs": [
+        {
+          "number": 32,
+          "name": "السجدة",
+          "first_verse": 12,
+          "last_verse": 20
+        }
+      ],
+      "reader": "pages/p0416/reviewed-v2.md",
+      "reader_git_blob": "cab11ea517a4db7f2622e6485289f0d04d13ef92",
+      "final_report": "pages/p0416/final-check.md",
+      "verification": "pages/p0416/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "417": {
+      "page": 417,
+      "surahs": [
+        {
+          "number": 32,
+          "name": "السجدة",
+          "first_verse": 21,
+          "last_verse": 30
+        }
+      ],
+      "reader": "pages/p0417/reviewed-v2.md",
+      "reader_git_blob": "09be4397c98c4cb06a233e55013fa4fc654dbad6",
+      "final_report": "pages/p0417/final-check.md",
+      "verification": "pages/p0417/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "418": {
+      "page": 418,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 1,
+          "last_verse": 6
+        }
+      ],
+      "reader": "pages/p0418/reviewed-v2.md",
+      "reader_git_blob": "3f904688fd08bc8d7ec06a0f1dc7b90c684307fa",
+      "final_report": "pages/p0418/final-check.md",
+      "verification": "pages/p0418/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "419": {
+      "page": 419,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 7,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0419/reviewed-v2.md",
+      "reader_git_blob": "f64f1c11f042461421939b79604d1095b175c171",
+      "final_report": "pages/p0419/final-check.md",
+      "verification": "pages/p0419/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "420": {
+      "page": 420,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 16,
+          "last_verse": 22
+        }
+      ],
+      "reader": "pages/p0420/reviewed-v2.md",
+      "reader_git_blob": "04ffc4e55bec28564dc26bded0884c8daa17d8fa",
+      "final_report": "pages/p0420/final-check.md",
+      "verification": "pages/p0420/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "421": {
+      "page": 421,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 23,
+          "last_verse": 30
+        }
+      ],
+      "reader": "pages/p0421/reviewed-v3.md",
+      "reader_git_blob": "4f51870ce182a452baa7133685f3968fc2a27bb1",
+      "final_report": "pages/p0421/final-check-v2.md",
+      "verification": "pages/p0421/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "422": {
+      "page": 422,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 31,
+          "last_verse": 35
+        }
+      ],
+      "reader": "pages/p0422/reviewed-v2.md",
+      "reader_git_blob": "64a6ee195b490bb033eebf5b5b2f87ccf7c4f79d",
+      "final_report": "pages/p0422/final-check.md",
+      "verification": "pages/p0422/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "423": {
+      "page": 423,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 36,
+          "last_verse": 43
+        }
+      ],
+      "reader": "pages/p0423/reviewed-v2.md",
+      "reader_git_blob": "b2226bc887b0e193adbfdc6bd6bd5d727d326623",
+      "final_report": "pages/p0423/final-check.md",
+      "verification": "pages/p0423/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "424": {
+      "page": 424,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 44,
+          "last_verse": 50
+        }
+      ],
+      "reader": "pages/p0424/reviewed-v2.md",
+      "reader_git_blob": "d8f9e11a7c0fdb1461f6a486035c1bec45a52fcc",
+      "final_report": "pages/p0424/final-check.md",
+      "verification": "pages/p0424/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "425": {
+      "page": 425,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 51,
+          "last_verse": 54
+        }
+      ],
+      "reader": "pages/p0425/reviewed-v3.md",
+      "reader_git_blob": "34cd59244ee204b3d3714d28be0cc655ca0aeec0",
+      "final_report": "pages/p0425/final-check-v2.md",
+      "verification": "pages/p0425/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "426": {
+      "page": 426,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 55,
+          "last_verse": 62
+        }
+      ],
+      "reader": "pages/p0426/reviewed-v2.md",
+      "reader_git_blob": "5b543b6af900592817b27f164ee3cb8ea4e4f3e5",
+      "final_report": "pages/p0426/final-check-v2.md",
+      "verification": "pages/p0426/verification-v4.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "427": {
+      "page": 427,
+      "surahs": [
+        {
+          "number": 33,
+          "name": "الأحزاب",
+          "first_verse": 63,
+          "last_verse": 73
+        }
+      ],
+      "reader": "pages/p0427/reviewed-v2.md",
+      "reader_git_blob": "03fa22203d1d41d5957f4cd63efa1b807a579ac6",
+      "final_report": "pages/p0427/final-check-v2.md",
+      "verification": "pages/p0427/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
     "531": {
       "page": 531,
       "surahs": [
@@ -27481,6 +28146,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A16 / B18",
+  "latest_batch": "A17 / B18",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
