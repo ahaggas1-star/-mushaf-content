@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:20:49.309Z",
+  "updated_at": "2026-12-28T16:28:11.947Z",
   "total_pages": 604,
-  "automated_final_check_passed": 596,
+  "automated_final_check_passed": 597,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
-  "not_started": 2,
+  "draft_awaiting_independent_review": 7,
+  "not_started": 0,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -10317,21 +10317,22 @@
         "pages/p0597/reviewed-v2.md",
         "pages/p0597/verification-v2.md",
         "pages/p0597/final-check.md",
-        "pages/p0597/reviewed-v3.md"
+        "pages/p0597/reviewed-v3.md",
+        "pages/p0597/verification-v3.md"
       ],
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "stage": "final_revision_reader_saved_awaiting_verification",
+      "stage": "final_revision_closed_awaiting_recheck",
       "independent_review": "Revise",
       "independent_decision": "Revise",
-      "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2",
+      "authoritative_reader": "reviewed-v3",
+      "authoritative_verification": "verification-v3",
       "final_decision": "Revise",
       "historical_final_report": "final-check"
     },
     {
       "page": 598,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10339,15 +10340,16 @@
         "pages/p0598/sources-v1.md",
         "pages/p0598/independent-review-v1.md",
         "pages/p0598/reviewed-v2.md",
-        "pages/p0598/verification-v2.md"
+        "pages/p0598/verification-v2.md",
+        "pages/p0598/final-check.md"
       ],
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "stage": "closure_complete_awaiting_final_check",
-      "independent_review": "Pass",
       "independent_decision": "Pass",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 599,
@@ -10357,13 +10359,18 @@
       "files": [
         "pages/p0599/draft-v1.md",
         "pages/p0599/sources-v1.md",
-        "pages/p0599/independent-review-v1.md"
+        "pages/p0599/independent-review-v1.md",
+        "pages/p0599/reviewed-v2.md",
+        "pages/p0599/sources-v2.md",
+        "pages/p0599/verification-v2.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v1",
+      "authoritative_sources": "sources-v2",
       "independent_review": "Revise",
-      "independent_decision": "Revise"
+      "independent_decision": "Revise",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_verification": "verification-v2"
     },
     {
       "page": 600,
@@ -10373,9 +10380,10 @@
       "files": [
         "pages/p0600/draft-v1.md",
         "pages/p0600/sources-v1.md",
-        "pages/p0600/independent-review-v1.md"
+        "pages/p0600/independent-review-v1.md",
+        "pages/p0600/reviewed-v2.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_reader_saved_awaiting_verification",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
       "independent_review": "Revise",
@@ -10409,17 +10417,29 @@
     },
     {
       "page": 603,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0603/draft-v1.md",
+        "pages/p0603/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1"
     },
     {
       "page": 604,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0604/draft-v1.md",
+        "pages/p0604/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1"
     }
   ],
   "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر."
