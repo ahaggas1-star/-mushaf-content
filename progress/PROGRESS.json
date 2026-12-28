@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:50:47.346Z",
+  "updated_at": "2026-12-28T17:55:52.999Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10574,7 +10574,7 @@
       "display_only_flags": 2
     },
     "auditor": {
-      "stage": "A01_complete",
+      "stage": "A02_complete",
       "covered_pages": [
         1,
         2,
@@ -10601,6 +10601,31 @@
         23,
         24,
         25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
         83,
         87,
         531,
@@ -10612,24 +10637,27 @@
         603,
         604
       ],
-      "coverage": 35,
-      "keep": 31,
-      "flagged_pages": 4,
+      "coverage": 60,
+      "keep": 54,
+      "flagged_pages": 6,
       "calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md",
       "fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures-v2.json",
       "metrics": "style-audit/A00/mushaf-style-audit-A00-metrics.csv",
       "historical_calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight.md",
       "historical_fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures.json",
-      "writer_words": 36103,
+      "writer_words": 59037,
       "protected_spans_exact_verified_by_management": true,
-      "latest_batch": "A01",
+      "latest_batch": "A02",
       "last_batch_files": [
-        "style-audit/A01/mushaf-style-audit-A01-report.md",
-        "style-audit/A01/mushaf-style-audit-A01-data.json"
+        "style-audit/A02/mushaf-style-audit-A02-report.md",
+        "style-audit/A02/mushaf-style-audit-A02-data.json"
       ],
-      "next_page": 26,
+      "next_page": 51,
       "A01_protected_spans_verified": 325,
-      "A01_writer_segments_verified": 515
+      "A01_writer_segments_verified": 515,
+      "A02_protected_spans_verified": 254,
+      "A02_writer_segments_verified": 707,
+      "word_count_method_note": "Provisional sum of A00/A01 and A02 strict ALT mask; A02 excluded 115 additional words in 23 unwrapped source-anchored ALT spans. Reconcile all batches with consistent protected-span rule before corpus rates; A02 comparator 23049, strict 22934."
     }
   }
 }
