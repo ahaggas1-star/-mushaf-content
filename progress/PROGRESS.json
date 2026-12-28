@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:15:32.386Z",
+  "updated_at": "2026-12-28T17:21:12.597Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10495,7 +10495,7 @@
     "human_approval": false,
     "published": false,
     "editor": {
-      "stage": "calibration_complete_pending_high_effort_check",
+      "stage": "B01_in_progress",
       "covered_pages": [
         1,
         5,
@@ -10511,6 +10511,27 @@
       "flagged_pages": 4,
       "flags": 9,
       "calibration_file": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+    },
+    "auditor": {
+      "stage": "calibration_files_saved_pending_final_result",
+      "covered_pages": [
+        5,
+        83,
+        87,
+        531,
+        532,
+        558,
+        559,
+        581,
+        585,
+        603,
+        604
+      ],
+      "coverage": 11,
+      "keep": 9,
+      "flagged_pages": 2,
+      "calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight.md",
+      "fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures.json"
     }
   }
 }
