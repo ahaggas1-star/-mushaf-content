@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:00:45.765Z",
+  "updated_at": "2026-12-28T17:03:06.581Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10482,5 +10482,17 @@
     }
   ],
   "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر.",
-  "next_phase": "full_corpus_style_audit"
+  "next_phase": "full_corpus_style_audit",
+  "style_audit": {
+    "stage": "read_only_preflight",
+    "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+    "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
+    "readers": 604,
+    "reviewer_roles": [
+      "corpus_repetition_auditor",
+      "independent_saudi_white_editor"
+    ],
+    "human_approval": false,
+    "published": false
+  }
 }
