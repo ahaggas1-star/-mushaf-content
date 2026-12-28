@@ -1,0 +1,12 @@
+﻿page,origin,verified_bytes,total_lf,P,V,B,Q,Q_CROSS,H,ALT,ambiguous_spans,words_writer_clear,words_per_P,relative_to_median_writer_words,tayyib_count,tayyib_per_1000,tayyib_discourse_count,tayyib_discourse_per_1000,takhayyal_count,takhayyal_per_1000,status,reason
+5,restyled,9367,49,16,5,0,0,0,1,0,0,699,43.69,0.421,3,4.292,2,2.861,1,1.431,Keep,control: conversational natural style; meaningful questions and life examples; no one-word ban
+83,restyled,23140,143,62,7,0,3,0,10,0,0,2094,33.77,1.26,7,3.343,7,3.343,1,0.478,Flag,recurrent طيب in multiple paragraphs; editorial read-aloud review only; no ban
+87,restyled,16626,86,34,8,0,1,0,6,0,1,1348,39.65,0.811,8,5.935,7,5.193,0,0,Flag,recurrent طيب in dialogues/bridges; editorial review of rhythm only; no ban
+531,forward,21432,127,30,22,1,29,0,3,0,0,1662,55.4,1.0,0,0,0,0.0,0,0,Keep,"transition from al-Qamar to al-Rahman, quoted verses, deliberate refrain not style"
+532,forward,23260,148,36,24,0,16,0,1,0,0,1825,50.69,1.098,0,0,0,0.0,1,0.548,Keep,continuation of al-Rahman repeated refrain; protected independent verse IDs
+558,forward,22682,96,32,5,1,25,0,0,0,0,1776,55.5,1.069,0,0,0,0.0,1,0.563,Keep,quote wrapper «» in this page is Quran when typed source identifies it; not stylistic duplication
+559,forward,22276,86,28,7,0,20,0,1,0,12,1611,57.54,0.969,0,0,0,0.0,1,0.621,Keep,quote wrapper ﴿﴾ in this page differs from p558; preserve both
+581,forward,18809,141,30,31,0,21,0,4,1,0,1387,46.23,0.835,0,0,0,0.0,0,0,Keep,"governing corrected reader used, historical v1 not counted"
+585,forward,19993,190,36,42,1,0,0,1,0,0,1620,45.0,0.975,0,0,0,0.0,1,0.617,Keep,"zero inline Q, although 42 verse wrappers are present; isolated H protected"
+603,forward,22228,140,32,14,3,15,0,2,0,0,1911,59.72,1.15,0,0,0,0.0,0,0,Keep,109:3 and 109:5 exact body in separate verses; not counted as writer repetition
+604,forward,19929,109,31,15,3,16,2,1,0,0,1813,58.48,1.091,0,0,0,0.0,0,0,Keep,"three independent basmalas, 16 local Q and two exact cross-page Quran + intact p1 closure"
