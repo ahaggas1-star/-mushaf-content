@@ -2,20 +2,20 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "0eda17cfba6304a076712c02b496b8abd9788220",
+  "source_archive_commit": "9934b269f5e1c373fc84ad839ccac309b274e8ff",
   "coverage": {
     "auditor": 360,
-    "editor": 322,
-    "both": 322,
+    "editor": 342,
+    "both": 342,
     "any": 360,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 290,
+    "عرض فقط": 326,
     "اختياري": 19,
     "تكرار وإيقاع": 80,
-    "نثر": 46
+    "نثر": 48
   },
   "items": [
     {
@@ -15968,6 +15968,1450 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "B17-D319-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        319
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D319-002",
+        "page": 319,
+        "line": 2,
+        "reader_path": "pages/p0319/reviewed-v2.md",
+        "reader_git_blob_sha1": "b9d9a14cf800bd924b7003297aa2969855f94163",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 20,
+        "surah_name": "طه",
+        "source_old_exact": "الآيات ٩٩–١١٣ — الدفعة ٠٣٢، مسودة الكاتب",
+        "old_exact": "الآيات ٩٩–١١٣ — الدفعة ٠٣٢، مسودة الكاتب",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D319-090",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        319
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D319-090",
+        "page": 319,
+        "line": 90,
+        "reader_path": "pages/p0319/reviewed-v2.md",
+        "reader_git_blob_sha1": "b9d9a14cf800bd924b7003297aa2969855f94163",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 20,
+        "surah_name": "طه",
+        "source_old_exact": "[سجل مصادر الصفحة ٣١٩](p0319-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة ٣١٩](p0319-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D320-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        320
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D320-002",
+        "page": 320,
+        "line": 2,
+        "reader_path": "pages/p0320/reviewed-v2.md",
+        "reader_git_blob_sha1": "569de807c47743c85a0ab6239a8d12d99817f209",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 20,
+        "surah_name": "طه",
+        "source_old_exact": "الدفعة 032 · طه ١١٤–١٢٥ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "old_exact": "الدفعة 032 · طه ١١٤–١٢٥ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D320-076",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        320
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D320-076",
+        "page": 320,
+        "line": 76,
+        "reader_path": "pages/p0320/reviewed-v2.md",
+        "reader_git_blob_sha1": "569de807c47743c85a0ab6239a8d12d99817f209",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 20,
+        "surah_name": "طه",
+        "source_old_exact": "[سجل مصادر الصفحة ٣٢٠](p0320-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا نشر ولا اعتماد شرعي بشري.",
+        "old_exact": "[سجل مصادر الصفحة ٣٢٠](p0320-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا نشر ولا اعتماد شرعي بشري.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-N320-018-01",
+      "batch": "B17",
+      "category": "نثر",
+      "pages": [
+        320
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "page": 320,
+        "line": 18,
+        "surah_number": 20,
+        "verse_number": 114,
+        "title": "تكرار أداة الاستفهام في نص التعلم والسؤال",
+        "old_exact": "وآخر الآية دعاء عظيم: أن يسأل النبي ﷺ ربه زيادة العلم. حتى الرسول الذي نزل عليه القرآن أُمر أن يطلب المزيد. العلم النافع ما يكون مجرد معلومات تزيد عندك، بل فهم يقرّبك من طاعة الله. وإذا كنت تتعلم من شيخ أو تستمع لشرح، من الأدب أنك تسمع الكلام كاملًا، وبعده تسأل عما ما فهمته؛ هذا من الفوائد التي ذكرها السعدي، وليس منعًا للسؤال الصادق أو النقاش في موضعه.",
+        "replace_old_span": "عما ما فهمته",
+        "replace_new_span": "عما لم تفهمه",
+        "reason": "تكرار «ما» هنا خلل نحوي موضعي يؤثر في سهولة الفهم، ولا يُقصَد به تكرار حواري وظيفي أو اصطلاح ديني.",
+        "meaning_and_evidence_impact": "يُبقي دعاء زيادة العلم وتوجيه الإصغاء والسؤال وفائدة السعدي وجميع القيود الحديثية كما هي؛ لا مساس بلفظ آية طه ٢٠:١١٤ أو أي نقل.",
+        "id": "B17-N320-018-01",
+        "severity": "NARRATIVE_EDITORIAL",
+        "surah_name": "طه",
+        "surah_verse_context": "طه (٢٠) ١١٤",
+        "reader_path": "pages/p0320/reviewed-v2.md",
+        "reader_git_blob_sha1": "569de807c47743c85a0ab6239a8d12d99817f209",
+        "new_proposed_full_line": "وآخر الآية دعاء عظيم: أن يسأل النبي ﷺ ربه زيادة العلم. حتى الرسول الذي نزل عليه القرآن أُمر أن يطلب المزيد. العلم النافع ما يكون مجرد معلومات تزيد عندك، بل فهم يقرّبك من طاعة الله. وإذا كنت تتعلم من شيخ أو تستمع لشرح، من الأدب أنك تسمع الكلام كاملًا، وبعده تسأل عما لم تفهمه؛ هذا من الفوائد التي ذكرها السعدي، وليس منعًا للسؤال الصادق أو النقاش في موضعه.",
+        "applied": false,
+        "protected_original_quran_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D321-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        321
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D321-002",
+        "page": 321,
+        "line": 2,
+        "reader_path": "pages/p0321/reviewed-v2.md",
+        "reader_git_blob_sha1": "c6b4504ca7906142f304194a580f3b4aff90e093",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 20,
+        "surah_name": "طه",
+        "source_old_exact": "الدفعة 032 · طه ١٢٦–١٣٥ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "old_exact": "الدفعة 032 · طه ١٢٦–١٣٥ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D321-078",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        321
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D321-078",
+        "page": 321,
+        "line": 78,
+        "reader_path": "pages/p0321/reviewed-v2.md",
+        "reader_git_blob_sha1": "c6b4504ca7906142f304194a580f3b4aff90e093",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 20,
+        "surah_name": "طه",
+        "source_old_exact": "[سجل مصادر الصفحة ٣٢١](p0321-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا نشر ولا اعتماد شرعي بشري.",
+        "old_exact": "[سجل مصادر الصفحة ٣٢١](p0321-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا نشر ولا اعتماد شرعي بشري.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D322-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        322
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D322-002",
+        "page": 322,
+        "line": 2,
+        "reader_path": "pages/p0322/reviewed-v2.md",
+        "reader_git_blob_sha1": "6d30ca24d77775df55c5bec40981459244e2d3fc",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "سورة الأنبياء، الآيات ١–١٠ · الدفعة 032 · مسودة الكاتب للتحقيق المستقل",
+        "old_exact": "سورة الأنبياء، الآيات ١–١٠ · الدفعة 032 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D322-048",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        322
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D322-048",
+        "page": 322,
+        "line": 48,
+        "reader_path": "pages/p0322/reviewed-v2.md",
+        "reader_git_blob_sha1": "6d30ca24d77775df55c5bec40981459244e2d3fc",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة](p0322-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا.",
+        "old_exact": "[سجل مصادر الصفحة](p0322-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D323-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        323
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D323-002",
+        "page": 323,
+        "line": 2,
+        "reader_path": "pages/p0323/reviewed-v2.md",
+        "reader_git_blob_sha1": "ac08d80b0fe82b5a80e0b3d7140f7260e9af8afe",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "سورة الأنبياء، الآيات ١١–٢٤ · الدفعة 032 · مسودة الكاتب للتحقيق المستقل",
+        "old_exact": "سورة الأنبياء، الآيات ١١–٢٤ · الدفعة 032 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D323-055",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        323
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D323-055",
+        "page": 323,
+        "line": 55,
+        "reader_path": "pages/p0323/reviewed-v2.md",
+        "reader_git_blob_sha1": "ac08d80b0fe82b5a80e0b3d7140f7260e9af8afe",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة](p0323-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا.",
+        "old_exact": "[سجل مصادر الصفحة](p0323-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D324-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        324
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D324-002",
+        "page": 324,
+        "line": 2,
+        "reader_path": "pages/p0324/reviewed-v2.md",
+        "reader_git_blob_sha1": "87f73c0c618c0395ac0d4ab7cf2e59c7b88b2666",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "سورة الأنبياء، الآيات ٢٥–٣٥ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "old_exact": "سورة الأنبياء، الآيات ٢٥–٣٥ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D324-072",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        324
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D324-072",
+        "page": 324,
+        "line": 72,
+        "reader_path": "pages/p0324/reviewed-v2.md",
+        "reader_git_blob_sha1": "87f73c0c618c0395ac0d4ab7cf2e59c7b88b2666",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة](p0324-sources-v1.md) · مسودة غير منشورة، تنتظر التحقيق المستقل والمقابلة المطبوعة والمراجعة الشرعية البشرية.",
+        "old_exact": "[سجل مصادر الصفحة](p0324-sources-v1.md) · مسودة غير منشورة، تنتظر التحقيق المستقل والمقابلة المطبوعة والمراجعة الشرعية البشرية.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D325-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        325
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D325-002",
+        "page": 325,
+        "line": 2,
+        "reader_path": "pages/p0325/reviewed-v2.md",
+        "reader_git_blob_sha1": "15d444274a6ddd63432a8c18a50e68dae0e87d25",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "سورة الأنبياء، الآيات ٣٦–٤٤ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "old_exact": "سورة الأنبياء، الآيات ٣٦–٤٤ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D325-064",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        325
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D325-064",
+        "page": 325,
+        "line": 64,
+        "reader_path": "pages/p0325/reviewed-v2.md",
+        "reader_git_blob_sha1": "15d444274a6ddd63432a8c18a50e68dae0e87d25",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة](p0325-sources-v1.md) · مسودة غير منشورة، تنتظر التحقيق المستقل والمقابلة المطبوعة والمراجعة الشرعية البشرية.",
+        "old_exact": "[سجل مصادر الصفحة](p0325-sources-v1.md) · مسودة غير منشورة، تنتظر التحقيق المستقل والمقابلة المطبوعة والمراجعة الشرعية البشرية.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D326-003",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        326
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D326-003",
+        "page": 326,
+        "line": 3,
+        "reader_path": "pages/p0326/reviewed-v2.md",
+        "reader_git_blob_sha1": "a4d6caf7ed3e2ecf69b7b43f34e38122ceb0edbd",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "الآيات ٤٥–٥٧ · الدفعة 033 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "old_exact": "الآيات ٤٥–٥٧ · الدفعة 033 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D327-003",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        327
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D327-003",
+        "page": 327,
+        "line": 3,
+        "reader_path": "pages/p0327/reviewed-v2.md",
+        "reader_git_blob_sha1": "3a814559cf3d0db289fe912d055741c252f01c9b",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "الآيات ٥٨–٧٢ · الدفعة 033 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "old_exact": "الآيات ٥٨–٧٢ · الدفعة 033 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D328-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        328
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D328-002",
+        "page": 328,
+        "line": 2,
+        "reader_path": "pages/p0328/reviewed-v2.md",
+        "reader_git_blob_sha1": "c181140954955062c45d40dfddde1a0d90ec5ba4",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "الآيات 73–81 — الدفعة ٠٣٣، مسودة الكاتب",
+        "old_exact": "الآيات 73–81 — الدفعة ٠٣٣، مسودة الكاتب",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D328-066",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        328
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D328-066",
+        "page": 328,
+        "line": 66,
+        "reader_path": "pages/p0328/reviewed-v2.md",
+        "reader_git_blob_sha1": "c181140954955062c45d40dfddde1a0d90ec5ba4",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة 328](p0328-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 328](p0328-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D329-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        329
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D329-002",
+        "page": 329,
+        "line": 2,
+        "reader_path": "pages/p0329/reviewed-v2.md",
+        "reader_git_blob_sha1": "8335756391df066697249566500420d5236a6242",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "الآيات 82–90 — الدفعة ٠٣٣، مسودة الكاتب",
+        "old_exact": "الآيات 82–90 — الدفعة ٠٣٣، مسودة الكاتب",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D329-068",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        329
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D329-068",
+        "page": 329,
+        "line": 68,
+        "reader_path": "pages/p0329/reviewed-v2.md",
+        "reader_git_blob_sha1": "8335756391df066697249566500420d5236a6242",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة 329](p0329-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 329](p0329-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-N329-050-01",
+      "batch": "B17",
+      "category": "نثر",
+      "pages": [
+        329
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "page": 329,
+        "line": 50,
+        "surah_number": 21,
+        "verse_number": 88,
+        "title": "عبارة عن طبقة العرض في تفسير نجاة يونس",
+        "old_exact": "وقال الله بعد دعائه: ﴿فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ﴾. خلّصه من الغم، وفتح في الآية باب رجاء للمؤمنين عمومًا. كلمة «نُـۨجِى» في العرض العثماني المتصل لها ضبط خاص فوق الكشيدة، لكن معناها واضح: الله ينجي المؤمنين. وهذه بشارة بالرحمة والفرج على الوجه الذي يشاؤه الله، وليست وعدًا بأن كل مشكلة ستزول فورًا أو بأن صاحبها سينال نتيجة مادية بعينها.",
+        "replace_old_span": "كلمة «نُـۨجِى» في العرض العثماني المتصل لها ضبط خاص فوق الكشيدة، لكن معناها واضح: الله ينجي المؤمنين.",
+        "replace_new_span": "ومعنى «نُـۨجِى» هنا أن الله ينجي المؤمنين.",
+        "reason": "الحديث عن موضع الضبط فوق الكشيدة لغة تحقيق فني داخل تفسير قصصي؛ يُترك للتحقق الرقمي مع إبقاء معنى اللفظ والحركة الأصلية.",
+        "meaning_and_evidence_impact": "تبقى الآية كاملة حرفيًا بما فيها «نُـۨجِى» بعلامة الضبط الدقيقة؛ يظل الخبر عن يونس والرجاء العام، وقيد عدم ضمان زوال كل بلاء فورًا، بلا تعديل.",
+        "id": "B17-N329-050-01",
+        "severity": "NARRATIVE_EDITORIAL",
+        "surah_name": "الأنبياء",
+        "surah_verse_context": "الأنبياء (٢١) ٨٨",
+        "reader_path": "pages/p0329/reviewed-v2.md",
+        "reader_git_blob_sha1": "8335756391df066697249566500420d5236a6242",
+        "new_proposed_full_line": "وقال الله بعد دعائه: ﴿فَٱسْتَجَبْنَا لَهُۥ وَنَجَّيْنَـٰهُ مِنَ ٱلْغَمِّ ۚ وَكَذَٰلِكَ نُـۨجِى ٱلْمُؤْمِنِينَ﴾. خلّصه من الغم، وفتح في الآية باب رجاء للمؤمنين عمومًا. ومعنى «نُـۨجِى» هنا أن الله ينجي المؤمنين. وهذه بشارة بالرحمة والفرج على الوجه الذي يشاؤه الله، وليست وعدًا بأن كل مشكلة ستزول فورًا أو بأن صاحبها سينال نتيجة مادية بعينها.",
+        "applied": false,
+        "protected_original_quran_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D330-003",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        330
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D330-003",
+        "page": 330,
+        "line": 3,
+        "reader_path": "pages/p0330/reviewed-v2.md",
+        "reader_git_blob_sha1": "c4785ce7c1a8099d93a6c6278235609478ce9d18",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "الدفعة 033 · الأنبياء ٩١–١٠١ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "old_exact": "الدفعة 033 · الأنبياء ٩١–١٠١ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D330-065",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        330
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D330-065",
+        "page": 330,
+        "line": 65,
+        "reader_path": "pages/p0330/reviewed-v2.md",
+        "reader_git_blob_sha1": "c4785ce7c1a8099d93a6c6278235609478ce9d18",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة ٣٣٠](p0330-sources-v1.md) · مسودة إنتاج جديد؛ لا نشر ولا اعتماد شرعي بشري.",
+        "old_exact": "[سجل مصادر الصفحة ٣٣٠](p0330-sources-v1.md) · مسودة إنتاج جديد؛ لا نشر ولا اعتماد شرعي بشري.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D331-003",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        331
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D331-003",
+        "page": 331,
+        "line": 3,
+        "reader_path": "pages/p0331/reviewed-v2.md",
+        "reader_git_blob_sha1": "149706c51289db7c268c3bdd87f057248d3deec0",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "الدفعة 033 · الأنبياء ١٠٢–١١٢ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "old_exact": "الدفعة 033 · الأنبياء ١٠٢–١١٢ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D331-067",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        331
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D331-067",
+        "page": 331,
+        "line": 67,
+        "reader_path": "pages/p0331/reviewed-v2.md",
+        "reader_git_blob_sha1": "149706c51289db7c268c3bdd87f057248d3deec0",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 21,
+        "surah_name": "الأنبياء",
+        "source_old_exact": "[سجل مصادر الصفحة ٣٣١](p0331-sources-v1.md) · مسودة إنتاج جديد؛ لا نشر ولا اعتماد شرعي بشري.",
+        "old_exact": "[سجل مصادر الصفحة ٣٣١](p0331-sources-v1.md) · مسودة إنتاج جديد؛ لا نشر ولا اعتماد شرعي بشري.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D332-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        332
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D332-002",
+        "page": 332,
+        "line": 2,
+        "reader_path": "pages/p0332/reviewed-v2.md",
+        "reader_git_blob_sha1": "59fd733802516ddae8ae93a6517956cf77b95057",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "سورة الحج، الآيات ١–٥ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "old_exact": "سورة الحج، الآيات ١–٥ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D332-051",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        332
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D332-051",
+        "page": 332,
+        "line": 51,
+        "reader_path": "pages/p0332/reviewed-v2.md",
+        "reader_git_blob_sha1": "59fd733802516ddae8ae93a6517956cf77b95057",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "[سجل مصادر الصفحة](p0332-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا؛ المقابلة بالمصحف المطبوع واختبار الخط والمراجعة البشرية معلقة.",
+        "old_exact": "[سجل مصادر الصفحة](p0332-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا؛ المقابلة بالمصحف المطبوع واختبار الخط والمراجعة البشرية معلقة.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D333-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        333
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D333-002",
+        "page": 333,
+        "line": 2,
+        "reader_path": "pages/p0333/reviewed-v2.md",
+        "reader_git_blob_sha1": "62663ef3bd854b6b7a8cd54602fef920e0e8368c",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "سورة الحج، الآيات ٦–١٥ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "old_exact": "سورة الحج، الآيات ٦–١٥ · الدفعة 033 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D333-057",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        333
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D333-057",
+        "page": 333,
+        "line": 57,
+        "reader_path": "pages/p0333/reviewed-v2.md",
+        "reader_git_blob_sha1": "62663ef3bd854b6b7a8cd54602fef920e0e8368c",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "[سجل مصادر الصفحة](p0333-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا؛ المقابلة بالمصحف المطبوع واختبار الخط والمراجعة البشرية معلقة.",
+        "old_exact": "[سجل مصادر الصفحة](p0333-sources-v1.md) · مسودة كاتب للتحقيق المستقل، غير منشورة ولم تعتمد شرعيًا؛ المقابلة بالمصحف المطبوع واختبار الخط والمراجعة البشرية معلقة.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D334-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        334
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D334-002",
+        "page": 334,
+        "line": 2,
+        "reader_path": "pages/p0334/reviewed-v2.md",
+        "reader_git_blob_sha1": "37e2ee52cbd576619c26430afb6d9d87afc8e848",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "الآيات ١٦–٢٣ · الدفعة 034 · مسودة الكاتب الأولى للتحقيق المستقل",
+        "old_exact": "الآيات ١٦–٢٣ · الدفعة 034 · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D334-051",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        334
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D334-051",
+        "page": 334,
+        "line": 51,
+        "reader_path": "pages/p0334/reviewed-v2.md",
+        "reader_git_blob_sha1": "37e2ee52cbd576619c26430afb6d9d87afc8e848",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "[سجل مصادر الصفحة ٣٣٤](p0334-sources-v1.md) · مسودة إنتاج جديد لم تُحقق مستقلًا ولم تُعتمد شرعيًا أو تُنشر.",
+        "old_exact": "[سجل مصادر الصفحة ٣٣٤](p0334-sources-v1.md) · مسودة إنتاج جديد لم تُحقق مستقلًا ولم تُعتمد شرعيًا أو تُنشر.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D335-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        335
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D335-002",
+        "page": 335,
+        "line": 2,
+        "reader_path": "pages/p0335/reviewed-v2.md",
+        "reader_git_blob_sha1": "4cc20371c1e8a7743cce514bba25626125d87704",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "الآيات ٢٤–٣٠ · الدفعة 034 · مسودة الكاتب الأولى للتحقيق المستقل",
+        "old_exact": "الآيات ٢٤–٣٠ · الدفعة 034 · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D335-059",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        335
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D335-059",
+        "page": 335,
+        "line": 59,
+        "reader_path": "pages/p0335/reviewed-v2.md",
+        "reader_git_blob_sha1": "4cc20371c1e8a7743cce514bba25626125d87704",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "[سجل مصادر الصفحة ٣٣٥](p0335-sources-v1.md) · مسودة إنتاج جديد لم تُحقق مستقلًا ولم تُعتمد شرعيًا أو تُنشر.",
+        "old_exact": "[سجل مصادر الصفحة ٣٣٥](p0335-sources-v1.md) · مسودة إنتاج جديد لم تُحقق مستقلًا ولم تُعتمد شرعيًا أو تُنشر.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D336-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        336
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D336-002",
+        "page": 336,
+        "line": 2,
+        "reader_path": "pages/p0336/reviewed-v2.md",
+        "reader_git_blob_sha1": "32d977da69813e41a1eb9b8598e04eb91ce0a812",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "الآيات ٣١–٣٨ · الدفعة 034 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "old_exact": "الآيات ٣١–٣٨ · الدفعة 034 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D337-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        337
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D337-002",
+        "page": 337,
+        "line": 2,
+        "reader_path": "pages/p0337/reviewed-v2.md",
+        "reader_git_blob_sha1": "ca2d4b32155f5d1614a50a9e2a7f33115823ce06",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "الآيات ٣٩–٤٦ · الدفعة 034 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "old_exact": "الآيات ٣٩–٤٦ · الدفعة 034 · مسودة إنتاج جديدة — غير معتمدة للنشر",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D338-002",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        338
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D338-002",
+        "page": 338,
+        "line": 2,
+        "reader_path": "pages/p0338/reviewed-v2.md",
+        "reader_git_blob_sha1": "838b83f4789d70cff604171f11ae7ff6e3f2227c",
+        "class": "DISPLAY_ONLY",
+        "location": "mixed_reader_header",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "الآيات ٤٧–٥٥ — الدفعة ٠٣٤، مسودة الكاتب",
+        "old_exact": "الآيات ٤٧–٥٥ — الدفعة ٠٣٤، مسودة الكاتب",
+        "reason": "هذا السطر يجمع معلومات نطاق نافعة مع حالة مسودة قديمة؛ الفصل في واجهة القارئ فقط إذا عُرض السطر، والحفاظ على نطاق السورة والآيات.",
+        "ui_presentation_proposal": "أبقِ اسم السورة والآيات ورقم الصفحة عنوانًا/بيانات قراءة ظاهرة، وافصل فقط «الدفعة» و«مسودة الكاتب» في بيانات التحرير غير المعروضة للقارئ.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B17-D338-056",
+      "batch": "B17",
+      "category": "عرض فقط",
+      "pages": [
+        338
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
+      "details": {
+        "id": "B17-D338-056",
+        "page": 338,
+        "line": 56,
+        "reader_path": "pages/p0338/reviewed-v2.md",
+        "reader_git_blob_sha1": "838b83f4789d70cff604171f11ae7ff6e3f2227c",
+        "class": "DISPLAY_ONLY",
+        "location": "historical_reader_footer",
+        "surah_attribution": "page_metadata_not_attributed_to_an_individual_verse",
+        "surah_number": 22,
+        "surah_name": "الحج",
+        "source_old_exact": "[سجل مصادر الصفحة 338](p0338-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٤، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact": "[سجل مصادر الصفحة 338](p0338-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٤، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط توثيقي وحالة إنتاج تاريخية لا تُعرض بديلًا عن الشرح إذا ظهرت في واجهة القارئ؛ لا تغير الحالة المحفوظة في الملف.",
+        "ui_presentation_proposal": "اعرض رابط سجل المصادر في قائمة توثيق أو داخل مساحة التحرير عند الحاجة، ولا تعرض رسالة «مسودة» وكأنها الحالة الحالية المعتمدة للقراءة. لا تحذف السطر من المصدر التاريخي.",
+        "meaning_and_evidence_impact": "توصية واجهة مشروطة فقط: لا تغيير لنص آية أو حديث أو مقتطف، ولا إخفاء نطاق سورة أو عنوان حقيقي أو تذييل نافع، ولا حذف/إحلال لبيانات السجل التاريخي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -22055,9 +23499,11 @@
       "reader_git_blob": "b9d9a14cf800bd924b7003297aa2969855f94163",
       "final_report": "pages/p0319/final-check.md",
       "verification": "pages/p0319/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0319"
+        "A13-P0319",
+        "B17-D319-002",
+        "B17-D319-090"
       ],
       "auditor_reviewed": true
     },
@@ -22075,8 +23521,12 @@
       "reader_git_blob": "569de807c47743c85a0ab6239a8d12d99817f209",
       "final_report": "pages/p0320/final-check.md",
       "verification": "pages/p0320/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D320-002",
+        "B17-D320-076",
+        "B17-N320-018-01"
+      ],
       "auditor_reviewed": true
     },
     "321": {
@@ -22093,9 +23543,11 @@
       "reader_git_blob": "c6b4504ca7906142f304194a580f3b4aff90e093",
       "final_report": "pages/p0321/final-check.md",
       "verification": "pages/p0321/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0321"
+        "A13-P0321",
+        "B17-D321-002",
+        "B17-D321-078"
       ],
       "auditor_reviewed": true
     },
@@ -22113,8 +23565,11 @@
       "reader_git_blob": "6d30ca24d77775df55c5bec40981459244e2d3fc",
       "final_report": "pages/p0322/final-check.md",
       "verification": "pages/p0322/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D322-002",
+        "B17-D322-048"
+      ],
       "auditor_reviewed": true
     },
     "323": {
@@ -22131,8 +23586,11 @@
       "reader_git_blob": "ac08d80b0fe82b5a80e0b3d7140f7260e9af8afe",
       "final_report": "pages/p0323/final-check.md",
       "verification": "pages/p0323/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D323-002",
+        "B17-D323-055"
+      ],
       "auditor_reviewed": true
     },
     "324": {
@@ -22149,8 +23607,11 @@
       "reader_git_blob": "87f73c0c618c0395ac0d4ab7cf2e59c7b88b2666",
       "final_report": "pages/p0324/final-check.md",
       "verification": "pages/p0324/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D324-002",
+        "B17-D324-072"
+      ],
       "auditor_reviewed": true
     },
     "325": {
@@ -22167,8 +23628,11 @@
       "reader_git_blob": "15d444274a6ddd63432a8c18a50e68dae0e87d25",
       "final_report": "pages/p0325/final-check.md",
       "verification": "pages/p0325/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D325-002",
+        "B17-D325-064"
+      ],
       "auditor_reviewed": true
     },
     "326": {
@@ -22185,8 +23649,10 @@
       "reader_git_blob": "a4d6caf7ed3e2ecf69b7b43f34e38122ceb0edbd",
       "final_report": "pages/p0326/final-check.md",
       "verification": "pages/p0326/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D326-003"
+      ],
       "auditor_reviewed": true
     },
     "327": {
@@ -22203,8 +23669,10 @@
       "reader_git_blob": "3a814559cf3d0db289fe912d055741c252f01c9b",
       "final_report": "pages/p0327/final-check.md",
       "verification": "pages/p0327/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D327-003"
+      ],
       "auditor_reviewed": true
     },
     "328": {
@@ -22222,8 +23690,11 @@
       "final_report": "pages/p0328/final-check.md",
       "verification": "pages/p0328/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D328-002",
+        "B17-D328-066"
+      ]
     },
     "329": {
       "page": 329,
@@ -22240,9 +23711,12 @@
       "final_report": "pages/p0329/final-check.md",
       "verification": "pages/p0329/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A14-P0329"
+        "A14-P0329",
+        "B17-D329-002",
+        "B17-D329-068",
+        "B17-N329-050-01"
       ]
     },
     "330": {
@@ -22260,8 +23734,11 @@
       "final_report": "pages/p0330/final-check.md",
       "verification": "pages/p0330/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D330-003",
+        "B17-D330-065"
+      ]
     },
     "331": {
       "page": 331,
@@ -22278,9 +23755,11 @@
       "final_report": "pages/p0331/final-check.md",
       "verification": "pages/p0331/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A14-P0331"
+        "A14-P0331",
+        "B17-D331-003",
+        "B17-D331-067"
       ]
     },
     "332": {
@@ -22298,8 +23777,11 @@
       "final_report": "pages/p0332/final-check.md",
       "verification": "pages/p0332/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D332-002",
+        "B17-D332-051"
+      ]
     },
     "333": {
       "page": 333,
@@ -22316,8 +23798,11 @@
       "final_report": "pages/p0333/final-check.md",
       "verification": "pages/p0333/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D333-002",
+        "B17-D333-057"
+      ]
     },
     "334": {
       "page": 334,
@@ -22334,8 +23819,11 @@
       "final_report": "pages/p0334/final-check.md",
       "verification": "pages/p0334/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D334-002",
+        "B17-D334-051"
+      ]
     },
     "335": {
       "page": 335,
@@ -22352,8 +23840,11 @@
       "final_report": "pages/p0335/final-check.md",
       "verification": "pages/p0335/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D335-002",
+        "B17-D335-059"
+      ]
     },
     "336": {
       "page": 336,
@@ -22370,8 +23861,10 @@
       "final_report": "pages/p0336/final-check.md",
       "verification": "pages/p0336/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D336-002"
+      ]
     },
     "337": {
       "page": 337,
@@ -22388,8 +23881,10 @@
       "final_report": "pages/p0337/final-check.md",
       "verification": "pages/p0337/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D337-002"
+      ]
     },
     "338": {
       "page": 338,
@@ -22406,8 +23901,11 @@
       "final_report": "pages/p0338/final-check.md",
       "verification": "pages/p0338/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B17-D338-002",
+        "B17-D338-056"
+      ]
     },
     "339": {
       "page": 339,
@@ -22826,6 +24324,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A14 / B16",
+  "latest_batch": "A14 / B17",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
