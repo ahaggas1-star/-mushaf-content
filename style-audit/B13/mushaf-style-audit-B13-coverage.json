@@ -1,0 +1,2154 @@
+{
+  "schema_version": "mushaf-style-audit-B13-v1",
+  "batch_id": "B13",
+  "editorial_role": "وكيل مستقل ٢ — تدقيق نثري/تحريري لا إنتاج ولا نشر",
+  "source": {
+    "repository": "ahaggas1-star/-mushaf-content",
+    "manifest_url": "https://raw.githubusercontent.com/ahaggas1-star/-mushaf-content/8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6/progress/CORPUS-STYLE-AUDIT-v1.json",
+    "manifest_commit": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+    "manifest_git_blob_sha1": "76317a1e17822a722b404a98f95f7af24a85fba4",
+    "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+    "blob_sha1_method": "SHA1(unchanged UTF-8 bytes prefixed by Git blob <byte-length>\\0); recomputed independently for all 40 governing files. SHA1(abc) validated, all 40 compared against pinned manifest and GitHub sha; no Unicode normalization.",
+    "no_main": true,
+    "no_agent_A": true
+  },
+  "scope": {
+    "batch_range": [
+      239,
+      258
+    ],
+    "new_unique_pages": [
+      239,
+      240,
+      241,
+      242,
+      243,
+      244,
+      245,
+      246,
+      247,
+      248,
+      249,
+      250,
+      251,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258
+    ],
+    "prior_unique_pages_count": 242,
+    "prior_unique_page_ranges": [
+      "1–238",
+      "531–532",
+      "603–604"
+    ],
+    "cumulative_unique_page_ranges": [
+      "1–258",
+      "531–532",
+      "603–604"
+    ],
+    "cumulative_unique_coverage": 262,
+    "total_corpus_pages": 604,
+    "remaining_pages": 342,
+    "blocked_pages": [],
+    "no_repeated_prior_pages": true,
+    "human_sharia_approved": false,
+    "published": false
+  },
+  "counts": {
+    "total_new_pages": 20,
+    "new_keep": 1,
+    "new_flag_pages": 19,
+    "new_narrative_flag_pages": 4,
+    "new_narrative_flag_items": 4,
+    "new_display_only_flag_pages": 19,
+    "new_display_only_only_pages": 15,
+    "new_display_only_items": 30,
+    "new_optional_preferences": 0,
+    "new_blocked_pages": 0,
+    "reader_blob_matches": 20,
+    "governing_report_blob_matches": 20,
+    "cumulative_keep_pages": 119,
+    "cumulative_flag_pages": 143,
+    "cumulative_display_only_only_pages": 115,
+    "cumulative_narrative_flag_pages": 28
+  },
+  "pages": [
+    {
+      "id": "B13-P0239",
+      "page": 239,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 31,
+          "verse_end": 37,
+          "verse_range_ar": "٣١–٣٧"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٣١–٣٧",
+      "actual_numbered_verse_sequence": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37
+      ],
+      "numbered_verse_line_count": 7,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0239/reviewed-v2.md",
+      "reader_bytes_utf8": 15186,
+      "reader_git_blob_sha1": "be2d17c5e73f3acc0693455bc8225a480dbab16e",
+      "reader_computed_git_blob_sha1": "be2d17c5e73f3acc0693455bc8225a480dbab16e",
+      "reader_sha1_match": true,
+      "reader_lf_count": 70,
+      "reader_physical_line_count": 70,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 70,
+      "final_report_path": "pages/p0239/final-check.md",
+      "final_report_bytes_utf8": 27663,
+      "final_report_git_blob_sha1": "1015c13e8ed4374860fe08b1245072ad76cfdcbc",
+      "final_report_computed_git_blob_sha1": "1015c13e8ed4374860fe08b1245072ad76cfdcbc",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 151,
+      "final_report_physical_line_count": 151,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 151,
+      "verification_path": "pages/p0239/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D239-002",
+        "B13-D239-070"
+      ],
+      "flag_ids": [
+        "B13-D239-002",
+        "B13-D239-070"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "مدخل مراودة امرأة العزيز وسؤال السجن والحديث مع صاحبي يوسف؛ حافظ على عدم الجزم بنوايا النسوة والامتناع عن ضمان الخروج من كل ابتلاء. في الرأس حالة «مسودة» وفي التذييل رابط سجل تاريخي، وهما طبقة عرض فقط.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0240",
+      "page": 240,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 38,
+          "verse_end": 43,
+          "verse_range_ar": "٣٨–٤٣"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٣٨–٤٣",
+      "actual_numbered_verse_sequence": [
+        38,
+        39,
+        40,
+        41,
+        42,
+        43
+      ],
+      "numbered_verse_line_count": 6,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0240/reviewed-v2.md",
+      "reader_bytes_utf8": 13025,
+      "reader_git_blob_sha1": "cd9e044f58b4af378a472c3cdafc43e59daa8623",
+      "reader_computed_git_blob_sha1": "cd9e044f58b4af378a472c3cdafc43e59daa8623",
+      "reader_sha1_match": true,
+      "reader_lf_count": 58,
+      "reader_physical_line_count": 58,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 58,
+      "final_report_path": "pages/p0240/final-check.md",
+      "final_report_bytes_utf8": 25827,
+      "final_report_git_blob_sha1": "1005daf5ed28642b5f7d2a208cb94915d7968e31",
+      "final_report_computed_git_blob_sha1": "1005daf5ed28642b5f7d2a208cb94915d7968e31",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 144,
+      "final_report_physical_line_count": 144,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 144,
+      "verification_path": "pages/p0240/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D240-002",
+        "B13-D240-058"
+      ],
+      "flag_ids": [
+        "B13-D240-002",
+        "B13-D240-058"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "أكمل يوسف دعوته للتوحيد وتفسير رؤيا صاحبيه ورؤيا الملك، مع فصل نسبة الضمائر بين الله والملك، والتحفظ في طول السجن. بيانات الرأس والتذييل تاريخية لا تُخلط بمسار القارئ.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0241",
+      "page": 241,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 44,
+          "verse_end": 52,
+          "verse_range_ar": "٤٤–٥٢"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٤٤–٥٢",
+      "actual_numbered_verse_sequence": [
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "numbered_verse_line_count": 9,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0241/reviewed-v2.md",
+      "reader_bytes_utf8": 15537,
+      "reader_git_blob_sha1": "81f6232c5a8b39a7258cc9cfc1f13b0edd605d32",
+      "reader_computed_git_blob_sha1": "81f6232c5a8b39a7258cc9cfc1f13b0edd605d32",
+      "reader_sha1_match": true,
+      "reader_lf_count": 76,
+      "reader_physical_line_count": 76,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 76,
+      "final_report_path": "pages/p0241/final-check.md",
+      "final_report_bytes_utf8": 30569,
+      "final_report_git_blob_sha1": "5800123e1090898997c101f32a4f9e659bb36341",
+      "final_report_computed_git_blob_sha1": "5800123e1090898997c101f32a4f9e659bb36341",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 159,
+      "final_report_physical_line_count": 159,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 159,
+      "verification_path": "pages/p0241/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D241-076"
+      ],
+      "flag_ids": [
+        "B13-D241-076"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "التأويل وتدبير سنوات الرخاء والشدة وبراءة يوسف ومَن صاحب قول ١٢:٥٢: فُصِل رأي السعدي عن رأي الطبري دون حذف أي وجه. تذييل حالة المسودة/الرابط عرض مشروط فحسب.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0242",
+      "page": 242,
+      "origin": "restyled",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 53,
+          "verse_end": 63,
+          "verse_range_ar": "٥٣–٦٣"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٥٣–٦٣",
+      "actual_numbered_verse_sequence": [
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63
+      ],
+      "numbered_verse_line_count": 11,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0242/style-reviewed-v2.md",
+      "reader_bytes_utf8": 12805,
+      "reader_git_blob_sha1": "3b2400ba10e6ff70b449505fb405797663afe031",
+      "reader_computed_git_blob_sha1": "3b2400ba10e6ff70b449505fb405797663afe031",
+      "reader_sha1_match": true,
+      "reader_lf_count": 65,
+      "reader_physical_line_count": 66,
+      "reader_has_terminal_lf": false,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 66,
+      "final_report_path": "pages/p0242/style-final-check.md",
+      "final_report_bytes_utf8": 22270,
+      "final_report_git_blob_sha1": "e6132bdccd7d69e7a61a4202840167a82b7b1a2a",
+      "final_report_computed_git_blob_sha1": "e6132bdccd7d69e7a61a4202840167a82b7b1a2a",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 127,
+      "final_report_physical_line_count": 127,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 127,
+      "verification_path": "pages/p0242/style-verification-v2.md",
+      "verification_version_governing": "style-verification-v2",
+      "verification_sha1_match": true,
+      "historical_additional_records": [
+        {
+          "path": "pages/p0242/sources-v1.md",
+          "bytes": 9477,
+          "git_blob": "23f20136dd66ba24c721d6d498da2de84fbfe6a2",
+          "LF": 34,
+          "terminal_LF": false,
+          "read_EOF": true
+        },
+        {
+          "path": "pages/p0242/verification-v2.md",
+          "bytes": 14030,
+          "git_blob": "23bf9392ae7d0a64a82a1142ee735cd6e806c6a1",
+          "LF": 49,
+          "terminal_LF": false,
+          "read_EOF": true
+        }
+      ],
+      "decision": "Keep",
+      "narrative_flag_ids": [],
+      "display_only_ids": [],
+      "flag_ids": [],
+      "optional_preference_ids": [],
+      "editorial_rationale": "استثناء restyled مبكر؛ الصياغة السعودية البيضاء طبيعية، والخلاف في المتكلم ١٢:٥٣ وطلب الولاية متوازن؛ تظل علامة الربع في H242-Q01 للتوثيق والمقابلة المطبوعة، والقارئ لا ينتهي بـLF كما هو أصلًا، ولا يحمل تذييلًا إداريًا.",
+      "status": "KEEP",
+      "blocked": false,
+      "verification_bytes_utf8": 59199,
+      "verification_git_blob_sha1": "3b2e9bdc99c8bd0da4eab82d6dbc2d7485fe80c4",
+      "verification_lf_count": 427,
+      "verification_has_terminal_lf": true,
+      "verification_read_to_eof": true
+    },
+    {
+      "id": "B13-P0243",
+      "page": 243,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 64,
+          "verse_end": 69,
+          "verse_range_ar": "٦٤–٦٩"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٦٤–٦٩",
+      "actual_numbered_verse_sequence": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "numbered_verse_line_count": 6,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0243/reviewed-v2.md",
+      "reader_bytes_utf8": 13856,
+      "reader_git_blob_sha1": "1776a9bd07c962385ad89ce0749d23e8a9f86380",
+      "reader_computed_git_blob_sha1": "1776a9bd07c962385ad89ce0749d23e8a9f86380",
+      "reader_sha1_match": true,
+      "reader_lf_count": 66,
+      "reader_physical_line_count": 66,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 66,
+      "final_report_path": "pages/p0243/final-check.md",
+      "final_report_bytes_utf8": 29073,
+      "final_report_git_blob_sha1": "b2142792d715433a83d0c2a5daa51f6a10dac8f7",
+      "final_report_computed_git_blob_sha1": "b2142792d715433a83d0c2a5daa51f6a10dac8f7",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 156,
+      "final_report_physical_line_count": 156,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 156,
+      "verification_path": "pages/p0243/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D243-066"
+      ],
+      "flag_ids": [
+        "B13-D243-066"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "رد يعقوب على طلب إخوة يوسف عهدًا واحتياطه من العين، مع تفريق ما ثبت من النص عن أقوال المفسرين وتعليق عدم الجزم بتفاصيل الغيب. تذييل رابط التاريخ منفصل إن عُرض.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0244",
+      "page": 244,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 70,
+          "verse_end": 78,
+          "verse_range_ar": "٧٠–٧٨"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٧٠–٧٨",
+      "actual_numbered_verse_sequence": [
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78
+      ],
+      "numbered_verse_line_count": 9,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0244/reviewed-v2.md",
+      "reader_bytes_utf8": 12351,
+      "reader_git_blob_sha1": "57db2b6972ee2745336fcccf7e372267b6fde36e",
+      "reader_computed_git_blob_sha1": "57db2b6972ee2745336fcccf7e372267b6fde36e",
+      "reader_sha1_match": true,
+      "reader_lf_count": 66,
+      "reader_physical_line_count": 66,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 66,
+      "final_report_path": "pages/p0244/final-check.md",
+      "final_report_bytes_utf8": 21186,
+      "final_report_git_blob_sha1": "6d0da1f9fd5691e2268e30b6a6ca5d04146898e6",
+      "final_report_computed_git_blob_sha1": "6d0da1f9fd5691e2268e30b6a6ca5d04146898e6",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 131,
+      "final_report_physical_line_count": 131,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 131,
+      "verification_path": "pages/p0244/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D244-002",
+        "B13-D244-066"
+      ],
+      "flag_ids": [
+        "B13-D244-002",
+        "B13-D244-066"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "الصواع وقول المؤذن وحكم الإخوة والقرينة والاتهام: لا تُجعل القصة ترخيصًا للخداع أو الحبس، ولا تُثبت سرقة أخ يوسف؛ تذييلات حالة الكاتب في الرأس والأسفل تاريخية.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0245",
+      "page": 245,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 79,
+          "verse_end": 86,
+          "verse_range_ar": "٧٩–٨٦"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٧٩–٨٦",
+      "actual_numbered_verse_sequence": [
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86
+      ],
+      "numbered_verse_line_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0245/reviewed-v2.md",
+      "reader_bytes_utf8": 13307,
+      "reader_git_blob_sha1": "06865b82a860981f86b8e229e5101d6881ee2b2b",
+      "reader_computed_git_blob_sha1": "06865b82a860981f86b8e229e5101d6881ee2b2b",
+      "reader_sha1_match": true,
+      "reader_lf_count": 72,
+      "reader_physical_line_count": 72,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 72,
+      "final_report_path": "pages/p0245/final-check.md",
+      "final_report_bytes_utf8": 25633,
+      "final_report_git_blob_sha1": "9492b8173eaa88009f65d1fef378a513c9082880",
+      "final_report_computed_git_blob_sha1": "9492b8173eaa88009f65d1fef378a513c9082880",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 148,
+      "final_report_physical_line_count": 148,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 148,
+      "verification_path": "pages/p0245/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D245-002",
+        "B13-D245-072"
+      ],
+      "flag_ids": [
+        "B13-D245-002",
+        "B13-D245-072"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "رفض أخذ بريء بدل آخر، وسلسلة مسؤولية الإخوة، وحزن يعقوب وصبره؛ الاستشهاد بالحديث النبوي عن دموع النبي مستقل عن حادثة يعقوب. التذييل والرأس إدارة تاريخية.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0246",
+      "page": 246,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 87,
+          "verse_end": 95,
+          "verse_range_ar": "٨٧–٩٥"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٨٧–٩٥",
+      "actual_numbered_verse_sequence": [
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95
+      ],
+      "numbered_verse_line_count": 9,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0246/reviewed-v2.md",
+      "reader_bytes_utf8": 14720,
+      "reader_git_blob_sha1": "f0148fb2e828a23795415704c3154eacf43f211a",
+      "reader_computed_git_blob_sha1": "f0148fb2e828a23795415704c3154eacf43f211a",
+      "reader_sha1_match": true,
+      "reader_lf_count": 73,
+      "reader_physical_line_count": 73,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 73,
+      "final_report_path": "pages/p0246/final-check.md",
+      "final_report_bytes_utf8": 27903,
+      "final_report_git_blob_sha1": "f54cd89d90c1795a1c7cfce5d3afd73c7e0bdd7f",
+      "final_report_computed_git_blob_sha1": "f54cd89d90c1795a1c7cfce5d3afd73c7e0bdd7f",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 164,
+      "final_report_physical_line_count": 164,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 164,
+      "verification_path": "pages/p0246/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D246-003",
+        "B13-D246-073"
+      ],
+      "flag_ids": [
+        "B13-D246-003",
+        "B13-D246-073"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "النهي عن اليأس من روح الله، وضيق الإخوة وعفو يوسف والقميص؛ لا مرض يُشخّص من القصة ولا ضمان علاجي بقطعة قماش. الرأس/التذييل يحملان مرحلة كتابة قديمة فقط.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0247",
+      "page": 247,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 96,
+          "verse_end": 103,
+          "verse_range_ar": "٩٦–١٠٣"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ٩٦–١٠٣",
+      "actual_numbered_verse_sequence": [
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "numbered_verse_line_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0247/reviewed-v2.md",
+      "reader_bytes_utf8": 15340,
+      "reader_git_blob_sha1": "8d9c6d5a345e0512d7cc6ebab0d152ce3b6277cc",
+      "reader_computed_git_blob_sha1": "8d9c6d5a345e0512d7cc6ebab0d152ce3b6277cc",
+      "reader_sha1_match": true,
+      "reader_lf_count": 71,
+      "reader_physical_line_count": 71,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 71,
+      "final_report_path": "pages/p0247/final-check.md",
+      "final_report_bytes_utf8": 27602,
+      "final_report_git_blob_sha1": "9ab75909ccc9610b55fb98ec635f62e84f7e97bc",
+      "final_report_computed_git_blob_sha1": "9ab75909ccc9610b55fb98ec635f62e84f7e97bc",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 146,
+      "final_report_physical_line_count": 146,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 146,
+      "verification_path": "pages/p0247/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D247-003",
+        "B13-D247-071"
+      ],
+      "flag_ids": [
+        "B13-D247-003",
+        "B13-D247-071"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "اجتماع يعقوب ويوسف والرؤيا والسجود تحية في شريعتهم لا إباحة سجود اليوم، مع حفظ الأثر ودرجة النقل. metadata التاريخية منفصلة.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0248",
+      "page": 248,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "يوسف",
+          "surah_number": 12,
+          "verse_start": 104,
+          "verse_end": 111,
+          "verse_range_ar": "١٠٤–١١١"
+        }
+      ],
+      "verse_span": "يوسف (١٢) ١٠٤–١١١",
+      "actual_numbered_verse_sequence": [
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111
+      ],
+      "numbered_verse_line_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0248/reviewed-v2.md",
+      "reader_bytes_utf8": 15636,
+      "reader_git_blob_sha1": "82d36a31b6a708c7c9b6275213e1e2b4f1a81add",
+      "reader_computed_git_blob_sha1": "82d36a31b6a708c7c9b6275213e1e2b4f1a81add",
+      "reader_sha1_match": true,
+      "reader_lf_count": 74,
+      "reader_physical_line_count": 74,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 74,
+      "final_report_path": "pages/p0248/final-check.md",
+      "final_report_bytes_utf8": 31816,
+      "final_report_git_blob_sha1": "dbe58e88cc6a934d78328e980d2a260d2a1c87f5",
+      "final_report_computed_git_blob_sha1": "dbe58e88cc6a934d78328e980d2a260d2a1c87f5",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 195,
+      "final_report_physical_line_count": 195,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 195,
+      "verification_path": "pages/p0248/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [
+        "B13-N248-060"
+      ],
+      "display_only_ids": [
+        "B13-D248-002",
+        "B13-D248-074"
+      ],
+      "flag_ids": [
+        "B13-N248-060",
+        "B13-D248-002",
+        "B13-D248-074"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "خاتمة يوسف: الأجر والعبرة والبعث وقراءة «كُذِبُوا۟» عند التفسير؛ حافظ على خبر عائشة والبينة، وارفع فقط صياغة «متننا/العرض المتصل» عن شرح القارئ. يحتفظ الرأس والتذييل بتاريخ المسودة في طبقة أخرى.",
+      "status": "FLAG_NARRATIVE_AND_DISPLAY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0249",
+      "page": 249,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 1,
+          "verse_end": 5,
+          "verse_range_ar": "١–٥"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ١–٥",
+      "actual_numbered_verse_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numbered_verse_line_count": 5,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": true,
+      "unnumbered_basmala_format": "quoted_standalone_line",
+      "reader_path": "pages/p0249/reviewed-v2.md",
+      "reader_bytes_utf8": 13589,
+      "reader_git_blob_sha1": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+      "reader_computed_git_blob_sha1": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+      "reader_sha1_match": true,
+      "reader_lf_count": 66,
+      "reader_physical_line_count": 66,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 66,
+      "final_report_path": "pages/p0249/final-check.md",
+      "final_report_bytes_utf8": 32281,
+      "final_report_git_blob_sha1": "bd13a5f854d6723cabc508cee9208a48af7d25fd",
+      "final_report_computed_git_blob_sha1": "bd13a5f854d6723cabc508cee9208a48af7d25fd",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 199,
+      "final_report_physical_line_count": 199,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 199,
+      "verification_path": "pages/p0249/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [
+        "B13-N249-014"
+      ],
+      "display_only_ids": [
+        "B13-D249-002",
+        "B13-D249-066"
+      ],
+      "flag_ids": [
+        "B13-N249-014",
+        "B13-D249-002",
+        "B13-D249-066"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "بداية الرعد، خلاف مكيّتها، الاستواء والزوجين والصنوان دون تحميل النص نظريات علمية؛ الجملة عن استخراج شاهد البسملة عمل توثيقي يجب ألا يحجب بيان أنها مستقلة. الرأس/التذييل تاريخيان.",
+      "status": "FLAG_NARRATIVE_AND_DISPLAY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0250",
+      "page": 250,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 6,
+          "verse_end": 13,
+          "verse_range_ar": "٦–١٣"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ٦–١٣",
+      "actual_numbered_verse_sequence": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "numbered_verse_line_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0250/reviewed-v2.md",
+      "reader_bytes_utf8": 15270,
+      "reader_git_blob_sha1": "6967940fce179a158b6e9f0ea7fcd7da381aa8e5",
+      "reader_computed_git_blob_sha1": "6967940fce179a158b6e9f0ea7fcd7da381aa8e5",
+      "reader_sha1_match": true,
+      "reader_lf_count": 73,
+      "reader_physical_line_count": 73,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 73,
+      "final_report_path": "pages/p0250/final-check.md",
+      "final_report_bytes_utf8": 24365,
+      "final_report_git_blob_sha1": "d175850acdd5328d41cde798095a7e942662f929",
+      "final_report_computed_git_blob_sha1": "d175850acdd5328d41cde798095a7e942662f929",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 117,
+      "final_report_physical_line_count": 117,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 117,
+      "verification_path": "pages/p0250/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D250-003"
+      ],
+      "flag_ids": [
+        "B13-D250-003"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "المثلات ومغفرة الله وعلمه بالأرحام والملائكة والرعد؛ خلاف تعيين الهادي والتأويل في ١٣:١١ محفوظ ولا يتم تشخيص مصائب معاصرة. الرأس يحتوي حالة إصدار قديمة.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0251",
+      "page": 251,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 14,
+          "verse_end": 18,
+          "verse_range_ar": "١٤–١٨"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ١٤–١٨",
+      "actual_numbered_verse_sequence": [
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbered_verse_line_count": 5,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0251/reviewed-v2.md",
+      "reader_bytes_utf8": 15377,
+      "reader_git_blob_sha1": "9bb94bcb97d6e88be2f9491534414b246e22285a",
+      "reader_computed_git_blob_sha1": "9bb94bcb97d6e88be2f9491534414b246e22285a",
+      "reader_sha1_match": true,
+      "reader_lf_count": 65,
+      "reader_physical_line_count": 65,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 65,
+      "final_report_path": "pages/p0251/final-check.md",
+      "final_report_bytes_utf8": 24827,
+      "final_report_git_blob_sha1": "bb7f7a2f47c867c467f9a9a77329a45cfa1880e0",
+      "final_report_computed_git_blob_sha1": "bb7f7a2f47c867c467f9a9a77329a45cfa1880e0",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 118,
+      "final_report_physical_line_count": 118,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 118,
+      "verification_path": "pages/p0251/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [
+        "B13-N251-025"
+      ],
+      "display_only_ids": [
+        "B13-D251-003"
+      ],
+      "flag_ids": [
+        "B13-N251-025",
+        "B13-D251-003"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "التوحيد ومثل الساقي وسجدة ١٣:١٥ ومثل الماء والمعدن، مع صيانة تعبير السجود عن الفتوى؛ فائدة توضيح موضع ۩ محفوظة، وتعابير «أثبتنا/تحقيق مستقل» موضعية. بيانات الرأس تاريخية.",
+      "status": "FLAG_NARRATIVE_AND_DISPLAY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0252",
+      "page": 252,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 19,
+          "verse_end": 28,
+          "verse_range_ar": "١٩–٢٨"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ١٩–٢٨",
+      "actual_numbered_verse_sequence": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      "numbered_verse_line_count": 10,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0252/reviewed-v2.md",
+      "reader_bytes_utf8": 18234,
+      "reader_git_blob_sha1": "840276fa90c7f14452a64c17205e1eccfdaa31b6",
+      "reader_computed_git_blob_sha1": "840276fa90c7f14452a64c17205e1eccfdaa31b6",
+      "reader_sha1_match": true,
+      "reader_lf_count": 82,
+      "reader_physical_line_count": 82,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 82,
+      "final_report_path": "pages/p0252/final-check.md",
+      "final_report_bytes_utf8": 29267,
+      "final_report_git_blob_sha1": "e84a6d503a2065b0c0cd1f0fc02fd2cfc33db733",
+      "final_report_computed_git_blob_sha1": "e84a6d503a2065b0c0cd1f0fc02fd2cfc33db733",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 182,
+      "final_report_physical_line_count": 182,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 182,
+      "verification_path": "pages/p0252/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D252-082"
+      ],
+      "flag_ids": [
+        "B13-D252-082"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "الوفاء بالعهد وصلة الأقارب والخشية والصبر والطمأنينة؛ الفصل بين الطمأنينة الإيمانية والضيق النفسي وعدم التشخيص. التذييل السابق تاريخ إنتاج بلا أثر على المحتوى.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0253",
+      "page": 253,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 29,
+          "verse_end": 34,
+          "verse_range_ar": "٢٩–٣٤"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ٢٩–٣٤",
+      "actual_numbered_verse_sequence": [
+        29,
+        30,
+        31,
+        32,
+        33,
+        34
+      ],
+      "numbered_verse_line_count": 6,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0253/reviewed-v2.md",
+      "reader_bytes_utf8": 14476,
+      "reader_git_blob_sha1": "c63912f9473f251f06ed51cde97a498501f97e41",
+      "reader_computed_git_blob_sha1": "c63912f9473f251f06ed51cde97a498501f97e41",
+      "reader_sha1_match": true,
+      "reader_lf_count": 66,
+      "reader_physical_line_count": 66,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 66,
+      "final_report_path": "pages/p0253/final-check.md",
+      "final_report_bytes_utf8": 21932,
+      "final_report_git_blob_sha1": "05a750c5481a0212118cae3f708b6740e2fa9981",
+      "final_report_computed_git_blob_sha1": "05a750c5481a0212118cae3f708b6740e2fa9981",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 135,
+      "final_report_physical_line_count": 135,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 135,
+      "verification_path": "pages/p0253/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D253-066"
+      ],
+      "flag_ids": [
+        "B13-D253-066"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "خير «طوبى» وشاهد الشجرة من الحديث دون جعله لفظ حديث البخاري، وحدود البيان والوحي والنذر؛ تذييل حالة مسودة قديمة فقط ولا حاجة لتعسفٍ في مرادفات الشرح.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0254",
+      "page": 254,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 35,
+          "verse_end": 42,
+          "verse_range_ar": "٣٥–٤٢"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ٣٥–٤٢",
+      "actual_numbered_verse_sequence": [
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "numbered_verse_line_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0254/reviewed-v2.md",
+      "reader_bytes_utf8": 16720,
+      "reader_git_blob_sha1": "6a099d72d73324e41bbc96e1509f0461043d3097",
+      "reader_computed_git_blob_sha1": "6a099d72d73324e41bbc96e1509f0461043d3097",
+      "reader_sha1_match": true,
+      "reader_lf_count": 76,
+      "reader_physical_line_count": 76,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 76,
+      "final_report_path": "pages/p0254/final-check.md",
+      "final_report_bytes_utf8": 34596,
+      "final_report_git_blob_sha1": "6433f52e94ad9b31ea8e6c32bc9ac30c4031eb10",
+      "final_report_computed_git_blob_sha1": "6433f52e94ad9b31ea8e6c32bc9ac30c4031eb10",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 189,
+      "final_report_physical_line_count": 189,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 189,
+      "verification_path": "pages/p0254/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D254-002",
+        "B13-D254-076"
+      ],
+      "flag_ids": [
+        "B13-D254-002",
+        "B13-D254-076"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "ختام الرعد: الجنة والمحو والإثبات وأمّ الكتاب، مع حفظ اختلاف النسخ والأقدار وإثبات أن علم الله لا يتبدل؛ لا تنزيل للآيات على حدود دول أو بلاء شخص. رأس وتذييل تاريخي.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0255",
+      "page": 255,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "الرعد",
+          "surah_number": 13,
+          "verse_start": 43,
+          "verse_end": 43,
+          "verse_range_ar": "٤٣–٤٣"
+        },
+        {
+          "name": "إبراهيم",
+          "surah_number": 14,
+          "verse_start": 1,
+          "verse_end": 5,
+          "verse_range_ar": "١–٥"
+        }
+      ],
+      "verse_span": "الرعد (١٣) ٤٣–٤٣، ثم إبراهيم (١٤) ١–٥",
+      "actual_numbered_verse_sequence": [
+        43,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "numbered_verse_line_count": 6,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": true,
+      "unnumbered_basmala_format": "bare_standalone_line",
+      "reader_path": "pages/p0255/reviewed-v2.md",
+      "reader_bytes_utf8": 12466,
+      "reader_git_blob_sha1": "413ecf05e3273aae3b1113a0c262b02b6804d6f0",
+      "reader_computed_git_blob_sha1": "413ecf05e3273aae3b1113a0c262b02b6804d6f0",
+      "reader_sha1_match": true,
+      "reader_lf_count": 56,
+      "reader_physical_line_count": 56,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 56,
+      "final_report_path": "pages/p0255/final-check.md",
+      "final_report_bytes_utf8": 28168,
+      "final_report_git_blob_sha1": "9ab0d9e444e9d57c7304fad14cc517504c8ab1bc",
+      "final_report_computed_git_blob_sha1": "9ab0d9e444e9d57c7304fad14cc517504c8ab1bc",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 166,
+      "final_report_physical_line_count": 166,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 166,
+      "verification_path": "pages/p0255/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D255-002",
+        "B13-D255-056"
+      ],
+      "flag_ids": [
+        "B13-D255-002",
+        "B13-D255-056"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "صفحة انتقال مشتركة: الرعد ١٣:٤٣ ثم إبراهيم ١٤:١–٥ وبسملة مستقلة؛ كل علم واسم سورة ونطاق يظل ظاهرًا، والبيانات الإدارية تعزل في العرض فقط ولا يختلط نطاق الرواية بالدليل.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0256",
+      "page": 256,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "إبراهيم",
+          "surah_number": 14,
+          "verse_start": 6,
+          "verse_end": 10,
+          "verse_range_ar": "٦–١٠"
+        }
+      ],
+      "verse_span": "إبراهيم (١٤) ٦–١٠",
+      "actual_numbered_verse_sequence": [
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbered_verse_line_count": 5,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0256/reviewed-v2.md",
+      "reader_bytes_utf8": 14202,
+      "reader_git_blob_sha1": "81153ca10cb82e48c9ddab1bad8d173275e6a589",
+      "reader_computed_git_blob_sha1": "81153ca10cb82e48c9ddab1bad8d173275e6a589",
+      "reader_sha1_match": true,
+      "reader_lf_count": 58,
+      "reader_physical_line_count": 58,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 58,
+      "final_report_path": "pages/p0256/final-check.md",
+      "final_report_bytes_utf8": 21355,
+      "final_report_git_blob_sha1": "0869e9cb6b074186ecdc078c6a9c22cd2e0a988a",
+      "final_report_computed_git_blob_sha1": "0869e9cb6b074186ecdc078c6a9c22cd2e0a988a",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 120,
+      "final_report_physical_line_count": 120,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 120,
+      "verification_path": "pages/p0256/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [
+        "B13-N256-032"
+      ],
+      "display_only_ids": [
+        "B13-D256-058"
+      ],
+      "flag_ids": [
+        "B13-N256-032",
+        "B13-D256-058"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "موسى يذكر نعم الله ووعد الشكر وغنى الله المطلق؛ لا ضمان مادي بزيادة الراتب ولا إهمال البلاء، وذكر صحيح مسلم ٢٥٧٧ محفوظ. يُقترح تغيير ذيل الجملة الإجرائية فقط؛ التذييل تاريخي.",
+      "status": "FLAG_NARRATIVE_AND_DISPLAY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0257",
+      "page": 257,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "إبراهيم",
+          "surah_number": 14,
+          "verse_start": 11,
+          "verse_end": 18,
+          "verse_range_ar": "١١–١٨"
+        }
+      ],
+      "verse_span": "إبراهيم (١٤) ١١–١٨",
+      "actual_numbered_verse_sequence": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbered_verse_line_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0257/reviewed-v2.md",
+      "reader_bytes_utf8": 12837,
+      "reader_git_blob_sha1": "b279d9f8a990d3b6cdab600d89c54904ccb1683c",
+      "reader_computed_git_blob_sha1": "b279d9f8a990d3b6cdab600d89c54904ccb1683c",
+      "reader_sha1_match": true,
+      "reader_lf_count": 62,
+      "reader_physical_line_count": 62,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 62,
+      "final_report_path": "pages/p0257/final-check.md",
+      "final_report_bytes_utf8": 21354,
+      "final_report_git_blob_sha1": "e4d02e3d442a989cd692c204af09ad39206081aa",
+      "final_report_computed_git_blob_sha1": "e4d02e3d442a989cd692c204af09ad39206081aa",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 126,
+      "final_report_physical_line_count": 126,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 126,
+      "verification_path": "pages/p0257/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D257-062"
+      ],
+      "flag_ids": [
+        "B13-D257-062"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "بشرية الرسل وتهديد الإخراج والتوكل والمثل الرماد: رفض تنزيل إهلاك أمم على نزاعات الحاضر، وعدم تشخيص مآل شخص؛ تذييل مسودة فقط.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    },
+    {
+      "id": "B13-P0258",
+      "page": 258,
+      "origin": "forward",
+      "surahs": [
+        {
+          "name": "إبراهيم",
+          "surah_number": 14,
+          "verse_start": 19,
+          "verse_end": 24,
+          "verse_range_ar": "١٩–٢٤"
+        }
+      ],
+      "verse_span": "إبراهيم (١٤) ١٩–٢٤",
+      "actual_numbered_verse_sequence": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "numbered_verse_line_count": 6,
+      "numbered_verse_sequence_matches_reader": true,
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_basmala_format": "none",
+      "reader_path": "pages/p0258/reviewed-v2.md",
+      "reader_bytes_utf8": 17142,
+      "reader_git_blob_sha1": "cca3783f97f9b2e151e8cf96f9a1e2e297035c84",
+      "reader_computed_git_blob_sha1": "cca3783f97f9b2e151e8cf96f9a1e2e297035c84",
+      "reader_sha1_match": true,
+      "reader_lf_count": 72,
+      "reader_physical_line_count": 72,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "reader_last_line_number": 72,
+      "final_report_path": "pages/p0258/final-check.md",
+      "final_report_bytes_utf8": 27182,
+      "final_report_git_blob_sha1": "c3bf80d7ceb785bc588c625a18418b99d9ec4574",
+      "final_report_computed_git_blob_sha1": "c3bf80d7ceb785bc588c625a18418b99d9ec4574",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 156,
+      "final_report_physical_line_count": 156,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_last_line_number": 156,
+      "verification_path": "pages/p0258/verification-v2.md",
+      "verification_version_governing": "verification-v2",
+      "verification_sha1_match": null,
+      "historical_additional_records": [],
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B13-D258-002",
+        "B13-D258-072"
+      ],
+      "flag_ids": [
+        "B13-D258-002",
+        "B13-D258-072"
+      ],
+      "optional_preference_ids": [],
+      "editorial_rationale": "الخلق بالحق وحوار التابع والمتبوع وخطبة إبليس وحدود مسؤولية ضحية الخداع ومثل الكلمة الطيبة، مع ربط نهاية الصفحة ببقية المثل دون إدخال آية ٢٥؛ رأس وتذييل تاريخيان.",
+      "status": "FLAG_DISPLAY_ONLY",
+      "blocked": false
+    }
+  ],
+  "narrative_flags": [
+    {
+      "id": "B13-N248-060",
+      "page": 248,
+      "line": 60,
+      "surah_verse_context": "يوسف (١٢): الآية ١١٠؛ توثيق القراءات بعد ذكر تفسير عائشة",
+      "title": "لغة قاعدة النص المتصل داخل شرح القراءات",
+      "severity": "editorial_required_for_clean_reader_prose",
+      "old_exact": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى. ثم قال الله ﴿جَآءَهُمْ نَصْرُنَا فَنُجِّىَ مَن نَّشَآءُ﴾؛ في سياق الأمم الماضية نجّى الله رسله وأتباعهم، ووقع بأسه بالمجرمين. هذا وعد حق في خبره، لكنه لا يجعلنا نتوقع موعدًا معينًا لفرج شخص اليوم أو نُعيّن عقوبة على جماعة معاصرة.",
+      "replace_old_span": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى.",
+      "replace_new_span": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة.",
+      "new_proposed_full_line": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة. ثم قال الله ﴿جَآءَهُمْ نَصْرُنَا فَنُجِّىَ مَن نَّشَآءُ﴾؛ في سياق الأمم الماضية نجّى الله رسله وأتباعهم، ووقع بأسه بالمجرمين. هذا وعد حق في خبره، لكنه لا يجعلنا نتوقع موعدًا معينًا لفرج شخص اليوم أو نُعيّن عقوبة على جماعة معاصرة.",
+      "reason": "شرح اختلاف القراءات مهم وملزم للأمانة، لكن عبارة «في متننا» و«العرض المتصل» تخرج القارئ من المعنى إلى إجراءات إدارة النص؛ يُستبدل فقط التقديم الإجرائي بعبارة قارئية، لا يتغير أي نص مقتبس.",
+      "meaning_and_evidence_impact": "يبقى نص يوسف ١٢:١١٠ الحاكم بكامل وقفه وضبطه خارج أي إحلال؛ يبقى تفسير عائشة في البخاري ٤٦٩٥ والقولان في الضمير، ورفض تعيين فرج أو عقوبة معاصرة؛ لا يعاد تحقيق القراءة ولا تزكية فرضية غير ثابتة.",
+      "reader_only_proposal": true,
+      "applied": false
+    },
+    {
+      "id": "B13-N249-014",
+      "page": 249,
+      "line": 14,
+      "surah_verse_context": "الرعد (١٣): بسملة افتتاح مستقلة قبل الآية ١ (بلا رقم آية)",
+      "title": "إحالة لإخفاق استخراج البسملة في أداة خارجية",
+      "severity": "editorial_required_for_clean_reader_prose",
+      "old_exact": "هذه بسملة افتتاح الرعد، مستقلة **غير مرقمة** قبل الآية الأولى. نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه. ما فيها ربع ولا سجدة، ولا نعدّها آية زائدة من آيات الصفحة الخمس.",
+      "replace_old_span": "نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه. ",
+      "replace_new_span": "",
+      "new_proposed_full_line": "هذه بسملة افتتاح الرعد، مستقلة **غير مرقمة** قبل الآية الأولى. ما فيها ربع ولا سجدة، ولا نعدّها آية زائدة من آيات الصفحة الخمس.",
+      "reason": "الجملة تتحدث عن مسار استخراج شاهد النص والمشكلة التي واجهته؛ هذا تحقق مصدري محله verification وليس شرحًا لمعنى البسملة، فيظهر كأن القارئ يقرأ محضر فحص.",
+      "meaning_and_evidence_impact": "يبقى نص البسملة العربي غير المرقم في سطره مستقلًا، ويبقى وصف أنها افتتاح الرعد وليست من خمس آيات أو ربعًا أو سجدة؛ تفاصيل شاهد Quran.com لا تُحذف من التقرير التاريخي ولا من سجل المصادر.",
+      "reader_only_proposal": true,
+      "applied": false
+    },
+    {
+      "id": "B13-N251-025",
+      "page": 251,
+      "line": 25,
+      "surah_verse_context": "الرعد (١٣): الآية ١٥؛ سجدة التلاوة ۩ قبل رقم الآية",
+      "title": "صيغة «أثبتنا العلامة» و«تحقيق مستقل» خطاب إنتاجي",
+      "severity": "editorial_required_for_clean_reader_prose",
+      "old_exact": "وعند نهاية الآية علامة سجدة التلاوة كما تظهر في المصحف. أثبتنا العلامة داخل الآية قبل رقمها؛ أما تفاصيل أحكام سجود التلاوة للمكلّفين ومواضع الخلاف الفقهي، فلها تحقيق مستقل، وليست هي موضوع هذه الفقرة. هنا المقصود أن تتأمل خضوع الخلق كله لربه.",
+      "replace_old_span": "أثبتنا العلامة داخل الآية قبل رقمها؛ أما تفاصيل أحكام سجود التلاوة للمكلّفين ومواضع الخلاف الفقهي، فلها تحقيق مستقل، وليست هي موضوع هذه الفقرة.",
+      "replace_new_span": "موضعها هنا قبل رقم الآية، أما أحكام سجود التلاوة للمكلّفين والخلاف الفقهي فيها فلها تفصيل عند أهل العلم، وليست موضوع هذه الفقرة.",
+      "new_proposed_full_line": "وعند نهاية الآية علامة سجدة التلاوة كما تظهر في المصحف. موضعها هنا قبل رقم الآية، أما أحكام سجود التلاوة للمكلّفين والخلاف الفقهي فيها فلها تفصيل عند أهل العلم، وليست موضوع هذه الفقرة. هنا المقصود أن تتأمل خضوع الخلق كله لربه.",
+      "reason": "ذكر موضع علامة السجدة مفيد، لكن «أثبتنا» و«تحقيق مستقل» توصيف لعملية الفحص لا يخاطب القارئ في معنى السجود؛ التعديل محصور في الجملة الثانية.",
+      "meaning_and_evidence_impact": "يحفظ علامة ۩ حرفيًا وموقعها داخل قوس الآية، ويفصل بيان خضوع جميع الخلق عن فتوى تطبيقية في سجود التلاوة؛ لا تغيير لأي لفظ من الرعد ١٣:١٥ أو حديث.",
+      "reader_only_proposal": true,
+      "applied": false
+    },
+    {
+      "id": "B13-N256-032",
+      "page": 256,
+      "line": 32,
+      "surah_verse_context": "إبراهيم (١٤): الآية ٨ مع شاهد حديث قدسي من مسلم ٢٥٧٧",
+      "title": "تعليق الكاتب بصيغة «لم أجعل» وإحالة داخلية للسجل",
+      "severity": "editorial_required_for_clean_reader_prose",
+      "old_exact": "ولا تنتهي الرواية بصورة الإبرة؛ ففي خاتمتها يبيّن الله أن أعمال العباد تُحصى ثم يوفَّون جزاءها، فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومن إلا نفسه. انتبه للصلة بالآية: الله غني عن عملنا، ومع ذلك يحفظه ويحاسبنا عليه بالعدل. لم أجعل هذه الجمل جزءًا من آية إبراهيم، بل هي شاهد حديثي مستقل بلفظه ومعناه، ومصدره المباشر مبيّن في سجل التحقيق.",
+      "replace_old_span": "لم أجعل هذه الجمل جزءًا من آية إبراهيم، بل هي شاهد حديثي مستقل بلفظه ومعناه، ومصدره المباشر مبيّن في سجل التحقيق.",
+      "replace_new_span": "وهذه الجمل من الحديث القدسي الذي رواه مسلم (٢٥٧٧)، وليست من نص آية إبراهيم؛ وهي شاهد مستقل على غنى الله وعدله.",
+      "new_proposed_full_line": "ولا تنتهي الرواية بصورة الإبرة؛ ففي خاتمتها يبيّن الله أن أعمال العباد تُحصى ثم يوفَّون جزاءها، فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومن إلا نفسه. انتبه للصلة بالآية: الله غني عن عملنا، ومع ذلك يحفظه ويحاسبنا عليه بالعدل. وهذه الجمل من الحديث القدسي الذي رواه مسلم (٢٥٧٧)، وليست من نص آية إبراهيم؛ وهي شاهد مستقل على غنى الله وعدله.",
+      "reason": "الشرح الإيماني متماسك ويحتاج إلى الفصل العلمي بين القرآن والحديث، لكن «لم أجعل» و«سجل التحقيق» صيغة محضر إنتاج؛ الجملة البديلة تذكر العزو مباشرة وتفصل نوع الدليل.",
+      "meaning_and_evidence_impact": "يتبقى الحديث القدسي بأكمله بوصفه شاهدًا مستقلًا في صحيح مسلم ٢٥٧٧ على غنى الله وإحصاء الأعمال؛ لا يدمج بآية إبراهيم ولا يمس نص الآية أو نقول المصادر أو الأمثلة.",
+      "reader_only_proposal": true,
+      "applied": false
+    }
+  ],
+  "display_only": [
+    {
+      "id": "B13-D239-002",
+      "page": 239,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ٣١–٣٧؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الآيات ٣١–٣٧ · الدفعة 024 · مسودة الكاتب للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D239-070",
+      "page": 239,
+      "line": 70,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٣١–٣٧؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٣٩](p0239-sources-v1.md) · مسودة الكاتب، غير معتمدة للتحقيق الختامي أو النشر.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D240-002",
+      "page": 240,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ٣٨–٤٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الآيات ٣٨–٤٣ · الدفعة 024 · مسودة الكاتب للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D240-058",
+      "page": 240,
+      "line": 58,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٣٨–٤٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٠](p0240-sources-v1.md) · مسودة الكاتب، غير معتمدة للتحقيق الختامي أو النشر.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D241-076",
+      "page": 241,
+      "line": 76,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٤٤–٥٢؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤١](p0241-sources-v1.md) · مسودة كاتب جديدة للدفعة 024؛ تنتظر التحقيق المستقل، ولا اعتماد أو نشر.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D243-066",
+      "page": 243,
+      "line": 66,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٦٤–٦٩؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٣](p0243-sources-v1.md) · مسودة كاتب جديدة للدفعة 024؛ ص242 للربط فقط، ولا اعتماد أو نشر.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D244-002",
+      "page": 244,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ٧٠–٧٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الدفعة 025 · يوسف ٧٠–٧٨ · مسودة الكاتب الأولى للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D244-066",
+      "page": 244,
+      "line": 66,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٧٠–٧٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٤](p0244-sources-v1.md) · مسودة جديدة تنتظر التحقيق المستقل؛ لا مراجعة شرعية بشرية ولا نشر.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D245-002",
+      "page": 245,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ٧٩–٨٦؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الدفعة 025 · يوسف ٧٩–٨٦ · مسودة الكاتب الأولى للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D245-072",
+      "page": 245,
+      "line": 72,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٧٩–٨٦؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٥](p0245-sources-v1.md) · مسودة جديدة تنتظر التحقيق المستقل؛ لا مراجعة شرعية بشرية ولا نشر.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D246-003",
+      "page": 246,
+      "line": 3,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ٨٧–٩٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الآيات ٨٧–٩٥ · الدفعة 025 · مسودة الكاتب للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D246-073",
+      "page": 246,
+      "line": 73,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٨٧–٩٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٦](p0246-sources-v1.md) · مسودة الكاتب تنتظر التحقيق المستقل؛ لا نشر ولا اعتماد شرعي، والمقابلة بالمصحف المطبوع والخط والمراجعة البشرية باقية.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D247-003",
+      "page": 247,
+      "line": 3,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ٩٦–١٠٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الآيات ٩٦–١٠٣ · الدفعة 025 · مسودة الكاتب للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D247-071",
+      "page": 247,
+      "line": 71,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ٩٦–١٠٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٧](p0247-sources-v1.md) · مسودة الكاتب تنتظر التحقيق المستقل؛ لا نشر ولا اعتماد شرعي، والمقابلة بالمصحف المطبوع والخط والمراجعة البشرية باقية.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D248-002",
+      "page": 248,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "يوسف (١٢) ١٠٤–١١١؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "الآيات ١٠٤–١١١ — الدفعة ٠٢٥، مسودة الكاتب",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D248-074",
+      "page": 248,
+      "line": 74,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "يوسف (١٢) ١٠٤–١١١؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        12
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٨](p0248-sources-v1.md) · مسودة الكاتب، الدفعة 025؛ تنتظر التحقيق المستقل ولا نشر أو اعتماد.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D249-002",
+      "page": 249,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "الرعد (١٣) ١–٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "الآيات ١–٥ — الدفعة ٠٢٥، مسودة الكاتب",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D249-066",
+      "page": 249,
+      "line": 66,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "الرعد (١٣) ١–٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٤٩](p0249-sources-v1.md) · مسودة الكاتب، الدفعة 025؛ تنتظر التحقيق المستقل ولا نشر أو اعتماد.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D250-003",
+      "page": 250,
+      "line": 3,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "الرعد (١٣) ٦–١٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "الآيات ٦–١٣ | مسودة الكاتب الأولى — غير محققة تحقيقًا مستقلًا، وغير معتمدة للنشر.",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D251-003",
+      "page": 251,
+      "line": 3,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "الرعد (١٣) ١٤–١٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "الآيات ١٤–١٨ | مسودة الكاتب الأولى — غير محققة تحقيقًا مستقلًا، وغير معتمدة للنشر.",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D252-082",
+      "page": 252,
+      "line": 82,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "الرعد (١٣) ١٩–٢٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "*مسودة كاتب جديدة للدفعة 025. ليست تحقيقًا مستقلاً أو نصًا معتمدًا للنشر. تفصيل المراجع والقيود في `p0252-sources-v1.md`.*",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D253-066",
+      "page": 253,
+      "line": 66,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "الرعد (١٣) ٢٩–٣٤؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "*مسودة كاتب جديدة للدفعة 025. ليست تحقيقًا مستقلاً أو نصًا معتمدًا للنشر. تفصيل المراجع والقيود في `p0253-sources-v1.md`.*",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D254-002",
+      "page": 254,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "الرعد (١٣) ٣٥–٤٢؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "الآيات ٣٥–٤٢ · الدفعة 026 · مسودة الكاتب للتحقيق المستقل",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D254-076",
+      "page": 254,
+      "line": 76,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "الرعد (١٣) ٣٥–٤٢؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        13
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٥٤](p0254-sources-v1.md) · مسودة الكاتب للتحقيق المستقل؛ لا نشر أو اعتماد شرعي، والمقابلة بالمصحف المطبوع وخط التطبيق والمراجعة البشرية باقية.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D255-002",
+      "page": 255,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "الرعد (١٣) ٤٣–٤٣، ثم إبراهيم (١٤) ١–٥؛ رأس/تذييل مشترك خارج الآيات المرقمة",
+      "surah_attribution": "shared_page_metadata",
+      "surah_numbers": [
+        13,
+        14
+      ],
+      "old_exact": "الرعد ٤٣ ثم إبراهيم ١–٥ · الدفعة 026 · مسودة الكاتب للتحقيق المستقل",
+      "reason": "رأس يتضمن نطاق الرعد وإبراهيم المشترك وهو مفيد، ويخلطه بحالة مسودة/دفعة تاريخية.",
+      "display_proposal": "أبقِ نطاق الرعد ١٣:٤٣ ونطاق إبراهيم ١٤:١–٥ مستقلين ظاهرين، والبسملة المستقلة؛ أخرج حالة المسودة والدفعة إلى بيانات إدارة العرض فقط.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D255-056",
+      "page": 255,
+      "line": 56,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "الرعد (١٣) ٤٣–٤٣، ثم إبراهيم (١٤) ١–٥؛ رأس/تذييل مشترك خارج الآيات المرقمة",
+      "surah_attribution": "shared_page_metadata",
+      "surah_numbers": [
+        13,
+        14
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٥٥](p0255-sources-v1.md) · مسودة الكاتب للتحقيق المستقل؛ لا نشر أو اعتماد شرعي، والمقابلة بالمصحف المطبوع وخط التطبيق والمراجعة البشرية باقية.",
+      "reason": "تذييل موقع مصدر تاريخي مع معلومات حالة الدفعة والبوابات غير المنجزة؛ لا يُفهم من ذلك حكم على كلا السورتين.",
+      "display_proposal": "احتفظ بالرابط التاريخي والحالة ضمن تنقل/بيانات تحريرية منفصلة عند عرضها؛ لا تحذف نطاق السورتين أو البسملة.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D256-058",
+      "page": 256,
+      "line": 58,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "إبراهيم (١٤) ٦–١٠؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        14
+      ],
+      "old_exact": "*مسودة الكاتب الجديدة للدفعة 026. ليست تحقيقًا مستقلًا ولا مراجعة شرعية بشرية، ولم تُعتمد للنشر. التوثيق في `p0256-sources-v1.md`.*",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D257-062",
+      "page": 257,
+      "line": 62,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "إبراهيم (١٤) ١١–١٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        14
+      ],
+      "old_exact": "*مسودة الكاتب الجديدة للدفعة 026. ليست تحقيقًا مستقلًا ولا مراجعة شرعية بشرية، ولم تُعتمد للنشر. التوثيق في `p0257-sources-v1.md`.*",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D258-002",
+      "page": 258,
+      "line": 2,
+      "kind": "historical_header_with_useful_verse_scope",
+      "surah_verse_context": "إبراهيم (١٤) ١٩–٢٤؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        14
+      ],
+      "old_exact": "الآيات ١٩–٢٤ — الدفعة ٠٢٦، مسودة الكاتب",
+      "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+      "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    },
+    {
+      "id": "B13-D258-072",
+      "page": 258,
+      "line": 72,
+      "kind": "historical_footer_or_source_navigation",
+      "surah_verse_context": "إبراهيم (١٤) ١٩–٢٤؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+      "surah_attribution": "page_wide_metadata",
+      "surah_numbers": [
+        14
+      ],
+      "old_exact": "[سجل مصادر الصفحة ٢٥٨](p0258-sources-v1.md) · مسودة الكاتب — الدفعة ٠٢٦؛ تنتظر التحقيق المستقل، ولا نشر أو اعتماد.",
+      "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+      "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+      "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+      "conditional_on_UI_render": true,
+      "current_UI_render_verified": false,
+      "historical_reader_file_unchanged": true,
+      "applied": false
+    }
+  ],
+  "optional_preferences": [],
+  "surah_verse_grounding": {
+    "method": "20 complete pinned governing reader files; independently reread every numbered verse line and its Eastern-digit sequence; exact chapter transitions and separate opening basmalas retained; no neighboring verse imported.",
+    "chapter_transitions": [
+      {
+        "page": 255,
+        "surahs": [
+          13,
+          14
+        ],
+        "numbered_verse_sequence": [
+          43,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "opening_basmala_for_surah": 14
+      }
+    ],
+    "opening_basmalas": [
+      {
+        "page": 249,
+        "surah_number": 13,
+        "quoted": true,
+        "numbered": false
+      },
+      {
+        "page": 255,
+        "surah_number": 14,
+        "quoted": false,
+        "numbered": false
+      }
+    ],
+    "restyled_exception": {
+      "page": 242,
+      "reader_origin": "restyled",
+      "reader_terminal_lf": false
+    },
+    "sajda_verse": {
+      "page": 251,
+      "surah_number": 13,
+      "verse_number": 15,
+      "marker": "۩"
+    },
+    "all_reader_numbered_sequences_checked": true
+  },
+  "protected_text_policy": {
+    "no_change_to_quran": true,
+    "no_change_to_hadith": true,
+    "no_change_to_quran_excerpts": true,
+    "no_change_to_numbers_or_diacritics": true,
+    "no_change_to_basmala_or_waqf_or_sajda_or_quarter": true,
+    "no_change_to_reader_or_reports": true,
+    "display_metadata_proposals_only_if_visible": true,
+    "no_file_modified_in_GitHub": true,
+    "no_publication": true,
+    "human_sharia_review_pending": true
+  },
+  "method": {
+    "reader_and_final_reports_read_to_EOF": 40,
+    "governing_reader_Git_blob_sha1_recomputed": 20,
+    "governing_final_report_Git_blob_sha1_recomputed": 20,
+    "exception_verification_files_fully_read_sha_matched": [
+      242
+    ],
+    "additional_historical_files_read_to_EOF": [
+      "pages/p0242/sources-v1.md",
+      "pages/p0242/verification-v2.md"
+    ],
+    "independent_method_no_agent_A": true,
+    "no_current_publication_UI_claim": true,
+    "source_text_exact_line_numbers": true,
+    "final_exact_text_recheck_from_saved_library": "PENDING_BEFORE_REOPEN",
+    "editorial_style": "Saudi white, natural, full and meaningful, no mechanical synonyms or shortening",
+    "none_approved_for_publication": true
+  },
+  "next_scope_proposal": {
+    "range": [
+      259,
+      278
+    ],
+    "status": "NOT_STARTED",
+    "requires_user_assignment": true
+  }
+}

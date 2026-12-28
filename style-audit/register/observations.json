@@ -2,20 +2,20 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "01b08e129b6b343d654a00bbec7120053626f89e",
+  "source_archive_commit": "16cce321b48322673b837265ebba8d006e446aac",
   "coverage": {
     "auditor": 260,
-    "editor": 242,
-    "both": 242,
-    "any": 260,
+    "editor": 262,
+    "both": 256,
+    "any": 266,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 162,
+    "عرض فقط": 192,
     "اختياري": 18,
     "تكرار وإيقاع": 48,
-    "نثر": 31
+    "نثر": 35
   },
   "items": [
     {
@@ -8056,6 +8056,150 @@
       }
     },
     {
+      "id": "B13-D239-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        239
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D239-002",
+        "page": 239,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ٣١–٣٧؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الآيات ٣١–٣٧ · الدفعة 024 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D239-070",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        239
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D239-070",
+        "page": 239,
+        "line": 70,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٣١–٣٧؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٣٩](p0239-sources-v1.md) · مسودة الكاتب، غير معتمدة للتحقيق الختامي أو النشر.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D240-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        240
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D240-002",
+        "page": 240,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ٣٨–٤٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الآيات ٣٨–٤٣ · الدفعة 024 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D240-058",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        240
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D240-058",
+        "page": 240,
+        "line": 58,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٣٨–٤٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٠](p0240-sources-v1.md) · مسودة الكاتب، غير معتمدة للتحقيق الختامي أو النشر.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
       "id": "A10-P0241",
       "batch": "A10",
       "category": "تكرار وإيقاع",
@@ -8120,6 +8264,42 @@
         ],
         "no_automated_edits": true,
         "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D241-076",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        241
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D241-076",
+        "page": 241,
+        "line": 76,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٤٤–٥٢؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤١](p0241-sources-v1.md) · مسودة كاتب جديدة للدفعة 024؛ تنتظر التحقيق المستقل، ولا اعتماد أو نشر.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
       },
       "projection": {
         "kind": "local",
@@ -8278,6 +8458,114 @@
       }
     },
     {
+      "id": "B13-D243-066",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        243
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D243-066",
+        "page": 243,
+        "line": 66,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٦٤–٦٩؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٣](p0243-sources-v1.md) · مسودة كاتب جديدة للدفعة 024؛ ص242 للربط فقط، ولا اعتماد أو نشر.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D244-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        244
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D244-002",
+        "page": 244,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ٧٠–٧٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الدفعة 025 · يوسف ٧٠–٧٨ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D244-066",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        244
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D244-066",
+        "page": 244,
+        "line": 66,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٧٠–٧٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٤](p0244-sources-v1.md) · مسودة جديدة تنتظر التحقيق المستقل؛ لا مراجعة شرعية بشرية ولا نشر.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
       "id": "A10-P0245",
       "batch": "A10",
       "category": "تكرار وإيقاع",
@@ -8351,6 +8639,222 @@
       }
     },
     {
+      "id": "B13-D245-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        245
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D245-002",
+        "page": 245,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ٧٩–٨٦؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الدفعة 025 · يوسف ٧٩–٨٦ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D245-072",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        245
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D245-072",
+        "page": 245,
+        "line": 72,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٧٩–٨٦؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٥](p0245-sources-v1.md) · مسودة جديدة تنتظر التحقيق المستقل؛ لا مراجعة شرعية بشرية ولا نشر.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D246-003",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        246
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D246-003",
+        "page": 246,
+        "line": 3,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ٨٧–٩٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الآيات ٨٧–٩٥ · الدفعة 025 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D246-073",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        246
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D246-073",
+        "page": 246,
+        "line": 73,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٨٧–٩٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٦](p0246-sources-v1.md) · مسودة الكاتب تنتظر التحقيق المستقل؛ لا نشر ولا اعتماد شرعي، والمقابلة بالمصحف المطبوع والخط والمراجعة البشرية باقية.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D247-003",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        247
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D247-003",
+        "page": 247,
+        "line": 3,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ٩٦–١٠٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الآيات ٩٦–١٠٣ · الدفعة 025 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D247-071",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        247
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D247-071",
+        "page": 247,
+        "line": 71,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ٩٦–١٠٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٧](p0247-sources-v1.md) · مسودة الكاتب تنتظر التحقيق المستقل؛ لا نشر ولا اعتماد شرعي، والمقابلة بالمصحف المطبوع والخط والمراجعة البشرية باقية.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
       "id": "A10-P0248",
       "batch": "A10",
       "category": "تكرار وإيقاع",
@@ -8399,6 +8903,720 @@
         "kind": "local",
         "local_surahs": [
           12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D248-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        248
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D248-002",
+        "page": 248,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "يوسف (١٢) ١٠٤–١١١؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "الآيات ١٠٤–١١١ — الدفعة ٠٢٥، مسودة الكاتب",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D248-074",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        248
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D248-074",
+        "page": 248,
+        "line": 74,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "يوسف (١٢) ١٠٤–١١١؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          12
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٨](p0248-sources-v1.md) · مسودة الكاتب، الدفعة 025؛ تنتظر التحقيق المستقل ولا نشر أو اعتماد.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-N248-060",
+      "batch": "B13",
+      "category": "نثر",
+      "pages": [
+        248
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-N248-060",
+        "page": 248,
+        "line": 60,
+        "surah_verse_context": "يوسف (١٢): الآية ١١٠؛ توثيق القراءات بعد ذكر تفسير عائشة",
+        "title": "لغة قاعدة النص المتصل داخل شرح القراءات",
+        "severity": "editorial_required_for_clean_reader_prose",
+        "old_exact": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى. ثم قال الله ﴿جَآءَهُمْ نَصْرُنَا فَنُجِّىَ مَن نَّشَآءُ﴾؛ في سياق الأمم الماضية نجّى الله رسله وأتباعهم، ووقع بأسه بالمجرمين. هذا وعد حق في خبره، لكنه لا يجعلنا نتوقع موعدًا معينًا لفرج شخص اليوم أو نُعيّن عقوبة على جماعة معاصرة.",
+        "replace_old_span": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى.",
+        "replace_new_span": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة.",
+        "new_proposed_full_line": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة. ثم قال الله ﴿جَآءَهُمْ نَصْرُنَا فَنُجِّىَ مَن نَّشَآءُ﴾؛ في سياق الأمم الماضية نجّى الله رسله وأتباعهم، ووقع بأسه بالمجرمين. هذا وعد حق في خبره، لكنه لا يجعلنا نتوقع موعدًا معينًا لفرج شخص اليوم أو نُعيّن عقوبة على جماعة معاصرة.",
+        "reason": "شرح اختلاف القراءات مهم وملزم للأمانة، لكن عبارة «في متننا» و«العرض المتصل» تخرج القارئ من المعنى إلى إجراءات إدارة النص؛ يُستبدل فقط التقديم الإجرائي بعبارة قارئية، لا يتغير أي نص مقتبس.",
+        "meaning_and_evidence_impact": "يبقى نص يوسف ١٢:١١٠ الحاكم بكامل وقفه وضبطه خارج أي إحلال؛ يبقى تفسير عائشة في البخاري ٤٦٩٥ والقولان في الضمير، ورفض تعيين فرج أو عقوبة معاصرة؛ لا يعاد تحقيق القراءة ولا تزكية فرضية غير ثابتة.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D249-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        249
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D249-002",
+        "page": 249,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "الرعد (١٣) ١–٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "الآيات ١–٥ — الدفعة ٠٢٥، مسودة الكاتب",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D249-066",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        249
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D249-066",
+        "page": 249,
+        "line": 66,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الرعد (١٣) ١–٥؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٤٩](p0249-sources-v1.md) · مسودة الكاتب، الدفعة 025؛ تنتظر التحقيق المستقل ولا نشر أو اعتماد.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-N249-014",
+      "batch": "B13",
+      "category": "نثر",
+      "pages": [
+        249
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-N249-014",
+        "page": 249,
+        "line": 14,
+        "surah_verse_context": "الرعد (١٣): بسملة افتتاح مستقلة قبل الآية ١ (بلا رقم آية)",
+        "title": "إحالة لإخفاق استخراج البسملة في أداة خارجية",
+        "severity": "editorial_required_for_clean_reader_prose",
+        "old_exact": "هذه بسملة افتتاح الرعد، مستقلة **غير مرقمة** قبل الآية الأولى. نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه. ما فيها ربع ولا سجدة، ولا نعدّها آية زائدة من آيات الصفحة الخمس.",
+        "replace_old_span": "نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه. ",
+        "replace_new_span": "",
+        "new_proposed_full_line": "هذه بسملة افتتاح الرعد، مستقلة **غير مرقمة** قبل الآية الأولى. ما فيها ربع ولا سجدة، ولا نعدّها آية زائدة من آيات الصفحة الخمس.",
+        "reason": "الجملة تتحدث عن مسار استخراج شاهد النص والمشكلة التي واجهته؛ هذا تحقق مصدري محله verification وليس شرحًا لمعنى البسملة، فيظهر كأن القارئ يقرأ محضر فحص.",
+        "meaning_and_evidence_impact": "يبقى نص البسملة العربي غير المرقم في سطره مستقلًا، ويبقى وصف أنها افتتاح الرعد وليست من خمس آيات أو ربعًا أو سجدة؛ تفاصيل شاهد Quran.com لا تُحذف من التقرير التاريخي ولا من سجل المصادر.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D250-003",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        250
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D250-003",
+        "page": 250,
+        "line": 3,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "الرعد (١٣) ٦–١٣؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "الآيات ٦–١٣ | مسودة الكاتب الأولى — غير محققة تحقيقًا مستقلًا، وغير معتمدة للنشر.",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D251-003",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        251
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D251-003",
+        "page": 251,
+        "line": 3,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "الرعد (١٣) ١٤–١٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "الآيات ١٤–١٨ | مسودة الكاتب الأولى — غير محققة تحقيقًا مستقلًا، وغير معتمدة للنشر.",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-N251-025",
+      "batch": "B13",
+      "category": "نثر",
+      "pages": [
+        251
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-N251-025",
+        "page": 251,
+        "line": 25,
+        "surah_verse_context": "الرعد (١٣): الآية ١٥؛ سجدة التلاوة ۩ قبل رقم الآية",
+        "title": "صيغة «أثبتنا العلامة» و«تحقيق مستقل» خطاب إنتاجي",
+        "severity": "editorial_required_for_clean_reader_prose",
+        "old_exact": "وعند نهاية الآية علامة سجدة التلاوة كما تظهر في المصحف. أثبتنا العلامة داخل الآية قبل رقمها؛ أما تفاصيل أحكام سجود التلاوة للمكلّفين ومواضع الخلاف الفقهي، فلها تحقيق مستقل، وليست هي موضوع هذه الفقرة. هنا المقصود أن تتأمل خضوع الخلق كله لربه.",
+        "replace_old_span": "أثبتنا العلامة داخل الآية قبل رقمها؛ أما تفاصيل أحكام سجود التلاوة للمكلّفين ومواضع الخلاف الفقهي، فلها تحقيق مستقل، وليست هي موضوع هذه الفقرة.",
+        "replace_new_span": "موضعها هنا قبل رقم الآية، أما أحكام سجود التلاوة للمكلّفين والخلاف الفقهي فيها فلها تفصيل عند أهل العلم، وليست موضوع هذه الفقرة.",
+        "new_proposed_full_line": "وعند نهاية الآية علامة سجدة التلاوة كما تظهر في المصحف. موضعها هنا قبل رقم الآية، أما أحكام سجود التلاوة للمكلّفين والخلاف الفقهي فيها فلها تفصيل عند أهل العلم، وليست موضوع هذه الفقرة. هنا المقصود أن تتأمل خضوع الخلق كله لربه.",
+        "reason": "ذكر موضع علامة السجدة مفيد، لكن «أثبتنا» و«تحقيق مستقل» توصيف لعملية الفحص لا يخاطب القارئ في معنى السجود؛ التعديل محصور في الجملة الثانية.",
+        "meaning_and_evidence_impact": "يحفظ علامة ۩ حرفيًا وموقعها داخل قوس الآية، ويفصل بيان خضوع جميع الخلق عن فتوى تطبيقية في سجود التلاوة؛ لا تغيير لأي لفظ من الرعد ١٣:١٥ أو حديث.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D252-082",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        252
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D252-082",
+        "page": 252,
+        "line": 82,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الرعد (١٣) ١٩–٢٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "*مسودة كاتب جديدة للدفعة 025. ليست تحقيقًا مستقلاً أو نصًا معتمدًا للنشر. تفصيل المراجع والقيود في `p0252-sources-v1.md`.*",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D253-066",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        253
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D253-066",
+        "page": 253,
+        "line": 66,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الرعد (١٣) ٢٩–٣٤؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "*مسودة كاتب جديدة للدفعة 025. ليست تحقيقًا مستقلاً أو نصًا معتمدًا للنشر. تفصيل المراجع والقيود في `p0253-sources-v1.md`.*",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D254-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        254
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D254-002",
+        "page": 254,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "الرعد (١٣) ٣٥–٤٢؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "الآيات ٣٥–٤٢ · الدفعة 026 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D254-076",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        254
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D254-076",
+        "page": 254,
+        "line": 76,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الرعد (١٣) ٣٥–٤٢؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          13
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٥٤](p0254-sources-v1.md) · مسودة الكاتب للتحقيق المستقل؛ لا نشر أو اعتماد شرعي، والمقابلة بالمصحف المطبوع وخط التطبيق والمراجعة البشرية باقية.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D255-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        255
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D255-002",
+        "page": 255,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "الرعد (١٣) ٤٣–٤٣، ثم إبراهيم (١٤) ١–٥؛ رأس/تذييل مشترك خارج الآيات المرقمة",
+        "surah_attribution": "shared_page_metadata",
+        "surah_numbers": [
+          13,
+          14
+        ],
+        "old_exact": "الرعد ٤٣ ثم إبراهيم ١–٥ · الدفعة 026 · مسودة الكاتب للتحقيق المستقل",
+        "reason": "رأس يتضمن نطاق الرعد وإبراهيم المشترك وهو مفيد، ويخلطه بحالة مسودة/دفعة تاريخية.",
+        "display_proposal": "أبقِ نطاق الرعد ١٣:٤٣ ونطاق إبراهيم ١٤:١–٥ مستقلين ظاهرين، والبسملة المستقلة؛ أخرج حالة المسودة والدفعة إلى بيانات إدارة العرض فقط.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          13,
+          14
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل الصفحة المشتركة."
+      }
+    },
+    {
+      "id": "B13-D255-056",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        255
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D255-056",
+        "page": 255,
+        "line": 56,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الرعد (١٣) ٤٣–٤٣، ثم إبراهيم (١٤) ١–٥؛ رأس/تذييل مشترك خارج الآيات المرقمة",
+        "surah_attribution": "shared_page_metadata",
+        "surah_numbers": [
+          13,
+          14
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٥٥](p0255-sources-v1.md) · مسودة الكاتب للتحقيق المستقل؛ لا نشر أو اعتماد شرعي، والمقابلة بالمصحف المطبوع وخط التطبيق والمراجعة البشرية باقية.",
+        "reason": "تذييل موقع مصدر تاريخي مع معلومات حالة الدفعة والبوابات غير المنجزة؛ لا يُفهم من ذلك حكم على كلا السورتين.",
+        "display_proposal": "احتفظ بالرابط التاريخي والحالة ضمن تنقل/بيانات تحريرية منفصلة عند عرضها؛ لا تحذف نطاق السورتين أو البسملة.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          13,
+          14
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل الصفحة المشتركة."
+      }
+    },
+    {
+      "id": "B13-D256-058",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        256
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D256-058",
+        "page": 256,
+        "line": 58,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "إبراهيم (١٤) ٦–١٠؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          14
+        ],
+        "old_exact": "*مسودة الكاتب الجديدة للدفعة 026. ليست تحقيقًا مستقلًا ولا مراجعة شرعية بشرية، ولم تُعتمد للنشر. التوثيق في `p0256-sources-v1.md`.*",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-N256-032",
+      "batch": "B13",
+      "category": "نثر",
+      "pages": [
+        256
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-N256-032",
+        "page": 256,
+        "line": 32,
+        "surah_verse_context": "إبراهيم (١٤): الآية ٨ مع شاهد حديث قدسي من مسلم ٢٥٧٧",
+        "title": "تعليق الكاتب بصيغة «لم أجعل» وإحالة داخلية للسجل",
+        "severity": "editorial_required_for_clean_reader_prose",
+        "old_exact": "ولا تنتهي الرواية بصورة الإبرة؛ ففي خاتمتها يبيّن الله أن أعمال العباد تُحصى ثم يوفَّون جزاءها، فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومن إلا نفسه. انتبه للصلة بالآية: الله غني عن عملنا، ومع ذلك يحفظه ويحاسبنا عليه بالعدل. لم أجعل هذه الجمل جزءًا من آية إبراهيم، بل هي شاهد حديثي مستقل بلفظه ومعناه، ومصدره المباشر مبيّن في سجل التحقيق.",
+        "replace_old_span": "لم أجعل هذه الجمل جزءًا من آية إبراهيم، بل هي شاهد حديثي مستقل بلفظه ومعناه، ومصدره المباشر مبيّن في سجل التحقيق.",
+        "replace_new_span": "وهذه الجمل من الحديث القدسي الذي رواه مسلم (٢٥٧٧)، وليست من نص آية إبراهيم؛ وهي شاهد مستقل على غنى الله وعدله.",
+        "new_proposed_full_line": "ولا تنتهي الرواية بصورة الإبرة؛ ففي خاتمتها يبيّن الله أن أعمال العباد تُحصى ثم يوفَّون جزاءها، فمن وجد خيرًا فليحمد الله، ومن وجد غير ذلك فلا يلومن إلا نفسه. انتبه للصلة بالآية: الله غني عن عملنا، ومع ذلك يحفظه ويحاسبنا عليه بالعدل. وهذه الجمل من الحديث القدسي الذي رواه مسلم (٢٥٧٧)، وليست من نص آية إبراهيم؛ وهي شاهد مستقل على غنى الله وعدله.",
+        "reason": "الشرح الإيماني متماسك ويحتاج إلى الفصل العلمي بين القرآن والحديث، لكن «لم أجعل» و«سجل التحقيق» صيغة محضر إنتاج؛ الجملة البديلة تذكر العزو مباشرة وتفصل نوع الدليل.",
+        "meaning_and_evidence_impact": "يتبقى الحديث القدسي بأكمله بوصفه شاهدًا مستقلًا في صحيح مسلم ٢٥٧٧ على غنى الله وإحصاء الأعمال؛ لا يدمج بآية إبراهيم ولا يمس نص الآية أو نقول المصادر أو الأمثلة.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D257-062",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        257
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D257-062",
+        "page": 257,
+        "line": 62,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "إبراهيم (١٤) ١١–١٨؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          14
+        ],
+        "old_exact": "*مسودة الكاتب الجديدة للدفعة 026. ليست تحقيقًا مستقلًا ولا مراجعة شرعية بشرية، ولم تُعتمد للنشر. التوثيق في `p0257-sources-v1.md`.*",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D258-002",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        258
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D258-002",
+        "page": 258,
+        "line": 2,
+        "kind": "historical_header_with_useful_verse_scope",
+        "surah_verse_context": "إبراهيم (١٤) ١٩–٢٤؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          14
+        ],
+        "old_exact": "الآيات ١٩–٢٤ — الدفعة ٠٢٦، مسودة الكاتب",
+        "reason": "رأس يحوي مجال آيات مفيدًا ومعلومة حالة كتابة قديمة؛ لا يُعاد اعتبارها عنوانًا معرفيًا للقارئ.",
+        "display_proposal": "إن ظهرت، احتفظ باسم السورة ورقمها ونطاق آياتها كبيانات قارئية وميّز حالة المسودة/الدفعة بوصفها تاريخية في شريط إدارة منفصل؛ لا تُخفِ العناوين التفسيرية الحقيقية.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B13-D258-072",
+      "batch": "B13",
+      "category": "عرض فقط",
+      "pages": [
+        258
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
+      "details": {
+        "id": "B13-D258-072",
+        "page": 258,
+        "line": 72,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "إبراهيم (١٤) ١٩–٢٤؛ رأس/تذييل تاريخي خارج الآيات المرقمة",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          14
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٥٨](p0258-sources-v1.md) · مسودة الكاتب — الدفعة ٠٢٦؛ تنتظر التحقيق المستقل، ولا نشر أو اعتماد.",
+        "reason": "رابط سجل/حالة مسودة قديمة مثبتة في الملف الحاكم؛ قد تُفهم غلطًا بأنها حكم النشر الحالي إن ظهرت في واجهة القراءة.",
+        "display_proposal": "إن ظهرت، اعرض رابط المصدر والحالة التاريخية في منطقة سجل/تنقل للمحرر لا في جسم شرح الآية؛ لا تبدّل أو تحذف أي سطر من ملف Git.",
+        "meaning_and_evidence_impact": "عرض فقط: لا يمس متن الآية أو الحديث أو المقتطف أو النثر، ويحفظ سورة القارئ ونطاق آياتها والبسملة/الوقف والسجدة والربع كما هي.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
         ],
         "reference_surahs": []
       }
@@ -12988,8 +14206,11 @@
       "final_report": "pages/p0239/final-check.md",
       "verification": "pages/p0239/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D239-002",
+        "B13-D239-070"
+      ]
     },
     "240": {
       "page": 240,
@@ -13006,8 +14227,11 @@
       "final_report": "pages/p0240/final-check.md",
       "verification": "pages/p0240/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D240-002",
+        "B13-D240-058"
+      ]
     },
     "241": {
       "page": 241,
@@ -13024,9 +14248,10 @@
       "final_report": "pages/p0241/final-check.md",
       "verification": "pages/p0241/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A10-P0241"
+        "A10-P0241",
+        "B13-D241-076"
       ]
     },
     "242": {
@@ -13044,7 +14269,7 @@
       "final_report": "pages/p0242/style-final-check.md",
       "verification": "pages/p0242/style-verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
         "A10-P0242"
       ]
@@ -13064,9 +14289,10 @@
       "final_report": "pages/p0243/final-check.md",
       "verification": "pages/p0243/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A10-P0243"
+        "A10-P0243",
+        "B13-D243-066"
       ]
     },
     "244": {
@@ -13084,8 +14310,11 @@
       "final_report": "pages/p0244/final-check.md",
       "verification": "pages/p0244/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D244-002",
+        "B13-D244-066"
+      ]
     },
     "245": {
       "page": 245,
@@ -13102,9 +14331,11 @@
       "final_report": "pages/p0245/final-check.md",
       "verification": "pages/p0245/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A10-P0245"
+        "A10-P0245",
+        "B13-D245-002",
+        "B13-D245-072"
       ]
     },
     "246": {
@@ -13122,8 +14353,11 @@
       "final_report": "pages/p0246/final-check.md",
       "verification": "pages/p0246/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D246-003",
+        "B13-D246-073"
+      ]
     },
     "247": {
       "page": 247,
@@ -13140,8 +14374,11 @@
       "final_report": "pages/p0247/final-check.md",
       "verification": "pages/p0247/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D247-003",
+        "B13-D247-071"
+      ]
     },
     "248": {
       "page": 248,
@@ -13158,9 +14395,12 @@
       "final_report": "pages/p0248/final-check.md",
       "verification": "pages/p0248/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A10-P0248"
+        "A10-P0248",
+        "B13-N248-060",
+        "B13-D248-002",
+        "B13-D248-074"
       ]
     },
     "249": {
@@ -13178,8 +14418,12 @@
       "final_report": "pages/p0249/final-check.md",
       "verification": "pages/p0249/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-N249-014",
+        "B13-D249-002",
+        "B13-D249-066"
+      ]
     },
     "250": {
       "page": 250,
@@ -13196,8 +14440,10 @@
       "final_report": "pages/p0250/final-check.md",
       "verification": "pages/p0250/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D250-003"
+      ]
     },
     "251": {
       "page": 251,
@@ -13214,8 +14460,11 @@
       "final_report": "pages/p0251/final-check.md",
       "verification": "pages/p0251/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-N251-025",
+        "B13-D251-003"
+      ]
     },
     "252": {
       "page": 252,
@@ -13232,8 +14481,140 @@
       "final_report": "pages/p0252/final-check.md",
       "verification": "pages/p0252/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D252-082"
+      ]
+    },
+    "253": {
+      "page": 253,
+      "surahs": [
+        {
+          "number": 13,
+          "name": "الرعد",
+          "first_verse": 29,
+          "last_verse": 34
+        }
+      ],
+      "reader": "pages/p0253/reviewed-v2.md",
+      "reader_git_blob": "c63912f9473f251f06ed51cde97a498501f97e41",
+      "final_report": "pages/p0253/final-check.md",
+      "verification": "pages/p0253/verification-v2.md",
+      "auditor_reviewed": false,
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D253-066"
+      ]
+    },
+    "254": {
+      "page": 254,
+      "surahs": [
+        {
+          "number": 13,
+          "name": "الرعد",
+          "first_verse": 35,
+          "last_verse": 42
+        }
+      ],
+      "reader": "pages/p0254/reviewed-v2.md",
+      "reader_git_blob": "6a099d72d73324e41bbc96e1509f0461043d3097",
+      "final_report": "pages/p0254/final-check.md",
+      "verification": "pages/p0254/verification-v2.md",
+      "auditor_reviewed": false,
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D254-002",
+        "B13-D254-076"
+      ]
+    },
+    "255": {
+      "page": 255,
+      "surahs": [
+        {
+          "number": 13,
+          "name": "الرعد",
+          "first_verse": 43,
+          "last_verse": 43
+        },
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 1,
+          "last_verse": 5
+        }
+      ],
+      "reader": "pages/p0255/reviewed-v2.md",
+      "reader_git_blob": "413ecf05e3273aae3b1113a0c262b02b6804d6f0",
+      "final_report": "pages/p0255/final-check.md",
+      "verification": "pages/p0255/verification-v2.md",
+      "auditor_reviewed": false,
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D255-002",
+        "B13-D255-056"
+      ]
+    },
+    "256": {
+      "page": 256,
+      "surahs": [
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 6,
+          "last_verse": 10
+        }
+      ],
+      "reader": "pages/p0256/reviewed-v2.md",
+      "reader_git_blob": "81153ca10cb82e48c9ddab1bad8d173275e6a589",
+      "final_report": "pages/p0256/final-check.md",
+      "verification": "pages/p0256/verification-v2.md",
+      "auditor_reviewed": false,
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-N256-032",
+        "B13-D256-058"
+      ]
+    },
+    "257": {
+      "page": 257,
+      "surahs": [
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 11,
+          "last_verse": 18
+        }
+      ],
+      "reader": "pages/p0257/reviewed-v2.md",
+      "reader_git_blob": "b279d9f8a990d3b6cdab600d89c54904ccb1683c",
+      "final_report": "pages/p0257/final-check.md",
+      "verification": "pages/p0257/verification-v2.md",
+      "auditor_reviewed": false,
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D257-062"
+      ]
+    },
+    "258": {
+      "page": 258,
+      "surahs": [
+        {
+          "number": 14,
+          "name": "إبراهيم",
+          "first_verse": 19,
+          "last_verse": 24
+        }
+      ],
+      "reader": "pages/p0258/reviewed-v2.md",
+      "reader_git_blob": "cca3783f97f9b2e151e8cf96f9a1e2e297035c84",
+      "final_report": "pages/p0258/final-check.md",
+      "verification": "pages/p0258/verification-v2.md",
+      "auditor_reviewed": false,
+      "editor_reviewed": true,
+      "item_ids": [
+        "B13-D258-002",
+        "B13-D258-072"
+      ]
     },
     "531": {
       "page": 531,
@@ -13398,6 +14779,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A10/B12",
+  "latest_batch": "A10/B13",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
