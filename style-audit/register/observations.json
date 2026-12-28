@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "0ed981723453416569510a3249cdf40e6c71c50b",
+  "source_archive_commit": "351d662eb73435adbdf5e780e2aec876e1c67d88",
   "coverage": {
-    "auditor": 185,
+    "auditor": 210,
     "editor": 202,
-    "both": 181,
-    "any": 206,
+    "both": 202,
+    "any": 210,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 110,
     "اختياري": 17,
-    "تكرار وإيقاع": 18,
+    "تكرار وإيقاع": 25,
     "نثر": 21
   },
   "items": [
@@ -3102,6 +3102,41 @@
       }
     },
     {
+      "id": "A08-P0182",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        182
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          129,
+          129
+        ],
+        "verbatim_report": "- **ص182 — Flag، س74:** يأمر نثر القارئ بتقسيم المتن بدل الاكتفاء ببيان الصلة بين توجيه الثبات وما يليه؛ الوصلة الموضوعية صحيحة وتبقى.",
+        "decision": "Flag",
+        "reason": "يأمر نثر القارئ بتقسيم المتن بدل الاكتفاء ببيان الصلة بين توجيه الثبات وما يليه؛ الوصلة الموضوعية صحيحة وتبقى.",
+        "witness_lines": [
+          74
+        ],
+        "flag_evidence": [
+          {
+            "page": 182,
+            "line": 74,
+            "type": "إجرائي: نقل النص بين الصفحات",
+            "literal_quote": "ولا نستبق نصها أو ننقلها إلى هذه الصفحة",
+            "reader_line_context": "بعدها مباشرة تبدأ الآية 46 بأمر الطاعة والنهي عن التنازع، وهي في الصفحة 183. نكمل ذلك هناك، ولا نستبق نصها أو ننقلها إلى هذه الصفحة.",
+            "reason": "يأمر نثر القارئ بتقسيم المتن بدل الاكتفاء ببيان الصلة بين توجيه الثبات وما يليه؛ الوصلة الموضوعية صحيحة وتبقى.",
+            "source": "pages/p0182/reviewed-v2.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B10-D182-002",
       "batch": "B10",
       "category": "عرض فقط",
@@ -3238,6 +3273,41 @@
       }
     },
     {
+      "id": "A08-P0188",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        188
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          135,
+          135
+        ],
+        "verbatim_report": "- **ص188 — Flag، س68:** تعليمات تحريرية بشأن ما يُدرج في الصفحة، بعد شرح الوفاء بالعهد والأمان؛ لا مساس بالسياق التاريخي.",
+        "decision": "Flag",
+        "reason": "تعليمات تحريرية بشأن ما يُدرج في الصفحة، بعد شرح الوفاء بالعهد والأمان؛ لا مساس بالسياق التاريخي.",
+        "witness_lines": [
+          68
+        ],
+        "flag_evidence": [
+          {
+            "page": 188,
+            "line": 68,
+            "type": "إجرائي: حدود المتن",
+            "literal_quote": "لا نضمّ الآية الرابعة عشرة إلى متن هذه الصفحة",
+            "reader_line_context": "وتقف الصفحة عند الآية الثالثة عشرة. ما بعدها يواصل الحديث عن هذه الوقائع، لكننا لا نضمّ الآية الرابعة عشرة إلى متن هذه الصفحة، ولا نستخرج منها خاتمة لم تُقرأ بعد.",
+            "reason": "تعليمات تحريرية بشأن ما يُدرج في الصفحة، بعد شرح الوفاء بالعهد والأمان؛ لا مساس بالسياق التاريخي.",
+            "source": "pages/p0188/reviewed-v2.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B10-D188-002",
       "batch": "B10",
       "category": "عرض فقط",
@@ -3304,6 +3374,41 @@
       }
     },
     {
+      "id": "A08-P0190",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        190
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          137,
+          137
+        ],
+        "verbatim_report": "- **ص190 — Flag، س61:** الحديث عن امتداد قصة حنين إلى التوبة 9:27 مفيد، أما بيان منع نقل المتن فهو توجيه إنتاجي.",
+        "decision": "Flag",
+        "reason": "الحديث عن امتداد قصة حنين إلى التوبة 9:27 مفيد، أما بيان منع نقل المتن فهو توجيه إنتاجي.",
+        "witness_lines": [
+          61
+        ],
+        "flag_evidence": [
+          {
+            "page": 190,
+            "line": 61,
+            "type": "إجرائي: عدم نقل آية",
+            "literal_quote": "دون نقل متنها إلى هذه الصفحة",
+            "reader_line_context": "ونقف هنا عند الآية السادسة والعشرين. قصّة حنين في القرآن لم تُغلق باب التوبة عن كل من كان في الجانب الآخر؛ فالآية التالية تذكر أن الله يتوب بعد ذلك على من يشاء. نصل إليها في موضعها من الصفحة التالية، دون نقل متنها إلى هذه الصفحة.",
+            "reason": "الحديث عن امتداد قصة حنين إلى التوبة 9:27 مفيد، أما بيان منع نقل المتن فهو توجيه إنتاجي.",
+            "source": "pages/p0190/reviewed-v2.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B10-D190-003",
       "batch": "B10",
       "category": "عرض فقط",
@@ -3348,6 +3453,41 @@
       }
     },
     {
+      "id": "A08-P0191",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        191
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          138,
+          138
+        ],
+        "verbatim_report": "- **ص191 — Flag، س62:** التقديم للربط بصورة الأفواه في الآية التالية مفيد، لكن الجملة تصف آلية العمل لا معنى التفسير.",
+        "decision": "Flag",
+        "reason": "التقديم للربط بصورة الأفواه في الآية التالية مفيد، لكن الجملة تصف آلية العمل لا معنى التفسير.",
+        "witness_lines": [
+          62
+        ],
+        "flag_evidence": [
+          {
+            "page": 191,
+            "line": 62,
+            "type": "إجرائي: استباق الصفحة",
+            "literal_quote": "من غير أن نستبق متنها هنا",
+            "reader_line_context": "وفي الصفحة القادمة ستتكرر كلمة «الأفواه» بصورة لافتة: بعد الكلام عن دعاوى الناس، تبيّن الآيات أنهم يريدون بها إطفاء نور الله. نقرأ تلك الآية في ص192، من غير أن نستبق متنها هنا.",
+            "reason": "التقديم للربط بصورة الأفواه في الآية التالية مفيد، لكن الجملة تصف آلية العمل لا معنى التفسير.",
+            "source": "pages/p0191/reviewed-v2.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B10-D191-002",
       "batch": "B10",
       "category": "عرض فقط",
@@ -3389,6 +3529,41 @@
         "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بطريقة العرض؛ لا يُحذف عنوان قرآني مفيد أو رقم آية أو أثر أو رابط تاريخي، ولا تعديل لمتن القارئ أو SHA أو ملف مصدري.",
         "conditional_on_UI_render": true,
         "historical_reader_file_unchanged": true
+      }
+    },
+    {
+      "id": "A08-P0192",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        192
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          139,
+          139
+        ],
+        "verbatim_report": "- **ص192 — Flag، س78:** يشرح النسيء تمهيدًا مناسبًا، ثم ينتقل إلى تحديد إدراج آية بعينها في ملف الصفحة.",
+        "decision": "Flag",
+        "reason": "يشرح النسيء تمهيدًا مناسبًا، ثم ينتقل إلى تحديد إدراج آية بعينها في ملف الصفحة.",
+        "witness_lines": [
+          78
+        ],
+        "flag_evidence": [
+          {
+            "page": 192,
+            "line": 78,
+            "type": "إجرائي: تحديد حد الصفحة",
+            "literal_quote": "ولا ندخل نص الآية 9:37 في ص192",
+            "reader_line_context": "بعد هذه الآية تبدأ الصفحة 193 بذكر «النسيء»، وهو تغيير بعض أهل الجاهلية مواضع حرمة الشهور وفق أهوائهم. هذا هو الموضوع التالي، ولا ندخل نص الآية 9:37 في ص192.",
+            "reason": "يشرح النسيء تمهيدًا مناسبًا، ثم ينتقل إلى تحديد إدراج آية بعينها في ملف الصفحة.",
+            "source": "pages/p0192/reviewed-v2.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -3620,6 +3795,41 @@
       }
     },
     {
+      "id": "A08-P0198",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        198
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          145,
+          145
+        ],
+        "verbatim_report": "- **ص198 — Flag، س58:** المقابلة بين وصف المنافقين والمؤمنين مفيدة، لكن تعليمات إدراج النص ليست من شرح المعنى.",
+        "decision": "Flag",
+        "reason": "المقابلة بين وصف المنافقين والمؤمنين مفيدة، لكن تعليمات إدراج النص ليست من شرح المعنى.",
+        "witness_lines": [
+          58
+        ],
+        "flag_evidence": [
+          {
+            "page": 198,
+            "line": 58,
+            "type": "إجرائي: إدخال آية",
+            "literal_quote": "ولا ندخل الآية التالية في هذه الصفحة",
+            "reader_line_context": "ولا ندخل الآية التالية في هذه الصفحة؛ ص198 تنتهي عند التوبة 9:72. ما سبقها عن المنافقين وما هنا عن المؤمنين يعلّمنا أن نخاف من الباطل، وأن نعين بعضنا على الحق، وأن نرجو رضا الله من غير أن نحكم على بواطن الناس أو مصائرهم.",
+            "reason": "المقابلة بين وصف المنافقين والمؤمنين مفيدة، لكن تعليمات إدراج النص ليست من شرح المعنى.",
+            "source": "pages/p0198/reviewed-v2.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B10-D198-002",
       "batch": "B10",
       "category": "عرض فقط",
@@ -3661,6 +3871,41 @@
         "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بطريقة العرض؛ لا يُحذف عنوان قرآني مفيد أو رقم آية أو أثر أو رابط تاريخي، ولا تعديل لمتن القارئ أو SHA أو ملف مصدري.",
         "conditional_on_UI_render": true,
         "historical_reader_file_unchanged": true
+      }
+    },
+    {
+      "id": "A08-P0202",
+      "batch": "A08",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        202
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
+      "details": {
+        "report_lines": [
+          149,
+          149
+        ],
+        "verbatim_report": "- **ص202 — Flag، س70:** خلاصة سياق أهل الأعذار وحسن الإنفاق نافعة، بينما التوجيه بعدم إدراج نص ص203 يتعلق بإدارة الإنتاج.",
+        "decision": "Flag",
+        "reason": "خلاصة سياق أهل الأعذار وحسن الإنفاق نافعة، بينما التوجيه بعدم إدراج نص ص203 يتعلق بإدارة الإنتاج.",
+        "witness_lines": [
+          70
+        ],
+        "flag_evidence": [
+          {
+            "page": 202,
+            "line": 70,
+            "type": "إجرائي: حدود الآيات",
+            "literal_quote": "ولا ندخل من نصها شيئًا هنا",
+            "reader_line_context": "وتنتهي الصفحة عند الرحمة والمغفرة: بدأتها أعذار غير صادقة، ثم انتقلت إلى أصناف من أهل البادية، وانتهت بأناس صادقين يرجون قرب الله. والآية التالية في ص203 تبدأ بذكر السابقين الأولين من المهاجرين والأنصار؛ نتركها لصفحتها، ولا ندخل من نصها شيئًا هنا.",
+            "reason": "خلاصة سياق أهل الأعذار وحسن الإنفاق نافعة، بينما التوجيه بعدم إدراج نص ص203 يتعلق بإدارة الإنتاج.",
+            "source": "pages/p0202/reviewed-v3.md"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -6883,14 +7128,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 9,
+          "last_verse": 16
         }
       ],
       "reader": "pages/p0178/reviewed-v2.md",
       "reader_git_blob": "732cd51d733efd2be2f0ce5786d5a19758f1afd8",
       "final_report": "pages/p0178/final-check.md",
       "verification": "pages/p0178/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D178-002"
@@ -6901,14 +7148,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 17,
+          "last_verse": 25
         }
       ],
       "reader": "pages/p0179/reviewed-v2.md",
       "reader_git_blob": "083ca6596a191540dfd44cfb1bd791588aca8f47",
       "final_report": "pages/p0179/final-check.md",
       "verification": "pages/p0179/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D179-003",
@@ -6920,14 +7169,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 26,
+          "last_verse": 33
         }
       ],
       "reader": "pages/p0180/reviewed-v2.md",
       "reader_git_blob": "9a4f2fd96bb9a4aecbc5399466be9d22b0b69122",
       "final_report": "pages/p0180/final-check.md",
       "verification": "pages/p0180/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D180-003",
@@ -6939,14 +7190,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 34,
+          "last_verse": 40
         }
       ],
       "reader": "pages/p0181/reviewed-v2.md",
       "reader_git_blob": "92d44c629dd7d8d077e7e7f07472e0753e08d8f0",
       "final_report": "pages/p0181/final-check.md",
       "verification": "pages/p0181/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D181-002",
@@ -6958,18 +7211,21 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 41,
+          "last_verse": 45
         }
       ],
       "reader": "pages/p0182/reviewed-v2.md",
       "reader_git_blob": "3ccc77525ef47b62fea7cd995db1cd46e366b0cb",
       "final_report": "pages/p0182/final-check.md",
       "verification": "pages/p0182/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D182-002",
-        "B10-D182-078"
+        "B10-D182-078",
+        "A08-P0182"
       ]
     },
     "183": {
@@ -6977,14 +7233,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 46,
+          "last_verse": 52
         }
       ],
       "reader": "pages/p0183/reviewed-v2.md",
       "reader_git_blob": "21e101f34e1591d5dc2b34e88f1249a19d997d9a",
       "final_report": "pages/p0183/final-check.md",
       "verification": "pages/p0183/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D183-074"
@@ -6995,14 +7253,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 53,
+          "last_verse": 61
         }
       ],
       "reader": "pages/p0184/reviewed-v2.md",
       "reader_git_blob": "3da9defbd743b91df020832fc3dd52721f3e61b6",
       "final_report": "pages/p0184/final-check.md",
       "verification": "pages/p0184/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D184-078"
@@ -7013,14 +7273,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 62,
+          "last_verse": 69
         }
       ],
       "reader": "pages/p0185/reviewed-v2.md",
       "reader_git_blob": "44e07986b4da962f04db54b5e0e6d6e8b2e77a21",
       "final_report": "pages/p0185/final-check.md",
       "verification": "pages/p0185/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -7029,14 +7291,16 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 70,
+          "last_verse": 75
         }
       ],
       "reader": "pages/p0186/reviewed-v2.md",
       "reader_git_blob": "d503c51f7674b2b5fd5f45e5bdfbc7e534397f4d",
       "final_report": "pages/p0186/final-check.md",
       "verification": "pages/p0186/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -7045,14 +7309,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 1,
+          "last_verse": 6
         }
       ],
       "reader": "pages/p0187/reviewed-v2.md",
       "reader_git_blob": "27d5823be2f7bb2d87c24c937f1b651021080872",
       "final_report": "pages/p0187/final-check.md",
       "verification": "pages/p0187/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-N187-006",
@@ -7064,17 +7330,20 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 7,
+          "last_verse": 13
         }
       ],
       "reader": "pages/p0188/reviewed-v2.md",
       "reader_git_blob": "f79024bbb28643302a0b78c12f59f014ab25723d",
       "final_report": "pages/p0188/final-check.md",
       "verification": "pages/p0188/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B10-D188-002"
+        "B10-D188-002",
+        "A08-P0188"
       ]
     },
     "189": {
@@ -7082,14 +7351,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 14,
+          "last_verse": 20
         }
       ],
       "reader": "pages/p0189/reviewed-v2.md",
       "reader_git_blob": "217e272d3fe4f312b4218e920cd9a7ab08ca89be",
       "final_report": "pages/p0189/final-check.md",
       "verification": "pages/p0189/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D189-003",
@@ -7101,18 +7372,21 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 21,
+          "last_verse": 26
         }
       ],
       "reader": "pages/p0190/reviewed-v2.md",
       "reader_git_blob": "61df4f3eb47a4be596c65583cd54cf8c9b523447",
       "final_report": "pages/p0190/final-check.md",
       "verification": "pages/p0190/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D190-003",
-        "B10-D190-065"
+        "B10-D190-065",
+        "A08-P0190"
       ]
     },
     "191": {
@@ -7120,18 +7394,21 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 27,
+          "last_verse": 31
         }
       ],
       "reader": "pages/p0191/reviewed-v2.md",
       "reader_git_blob": "49fded1ff956ee109539f5cbafaff2cc79daacef",
       "final_report": "pages/p0191/final-check.md",
       "verification": "pages/p0191/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D191-002",
-        "B10-D191-066"
+        "B10-D191-066",
+        "A08-P0191"
       ]
     },
     "192": {
@@ -7139,18 +7416,21 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 32,
+          "last_verse": 36
         }
       ],
       "reader": "pages/p0192/reviewed-v2.md",
       "reader_git_blob": "78012abcb16081460f2a5dcfa94067dc379c5189",
       "final_report": "pages/p0192/final-check.md",
       "verification": "pages/p0192/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D192-002",
-        "B10-D192-082"
+        "B10-D192-082",
+        "A08-P0192"
       ]
     },
     "193": {
@@ -7158,14 +7438,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 37,
+          "last_verse": 40
         }
       ],
       "reader": "pages/p0193/reviewed-v2.md",
       "reader_git_blob": "589676393a93abf249bf1148d5e8a0dc82f983e5",
       "final_report": "pages/p0193/final-check.md",
       "verification": "pages/p0193/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D193-002",
@@ -7177,14 +7459,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 41,
+          "last_verse": 47
         }
       ],
       "reader": "pages/p0194/reviewed-v2.md",
       "reader_git_blob": "f81fdd3c1277e3abc865ff8d93a525593a14fdfe",
       "final_report": "pages/p0194/final-check.md",
       "verification": "pages/p0194/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D194-002",
@@ -7196,14 +7480,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 48,
+          "last_verse": 54
         }
       ],
       "reader": "pages/p0195/reviewed-v2.md",
       "reader_git_blob": "32a2273e34f464f0a1288187b39e1ca185a0e3fe",
       "final_report": "pages/p0195/final-check.md",
       "verification": "pages/p0195/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -7212,14 +7498,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 55,
+          "last_verse": 61
         }
       ],
       "reader": "pages/p0196/reviewed-v2.md",
       "reader_git_blob": "66e52e806a5293eee36223343644d41fe26f1ad7",
       "final_report": "pages/p0196/final-check.md",
       "verification": "pages/p0196/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-N196-048",
@@ -7231,14 +7519,16 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 62,
+          "last_verse": 68
         }
       ],
       "reader": "pages/p0197/reviewed-v3.md",
       "reader_git_blob": "d79c54eb8d887cb7d6bf189e5747d6c140170b3a",
       "final_report": "pages/p0197/final-check-v2.md",
       "verification": "pages/p0197/verification-v3.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D197-002",
@@ -7250,18 +7540,95 @@
       "surahs": [
         {
           "number": 9,
-          "name": "التوبة"
+          "name": "التوبة",
+          "first_verse": 69,
+          "last_verse": 72
         }
       ],
       "reader": "pages/p0198/reviewed-v2.md",
       "reader_git_blob": "d87e3be4578f177bc60b6a4ca598941c707822df",
       "final_report": "pages/p0198/final-check.md",
       "verification": "pages/p0198/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B10-D198-002",
-        "B10-D198-062"
+        "B10-D198-062",
+        "A08-P0198"
+      ]
+    },
+    "199": {
+      "page": 199,
+      "surahs": [
+        {
+          "number": 9,
+          "name": "التوبة",
+          "first_verse": 73,
+          "last_verse": 79
+        }
+      ],
+      "reader": "pages/p0199/reviewed-v2.md",
+      "reader_git_blob": "ac717cdf28fc289ab0469f8f3bc7585712ec105f",
+      "final_report": "pages/p0199/final-check.md",
+      "verification": "pages/p0199/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "200": {
+      "page": 200,
+      "surahs": [
+        {
+          "number": 9,
+          "name": "التوبة",
+          "first_verse": 80,
+          "last_verse": 86
+        }
+      ],
+      "reader": "pages/p0200/reviewed-v2.md",
+      "reader_git_blob": "bd72b1b98a7c9d00dddbfa22c5d4b77b43ce1cf2",
+      "final_report": "pages/p0200/final-check.md",
+      "verification": "pages/p0200/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "201": {
+      "page": 201,
+      "surahs": [
+        {
+          "number": 9,
+          "name": "التوبة",
+          "first_verse": 87,
+          "last_verse": 93
+        }
+      ],
+      "reader": "pages/p0201/reviewed-v2.md",
+      "reader_git_blob": "bbd13ca412aec5961e7cd7c6bf9f6ff9e254064e",
+      "final_report": "pages/p0201/final-check.md",
+      "verification": "pages/p0201/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "202": {
+      "page": 202,
+      "surahs": [
+        {
+          "number": 9,
+          "name": "التوبة",
+          "first_verse": 94,
+          "last_verse": 99
+        }
+      ],
+      "reader": "pages/p0202/reviewed-v3.md",
+      "reader_git_blob": "46b63252e32a5a287f5db16d8f02c104bea75309",
+      "final_report": "pages/p0202/final-check-v2.md",
+      "verification": "pages/p0202/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A08-P0202"
       ]
     },
     "531": {
@@ -7427,5 +7794,5 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A07/B10"
+  "latest_batch": "A08/B10"
 }
