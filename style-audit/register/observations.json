@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "5ec970868833fe6565d3edbb0d5be5206436e032",
+  "source_archive_commit": "0eda17cfba6304a076712c02b496b8abd9788220",
   "coverage": {
-    "auditor": 335,
+    "auditor": 360,
     "editor": 322,
     "both": 322,
-    "any": 335,
+    "any": 360,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 290,
     "اختياري": 19,
-    "تكرار وإيقاع": 77,
+    "تكرار وإيقاع": 80,
     "نثر": 46
   },
   "items": [
@@ -15765,6 +15765,209 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A14-P0329",
+      "batch": "A14",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        329
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
+      "details": {
+        "report_lines": [
+          134,
+          134
+        ],
+        "verbatim_report": "- **ص329 — Flag، الشاهد/الأسطر 64:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 329,
+            "line": 64,
+            "type": "تعبير إجرائي عن توزيع النص بين الصفحات",
+            "literal_quote": "فنتركه لها",
+            "reader_line_context": "ولو جمعت المشاهد في الصفحتين، لوجدت دعاء نوح واستجابة الله له، ودعاء أيوب، ونداء يونس، ثم نداء زكريا. لكن قصصهم ما اختصرت معنى الصلاح في أن النعمة تأتي سريعًا؛ بعضهم عاش امتحانًا طويلًا، وبعضهم أُوتي ملكًا وعلمًا، وكلهم افتقروا إلى الله. ومن هنا تفهم الرسالة التي تحملها السورة: الأنبياء عباد لله في قوة أحوالهم وضعفها، واتباعهم يكون بالإيمان والعمل والدعاء والصبر. وتبدأ الصفحة التالية بخبر مريم عليها السلام؛ فنتركه لها.",
+            "reason": "بعد انتقال طبيعي من دعاء زكريا إلى مريم أضيف توجيه إلى تخصيص الخبر للصفحة المقبلة؛ موضعه يحتاج مراجعة إيقاعية، بينما التمهيد بين القصتين ذو وظيفة مفهومة ولا يستدعي حذفه آليًا.",
+            "source": "pages/p0329/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 21,
+                "name": "الأنبياء",
+                "first_verse": 82,
+                "last_verse": 90
+              }
+            ],
+            "context_surah": {
+              "number": 21,
+              "name": "الأنبياء",
+              "verse": 90
+            },
+            "start_byte0": 14689,
+            "end_byte0": 14708,
+            "sha256": "3d6d8f952d16b2c955d521650195e7685f1bdc0bf5657b25c106dfe7771c6045",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          64
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A14-P0331",
+      "batch": "A14",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        331
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
+      "details": {
+        "report_lines": [
+          136,
+          136
+        ],
+        "verbatim_report": "- **ص331 — Flag، الشاهد/الأسطر 63:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 331,
+            "line": 63,
+            "type": "إحالة إلى تخطيط الصفحة القديمة",
+            "literal_quote": "أما عنوان سورة الحج الذي في نهاية الصفحة القديمة، فهو بداية السورة التالية وليس آية من هذه الصفحة",
+            "reader_line_context": "وهنا ينتهي نص سورة الأنبياء. أما عنوان سورة الحج الذي في نهاية الصفحة القديمة، فهو بداية السورة التالية وليس آية من هذه الصفحة.",
+            "reason": "الجملة تخاطب القارئ بمعلومة تتعلق بحدود النسخة التاريخية وتوزيع العناوين، لا بمعنى الآية 21:112؛ حفظ حدود السور والتأكد من أنها ليست آية يبقى أمرًا مهمًا في سجلات التحقق.",
+            "source": "pages/p0331/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 21,
+                "name": "الأنبياء",
+                "first_verse": 102,
+                "last_verse": 112
+              }
+            ],
+            "context_surah": {
+              "number": 21,
+              "name": "الأنبياء",
+              "verse": 112
+            },
+            "start_byte0": 11834,
+            "end_byte0": 12011,
+            "sha256": "21082a436dda2b29803ae613895ded234e8993d837ca4ce7c0a9a0cf3b9b046c",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          63
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          21
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A14-P0341",
+      "batch": "A14",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        341
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
+      "details": {
+        "report_lines": [
+          146,
+          146
+        ],
+        "verbatim_report": "- **ص341 — Flag، الشاهد/الأسطر 38:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 341,
+            "line": 38,
+            "type": "وصف تقنية عرض علامة السجدة",
+            "literal_quote": "داخل القوس",
+            "reader_line_context": "وفي آخر الآية علامة سجدة التلاوة `۩` داخل القوس. وهي السجدة الثانية في سورة الحج في المصحف المعروض؛ أما الخلاف الفقهي القديم في مشروعية هذه السجدة بالذات، فمحلّه كتب الفقه، ولا يقتضي حذف العلامة من النص القرآني أو تغيير رسم الآية.",
+            "reason": "موضع السجدة 22:77 والمعلومة الشرعية عن الخلاف الفقهي مهمان؛ لكن تسمية قوس النص هي لغة طريقة العرض لا مقصد تفسير الآية. راجع الملاءمة دون تغيير العلامة أو الآية.",
+            "source": "pages/p0341/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 22,
+                "name": "الحج",
+                "first_verse": 73,
+                "last_verse": 78
+              }
+            ],
+            "context_surah": {
+              "number": 22,
+              "name": "الحج",
+              "verse": 77
+            },
+            "start_byte0": 6640,
+            "end_byte0": 6659,
+            "sha256": "167571cc3d41702d9ce8f2f8dc36ec1dd9faf40fb791b4e3f40cca2127b921c0",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          },
+          {
+            "page": 341,
+            "line": 38,
+            "type": "تسمية واجهة/نسخة العرض",
+            "literal_quote": "في المصحف المعروض",
+            "reader_line_context": "وفي آخر الآية علامة سجدة التلاوة `۩` داخل القوس. وهي السجدة الثانية في سورة الحج في المصحف المعروض؛ أما الخلاف الفقهي القديم في مشروعية هذه السجدة بالذات، فمحلّه كتب الفقه، ولا يقتضي حذف العلامة من النص القرآني أو تغيير رسم الآية.",
+            "reason": "تحديد أنها السجدة الثانية معلومة مفيدة، لكن الإحالة إلى منتج العرض وسط شرح القارئ قد تُسحب إلى سجل التحقق؛ لا حكم على وجود السجدة أو صفتها.",
+            "source": "pages/p0341/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 22,
+                "name": "الحج",
+                "first_verse": 73,
+                "last_verse": 78
+              }
+            ],
+            "context_surah": {
+              "number": 22,
+              "name": "الحج",
+              "verse": 77
+            },
+            "start_byte0": 6719,
+            "end_byte0": 6751,
+            "sha256": "31415cac835ace09b12b9f6ac6f8f24055a484604844e0d9014fb2ea5b838499",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          38
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          22
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -22004,6 +22207,462 @@
       "item_ids": [],
       "auditor_reviewed": true
     },
+    "328": {
+      "page": 328,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 73,
+          "last_verse": 81
+        }
+      ],
+      "reader": "pages/p0328/reviewed-v2.md",
+      "reader_git_blob": "c181140954955062c45d40dfddde1a0d90ec5ba4",
+      "final_report": "pages/p0328/final-check.md",
+      "verification": "pages/p0328/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "329": {
+      "page": 329,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 82,
+          "last_verse": 90
+        }
+      ],
+      "reader": "pages/p0329/reviewed-v2.md",
+      "reader_git_blob": "8335756391df066697249566500420d5236a6242",
+      "final_report": "pages/p0329/final-check.md",
+      "verification": "pages/p0329/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A14-P0329"
+      ]
+    },
+    "330": {
+      "page": 330,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 91,
+          "last_verse": 101
+        }
+      ],
+      "reader": "pages/p0330/reviewed-v2.md",
+      "reader_git_blob": "c4785ce7c1a8099d93a6c6278235609478ce9d18",
+      "final_report": "pages/p0330/final-check.md",
+      "verification": "pages/p0330/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "331": {
+      "page": 331,
+      "surahs": [
+        {
+          "number": 21,
+          "name": "الأنبياء",
+          "first_verse": 102,
+          "last_verse": 112
+        }
+      ],
+      "reader": "pages/p0331/reviewed-v2.md",
+      "reader_git_blob": "149706c51289db7c268c3bdd87f057248d3deec0",
+      "final_report": "pages/p0331/final-check.md",
+      "verification": "pages/p0331/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A14-P0331"
+      ]
+    },
+    "332": {
+      "page": 332,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 1,
+          "last_verse": 5
+        }
+      ],
+      "reader": "pages/p0332/reviewed-v2.md",
+      "reader_git_blob": "59fd733802516ddae8ae93a6517956cf77b95057",
+      "final_report": "pages/p0332/final-check.md",
+      "verification": "pages/p0332/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "333": {
+      "page": 333,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 6,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0333/reviewed-v2.md",
+      "reader_git_blob": "62663ef3bd854b6b7a8cd54602fef920e0e8368c",
+      "final_report": "pages/p0333/final-check.md",
+      "verification": "pages/p0333/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "334": {
+      "page": 334,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 16,
+          "last_verse": 23
+        }
+      ],
+      "reader": "pages/p0334/reviewed-v2.md",
+      "reader_git_blob": "37e2ee52cbd576619c26430afb6d9d87afc8e848",
+      "final_report": "pages/p0334/final-check.md",
+      "verification": "pages/p0334/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "335": {
+      "page": 335,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 24,
+          "last_verse": 30
+        }
+      ],
+      "reader": "pages/p0335/reviewed-v2.md",
+      "reader_git_blob": "4cc20371c1e8a7743cce514bba25626125d87704",
+      "final_report": "pages/p0335/final-check.md",
+      "verification": "pages/p0335/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "336": {
+      "page": 336,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 31,
+          "last_verse": 38
+        }
+      ],
+      "reader": "pages/p0336/reviewed-v2.md",
+      "reader_git_blob": "32d977da69813e41a1eb9b8598e04eb91ce0a812",
+      "final_report": "pages/p0336/final-check.md",
+      "verification": "pages/p0336/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "337": {
+      "page": 337,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 39,
+          "last_verse": 46
+        }
+      ],
+      "reader": "pages/p0337/reviewed-v2.md",
+      "reader_git_blob": "ca2d4b32155f5d1614a50a9e2a7f33115823ce06",
+      "final_report": "pages/p0337/final-check.md",
+      "verification": "pages/p0337/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "338": {
+      "page": 338,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 47,
+          "last_verse": 55
+        }
+      ],
+      "reader": "pages/p0338/reviewed-v2.md",
+      "reader_git_blob": "838b83f4789d70cff604171f11ae7ff6e3f2227c",
+      "final_report": "pages/p0338/final-check.md",
+      "verification": "pages/p0338/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "339": {
+      "page": 339,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 56,
+          "last_verse": 64
+        }
+      ],
+      "reader": "pages/p0339/reviewed-v2.md",
+      "reader_git_blob": "15d23114ee87d8cbf81bb82d94acc20458667376",
+      "final_report": "pages/p0339/final-check.md",
+      "verification": "pages/p0339/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "340": {
+      "page": 340,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 65,
+          "last_verse": 72
+        }
+      ],
+      "reader": "pages/p0340/reviewed-v2.md",
+      "reader_git_blob": "5973f2c1a62c153fb48206024a0fcfb8d1c07f15",
+      "final_report": "pages/p0340/final-check.md",
+      "verification": "pages/p0340/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "341": {
+      "page": 341,
+      "surahs": [
+        {
+          "number": 22,
+          "name": "الحج",
+          "first_verse": 73,
+          "last_verse": 78
+        }
+      ],
+      "reader": "pages/p0341/reviewed-v2.md",
+      "reader_git_blob": "d4ae055e6d7d21a664a0f8366e9b250e96a9a04c",
+      "final_report": "pages/p0341/final-check.md",
+      "verification": "pages/p0341/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A14-P0341"
+      ]
+    },
+    "342": {
+      "page": 342,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 1,
+          "last_verse": 17
+        }
+      ],
+      "reader": "pages/p0342/reviewed-v2.md",
+      "reader_git_blob": "d5e7286435fb903c5f79a3e5e6eb3c8785ea7ad7",
+      "final_report": "pages/p0342/final-check.md",
+      "verification": "pages/p0342/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "343": {
+      "page": 343,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 18,
+          "last_verse": 27
+        }
+      ],
+      "reader": "pages/p0343/reviewed-v2.md",
+      "reader_git_blob": "6cb6989f1eefd73b18566e559f2e6b95d29ea6c3",
+      "final_report": "pages/p0343/final-check.md",
+      "verification": "pages/p0343/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "344": {
+      "page": 344,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 28,
+          "last_verse": 42
+        }
+      ],
+      "reader": "pages/p0344/reviewed-v2.md",
+      "reader_git_blob": "c69213610bb7e16e8d350561f6b8eaa58f805ce5",
+      "final_report": "pages/p0344/final-check.md",
+      "verification": "pages/p0344/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "345": {
+      "page": 345,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 43,
+          "last_verse": 59
+        }
+      ],
+      "reader": "pages/p0345/reviewed-v2.md",
+      "reader_git_blob": "ad3a5f642da109ccfe30dc35bb2fddd1027d609e",
+      "final_report": "pages/p0345/final-check.md",
+      "verification": "pages/p0345/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "346": {
+      "page": 346,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 60,
+          "last_verse": 74
+        }
+      ],
+      "reader": "pages/p0346/reviewed-v2.md",
+      "reader_git_blob": "069b1190b0060c81cc9276e2abfa5caa2b2b5851",
+      "final_report": "pages/p0346/final-check.md",
+      "verification": "pages/p0346/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "347": {
+      "page": 347,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 75,
+          "last_verse": 89
+        }
+      ],
+      "reader": "pages/p0347/reviewed-v2.md",
+      "reader_git_blob": "13b020c3dc81d2fb093feb2f43ad429dcca0ddc9",
+      "final_report": "pages/p0347/final-check.md",
+      "verification": "pages/p0347/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "348": {
+      "page": 348,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 90,
+          "last_verse": 104
+        }
+      ],
+      "reader": "pages/p0348/reviewed-v2.md",
+      "reader_git_blob": "12cef582f5a81533c5b8b2961369e983f47852fe",
+      "final_report": "pages/p0348/final-check.md",
+      "verification": "pages/p0348/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "349": {
+      "page": 349,
+      "surahs": [
+        {
+          "number": 23,
+          "name": "المؤمنون",
+          "first_verse": 105,
+          "last_verse": 118
+        }
+      ],
+      "reader": "pages/p0349/reviewed-v2.md",
+      "reader_git_blob": "3591a5988582a5219a292694735e4679e35ddb01",
+      "final_report": "pages/p0349/final-check.md",
+      "verification": "pages/p0349/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "350": {
+      "page": 350,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 1,
+          "last_verse": 10
+        }
+      ],
+      "reader": "pages/p0350/reviewed-v2.md",
+      "reader_git_blob": "9c8aba4d058a11ad6cb6b4c2479814a31a2da8a2",
+      "final_report": "pages/p0350/final-check.md",
+      "verification": "pages/p0350/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "351": {
+      "page": 351,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 11,
+          "last_verse": 20
+        }
+      ],
+      "reader": "pages/p0351/reviewed-v2.md",
+      "reader_git_blob": "0d9fbade846c1a59540b331b31f415338a08f29b",
+      "final_report": "pages/p0351/final-check.md",
+      "verification": "pages/p0351/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "352": {
+      "page": 352,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 21,
+          "last_verse": 27
+        }
+      ],
+      "reader": "pages/p0352/reviewed-v2.md",
+      "reader_git_blob": "9f251bf8b19fc1ed2745dd2e4f17435b8ac2123d",
+      "final_report": "pages/p0352/final-check.md",
+      "verification": "pages/p0352/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
     "531": {
       "page": 531,
       "surahs": [
@@ -22167,6 +22826,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A13 / B16",
+  "latest_batch": "A14 / B16",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
