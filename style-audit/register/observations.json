@@ -2,20 +2,20 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "04fb582085e9a98355477077a1018f1c0c4d086d",
+  "source_archive_commit": "5ec970868833fe6565d3edbb0d5be5206436e032",
   "coverage": {
     "auditor": 335,
-    "editor": 302,
-    "both": 302,
+    "editor": 322,
+    "both": 322,
     "any": 335,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 254,
-    "اختياري": 18,
+    "عرض فقط": 290,
+    "اختياري": 19,
     "تكرار وإيقاع": 77,
-    "نثر": 42
+    "نثر": 46
   },
   "items": [
     {
@@ -14285,6 +14285,1486 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "B16-D299-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        299
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D299-002",
+        "page": 299,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "الكهف (١٨) ٤٦–٥٣؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "الآيات ٤٦–٥٣ — الدفعة ٠٣٠، مسودة الكاتب",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D299-078",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        299
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D299-078",
+        "page": 299,
+        "line": 78,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الكهف (١٨) ٤٦–٥٣؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٢٩٩](p0299-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-N299-060-01",
+      "batch": "B16",
+      "category": "نثر",
+      "pages": [
+        299
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "page": 299,
+        "line": 60,
+        "surah_number": 18,
+        "verse_number": 51,
+        "title": "مصطلح Unicode داخل تفسير الربع",
+        "old_exact": "ثم ﴿وَمَا كُنتُ مُتَّخِذَ ٱلْمُضِلِّينَ عَضُدًۭا﴾. «العضد» في الكلام مَن يعين غيره ويقوّيه، مأخوذ من عضد اليد. الله غني عن كل معين، فليس للمضلين مشاركة في الخلق ولا نصرة لله. وعلامة الربع U+06DE في صدر هذه الآية من علامات تقسيم المصحف داخل القوس، وليست لفظًا نتلوه ولا سجدة.",
+        "replace_old_span": "وعلامة الربع U+06DE في صدر هذه الآية",
+        "replace_new_span": "وعلامة ربع الحزب في أول هذه الآية",
+        "reason": "إدراج U+06DE في خطاب القارئ ليس لازمًا لفهم معنى الربع؛ يكفي اسمه المرئي، ويبقى الترميز التقني في سجل فحص الرسم.",
+        "meaning_and_evidence_impact": "حفظ معنى «العضد» وتوحيد الله، والربع نفسه بالرمز ۞ داخل نص 18:51 كما هو؛ لا تمس الآية أو الضبط أو النقل.",
+        "id": "B16-N299-060-01",
+        "surah_name": "الكهف",
+        "surah_verse_context": "الكهف (١٨) ٥١",
+        "severity": "EDITORIAL_NARRATIVE",
+        "new_proposed_full_line": "ثم ﴿وَمَا كُنتُ مُتَّخِذَ ٱلْمُضِلِّينَ عَضُدًۭا﴾. «العضد» في الكلام مَن يعين غيره ويقوّيه، مأخوذ من عضد اليد. الله غني عن كل معين، فليس للمضلين مشاركة في الخلق ولا نصرة لله. وعلامة ربع الحزب في أول هذه الآية من علامات تقسيم المصحف داخل القوس، وليست لفظًا نتلوه ولا سجدة.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D300-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        300
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D300-002",
+        "page": 300,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "الكهف (١٨) ٥٤–٦١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "الدفعة 030 · الكهف ٥٤–٦١ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D300-062",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        300
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D300-062",
+        "page": 300,
+        "line": 62,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الكهف (١٨) ٥٤–٦١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣٠٠](p0300-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا اعتماد شرعي أو إذن نشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D301-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        301
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D301-002",
+        "page": 301,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "الكهف (١٨) ٦٢–٧٤؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "الدفعة 030 · الكهف ٦٢–٧٤ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D301-076",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        301
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D301-076",
+        "page": 301,
+        "line": 76,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الكهف (١٨) ٦٢–٧٤؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣٠١](p0301-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا اعتماد شرعي أو إذن نشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D302-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        302
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D302-003",
+        "page": 302,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "الكهف (١٨) ٧٥–٨٣؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "الدفعة 030 · الكهف ٧٥–٨٣ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D302-073",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        302
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D302-073",
+        "page": 302,
+        "line": 73,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الكهف (١٨) ٧٥–٨٣؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣٠٢](p0302-sources-v1.md) · مسودة جديدة للتحقيق المستقل؛ لم تُنشر ولم تجتز المقابلة المطبوعة أو المراجعة الشرعية البشرية.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-N302-045-01",
+      "batch": "B16",
+      "category": "نثر",
+      "pages": [
+        302
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "page": 302,
+        "line": 45,
+        "surah_number": 18,
+        "verse_number": 80,
+        "title": "ترقيم منصة الحديث داخل شرح الغلام",
+        "old_exact": "الجواب الثاني مؤلم: الغلام كان أبواه مؤمنين، وعلم الله أنه لو بقي كان سببًا في إرهاقهما بالطغيان والكفر. ويؤكد حديث أُبيّ بن كعب الصحيح في مسلم أن الغلام الذي قتله الخضر طُبع كافرًا، ولو عاش لأرهق أبويه طغيانًا وكفرًا. جاء الحديث في ترقيم عبد الباقي برقم ٢٦٦١، لكن في Sunnah.com تجده برقم ٢٦٦٢a؛ فلا نخلط هذا الخبر بحديث أطفال المشركين المعروض هناك تحت ٢٦٦١.",
+        "replace_old_span": "جاء الحديث في ترقيم عبد الباقي برقم ٢٦٦١، لكن في Sunnah.com تجده برقم ٢٦٦٢a؛ فلا نخلط هذا الخبر بحديث أطفال المشركين المعروض هناك تحت ٢٦٦١.",
+        "replace_new_span": "وهذا خبر خاص بقصة موسى والخضر، فلا نخلطه بالحديث الآخر عن أطفال المشركين، فلكل حديث سياقه ومعناه.",
+        "reason": "المقابلة بين أرقام عبد الباقي وSunnah.com مسألة توثيق مصدر تصلح في السجل، لكنها تقطع سرد القصة. التمييز بين الحديثين شرط معنوي مهم يجب أن يبقى في الشرح.",
+        "meaning_and_evidence_impact": "الحفاظ على نسبة الخبر الصحيح لمسلم وعلى الاستثناء الخاص بالخضر، وعدم توسيع حكم الغلام لأطفال معاصرين؛ حفظ جدول الأرقام المختلفة كما هو في ملحق التدقيق، دون إجراء أي تغيير على الحديث.",
+        "id": "B16-N302-045-01",
+        "surah_name": "الكهف",
+        "surah_verse_context": "الكهف (١٨) ٨٠",
+        "severity": "EDITORIAL_NARRATIVE",
+        "new_proposed_full_line": "الجواب الثاني مؤلم: الغلام كان أبواه مؤمنين، وعلم الله أنه لو بقي كان سببًا في إرهاقهما بالطغيان والكفر. ويؤكد حديث أُبيّ بن كعب الصحيح في مسلم أن الغلام الذي قتله الخضر طُبع كافرًا، ولو عاش لأرهق أبويه طغيانًا وكفرًا. وهذا خبر خاص بقصة موسى والخضر، فلا نخلطه بالحديث الآخر عن أطفال المشركين، فلكل حديث سياقه ومعناه.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D303-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        303
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D303-003",
+        "page": 303,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "الكهف (١٨) ٨٤–٩٧؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "الدفعة 030 · الكهف ٨٤–٩٧ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D303-067",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        303
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D303-067",
+        "page": 303,
+        "line": 67,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الكهف (١٨) ٨٤–٩٧؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣٠٣](p0303-sources-v1.md) · مسودة جديدة للتحقيق المستقل؛ لم تُنشر ولم تجتز المقابلة المطبوعة أو المراجعة الشرعية البشرية.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-N303-037-01",
+      "batch": "B16",
+      "category": "نثر",
+      "pages": [
+        303
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "page": 303,
+        "line": 37,
+        "surah_number": 18,
+        "verse_number": 91,
+        "title": "مقارنة وقف طبقتَي العرض في متن القارئ",
+        "old_exact": "ثم قال الله إنه أحاط بما لدى ذي القرنين خبرًا. مهما بلغ ملك الإنسان وسلطانه، فالله يعلم ما لديه، وما يفكر فيه، وما يجري معه في سفره وحكمه. وفي طبقة الكلمات المرئية علامة وقف بعد «كَذَٰلِكَ»، بينما المتصل الذي اعتمدناه لا يعرضها هناك؛ هذا فرق **ظهور علامة** لا نصححه بنقل الوقف من طبقة إلى أخرى.",
+        "replace_old_span": "وفي طبقة الكلمات المرئية علامة وقف بعد «كَذَٰلِكَ»، بينما المتصل الذي اعتمدناه لا يعرضها هناك؛ هذا فرق **ظهور علامة** لا نصححه بنقل الوقف من طبقة إلى أخرى.",
+        "replace_new_span": "والآية بهذا تعيدك إلى الفرق بين علم الخالق وعلم المخلوق؛ فكل ما مع ذي القرنين محاط بعلم ربه.",
+        "reason": "مقابلة وجود الوقف بين نص متصل وطبقة كلمات معلومة إجرائية لا حاجة لسردها وسط معنى الإحاطة. أثبت فرق الوقف في التوثيق منفصلًا دون تسوية أو إضافة علامة.",
+        "meaning_and_evidence_impact": "نفس المعنى العقدي للإحاطة، ولا نسقط رواية تفسيرية أو مثالًا مفيدًا؛ لا نقل لعلامة وقف بين طبقات مصحف، ولا تغيير للآية 18:91.",
+        "id": "B16-N303-037-01",
+        "surah_name": "الكهف",
+        "surah_verse_context": "الكهف (١٨) ٩١",
+        "severity": "EDITORIAL_NARRATIVE",
+        "new_proposed_full_line": "ثم قال الله إنه أحاط بما لدى ذي القرنين خبرًا. مهما بلغ ملك الإنسان وسلطانه، فالله يعلم ما لديه، وما يفكر فيه، وما يجري معه في سفره وحكمه. والآية بهذا تعيدك إلى الفرق بين علم الخالق وعلم المخلوق؛ فكل ما مع ذي القرنين محاط بعلم ربه.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D304-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        304
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D304-003",
+        "page": 304,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "الكهف (١٨) ٩٨–١١٠؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "الدفعة 031 · مسودة الكاتب الجديدة للتحقيق المستقل · غير منشورة",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D304-077",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        304
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D304-077",
+        "page": 304,
+        "line": 77,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "الكهف (١٨) ٩٨–١١٠؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          18
+        ],
+        "old_exact": "مسودة الكاتب للصفحة 304 غير منشورة؛ تنتظر التحقيق المستقل، وإغلاق الكاتب، والفحص الختامي، والمقابلة المطبوعة، واختبار الخط، والمراجعة الشرعية البشرية. سجل المصادر مستقل في `p0304-sources-v1.md`.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D305-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        305
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D305-003",
+        "page": 305,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ١–١١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الدفعة 031 · مسودة الكاتب الجديدة للتحقيق المستقل · غير منشورة",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D305-065",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        305
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D305-065",
+        "page": 305,
+        "line": 65,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "مريم (١٩) ١–١١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "مسودة الكاتب للصفحة 305 غير منشورة؛ تنتظر التحقيق المستقل، وإغلاق الكاتب، والفحص الختامي، والمقابلة المطبوعة، واختبار الخط، والمراجعة الشرعية البشرية. سجل المصادر مستقل في `p0305-sources-v1.md`.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-N305-057-01",
+      "batch": "B16",
+      "category": "نثر",
+      "pages": [
+        305
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "page": 305,
+        "line": 57,
+        "surah_number": 19,
+        "verse_number": 10,
+        "title": "إجراء اختلاف نوع الوقف وصيغة «أبقينا» في تفسير علامة زكريا",
+        "old_exact": "انتبه لعلامة الوقف بعد كلمة «آية» في مريم ١٠: في العرض العثماني المتصل ظهرت `ۚ`، وفي الكلمات المرئية على Quran.com ظهرت `ۖ`. هذا اختلاف **نوع وقف بين طبقتين**، وليس سببًا لإصلاح إحداهما من الأخرى. أبقينا علامة المتصل حرفيًا في الآية، وسنحتاج لاحقًا إلى مقابلتها بالمصحف المطبوع وبخط التطبيق؛ فلا يختلط شرح المعنى بضبط الطبقات.",
+        "replace_old_span": "انتبه لعلامة الوقف بعد كلمة «آية» في مريم ١٠: في العرض العثماني المتصل ظهرت `ۚ`، وفي الكلمات المرئية على Quran.com ظهرت `ۖ`. هذا اختلاف **نوع وقف بين طبقتين**، وليس سببًا لإصلاح إحداهما من الأخرى. أبقينا علامة المتصل حرفيًا في الآية، وسنحتاج لاحقًا إلى مقابلتها بالمصحف المطبوع وبخط التطبيق؛ فلا يختلط شرح المعنى بضبط الطبقات.",
+        "replace_new_span": "علامة الوقف بعد «آية» تبقى كما تراها في المصحف، والمعنى واضح: امتناع زكريا عن كلام الناس ثلاث ليالٍ وهو سويّ كان آيةً خاصةً من الله، لا وصفًا لمرض منعه من الكلام.",
+        "reason": "تفصيل فرق ۚ / ۖ بين الواجهات وخطة المقابلة المطبوعة إجراءات فنية؛ تظل في سجل التحقق. النص المقترح طبيعي ويرد المعنى إلى خصوصية بشارة زكريا دون إحلال قرآني.",
+        "meaning_and_evidence_impact": "لا تغيير لآية مريم ١٩:١٠ أو العلامة ۚ أو الوقف في أي طبقة؛ يتم الاحتفاظ بفرق الوقف الدقيق في سجل B16 ومعلقات فحص المصحف المطبوع والخط.",
+        "id": "B16-N305-057-01",
+        "surah_name": "مريم",
+        "surah_verse_context": "مريم (١٩) ١٠",
+        "severity": "EDITORIAL_NARRATIVE",
+        "new_proposed_full_line": "علامة الوقف بعد «آية» تبقى كما تراها في المصحف، والمعنى واضح: امتناع زكريا عن كلام الناس ثلاث ليالٍ وهو سويّ كان آيةً خاصةً من الله، لا وصفًا لمرض منعه من الكلام.",
+        "reader_only_proposal": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D306-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        306
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D306-003",
+        "page": 306,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ١٢–٢٥؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الآيات ١٢–٢٥ · الدفعة 031 · مسودة الكاتب للإنتاج الجديد، غير معتمدة",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D307-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        307
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D307-003",
+        "page": 307,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ٢٦–٣٨؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الآيات ٢٦–٣٨ · الدفعة 031 · مسودة الكاتب للإنتاج الجديد، غير معتمدة",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D308-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        308
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D308-002",
+        "page": 308,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ٣٩–٥١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الآيات ٣٩–٥١ — الدفعة ٠٣١، مسودة الكاتب",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D308-076",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        308
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D308-076",
+        "page": 308,
+        "line": 76,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "مريم (١٩) ٣٩–٥١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣٠٨](p0308-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D309-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        309
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D309-002",
+        "page": 309,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ٥٢–٦٤؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الآيات ٥٢–٦٤ — الدفعة ٠٣١، مسودة الكاتب",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D309-084",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        309
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D309-084",
+        "page": 309,
+        "line": 84,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "مريم (١٩) ٥٢–٦٤؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣٠٩](p0309-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D310-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        310
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D310-002",
+        "page": 310,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ٦٥–٧٦؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الدفعة 031 · مريم ٦٥–٧٦ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D310-078",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        310
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D310-078",
+        "page": 310,
+        "line": 78,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "مريم (١٩) ٦٥–٧٦؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣١٠](p0310-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا اعتماد شرعي بشري ولا إذن نشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D311-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        311
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D311-002",
+        "page": 311,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ٧٧–٩٥؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "الدفعة 031 · مريم ٧٧–٩٥ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D311-098",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        311
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D311-098",
+        "page": 311,
+        "line": 98,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "مريم (١٩) ٧٧–٩٥؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          19
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣١١](p0311-sources-v1.md) · مسودة إنتاج جديدة للتحقيق المستقل؛ لا اعتماد شرعي بشري ولا إذن نشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D312-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        312
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D312-003",
+        "page": 312,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "مريم (١٩) ٩٦–٩٨، ثم طه (٢٠) ١–١٢؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "shared_page_metadata_not_attributed_to_either_surah",
+        "surah_numbers": [
+          19,
+          20
+        ],
+        "old_exact": "الدفعة 031 · مريم ٩٦–٩٨ وطه ١–١٢ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          19,
+          20
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B16-D312-081",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        312
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D312-081",
+        "page": 312,
+        "line": 81,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "مريم (١٩) ٩٦–٩٨، ثم طه (٢٠) ١–١٢؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "shared_page_metadata_not_attributed_to_either_surah",
+        "surah_numbers": [
+          19,
+          20
+        ],
+        "old_exact": "[سجل مصادر الصفحة](p0312-sources-v1.md) · مسودة كاتب، لا نشر ولا اعتماد شرعي بشري.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          19,
+          20
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B16-D313-003",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        313
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D313-003",
+        "page": 313,
+        "line": 3,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "طه (٢٠) ١٣–٣٧؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "الدفعة 031 · طه ١٣–٣٧ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D313-091",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        313
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D313-091",
+        "page": 313,
+        "line": 91,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "طه (٢٠) ١٣–٣٧؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "[سجل مصادر الصفحة](p0313-sources-v1.md) · مسودة كاتب، لا نشر ولا اعتماد شرعي بشري.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D314-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        314
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D314-002",
+        "page": 314,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "طه (٢٠) ٣٨–٥١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "الدفعة 032 · طه ٣٨–٥١ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D314-078",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        314
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D314-078",
+        "page": 314,
+        "line": 78,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "طه (٢٠) ٣٨–٥١؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "[سجل مصادر الصفحة](p0314-sources-v1.md) · مسودة غير منشورة، تنتظر التحقيق المستقل والمقابلة المطبوعة والمراجعة الشرعية البشرية.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D315-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        315
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D315-002",
+        "page": 315,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "طه (٢٠) ٥٢–٦٤؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "الدفعة 032 · طه ٥٢–٦٤ · مسودة الكاتب الأولى للتحقيق المستقل",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D315-068",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        315
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D315-068",
+        "page": 315,
+        "line": 68,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "طه (٢٠) ٥٢–٦٤؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "[سجل مصادر الصفحة](p0315-sources-v1.md) · مسودة غير منشورة، تنتظر التحقيق المستقل والمقابلة المطبوعة والمراجعة الشرعية البشرية.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-O315-060-01",
+      "batch": "B16",
+      "category": "اختياري",
+      "pages": [
+        315
+      ],
+      "status": "اختياري — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "page": 315,
+        "line": 60,
+        "surah_number": 20,
+        "verse_number": 63,
+        "old_exact": "وانتبه للرسم: في طبقة حفص المتصلة التي نعتمدها جاءت «إِنْ هَـٰذَٰنِ لَسَـٰحِرَٰنِ». وفي كتب القراءات والتفسير صيغ أخرى للآية، يشرح الطبري وابن كثير وجوهها العربية. نحفظ قراءة المتصل بحروفها وحركاتها ولا نستبدلها بقراءة أخرى، ولا نخلط نقاش اللغة بنص المصحف المعتمد.",
+        "replace_old_span": "في طبقة حفص المتصلة التي نعتمدها",
+        "replace_new_span": "في قراءة حفص",
+        "reason": "تفضيل لفظ أبسط للقارئ عند بيان القراءات، لكنه غير ملزم؛ الفقرة الحالية تميّز القراءات على وجه سليم.",
+        "meaning_and_evidence_impact": "لا يغيّر متن طه ٢٠:٦٣ أو قراءة حفص أو نقل الطبري وابن كثير، ولا يدخل في عداد صفحات Flag الجديدة، إذ هذه الصفحة أصلاً Flag عرضي مشروط فقط.",
+        "id": "B16-O315-060-01",
+        "surah_name": "طه",
+        "surah_verse_context": "طه (٢٠) ٦٣",
+        "new_proposed_full_line": "وانتبه للرسم: في قراءة حفص جاءت «إِنْ هَـٰذَٰنِ لَسَـٰحِرَٰنِ». وفي كتب القراءات والتفسير صيغ أخرى للآية، يشرح الطبري وابن كثير وجوهها العربية. نحفظ قراءة المتصل بحروفها وحركاتها ولا نستبدلها بقراءة أخرى، ولا نخلط نقاش اللغة بنص المصحف المعتمد.",
+        "severity": "OPTIONAL_NOT_FLAG",
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D316-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        316
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D316-002",
+        "page": 316,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "طه (٢٠) ٦٥–٧٦؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "الآيات ٦٥–٧٦ · الدفعة 032 · مسودة الكاتب للإنتاج الجديد — غير معتمدة للنشر",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D317-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        317
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D317-002",
+        "page": 317,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "طه (٢٠) ٧٧–٨٧؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "الآيات ٧٧–٨٧ · الدفعة 032 · مسودة الكاتب للإنتاج الجديد — غير معتمدة للنشر",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D318-002",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        318
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D318-002",
+        "page": 318,
+        "line": 2,
+        "kind": "historical_mixed_header_preserve_surah_scope",
+        "surah_verse_context": "طه (٢٠) ٨٨–٩٨؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "الآيات ٨٨–٩٨ — الدفعة ٠٣٢، مسودة الكاتب",
+        "reason": "رأس مختلط يضم نطاق السورة أو السورتين المفيد إلى جانب رقم الدفعة وحالة مسودة تاريخية. الفصل يخص الواجهة المستقبلية لا النص الحاكم.",
+        "display_proposal": "إن كانت واجهة القارئ تعرض السطر: أبقِ اسم السورة ورقمها ونطاق الآيات الحقيقيين منفصلين وظاهرين، وافصل وصف الدفعة وحالة المسودة التاريخية في بيانات التحرير/التنقل دون تغيير الملف.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B16-D318-070",
+      "batch": "B16",
+      "category": "عرض فقط",
+      "pages": [
+        318
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
+      "details": {
+        "id": "B16-D318-070",
+        "page": 318,
+        "line": 70,
+        "kind": "historical_footer_or_source_navigation",
+        "surah_verse_context": "طه (٢٠) ٨٨–٩٨؛ رأس/تذييل تحرير تاريخي، لا جزء من نص الآيات",
+        "surah_attribution": "page_wide_metadata",
+        "surah_numbers": [
+          20
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٣١٨](p0318-sources-v1.md) · مسودة الكاتب — الدفعة ٠٣٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل تاريخي/رابط مصادر يصف مرحلة التحرير القديمة؛ قد يضلل القارئ إذا عرضته واجهة القراءة بوصفه نص التفسير الحالي.",
+        "display_proposal": "إن ظهر التذييل للقارئ: انقل ظهور وصف حالة المسودة ورابط سجل المصادر إلى لوحة المصدر/المراجعة الإدارية أو التنقل، دون محو التذييل الأصلي أو إخفاء العناوين الحقيقية.",
+        "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بفحص واجهة العرض. لا إحلال للآيات أو الأحاديث أو الاقتباسات أو أرقام السور أو الرسم أو البسملة أو الوقف أو الربع والسجدة؛ الملف التاريخي باقٍ حرفيًا.",
+        "conditional_on_UI_render": true,
+        "current_UI_render_verified": false,
+        "historical_reader_file_unchanged": true,
+        "applied": false
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -19935,9 +21415,12 @@
       "reader_git_blob": "a3c348dfb4a1b0e530bec05d2de1c05637a92d06",
       "final_report": "pages/p0299/final-check.md",
       "verification": "pages/p0299/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A12-P0299"
+        "A12-P0299",
+        "B16-D299-002",
+        "B16-D299-078",
+        "B16-N299-060-01"
       ],
       "auditor_reviewed": true
     },
@@ -19955,8 +21438,11 @@
       "reader_git_blob": "7f31da5ef5c135e8be8fdd3e7cdcd21b2a47777c",
       "final_report": "pages/p0300/final-check.md",
       "verification": "pages/p0300/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D300-002",
+        "B16-D300-062"
+      ],
       "auditor_reviewed": true
     },
     "301": {
@@ -19973,8 +21459,11 @@
       "reader_git_blob": "ff33ae127016be34f7035457f8738c25c1ac93a9",
       "final_report": "pages/p0301/final-check.md",
       "verification": "pages/p0301/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D301-002",
+        "B16-D301-076"
+      ],
       "auditor_reviewed": true
     },
     "302": {
@@ -19991,8 +21480,12 @@
       "reader_git_blob": "6d024052bd515804abdaf0d3dfe0c11d310e18a3",
       "final_report": "pages/p0302/final-check.md",
       "verification": "pages/p0302/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D302-003",
+        "B16-D302-073",
+        "B16-N302-045-01"
+      ],
       "auditor_reviewed": true
     },
     "303": {
@@ -20009,9 +21502,12 @@
       "reader_git_blob": "8f4ae319117772d360550516d53df021ab226f2d",
       "final_report": "pages/p0303/final-check.md",
       "verification": "pages/p0303/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0303"
+        "A13-P0303",
+        "B16-D303-003",
+        "B16-D303-067",
+        "B16-N303-037-01"
       ],
       "auditor_reviewed": true
     },
@@ -20029,9 +21525,11 @@
       "reader_git_blob": "d83eb1bd2d67070f9b7793776c761f7a397d666c",
       "final_report": "pages/p0304/final-check.md",
       "verification": "pages/p0304/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0304"
+        "A13-P0304",
+        "B16-D304-003",
+        "B16-D304-077"
       ],
       "auditor_reviewed": true
     },
@@ -20049,9 +21547,12 @@
       "reader_git_blob": "c927aa70d78cb2ee93138d66b48ef3528fdf66cd",
       "final_report": "pages/p0305/final-check.md",
       "verification": "pages/p0305/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0305"
+        "A13-P0305",
+        "B16-D305-003",
+        "B16-D305-065",
+        "B16-N305-057-01"
       ],
       "auditor_reviewed": true
     },
@@ -20069,8 +21570,10 @@
       "reader_git_blob": "b7459e61e480841b03fd27b5152dc63dec383705",
       "final_report": "pages/p0306/final-check.md",
       "verification": "pages/p0306/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D306-003"
+      ],
       "auditor_reviewed": true
     },
     "307": {
@@ -20087,8 +21590,10 @@
       "reader_git_blob": "bb1ff42779e2abbb9359add39880d09843a9c859",
       "final_report": "pages/p0307/final-check.md",
       "verification": "pages/p0307/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D307-003"
+      ],
       "auditor_reviewed": true
     },
     "308": {
@@ -20105,9 +21610,11 @@
       "reader_git_blob": "7ac2ed8e877adbf97b9c29d2b3b9fd803be977da",
       "final_report": "pages/p0308/final-check.md",
       "verification": "pages/p0308/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0308"
+        "A13-P0308",
+        "B16-D308-002",
+        "B16-D308-076"
       ],
       "auditor_reviewed": true
     },
@@ -20125,9 +21632,11 @@
       "reader_git_blob": "3d7fe0da592d26c0590831241b93d2dbb95b5ab6",
       "final_report": "pages/p0309/final-check.md",
       "verification": "pages/p0309/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0309"
+        "A13-P0309",
+        "B16-D309-002",
+        "B16-D309-084"
       ],
       "auditor_reviewed": true
     },
@@ -20145,8 +21654,11 @@
       "reader_git_blob": "4ba53caf5a8229eb0942a994c99df72ede8edb1f",
       "final_report": "pages/p0310/final-check.md",
       "verification": "pages/p0310/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D310-002",
+        "B16-D310-078"
+      ],
       "auditor_reviewed": true
     },
     "311": {
@@ -20163,8 +21675,11 @@
       "reader_git_blob": "a25df56fd8ed3679d8809cd82f3bad2acf7b997b",
       "final_report": "pages/p0311/final-check.md",
       "verification": "pages/p0311/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D311-002",
+        "B16-D311-098"
+      ],
       "auditor_reviewed": true
     },
     "312": {
@@ -20187,9 +21702,11 @@
       "reader_git_blob": "11294804f953ae80faf66d4ef934a3faf6fcce48",
       "final_report": "pages/p0312/final-check.md",
       "verification": "pages/p0312/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0312"
+        "A13-P0312",
+        "B16-D312-003",
+        "B16-D312-081"
       ],
       "auditor_reviewed": true
     },
@@ -20207,9 +21724,11 @@
       "reader_git_blob": "f61b3c25adf48645e44d518472b7470098519f67",
       "final_report": "pages/p0313/final-check.md",
       "verification": "pages/p0313/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0313"
+        "A13-P0313",
+        "B16-D313-003",
+        "B16-D313-091"
       ],
       "auditor_reviewed": true
     },
@@ -20227,9 +21746,11 @@
       "reader_git_blob": "e8f4dfc155fadee6c2de2eb5ffae900812140aeb",
       "final_report": "pages/p0314/final-check.md",
       "verification": "pages/p0314/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0314"
+        "A13-P0314",
+        "B16-D314-002",
+        "B16-D314-078"
       ],
       "auditor_reviewed": true
     },
@@ -20247,9 +21768,12 @@
       "reader_git_blob": "a863f9d0891c4ab51666be45e320fc9b0640137f",
       "final_report": "pages/p0315/final-check.md",
       "verification": "pages/p0315/verification-v2.md",
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A13-P0315"
+        "A13-P0315",
+        "B16-D315-002",
+        "B16-D315-068",
+        "B16-O315-060-01"
       ],
       "auditor_reviewed": true
     },
@@ -20267,8 +21791,10 @@
       "reader_git_blob": "040e0339bb3f22777bd7f34575a50b2f6a62a6df",
       "final_report": "pages/p0316/final-check.md",
       "verification": "pages/p0316/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D316-002"
+      ],
       "auditor_reviewed": true
     },
     "317": {
@@ -20285,8 +21811,10 @@
       "reader_git_blob": "53b04c916dff28e59830432285914d416a341633",
       "final_report": "pages/p0317/final-check.md",
       "verification": "pages/p0317/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D317-002"
+      ],
       "auditor_reviewed": true
     },
     "318": {
@@ -20303,8 +21831,11 @@
       "reader_git_blob": "ee569ded718a4915a05ad613420a65711f8125cc",
       "final_report": "pages/p0318/final-check.md",
       "verification": "pages/p0318/verification-v2.md",
-      "editor_reviewed": false,
-      "item_ids": [],
+      "editor_reviewed": true,
+      "item_ids": [
+        "B16-D318-002",
+        "B16-D318-070"
+      ],
       "auditor_reviewed": true
     },
     "319": {
@@ -20636,6 +22167,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A13 / B15",
+  "latest_batch": "A13 / B16",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }

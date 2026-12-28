@@ -66,3 +66,5 @@
 - B15 — الصفحات 279–298؛ 20 صفحة، 2 Keep و18 Flag منها 15 عرض فقط و3 نثرية. [التقرير](../B15/mushaf-style-audit-B15-editor-review.md) (86533 بايت) · [بيانات التدقيق](../B15/mushaf-style-audit-B15-coverage.json) (122333 بايت).
 
 - A13 — الصفحات 303–327؛ 25 صفحة، 14 Keep و11 Flag. [التقرير](../A13/mushaf-style-audit-A13-report.md) (40051 بايت) · [بيانات التدقيق](../A13/mushaf-style-audit-A13-data.json) (1821139 بايت).
+
+- B16 — الصفحات 299–318؛ 20 صفحة، 0 Keep و20 Flag منها 16 عرض فقط و4 نثرية، و1 اختياري. [التقرير](../B16/mushaf-style-audit-B16-editor-review.md) (84347 بايت) · [بيانات التدقيق](../B16/mushaf-style-audit-B16-coverage.json) (130671 بايت).
