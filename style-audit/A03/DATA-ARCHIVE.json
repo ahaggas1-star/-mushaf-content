@@ -1,0 +1,13 @@
+{
+  "original_filename": "mushaf-style-audit-A03-data.json",
+  "format": "gzip",
+  "path": "mushaf-style-audit-A03-data.json.gz",
+  "original_bytes": 8439734,
+  "original_sha256": "dbfd8eb1e69fa6167c77c04f098d8fef39cb597a331ebc4a096bcde6eed82fc9",
+  "original_git_blob_sha1": "2ec16dac3e4b3468cf6de1d45585309524c8b2f4",
+  "compressed_bytes": 1525162,
+  "compressed_sha256": "bbf43aafa263b60e6f66f916a7d3fa5751db29097230442f46331cb71d2cd1ba",
+  "compressed_git_blob_sha1": "26ca112340e4e8b206b9eb492bea989d266c489b",
+  "restore": "gzip -dc mushaf-style-audit-A03-data.json.gz > mushaf-style-audit-A03-data.json",
+  "verification": "Exact original bytes independently verified against Library checksum and all 25 reconstructed pinned reader Git blobs. Compression preserves all data; no edits to corpus."
+}
