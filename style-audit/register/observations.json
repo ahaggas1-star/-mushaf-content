@@ -2,20 +2,20 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "86d5d8a2802e2a07f55c7f08af0254b18a50bd82",
+  "source_archive_commit": "1c0be3a77d10586348625009b1ad55e0024863b7",
   "coverage": {
     "auditor": 560,
-    "editor": 462,
-    "both": 462,
+    "editor": 482,
+    "both": 482,
     "any": 560,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 470,
+    "عرض فقط": 490,
     "اختياري": 20,
     "تكرار وإيقاع": 149,
-    "نثر": 56
+    "نثر": 57
   },
   "items": [
     {
@@ -27321,6 +27321,706 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "B24-D459-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        459
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D459-01",
+        "page": 459,
+        "line": 81,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 459](p0459-sources-v2.md) · مسودة الكاتب — الدفعة ٠٤٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-N459-027-01",
+      "batch": "B24",
+      "category": "نثر",
+      "pages": [
+        459
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-N459-027-01",
+        "page": 459,
+        "line": 27,
+        "kind": "NARRATIVE",
+        "severity": "localized_compulsory_clarity",
+        "surah_number": 39,
+        "surah_name": "الزمر",
+        "verse_reference": "٣٩:٧",
+        "surah_attribution": "single_surah",
+        "old_exact": "والآن اسمع معنى يمكن يغيّر نظرتك لأوامر الله: الله غني عنك. لو ترك الناس العبادة ما نقص من ملكه شيء، ولو أطاعوه كلهم ما زادوه شيئًا. وفي الحديث القدسي عن أبي ذر رضي الله عنه، في صحيح مسلم (٢٥٧٧)، يبيّن الله أن تقوى الخلق كلهم لا تزيد ملكه، وأن فجورهم كلهم لا ينقصه. أنت اللي تحتاج ربه في كل لحظة، أما هو فلا يحتاج إليك. ولذلك فإن ما يأمرك به من خير هو فضل منه عليك، مو لأنه ينتفع بعملك.",
+        "replace_old_span": "أنت اللي تحتاج ربه في كل لحظة، أما هو فلا يحتاج إليك.",
+        "replace_new_span": "أنت اللي تحتاج ربك في كل لحظة، أما هو فلا يحتاج إليك.",
+        "new_proposed_full_line": "والآن اسمع معنى يمكن يغيّر نظرتك لأوامر الله: الله غني عنك. لو ترك الناس العبادة ما نقص من ملكه شيء، ولو أطاعوه كلهم ما زادوه شيئًا. وفي الحديث القدسي عن أبي ذر رضي الله عنه، في صحيح مسلم (٢٥٧٧)، يبيّن الله أن تقوى الخلق كلهم لا تزيد ملكه، وأن فجورهم كلهم لا ينقصه. أنت اللي تحتاج ربك في كل لحظة، أما هو فلا يحتاج إليك. ولذلك فإن ما يأمرك به من خير هو فضل منه عليك، مو لأنه ينتفع بعملك.",
+        "old_span_byte_start_0_based_in_reader": 6690,
+        "old_span_utf8_byte_length": 94,
+        "reason": "خطاب القارئ مباشر بضمير المخاطب «أنت»، لكن «ربه» يعود على الغائب ويكسر الإحالة؛ الصواب «ربك». تصويب صرفي/إحالي حرف واحد بلا إعادة صياغة.",
+        "meaning_and_evidence_preservation": "يُحفظ كامل سياق غنى الله عن خلقه ومعنى الشكر والمشيئة، وبالأخص الحديث القدسي عن أبي ذر في صحيح مسلم (٢٥٧٧) وعزوه وألفاظه في الصفحة. التعديل مقترح في نثر الكاتب فقط، ولا يمس أي آية أو اقتباس حديثي أو نص مصدر.",
+        "current_reader_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D460-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        460
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D460-01",
+        "page": 460,
+        "line": 84,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 460](p0460-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D461-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        461
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D461-01",
+        "page": 461,
+        "line": 82,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 461](p0461-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D462-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        462
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D462-01",
+        "page": 462,
+        "line": 86,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 462](p0462-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D463-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        463
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D463-01",
+        "page": 463,
+        "line": 80,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 463](p0463-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D464-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        464
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D464-01",
+        "page": 464,
+        "line": 84,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 464](p0464-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٦، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D465-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        465
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D465-01",
+        "page": 465,
+        "line": 88,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 465](p0465-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D466-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        466
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D466-01",
+        "page": 466,
+        "line": 81,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39
+        ],
+        "old_exact": "[سجل مصادر الصفحة 466](p0466-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          39
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D467-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        467
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D467-01",
+        "page": 467,
+        "line": 82,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          39,
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 467](p0467-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          39,
+          40
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B24-D468-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        468
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D468-01",
+        "page": 468,
+        "line": 80,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 468](p0468-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D469-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        469
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D469-01",
+        "page": 469,
+        "line": 93,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 469](p0469-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D470-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        470
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D470-01",
+        "page": 470,
+        "line": 71,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 470](p0470-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D471-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        471
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D471-01",
+        "page": 471,
+        "line": 78,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 471](p0471-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D472-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        472
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D472-01",
+        "page": 472,
+        "line": 86,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 472](p0472-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D473-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        473
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D473-01",
+        "page": 473,
+        "line": 75,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 473](p0473-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D474-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        474
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D474-01",
+        "page": 474,
+        "line": 89,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 474](p0474-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٧، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D475-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        475
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D475-01",
+        "page": 475,
+        "line": 92,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 475](p0475-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D476-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        476
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D476-01",
+        "page": 476,
+        "line": 70,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          40
+        ],
+        "old_exact": "[سجل مصادر الصفحة 476](p0476-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          40
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D477-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        477
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D477-01",
+        "page": 477,
+        "line": 94,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          41
+        ],
+        "old_exact": "[سجل مصادر الصفحة 477](p0477-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          41
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B24-D478-01",
+      "batch": "B24",
+      "category": "عرض فقط",
+      "pages": [
+        478
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
+      "details": {
+        "id": "B24-D478-01",
+        "page": 478,
+        "line": 76,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          41
+        ],
+        "old_exact": "[سجل مصادر الصفحة 478](p0478-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "رابط سجل المصادر ووصف الحالة التاريخية «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» بيانات إدارية داخل تذييل ملف القارئ؛ لا تعد نص تفسير أو عنوان سورة أو نطاق آيات، ولا تثبت وحدها أنها ظهرت في واجهة القارئ.",
+        "display_only_proposal": "فقط إذا تحقق ظهورها بالفعل في واجهة التطبيق: اعرض رابط المصادر في تنقل المصادر وحالة المسودة في طبقة بيانات الإنتاج، لا في متن القراءة. لا تغير ملف Markdown أو العنوان الحقيقي أو نطاق السور أو اقتباسًا قرآنيًا أو حديثيًا أو علامات الضبط.",
+        "meaning_and_evidence_preservation": "احفظ جميع الآيات المرقمة والبسملة المستقلة والاقتباسات والمقتطفات القرآنية والحديثية والنقول والتخريج والوقف والسكت والربع والسجدة والـUnicode حرفيًا. لا حذف للاحترازات ولا نقل لحالة إدارية إلى آية.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          41
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -36333,9 +37033,11 @@
       "final_report": "pages/p0459/final-check.md",
       "verification": "pages/p0459/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A19-P0459"
+        "A19-P0459",
+        "B24-D459-01",
+        "B24-N459-027-01"
       ]
     },
     "460": {
@@ -36353,8 +37055,10 @@
       "final_report": "pages/p0460/final-check.md",
       "verification": "pages/p0460/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D460-01"
+      ]
     },
     "461": {
       "page": 461,
@@ -36371,8 +37075,10 @@
       "final_report": "pages/p0461/final-check-v2.md",
       "verification": "pages/p0461/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D461-01"
+      ]
     },
     "462": {
       "page": 462,
@@ -36389,9 +37095,10 @@
       "final_report": "pages/p0462/final-check-v2.md",
       "verification": "pages/p0462/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A19-P0462"
+        "A19-P0462",
+        "B24-D462-01"
       ]
     },
     "463": {
@@ -36409,8 +37116,10 @@
       "final_report": "pages/p0463/final-check.md",
       "verification": "pages/p0463/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D463-01"
+      ]
     },
     "464": {
       "page": 464,
@@ -36427,8 +37136,10 @@
       "final_report": "pages/p0464/final-check.md",
       "verification": "pages/p0464/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D464-01"
+      ]
     },
     "465": {
       "page": 465,
@@ -36445,8 +37156,10 @@
       "final_report": "pages/p0465/final-check.md",
       "verification": "pages/p0465/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D465-01"
+      ]
     },
     "466": {
       "page": 466,
@@ -36463,9 +37176,10 @@
       "final_report": "pages/p0466/final-check.md",
       "verification": "pages/p0466/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A19-P0466"
+        "A19-P0466",
+        "B24-D466-01"
       ]
     },
     "467": {
@@ -36489,8 +37203,10 @@
       "final_report": "pages/p0467/final-check.md",
       "verification": "pages/p0467/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D467-01"
+      ]
     },
     "468": {
       "page": 468,
@@ -36507,8 +37223,10 @@
       "final_report": "pages/p0468/final-check.md",
       "verification": "pages/p0468/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D468-01"
+      ]
     },
     "469": {
       "page": 469,
@@ -36525,8 +37243,10 @@
       "final_report": "pages/p0469/final-check.md",
       "verification": "pages/p0469/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D469-01"
+      ]
     },
     "470": {
       "page": 470,
@@ -36543,8 +37263,10 @@
       "final_report": "pages/p0470/final-check.md",
       "verification": "pages/p0470/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D470-01"
+      ]
     },
     "471": {
       "page": 471,
@@ -36561,8 +37283,10 @@
       "final_report": "pages/p0471/final-check.md",
       "verification": "pages/p0471/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D471-01"
+      ]
     },
     "472": {
       "page": 472,
@@ -36579,9 +37303,10 @@
       "final_report": "pages/p0472/final-check.md",
       "verification": "pages/p0472/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A19-P0472"
+        "A19-P0472",
+        "B24-D472-01"
       ]
     },
     "473": {
@@ -36599,8 +37324,10 @@
       "final_report": "pages/p0473/final-check.md",
       "verification": "pages/p0473/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D473-01"
+      ]
     },
     "474": {
       "page": 474,
@@ -36617,8 +37344,10 @@
       "final_report": "pages/p0474/final-check.md",
       "verification": "pages/p0474/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D474-01"
+      ]
     },
     "475": {
       "page": 475,
@@ -36635,8 +37364,10 @@
       "final_report": "pages/p0475/final-check.md",
       "verification": "pages/p0475/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D475-01"
+      ]
     },
     "476": {
       "page": 476,
@@ -36653,8 +37384,10 @@
       "final_report": "pages/p0476/final-check.md",
       "verification": "pages/p0476/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D476-01"
+      ]
     },
     "477": {
       "page": 477,
@@ -36671,8 +37404,10 @@
       "final_report": "pages/p0477/final-check.md",
       "verification": "pages/p0477/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B24-D477-01"
+      ]
     },
     "478": {
       "page": 478,
@@ -36689,9 +37424,10 @@
       "final_report": "pages/p0478/final-check.md",
       "verification": "pages/p0478/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A20-P0478"
+        "A20-P0478",
+        "B24-D478-01"
       ]
     },
     "479": {
@@ -38329,6 +39065,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A22 / B23",
+  "latest_batch": "A22 / B24",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
