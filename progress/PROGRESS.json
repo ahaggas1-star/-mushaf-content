@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:50:48.913Z",
+  "updated_at": "2026-12-28T17:00:45.765Z",
   "total_pages": 604,
-  "automated_final_check_passed": 601,
+  "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 3,
+  "draft_awaiting_independent_review": 0,
   "not_started": 0,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
     "id": "batch-060",
-    "stage": "production_and_review",
+    "stage": "completed",
     "pages": [
       596,
       597,
@@ -25,7 +25,9 @@
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
     "backlog_earlier_pages": [],
-    "scope_notes": "GitHub catch-up complete for all files verified by 15:27 UTC; draft files and independent review records are not publication or human approval."
+    "scope_notes": "GitHub catch-up complete for all files verified by 15:27 UTC; draft files and independent review records are not publication or human approval.",
+    "final_pages": 604,
+    "completed_at": "2026-12-28T17:00:45.765Z"
   },
   "pages": [
     {
@@ -10417,7 +10419,7 @@
     },
     {
       "page": 602,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10425,19 +10427,20 @@
         "pages/p0602/sources-v1.md",
         "pages/p0602/independent-review-v1.md",
         "pages/p0602/reviewed-v2.md",
-        "pages/p0602/verification-v2.md"
+        "pages/p0602/verification-v2.md",
+        "pages/p0602/final-check.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "independent_review": "Revise",
       "independent_decision": "Revise",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 603,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10445,19 +10448,20 @@
         "pages/p0603/sources-v1.md",
         "pages/p0603/independent-review-v1.md",
         "pages/p0603/reviewed-v2.md",
-        "pages/p0603/verification-v2.md"
+        "pages/p0603/verification-v2.md",
+        "pages/p0603/final-check.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "independent_review": "Pass",
       "independent_decision": "Pass",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 604,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10465,16 +10469,18 @@
         "pages/p0604/sources-v1.md",
         "pages/p0604/independent-review-v1.md",
         "pages/p0604/reviewed-v2.md",
-        "pages/p0604/verification-v2.md"
+        "pages/p0604/verification-v2.md",
+        "pages/p0604/final-check.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "independent_review": "Pass",
       "independent_decision": "Pass",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     }
   ],
-  "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر."
+  "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر.",
+  "next_phase": "full_corpus_style_audit"
 }
