@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T18:01:41.672Z",
+  "updated_at": "2026-12-28T18:11:30.483Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10495,7 +10495,7 @@
     "human_approval": false,
     "published": false,
     "editor": {
-      "stage": "B04_complete",
+      "stage": "B05_complete",
       "covered_pages": [
         1,
         2,
@@ -10573,25 +10573,46 @@
         74,
         75,
         76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
         83,
+        84,
+        85,
+        86,
         87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
         531,
         532,
         603,
         604
       ],
-      "coverage": 82,
-      "keep": 71,
-      "flagged_pages": 11,
-      "flags": 16,
+      "coverage": 102,
+      "keep": 86,
+      "flagged_pages": 16,
+      "flags": 23,
       "calibration_file": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
-      "latest_batch": "B04",
+      "latest_batch": "B05",
       "last_batch_files": [
-        "style-audit/B04/mushaf-style-audit-B04-editor-review.md",
-        "style-audit/B04/mushaf-style-audit-B04-coverage.json"
+        "style-audit/B05/mushaf-style-audit-B05-editor-review.md",
+        "style-audit/B05/mushaf-style-audit-B05-coverage.json"
       ],
-      "next_page": 77,
-      "display_only_flags": 2
+      "next_page": 99,
+      "display_only_flags": 9,
+      "display_only_flag_pages": 7
     },
     "auditor": {
       "stage": "A02_complete",
@@ -10677,7 +10698,14 @@
       "A01_writer_segments_verified": 515,
       "A02_protected_spans_verified": 254,
       "A02_writer_segments_verified": 707,
-      "word_count_method_note": "Provisional sum of A00/A01 and A02 strict ALT mask; A02 excluded 115 additional words in 23 unwrapped source-anchored ALT spans. Reconcile all batches with consistent protected-span rule before corpus rates; A02 comparator 23049, strict 22934."
+      "word_count_method_note": "Provisional sum of A00/A01 and A02 strict ALT mask; A02 excluded 115 additional words in 23 unwrapped source-anchored ALT spans. Reconcile all batches with consistent protected-span rule before corpus rates; A02 comparator 23049, strict 22934.",
+      "pending_batch": {
+        "batch": "A03",
+        "report": "style-audit/A03/mushaf-style-audit-A03-report.md",
+        "data_library_id": "libfile_e6b85cca5be0819180bc7ccec8124816",
+        "data_bytes": 8439734,
+        "reason": "Large compact data requires raw materialization and exact verification; count not advanced."
+      }
     }
   }
 }
