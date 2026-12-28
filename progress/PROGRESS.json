@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T15:41:50.130Z",
+  "updated_at": "2026-12-28T15:47:24.174Z",
   "total_pages": 604,
-  "automated_final_check_passed": 594,
+  "automated_final_check_passed": 595,
   "calibration_to_revisit": 0,
   "draft_awaiting_independent_review": 3,
-  "not_started": 7,
+  "not_started": 6,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -24,10 +24,7 @@
     ],
     "model": "GPT-6 Extra High",
     "style": "Saudi white conversational approved",
-    "backlog_earlier_pages": [
-      589,
-      594
-    ],
+    "backlog_earlier_pages": [],
     "scope_notes": "GitHub catch-up complete for all files verified by 15:27 UTC; draft files and independent review records are not publication or human approval."
   },
   "pages": [
@@ -10143,7 +10140,7 @@
     },
     {
       "page": 589,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10155,16 +10152,17 @@
         "pages/p0589/reviewed-v2.md",
         "pages/p0589/sources-v1.md",
         "pages/p0589/sources-v2.md",
-        "pages/p0589/verification-v2.md"
+        "pages/p0589/verification-v2.md",
+        "pages/p0589/final-check.md"
       ],
       "authoritative_draft": "draft-v2",
       "authoritative_sources": "sources-v2",
       "authoritative_reader": "reviewed-v2",
       "authoritative_verification": "verification-v2",
       "independent_decision": "Pass",
-      "stage": "closure_complete_awaiting_final_check",
-      "independent_review": "Pass",
-      "authoritative_adjudication": "correction-adjudication-v1"
+      "authoritative_adjudication": "correction-adjudication-v1",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 590,
@@ -10324,10 +10322,16 @@
     },
     {
       "page": 598,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0598/draft-v1.md",
+        "pages/p0598/sources-v1.md"
+      ],
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1",
+      "stage": "draft_complete_awaiting_independent_review"
     },
     {
       "page": 599,
