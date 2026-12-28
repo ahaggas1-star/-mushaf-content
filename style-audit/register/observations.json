@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "6a8f50ee333631216d37db604b3652bfe452cc0e",
+  "source_archive_commit": "6589b1478f00a4cf8cd57d47373db5bf0266b9e7",
   "coverage": {
-    "auditor": 385,
+    "auditor": 410,
     "editor": 362,
     "both": 362,
-    "any": 385,
+    "any": 410,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 364,
     "اختياري": 19,
-    "تكرار وإيقاع": 87,
+    "تكرار وإيقاع": 90,
     "نثر": 50
   },
   "items": [
@@ -19397,6 +19397,183 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A16-P0379",
+      "batch": "A16",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        379
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
+      "details": {
+        "report_lines": [
+          176,
+          176
+        ],
+        "verbatim_report": "| 379 | النمل 27:23–35 | 921 | 16 | 18 | 13 | 1 | 1 | 0 | 0 | 0 | 2 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 379,
+            "line": 66,
+            "type": "إعلان إغلاق الصفحة في متن التفسير",
+            "literal_quote": "وتُغلق الصفحة والهدية في طريقها",
+            "reader_line_context": "لذلك قالت إنها سترسل هدية وتنتظر ما يرجع به المرسلون. ذكر المفسرون أنها أرادت اختبار موقف سليمان: هل يستجيب لما يقدّمه المال، أم يظل متمسكًا بدعوته؟ والهدية في أصلها قد تكون من حسن المعاملة، لكن المقصود منها هنا مرتبط بالسؤال الذي يشغل الملكة عن هذا الملك النبي. وتُغلق الصفحة والهدية في طريقها، والجواب نقرؤه في أول الصفحة التالية.",
+            "reason": "يشرح النص اختبار ملكة سبأ لسليمان بالهدية شرحًا ذا قيمة، لكن عبارة إغلاق الصفحة تصف موضع قطع ملف العرض، لا معنى النمل 27:35. الاحتفاظ بانتظار جواب سليمان مفيد؛ موضع المراجعة اللفظ الإجرائي فقط.",
+            "source": "pages/p0379/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 27,
+                "name": "النمل",
+                "first_verse": 23,
+                "last_verse": 35
+              }
+            ],
+            "context_surah": {
+              "number": 27,
+              "name": "النمل",
+              "verse": 35
+            },
+            "start_byte0": 11887,
+            "end_byte0": 11945,
+            "sha256": "a5724d618f1eb29917552113c2d5e0f310ea95d5af781521618a51fab674b207",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          66
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          27
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A16-P0399",
+      "batch": "A16",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        399
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
+      "details": {
+        "report_lines": [
+          196,
+          196
+        ],
+        "verbatim_report": "| 399 | العنكبوت 29:24–30 | 932 | 15 | 23 | 7 | 8 | 0 | 1 | 1 | 0 | 1 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 399,
+            "line": 53,
+            "type": "لغة حدود الصفحة وتوقيت الجواب",
+            "literal_quote": "والصفحة تنتهي عند دعائه",
+            "reader_line_context": "وصل لوط عليه السلام إلى أن يدعو ربه بالنصر على القوم المفسدين. بعدما دعاهم وبيّن لهم الحق، لجأ إلى الله. وتأمّل تسمية القرآن لهم ﴿ٱلْمُفْسِدِينَ﴾ بعدما وصف ما فعلوه في الطريق والمجالس. والصفحة تنتهي عند دعائه، أما الجواب فستقرأه في أول الصفحة التالية: الملائكة تأتي أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط.",
+            "reason": "خاتمة دعاء لوط عليه السلام من العنكبوت 29:30 مهمة، والتمهيد لجواب الملائكة لاحقًا طبيعي؛ غير أن تحديد انتهاء الصفحة عند دعائه لغة تقسيم الإنتاج، لا جزء من معنى الدعاء.",
+            "source": "pages/p0399/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 29,
+                "name": "العنكبوت",
+                "first_verse": 24,
+                "last_verse": 30
+              }
+            ],
+            "context_surah": {
+              "number": 29,
+              "name": "العنكبوت",
+              "verse": 30
+            },
+            "start_byte0": 12536,
+            "end_byte0": 12579,
+            "sha256": "b57ef7a914a1ae50db26905542e6f1357bc4da6c9a36b2d72653314bb0dd4824",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          53
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          29
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A16-P0400",
+      "batch": "A16",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        400
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
+      "details": {
+        "report_lines": [
+          197,
+          197
+        ],
+        "verbatim_report": "| 400 | العنكبوت 29:31–38 | 806 | 15 | 25 | 8 | 12 | 0 | 0 | 0 | 0 | 3 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 400,
+            "line": 55,
+            "type": "وصف انتهاء الصفحة داخل شرح القارئ",
+            "literal_quote": "وبهذا تنتهي الصفحة عند آثار عاد وثمود",
+            "reader_line_context": "وبهذا تنتهي الصفحة عند آثار عاد وثمود، وبعدها تكمل السورة تعداد أمم أخرى. وخذ معك السؤال الأقرب لك: إذا ارتحت لفكرة أو تصرف تعوّدت عليه، هل لأنه صحيح فعلًا، أو لأنك ما صرت تسمع إلا مَن يؤيده؟",
+            "reason": "المقارنة بين عاد وثمود والاعتداد بالمألوف صحيحة الوظيفة التفسيرية، لكن إعلان حد الصفحة تعبير إداري لا مضمون العنكبوت 29:38؛ تظل العبرة والسؤال الختامي دون اقتراح حذف آلي.",
+            "source": "pages/p0400/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 29,
+                "name": "العنكبوت",
+                "first_verse": 31,
+                "last_verse": 38
+              }
+            ],
+            "context_surah": {
+              "number": 29,
+              "name": "العنكبوت",
+              "verse": 38
+            },
+            "start_byte0": 11028,
+            "end_byte0": 11096,
+            "sha256": "b29345381e34583265ade5bd613706e247895b5d4b330624012de4a9314de76e",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          55
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          29
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -26673,6 +26850,474 @@
       "editor_reviewed": false,
       "item_ids": []
     },
+    "378": {
+      "page": 378,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 14,
+          "last_verse": 22
+        }
+      ],
+      "reader": "pages/p0378/reviewed-v2.md",
+      "reader_git_blob": "c9237dedb0cb89b77d6d7694660c1aa32574fc62",
+      "final_report": "pages/p0378/final-check.md",
+      "verification": "pages/p0378/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "379": {
+      "page": 379,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 23,
+          "last_verse": 35
+        }
+      ],
+      "reader": "pages/p0379/reviewed-v2.md",
+      "reader_git_blob": "fa55adfde8d307bdfc34c6fc76620aaf7781977d",
+      "final_report": "pages/p0379/final-check.md",
+      "verification": "pages/p0379/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A16-P0379"
+      ]
+    },
+    "380": {
+      "page": 380,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 36,
+          "last_verse": 44
+        }
+      ],
+      "reader": "pages/p0380/reviewed-v2.md",
+      "reader_git_blob": "60fb62fad9d78f56f253f6b055fbb4628472be7c",
+      "final_report": "pages/p0380/final-check.md",
+      "verification": "pages/p0380/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "381": {
+      "page": 381,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 45,
+          "last_verse": 55
+        }
+      ],
+      "reader": "pages/p0381/reviewed-v2.md",
+      "reader_git_blob": "1dbcdad5e2e2bb5d8cc025967b50811a5ba76534",
+      "final_report": "pages/p0381/final-check.md",
+      "verification": "pages/p0381/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "382": {
+      "page": 382,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 56,
+          "last_verse": 63
+        }
+      ],
+      "reader": "pages/p0382/reviewed-v2.md",
+      "reader_git_blob": "fe42272b71b88f4cb01aee65c4b63d9cbfa5ea3d",
+      "final_report": "pages/p0382/final-check.md",
+      "verification": "pages/p0382/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "383": {
+      "page": 383,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 64,
+          "last_verse": 76
+        }
+      ],
+      "reader": "pages/p0383/reviewed-v2.md",
+      "reader_git_blob": "f33880207c2b63be1c9167e592f4722911e3c5cf",
+      "final_report": "pages/p0383/final-check.md",
+      "verification": "pages/p0383/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "384": {
+      "page": 384,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 77,
+          "last_verse": 88
+        }
+      ],
+      "reader": "pages/p0384/reviewed-v2.md",
+      "reader_git_blob": "679da878782a064ebcf33e4e3f94344a3a1e2971",
+      "final_report": "pages/p0384/final-check.md",
+      "verification": "pages/p0384/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "385": {
+      "page": 385,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 89,
+          "last_verse": 93
+        },
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 1,
+          "last_verse": 5
+        }
+      ],
+      "reader": "pages/p0385/reviewed-v2.md",
+      "reader_git_blob": "5b96eec66fb5211f888481e89d183e9f2b6328eb",
+      "final_report": "pages/p0385/final-check.md",
+      "verification": "pages/p0385/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "386": {
+      "page": 386,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 6,
+          "last_verse": 13
+        }
+      ],
+      "reader": "pages/p0386/reviewed-v2.md",
+      "reader_git_blob": "d0fe735e4cacbfaa338031c860018fc012859bbb",
+      "final_report": "pages/p0386/final-check.md",
+      "verification": "pages/p0386/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "387": {
+      "page": 387,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 14,
+          "last_verse": 21
+        }
+      ],
+      "reader": "pages/p0387/reviewed-v2.md",
+      "reader_git_blob": "fe68a123c4cabd6f15acfe575d5eb37c0bcde3bc",
+      "final_report": "pages/p0387/final-check.md",
+      "verification": "pages/p0387/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "388": {
+      "page": 388,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 22,
+          "last_verse": 28
+        }
+      ],
+      "reader": "pages/p0388/reviewed-v2.md",
+      "reader_git_blob": "16d910dd6f6782824bc159eaf3487a3d9c0a20ec",
+      "final_report": "pages/p0388/final-check.md",
+      "verification": "pages/p0388/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "389": {
+      "page": 389,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 29,
+          "last_verse": 35
+        }
+      ],
+      "reader": "pages/p0389/reviewed-v2.md",
+      "reader_git_blob": "c9805ca4d1504e4d7b1b4fbb804f0978422a17e2",
+      "final_report": "pages/p0389/final-check.md",
+      "verification": "pages/p0389/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "390": {
+      "page": 390,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 36,
+          "last_verse": 43
+        }
+      ],
+      "reader": "pages/p0390/reviewed-v2.md",
+      "reader_git_blob": "722d32f40a0d1a5882a144d591e131ee6e7c2461",
+      "final_report": "pages/p0390/final-check.md",
+      "verification": "pages/p0390/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "391": {
+      "page": 391,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 44,
+          "last_verse": 50
+        }
+      ],
+      "reader": "pages/p0391/reviewed-v2.md",
+      "reader_git_blob": "70464b21afe13176ccf9ec210ee10d0ba9c55a34",
+      "final_report": "pages/p0391/final-check.md",
+      "verification": "pages/p0391/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "392": {
+      "page": 392,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 51,
+          "last_verse": 59
+        }
+      ],
+      "reader": "pages/p0392/reviewed-v2.md",
+      "reader_git_blob": "63fe3356f4a93fc0472d18662ada80abbd6783bc",
+      "final_report": "pages/p0392/final-check.md",
+      "verification": "pages/p0392/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "393": {
+      "page": 393,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 60,
+          "last_verse": 70
+        }
+      ],
+      "reader": "pages/p0393/reviewed-v2.md",
+      "reader_git_blob": "4fbe71bf98e74353ae25e8a33b19ef4784c50c14",
+      "final_report": "pages/p0393/final-check.md",
+      "verification": "pages/p0393/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "394": {
+      "page": 394,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 71,
+          "last_verse": 77
+        }
+      ],
+      "reader": "pages/p0394/reviewed-v2.md",
+      "reader_git_blob": "e833b2aff80963edcf26278a9ecc5f273d60ba09",
+      "final_report": "pages/p0394/final-check.md",
+      "verification": "pages/p0394/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "395": {
+      "page": 395,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 78,
+          "last_verse": 84
+        }
+      ],
+      "reader": "pages/p0395/reviewed-v2.md",
+      "reader_git_blob": "48a28f0348c1ca3cc245bfdf70ea12b1df7caa61",
+      "final_report": "pages/p0395/final-check.md",
+      "verification": "pages/p0395/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "396": {
+      "page": 396,
+      "surahs": [
+        {
+          "number": 28,
+          "name": "القصص",
+          "first_verse": 85,
+          "last_verse": 88
+        },
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 1,
+          "last_verse": 6
+        }
+      ],
+      "reader": "pages/p0396/reviewed-v2.md",
+      "reader_git_blob": "6d5c5e559e9ddb0f2d58305950191e01b3d62a17",
+      "final_report": "pages/p0396/final-check.md",
+      "verification": "pages/p0396/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "397": {
+      "page": 397,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 7,
+          "last_verse": 14
+        }
+      ],
+      "reader": "pages/p0397/reviewed-v2.md",
+      "reader_git_blob": "b83218c2adb860739c98b7565df67835ab615754",
+      "final_report": "pages/p0397/final-check.md",
+      "verification": "pages/p0397/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "398": {
+      "page": 398,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 15,
+          "last_verse": 23
+        }
+      ],
+      "reader": "pages/p0398/reviewed-v2.md",
+      "reader_git_blob": "2d890696be726e7731ca0ce41971b88908451d60",
+      "final_report": "pages/p0398/final-check.md",
+      "verification": "pages/p0398/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "399": {
+      "page": 399,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 24,
+          "last_verse": 30
+        }
+      ],
+      "reader": "pages/p0399/reviewed-v2.md",
+      "reader_git_blob": "71314adf1dbe87d2291afee0b49eba287da0e6bd",
+      "final_report": "pages/p0399/final-check.md",
+      "verification": "pages/p0399/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A16-P0399"
+      ]
+    },
+    "400": {
+      "page": 400,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 31,
+          "last_verse": 38
+        }
+      ],
+      "reader": "pages/p0400/reviewed-v2.md",
+      "reader_git_blob": "39931be456120d3dbcc6ddd13ef0ef04761f789d",
+      "final_report": "pages/p0400/final-check.md",
+      "verification": "pages/p0400/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A16-P0400"
+      ]
+    },
+    "401": {
+      "page": 401,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 39,
+          "last_verse": 45
+        }
+      ],
+      "reader": "pages/p0401/reviewed-v2.md",
+      "reader_git_blob": "a2814b42cc1f1ce6550bd440e2d55ed587cd44c0",
+      "final_report": "pages/p0401/final-check.md",
+      "verification": "pages/p0401/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "402": {
+      "page": 402,
+      "surahs": [
+        {
+          "number": 29,
+          "name": "العنكبوت",
+          "first_verse": 46,
+          "last_verse": 52
+        }
+      ],
+      "reader": "pages/p0402/reviewed-v2.md",
+      "reader_git_blob": "286816b0a52cfc23e809580e87aaf23c23945223",
+      "final_report": "pages/p0402/final-check-v2.md",
+      "verification": "pages/p0402/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
     "531": {
       "page": 531,
       "surahs": [
@@ -26836,6 +27481,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A15 / B18",
+  "latest_batch": "A16 / B18",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
