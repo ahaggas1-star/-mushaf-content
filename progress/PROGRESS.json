@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:15:25.838Z",
+  "updated_at": "2026-12-28T16:20:49.309Z",
   "total_pages": 604,
   "automated_final_check_passed": 596,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 5,
-  "not_started": 3,
+  "draft_awaiting_independent_review": 6,
+  "not_started": 2,
   "human_sharia_approved": 0,
   "published": 0,
   "active_batch": {
@@ -10316,11 +10316,12 @@
         "pages/p0597/independent-review-v1.md",
         "pages/p0597/reviewed-v2.md",
         "pages/p0597/verification-v2.md",
-        "pages/p0597/final-check.md"
+        "pages/p0597/final-check.md",
+        "pages/p0597/reviewed-v3.md"
       ],
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "stage": "final_review_revision_required",
+      "stage": "final_revision_reader_saved_awaiting_verification",
       "independent_review": "Revise",
       "independent_decision": "Revise",
       "authoritative_reader": "reviewed-v2",
@@ -10395,10 +10396,16 @@
     },
     {
       "page": 602,
-      "status": "not_started",
+      "status": "draft_awaiting_independent_review",
       "human_sharia_approval": false,
       "published": false,
-      "files": []
+      "files": [
+        "pages/p0602/draft-v1.md",
+        "pages/p0602/sources-v1.md"
+      ],
+      "stage": "draft_complete_awaiting_independent_review",
+      "authoritative_draft": "draft-v1",
+      "authoritative_sources": "sources-v1"
     },
     {
       "page": 603,
