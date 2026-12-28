@@ -1,0 +1,629 @@
+{
+  "schema_version": "1.0",
+  "audit": "مع المصحف | الوكيل المستقل ٢ — المحرّر السعودي الأبيض",
+  "batch_id": "B01",
+  "created_date": "2026-12-28",
+  "source": {
+    "manifest_url": "https://raw.githubusercontent.com/ahaggas1-star/-mushaf-content/8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6/progress/CORPUS-STYLE-AUDIT-v1.json",
+    "manifest_ref": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+    "manifest_git_blob_sha1": "76317a1e17822a722b404a98f95f7af24a85fba4",
+    "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+    "tone_reference": "reference/STYLE-CALIBRATION-2026-12-24.md",
+    "tone_reference_git_blob_sha1": "bb54af7e7cbb9e783288c495069b19b570fcef07"
+  },
+  "scope": {
+    "requested_page_start": 2,
+    "requested_page_end": 16,
+    "previously_covered_within_range": [
+      5
+    ],
+    "new_page_numbers": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "new_pages_count": 14,
+    "new_pages_read_to_eof": 14,
+    "prior_B00_unique_pages": [
+      1,
+      5,
+      83,
+      87,
+      531,
+      532,
+      603,
+      604
+    ],
+    "prior_B00_count": 8,
+    "total_unique_pages_read": 22,
+    "total_unique_page_numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      83,
+      87,
+      531,
+      532,
+      603,
+      604
+    ],
+    "denominator": 604,
+    "remaining_unique_pages": 582,
+    "complete_coverage_percent": 3.64,
+    "previous_pages_reopened_as_context_and_not_recounted": [
+      1,
+      5
+    ]
+  },
+  "verification": {
+    "reader_selection": "manifest entry at pinned ref, single restyled reader per page; never main nor drafts",
+    "reader_full_fetch_to_eof": true,
+    "final_report_full_fetch_to_eof": true,
+    "sha1_method": "independent Git blob SHA-1 over literal UTF-8 bytes, compared with the manifest and GitHub returned blob SHA",
+    "reader_sha1_bytes_matched_for_all": true,
+    "report_github_sha1_and_bytes_matched_for_all": true,
+    "reader_unicode_normalization_applied": false,
+    "files_modified": false,
+    "published": false,
+    "human_sharia_approval": false
+  },
+  "counts": {
+    "new_keep": 12,
+    "new_flag": 2,
+    "new_flag_items": 2,
+    "new_reported_optional_non_flags": 4,
+    "coverage_new": 14,
+    "coverage_cumulative": 22
+  },
+  "pages": [
+    {
+      "page": 2,
+      "origin": "restyled",
+      "reader": "pages/p0002/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "587f0b6f3fe84a408d5a4a8a8ff3ad1c2dca449e",
+      "reader_bytes": 5442,
+      "actual_reader_bytes": 5442,
+      "actual_computed_git_blob_sha1": "587f0b6f3fe84a408d5a4a8a8ff3ad1c2dca449e",
+      "reader_line_range": [
+        1,
+        32
+      ],
+      "reader_line_count": 32,
+      "reader_lf_count": 31,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0002/style-final-check.md",
+      "final_report_git_blob_sha1": "6f5107079b93c327cfad470147960f4d59a8ebe8",
+      "final_report_bytes": 26777,
+      "final_report_line_range": [
+        1,
+        224
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "الانتقال من دعاء الفاتحة إلى هداية البقرة ثم المثال العملي لردّ الأمانة يوضّح الفرق بين معرفة الحق والعمل به؛ ذكر الغيب والصلاة والنفقة واليوم الآخر متسق، وخاتمة الفلاح مضبوطة بعد الإغلاق."
+    },
+    {
+      "page": 3,
+      "origin": "restyled",
+      "reader": "pages/p0003/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "5098a580debd3fb43e642befc1ef945683680c13",
+      "reader_bytes": 9468,
+      "actual_reader_bytes": 9468,
+      "actual_computed_git_blob_sha1": "5098a580debd3fb43e642befc1ef945683680c13",
+      "reader_line_range": [
+        1,
+        61
+      ],
+      "reader_line_count": 61,
+      "reader_lf_count": 60,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0003/style-final-check.md",
+      "final_report_git_blob_sha1": "aac2f0fdf3f8895c6c2011215a136e26bab061fa",
+      "final_report_bytes": 24520,
+      "final_report_line_range": [
+        1,
+        175
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Flag",
+      "flag_count": 1,
+      "flag_ids": [
+        "B01-F003-01"
+      ],
+      "editorial_reason": "الشرح يقيد الختم بمن عُلِم حاله في السياق، ويفرق النفاق الاعتقادي عن خصلة الكذب؛ مثال الأقارب في الختام يحفّز مراجعة التصرف لا اتهام السرائر. التحفظ الوحيد هو بطاقة الحالة بس٣."
+    },
+    {
+      "page": 4,
+      "origin": "restyled",
+      "reader": "pages/p0004/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "a8e6fba148236b691bec2775f1826ed38bd84ad2",
+      "reader_bytes": 11068,
+      "actual_reader_bytes": 11068,
+      "actual_computed_git_blob_sha1": "a8e6fba148236b691bec2775f1826ed38bd84ad2",
+      "reader_line_range": [
+        1,
+        59
+      ],
+      "reader_line_count": 59,
+      "reader_lf_count": 58,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0004/style-final-check.md",
+      "final_report_git_blob_sha1": "60b27a3848ca1b16032b0e73e67726935b7ddd8d",
+      "final_report_bytes": 26630,
+      "final_report_line_range": [
+        1,
+        184
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Flag",
+      "flag_count": 1,
+      "flag_ids": [
+        "B01-F004-01"
+      ],
+      "editorial_reason": "فرّق النص بين وجهَي تفسير النور دون دمجهما، وأقام جسرًا من مثلي النار والمطر إلى نداء العبادة وتحدي القرآن؛ مثال الثمرة وعمل المزارع مفيد وغير مكرر بلا سبب. التحفظ محصور بس٣."
+    },
+    {
+      "page": 6,
+      "origin": "restyled",
+      "reader": "pages/p0006/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "4f03e801b59c14590365cdc72b35db3726f5d255",
+      "reader_bytes": 11266,
+      "actual_reader_bytes": 11266,
+      "actual_computed_git_blob_sha1": "4f03e801b59c14590365cdc72b35db3726f5d255",
+      "reader_line_range": [
+        1,
+        64
+      ],
+      "reader_line_count": 64,
+      "reader_lf_count": 63,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0006/style-final-check.md",
+      "final_report_git_blob_sha1": "b41b331762f1617d9561125e62204be56295dd72",
+      "final_report_bytes": 26224,
+      "final_report_line_range": [
+        1,
+        190
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "حُفظ سؤال الملائكة واحتمال تفسير الخليفة دون جزم بلا دليل، وأدب الإقرار بعدم العلم، والفرق بين إبليس وآدم، وتمهيد التوبة. «طيب» في الانتقالات السردية طبيعي ولا يستوجب استبدالًا."
+    },
+    {
+      "page": 7,
+      "origin": "restyled",
+      "reader": "pages/p0007/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "cd75798f2e121922f24ea3161d4ac55b76e7342d",
+      "reader_bytes": 10639,
+      "actual_reader_bytes": 10639,
+      "actual_computed_git_blob_sha1": "cd75798f2e121922f24ea3161d4ac55b76e7342d",
+      "reader_line_range": [
+        1,
+        52
+      ],
+      "reader_line_count": 52,
+      "reader_lf_count": 51,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0007/style-final-check.md",
+      "final_report_git_blob_sha1": "357d5ede5d487594b90597c553775b3f91f7856f",
+      "final_report_bytes": 26555,
+      "final_report_line_range": [
+        1,
+        220
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "مثال تقويم الموظف يشرح تلبيس الحق بالباطل والكتمان دون نسبة نيات، ويُحفظ الفرق بين الصلاة الخاشعة والطاعة، وخصوص قيد الشفاعة للكافرين؛ الرابط بص٨ جيد."
+    },
+    {
+      "page": 8,
+      "origin": "restyled",
+      "reader": "pages/p0008/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "1490aae5967c1495ec09913381fa84aae979d0df",
+      "reader_bytes": 8569,
+      "actual_reader_bytes": 8569,
+      "actual_computed_git_blob_sha1": "1490aae5967c1495ec09913381fa84aae979d0df",
+      "reader_line_range": [
+        1,
+        42
+      ],
+      "reader_line_count": 42,
+      "reader_lf_count": 41,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0008/style-final-check.md",
+      "final_report_git_blob_sha1": "5b9e28d83985189e08f252013d75db7eb0982142",
+      "final_report_bytes": 24334,
+      "final_report_line_range": [
+        1,
+        203
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "مشهد الأب والنجاة يصل نعمة الآباء بالأبناء، ثم توزّع النعم بين البحر والعفو والرزق؛ تفريق العذاب والنجاة في «بلاء»، مع تخصيص أمر القتل بالتوبة القديمة، يمنع الإسقاط."
+    },
+    {
+      "page": 9,
+      "origin": "restyled",
+      "reader": "pages/p0009/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "a813e96bb17c88686cfd81f44dd9119c361e769d",
+      "reader_bytes": 8748,
+      "actual_reader_bytes": 8748,
+      "actual_computed_git_blob_sha1": "a813e96bb17c88686cfd81f44dd9119c361e769d",
+      "reader_line_range": [
+        1,
+        36
+      ],
+      "reader_line_count": 36,
+      "reader_lf_count": 35,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0009/style-final-check.md",
+      "final_report_git_blob_sha1": "62822f85f3c3f75d4333861f7bbb74c547c65b1f",
+      "final_report_bytes": 27338,
+      "final_report_line_range": [
+        1,
+        190
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "الجمع بين النعمة والمغفرة، وقصر التبديل على الظالمين، وتفسير عيون الماء بحسب قبائل بني إسرائيل، ومقارنة الطعام دون وصف كل راغب في التنويع بالعاصي، انتقالات واضحة."
+    },
+    {
+      "page": 10,
+      "origin": "restyled",
+      "reader": "pages/p0010/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "15a70f39d09578dcbf37ffca1c996bfb4028277f",
+      "reader_bytes": 10887,
+      "actual_reader_bytes": 10887,
+      "actual_computed_git_blob_sha1": "15a70f39d09578dcbf37ffca1c996bfb4028277f",
+      "reader_line_range": [
+        1,
+        56
+      ],
+      "reader_line_count": 56,
+      "reader_lf_count": 55,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0010/style-final-check.md",
+      "final_report_git_blob_sha1": "c8d5f7797f710a38c699858e30ee94a932c94196",
+      "final_report_bytes": 30250,
+      "final_report_line_range": [
+        1,
+        193
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "نفي التعميم في ذم بني إسرائيل مؤسس على سياق البقرة ٦٢ وقيد ما قبل البعثة وما بعدها؛ وصف سؤال أصحاب السبت والبقرة مع منع التشدد مثال للربط المفيد."
+    },
+    {
+      "page": 11,
+      "origin": "restyled",
+      "reader": "pages/p0011/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "30759df27d638f60c3c8167a8b6a1f5eca6783cc",
+      "reader_bytes": 9762,
+      "actual_reader_bytes": 9762,
+      "actual_computed_git_blob_sha1": "30759df27d638f60c3c8167a8b6a1f5eca6783cc",
+      "reader_line_range": [
+        1,
+        55
+      ],
+      "reader_line_count": 55,
+      "reader_lf_count": 54,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0011/style-final-check.md",
+      "final_report_git_blob_sha1": "a8d476aa7297a6ce0bcfedbc8d38a78d6245dc51",
+      "final_report_bytes": 22377,
+      "final_report_line_range": [
+        1,
+        164
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "القصة تُبين ما أخفاه النص من تفاصيل القتيل دون اختراع القاتل، وتربط الموعظة بقسوة القلب والتحريف، مع تنبيه صريح على «فريق منهم»؛ مثال رد المال يختبر أثر الموعظة عمليًا."
+    },
+    {
+      "page": 12,
+      "origin": "restyled",
+      "reader": "pages/p0012/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "a4812fb4f9b60ed257fe0278fe754edb3dabe8c9",
+      "reader_bytes": 11077,
+      "actual_reader_bytes": 11077,
+      "actual_computed_git_blob_sha1": "a4812fb4f9b60ed257fe0278fe754edb3dabe8c9",
+      "reader_line_range": [
+        1,
+        57
+      ],
+      "reader_line_count": 57,
+      "reader_lf_count": 56,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0012/style-final-check.md",
+      "final_report_git_blob_sha1": "fb9ae9f9d1a8242c3b64ad2f04a0bc454e2d5ca6",
+      "final_report_bytes": 27807,
+      "final_report_line_range": [
+        1,
+        200
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "يوضح الفرق بين التلاوة التي لا تفهم والتلاعب بالوحي، وأثر القول على الله بلا علم، ثم الشرك الأكبر المحيط بالخطيئة مع قيد من مات على التوحيد، ويفصل العهد من دعوى النجاة."
+    },
+    {
+      "page": 13,
+      "origin": "restyled",
+      "reader": "pages/p0013/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "7743a57a6e026e3f59184f684edc23a9855a0bec",
+      "reader_bytes": 11041,
+      "actual_reader_bytes": 11041,
+      "actual_computed_git_blob_sha1": "7743a57a6e026e3f59184f684edc23a9855a0bec",
+      "reader_line_range": [
+        1,
+        66
+      ],
+      "reader_line_count": 66,
+      "reader_lf_count": 65,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0013/style-final-check.md",
+      "final_report_git_blob_sha1": "d24866e0fb52a35ad790d9ce91dd8880eeac2a04",
+      "final_report_bytes": 34219,
+      "final_report_line_range": [
+        1,
+        287
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "تاريخ الأحلاف يحفظ صفة «فريق»، ويظهر التناقض بين فداء الأسير وقتاله ثم مثال نصرة الأخ بمنع ظلمه؛ يختم مع قيد أجناس المعصية وتفاوت أهل الكتاب."
+    },
+    {
+      "page": 14,
+      "origin": "restyled",
+      "reader": "pages/p0014/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "dda0e9c9a7638edc768f1d0a9810ec33bb653cbb",
+      "reader_bytes": 11225,
+      "actual_reader_bytes": 11225,
+      "actual_computed_git_blob_sha1": "dda0e9c9a7638edc768f1d0a9810ec33bb653cbb",
+      "reader_line_range": [
+        1,
+        66
+      ],
+      "reader_line_count": 66,
+      "reader_lf_count": 65,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0014/style-final-check.md",
+      "final_report_git_blob_sha1": "f8c767b70308e233fc73245736a5718f8da190e3",
+      "final_report_bytes": 35265,
+      "final_report_line_range": [
+        1,
+        295
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "تمتد الحجة من انتظار النبي ﷺ إلى الحسد وردّ الوحي، ويرجع إلى المعاهدين من أسلاف بني إسرائيل دون اتهام كل فرد، ويشرح الإشراب والسماع العملي بطبيعية."
+    },
+    {
+      "page": 15,
+      "origin": "restyled",
+      "reader": "pages/p0015/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "3d4a389de3c14b372b98411ff12f0822b8188120",
+      "reader_bytes": 9571,
+      "actual_reader_bytes": 9571,
+      "actual_computed_git_blob_sha1": "3d4a389de3c14b372b98411ff12f0822b8188120",
+      "reader_line_range": [
+        1,
+        67
+      ],
+      "reader_line_count": 67,
+      "reader_lf_count": 66,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0015/style-final-check.md",
+      "final_report_git_blob_sha1": "cf2f33a11d146400b0c3454a138216670ee9a7bf",
+      "final_report_bytes": 25909,
+      "final_report_line_range": [
+        1,
+        182
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "شرح المباهلة يقيّد دعوى أصحابها ولا يحول الخوف من الموت إلى معيار للإيمان؛ نقل ابن سلام وقراءة الآية، وتفريق فريق النقض عن الأكثر، أمثلة على الدقة في التقييد."
+    },
+    {
+      "page": 16,
+      "origin": "restyled",
+      "reader": "pages/p0016/style-reviewed-v2.md",
+      "reader_git_blob_sha1": "7c040a4c62d67b1ac581183b942c76bb37bdcc66",
+      "reader_bytes": 10804,
+      "actual_reader_bytes": 10804,
+      "actual_computed_git_blob_sha1": "7c040a4c62d67b1ac581183b942c76bb37bdcc66",
+      "reader_line_range": [
+        1,
+        59
+      ],
+      "reader_line_count": 59,
+      "reader_lf_count": 58,
+      "reader_has_final_lf": false,
+      "reader_read_to_eof": true,
+      "reader_identity_verified": true,
+      "final_report": "pages/p0016/style-final-check.md",
+      "final_report_git_blob_sha1": "2deef97f8990c039e7e4ac43fa2cd9cb3d9f0e0a",
+      "final_report_bytes": 29513,
+      "final_report_line_range": [
+        1,
+        195
+      ],
+      "final_report_read_to_eof": true,
+      "final_report_identity_verified": true,
+      "editorial_decision": "Keep",
+      "flag_count": 0,
+      "flag_ids": [],
+      "editorial_reason": "يفصل وجهي تفسير «ما» في آية السحر من غير حسم لغير الثابت، ويربط الإذن بالمشيئة دون الرضا بالحرام، ويحفظ عدم اتهام أحد بالسحر بالظن؛ مثال «راعنا/انظرنا» عملي."
+    }
+  ],
+  "flags": [
+    {
+      "id": "B01-F003-01",
+      "page": 3,
+      "line": 3,
+      "paragraph": "سطر حالة تحريرية ملاصق للعنوان قبل افتتاح شرح البقرة ٦–١٦ في س٥",
+      "old_literal": "مسودة إعادة الصياغة الأولى، بانتظار مراجعة المعنى والنبرة. لم تُعتمد شرعيًا.",
+      "proposed_local_action": "عند تجهيز طبقة القارئ فقط، لا يُعرض س٣ ضمن نثر الصفحة، ويبدأ العرض من عنوان «سمعوا التحذير، وش تغيّر؟» في س٥، مع بقاء السطر التاريخي بحروفه في النسخة الحاكمة والسجلات وعدم الاعتماد الشرعي ظاهرًا للجهة المختصة. لا تعديل في هذه الدفعة.",
+      "reason": "صياغة مسودة وإجراء اعتماد موجّهة لفريق الإنتاج، لا إنسان يقرأ تفسير الآيات، وتقطع الانتقال من عنوان السورة إلى شرحها؛ كما قد توهم بأن النسخة لا تزال تنتظر إغلاق المعنى والنبرة، بينما تقرر تقرير الإغلاق pass في ٢٥ ديسمبر ٢٠٢٦.",
+      "meaning_impact": "لا أثر في معنى أي آية أو قيد شرعي؛ إبقاء حالة عدم الاعتماد الشرعي ضرورة، والنقطة تخصّ مسار العرض المستقبلي لا حذف توثيق ثابت.",
+      "evidence": "pages/p0003/style-final-check.md، قرار pass، وبيان س٤٦ من التقرير أن عبارة س٣ تعود لوقت إعداد مسودة الصياغة."
+    },
+    {
+      "id": "B01-F004-01",
+      "page": 4,
+      "line": 3,
+      "paragraph": "سطر حالة تحريرية ملاصق للعنوان قبل افتتاح شرح البقرة ١٧–٢٤ في س٥",
+      "old_literal": "مسودة إعادة الصياغة الأولى، بانتظار مراجعة المعنى والنبرة. لم تُعتمد شرعيًا.",
+      "proposed_local_action": "عند تجهيز طبقة القارئ فقط، لا يُعرض س٣ داخل الشرح، ويبدأ العرض من عنوان «توّك شفت الطريق، وفجأة راح النور» في س٥؛ تُحفظ حالة الملف والمراجعة الشرعية البشرية منفصلتين، مع عدم تغيير هذا المتن.",
+      "reason": "تكرار بطاقة حالة تاريخية فوق الشرح يحوّل صوت النص من قارئ يتأمل الأمثال إلى سجل العمل، وقد يوهم بأن المعنى والنبرة غير محققين رغم تقرير الإغلاق Pass.",
+      "meaning_impact": "لا أثر في نص المثل أو وجهي تفسير النور أو معنى النذارة والتوحيد؛ ولا إسقاط للتنبيه بعدم الاعتماد الشرعي في سياق الإدارة.",
+      "evidence": "pages/p0004/style-final-check.md، قرار pass، وبيان س٥١ من التقرير أن س٣ حالة تاريخية من وقت إعداد المسودة."
+    }
+  ],
+  "calibration_B00_recheck": {
+    "B00_report_unchanged": true,
+    "source_report": "mushaf-style-audit-B00-editor-calibration.md",
+    "source_report_date": "2026-12-28",
+    "recheck_results": [
+      {
+        "id": "B00-F087-01-s77",
+        "page": 87,
+        "line": 77,
+        "status": "Confirm",
+        "proposed_text": "لكن هل كرهك للأمر وحده يُسقط عنك الطاعة؟",
+        "guard": "يظل الشرط النبوي ما لم يؤمر بمعصية محفوظًا بنصه."
+      },
+      {
+        "id": "B00-F087-01-s83",
+        "page": 87,
+        "line": 83,
+        "status": "Revise",
+        "original_B00_proposal": "وإذا اختلفوا في شيء، كيف يرجعون إلى الله والرسول؟",
+        "revised_proposal": "وإذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟",
+        "guard": "يحافظ على لفظ الردّ ودلالة ردّ النزاع إلى الكتاب والسنة وسؤال أهل العلم."
+      },
+      {
+        "id": "B00-F531-03",
+        "page": 531,
+        "line": 101,
+        "status": "Confirm",
+        "proposed_text": "وفي القراءات وجه بالجر في الريحان ووجه بالرفع، والقراءة التي تقرؤها هنا عن حفص بالرفع.",
+        "guard": "حفظ وجهي القراءات وتخصيص حفص مع نزع تعليمات تغيير الملفات."
+      },
+      {
+        "id": "B00-P604-cross-quotation-and-bridge",
+        "page": 604,
+        "lines": [
+          103,
+          105
+        ],
+        "status": "Confirm",
+        "editorial_decision": "Keep",
+        "external_spans_utf8_bytes": [
+          [
+            18532,
+            18609
+          ],
+          [
+            18641,
+            18722
+          ]
+        ],
+        "external_spans_include_quotation_marks": true,
+        "quoted_from_page": 1,
+        "guard": "طابق الشاهدان القرآن في ص١ مع الغلاف حرفيًا؛ الربط بين التوحيد والاستعانة والاستعاذة محفوظ."
+      }
+    ],
+    "p0001_lf_difference": "تاريخي موثق منفصل: production قارئ ص١ ٦٥٣٩ بايت بلا LF، والتقرير التاريخي ٦٥٤٠ مع LF ختامي؛ لا تعديل أو Flag أسلوبي."
+  },
+  "next_scope_proposal": {
+    "batch_id": "B02",
+    "page_start": 17,
+    "page_end": 26,
+    "exclude_previously_read": [],
+    "intent": "استكمال التغطية الكاملة 604 على دفعات لاحقة دون ازدواج"
+  }
+}
