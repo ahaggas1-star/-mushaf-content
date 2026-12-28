@@ -1,0 +1,3565 @@
+{
+  "batch_id": "B25",
+  "schema_version": "style-audit-editor-B25-v1",
+  "source": {
+    "repository": "ahaggas1-star/-mushaf-content",
+    "manifest_path": "progress/CORPUS-STYLE-AUDIT-v1.json",
+    "manifest_commit": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+    "manifest_git_blob_sha1": "76317a1e17822a722b404a98f95f7af24a85fba4",
+    "manifest_raw_url": "https://raw.githubusercontent.com/ahaggas1-star/-mushaf-content/8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6/progress/CORPUS-STYLE-AUDIT-v1.json",
+    "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+    "not_main": true,
+    "not_historical_draft": true,
+    "agent": "independent_editor_2",
+    "agent_A_material_read": false
+  },
+  "scope": {
+    "batch_range": [
+      479,
+      498
+    ],
+    "new_unique_pages": [
+      479,
+      480,
+      481,
+      482,
+      483,
+      484,
+      485,
+      486,
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495,
+      496,
+      497,
+      498
+    ],
+    "prior_unique_pages_count": 482,
+    "prior_unique_page_ranges": [
+      [
+        1,
+        478
+      ],
+      [
+        531,
+        532
+      ],
+      [
+        603,
+        604
+      ]
+    ],
+    "cumulative_unique_page_ranges": [
+      [
+        1,
+        498
+      ],
+      [
+        531,
+        532
+      ],
+      [
+        603,
+        604
+      ]
+    ],
+    "cumulative_unique_coverage": 502,
+    "total_corpus_pages": 604,
+    "remaining_pages": 102,
+    "blocked_pages": [],
+    "no_repeated_prior_pages": true,
+    "human_sharia_approved": false,
+    "published": false,
+    "source_reader_files_modified": false
+  },
+  "counts": {
+    "total_new_pages": 20,
+    "new_keep": 0,
+    "new_flag_pages": 20,
+    "new_narrative_flag_pages": 1,
+    "new_narrative_flag_items": 1,
+    "new_display_only_flag_pages": 20,
+    "new_display_only_only_pages": 19,
+    "new_display_only_items": 20,
+    "new_optional_preferences": 1,
+    "new_blocked_pages": 0,
+    "reader_blob_matches": 20,
+    "governing_report_blob_matches": 20,
+    "cumulative_keep_pages": 126,
+    "cumulative_flag_pages": 376,
+    "cumulative_display_only_only_pages": 326,
+    "cumulative_narrative_flag_pages": 50
+  },
+  "pages": [
+    {
+      "page": 479,
+      "page_id": "B25-P0479",
+      "origin": "forward",
+      "reader_path": "pages/p0479/reviewed-v2.md",
+      "reader_bytes_utf8": 15757,
+      "reader_git_blob_sha1": "d0f8cbeb6acaa8857e0d5c84a6487839983926c7",
+      "reader_git_blob_sha1_recomputed": "d0f8cbeb6acaa8857e0d5c84a6487839983926c7",
+      "reader_sha1_match": true,
+      "reader_lf_count": 80,
+      "reader_physical_line_count": 80,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0479/final-check.md",
+      "final_report_bytes_utf8": 43487,
+      "final_report_git_blob_sha1": "71225f9e1a4879188cbd65f2acb73d9bddfec08e",
+      "final_report_git_blob_sha1_recomputed": "71225f9e1a4879188cbd65f2acb73d9bddfec08e",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 237,
+      "final_report_physical_line_count": 237,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0479/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 41,
+          "name": "فصلت",
+          "verse_start": 21,
+          "verse_end": 29,
+          "verse_range_ar": "٢١–٢٩"
+        }
+      ],
+      "verse_span": "فصلت (41): ٢١–٢٩",
+      "numbered_verse_sequence": [
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29
+      ],
+      "numbered_verse_count": 9,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        18,
+        24,
+        34,
+        42,
+        52,
+        60,
+        64,
+        70
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 479,
+          "line": 42,
+          "surah": 41,
+          "verse": 25,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "70baa12bab22c771d2294f8d495304b5b319e911a2bff401dfb2e06200b275eb"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٧٩ — سورة فصلت",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## يوم تشهد الجوارح"
+        },
+        {
+          "line": 16,
+          "old_exact": "## الظن اللي جرّهم إلى الخسارة"
+        },
+        {
+          "line": 32,
+          "old_exact": "## فرصة الاعتذار ما عادت مفتوحة"
+        },
+        {
+          "line": 40,
+          "old_exact": "## القرناء وما يزيّنونه"
+        },
+        {
+          "line": 50,
+          "old_exact": "## ليش قالوا: لا تسمعوا القرآن؟"
+        },
+        {
+          "line": 68,
+          "old_exact": "## الأتباع يسألون عن الذين أضلوهم"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        20,
+        22,
+        26,
+        28,
+        30,
+        36,
+        38,
+        44,
+        46,
+        48,
+        54,
+        56,
+        58,
+        62,
+        66,
+        72,
+        74,
+        76,
+        78
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 23,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D479-01"
+      ],
+      "flag_ids": [
+        "B25-D479-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "شهادة السمع والأبصار والجلود يوم القيامة، وصحبة التزيين وعاقبة الإعراض؛ الأمثلة لا تدّعي تفاصيل غيبية خارج الآيات، والوعيد منصرف إلى سياقه دون تعيين أشخاص معاصرين.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 480,
+      "page_id": "B25-P0480",
+      "origin": "forward",
+      "reader_path": "pages/p0480/reviewed-v2.md",
+      "reader_bytes_utf8": 19894,
+      "reader_git_blob_sha1": "173df44141ae65fad130fed273d42772dc72258a",
+      "reader_git_blob_sha1_recomputed": "173df44141ae65fad130fed273d42772dc72258a",
+      "reader_sha1_match": true,
+      "reader_lf_count": 84,
+      "reader_physical_line_count": 84,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0480/final-check.md",
+      "final_report_bytes_utf8": 39602,
+      "final_report_git_blob_sha1": "f4e47914d10f4b82761edc077a854d0be00c5cbf",
+      "final_report_git_blob_sha1_recomputed": "f4e47914d10f4b82761edc077a854d0be00c5cbf",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 224,
+      "final_report_physical_line_count": 224,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0480/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 41,
+          "name": "فصلت",
+          "verse_start": 30,
+          "verse_end": 38,
+          "verse_range_ar": "٣٠–٣٨"
+        }
+      ],
+      "verse_span": "فصلت (41): ٣٠–٣٨",
+      "numbered_verse_sequence": [
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "numbered_verse_count": 9,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        24,
+        30,
+        36,
+        46,
+        54,
+        60,
+        68,
+        76
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 480,
+          "line": 76,
+          "surah": 41,
+          "verse": 38,
+          "symbol": "۩",
+          "type": "sajda",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "72bd6682a0103bff2b17053ea6a837ff6dfa5af08d5d05945714eb5409a73a78"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٠ من سورة فصلت",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## من سؤال أهل النار إلى بشارة المستقيمين"
+        },
+        {
+          "line": 22,
+          "old_exact": "## مرافقة الملائكة وكرامة الجنة"
+        },
+        {
+          "line": 34,
+          "old_exact": "## أحسن قول يجتمع فيه العلم والعمل"
+        },
+        {
+          "line": 44,
+          "old_exact": "## كيف تقابل الإساءة؟"
+        },
+        {
+          "line": 58,
+          "old_exact": "## حين يأتيك نزغ الشيطان"
+        },
+        {
+          "line": 66,
+          "old_exact": "## الآيات التي تراها كل يوم"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        26,
+        28,
+        32,
+        38,
+        40,
+        42,
+        48,
+        50,
+        52,
+        56,
+        62,
+        64,
+        70,
+        72,
+        74,
+        78,
+        80,
+        82
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 25,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D480-01"
+      ],
+      "flag_ids": [
+        "B25-D480-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "بشارة الملائكة للمستقيمين، ودعوة الخير ودفع السيئة بالحسنة، وآية السجدة في ٤١:٣٨؛ حُفظت شروط الاستقامة ومواضع الوعد والاحتراز من الجزم لمعيّن، وحُميت علامة السجدة.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 481,
+      "page_id": "B25-P0481",
+      "origin": "forward",
+      "reader_path": "pages/p0481/reviewed-v2.md",
+      "reader_bytes_utf8": 17906,
+      "reader_git_blob_sha1": "d04099586f75b503e8ccdd1be3d9bf756df263e2",
+      "reader_git_blob_sha1_recomputed": "d04099586f75b503e8ccdd1be3d9bf756df263e2",
+      "reader_sha1_match": true,
+      "reader_lf_count": 87,
+      "reader_physical_line_count": 87,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0481/final-check.md",
+      "final_report_bytes_utf8": 42957,
+      "final_report_git_blob_sha1": "96fed3bd36e7160ffef9b328029004c8cd019a1d",
+      "final_report_git_blob_sha1_recomputed": "96fed3bd36e7160ffef9b328029004c8cd019a1d",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 239,
+      "final_report_physical_line_count": 239,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0481/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 41,
+          "name": "فصلت",
+          "verse_start": 39,
+          "verse_end": 46,
+          "verse_range_ar": "٣٩–٤٦"
+        }
+      ],
+      "verse_span": "فصلت (41): ٣٩–٤٦",
+      "numbered_verse_sequence": [
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "numbered_verse_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        19,
+        29,
+        31,
+        43,
+        51,
+        67,
+        75
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨١ — سورة فصلت",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## الأرض بعد المطر، والبعث بعد الموت"
+        },
+        {
+          "line": 17,
+          "old_exact": "## حين يميل الإنسان بآيات الله عن معناها"
+        },
+        {
+          "line": 27,
+          "old_exact": "## كتاب لا يقدر الباطل أن ينال منه"
+        },
+        {
+          "line": 41,
+          "old_exact": "## رسول يلقى ما لقيه الرسل قبله"
+        },
+        {
+          "line": 49,
+          "old_exact": "## ليش نزل القرآن عربيًّا؟"
+        },
+        {
+          "line": 65,
+          "old_exact": "## موسى أُعطي الكتاب أيضًا، واختلف الناس فيه"
+        },
+        {
+          "line": 73,
+          "old_exact": "## ما تقدمه من عمل يعود عليك"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        15,
+        21,
+        23,
+        25,
+        33,
+        35,
+        37,
+        39,
+        45,
+        47,
+        53,
+        55,
+        57,
+        59,
+        61,
+        63,
+        69,
+        71,
+        77,
+        79,
+        81,
+        83,
+        85
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 27,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D481-01"
+      ],
+      "flag_ids": [
+        "B25-D481-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "آيات الإحياء وقدرة الله، والتحريف والإلحاد في آياته، والقرآن هدى وشفاء؛ يظل الاختلاف في قول المفسرين موضّحًا دون حصر المعنى في تقرير علمي معاصر.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 482,
+      "page_id": "B25-P0482",
+      "origin": "forward",
+      "reader_path": "pages/p0482/reviewed-v2.md",
+      "reader_bytes_utf8": 17420,
+      "reader_git_blob_sha1": "702adc6b8d02a248d287833bc364800d2ffa420c",
+      "reader_git_blob_sha1_recomputed": "702adc6b8d02a248d287833bc364800d2ffa420c",
+      "reader_sha1_match": true,
+      "reader_lf_count": 74,
+      "reader_physical_line_count": 74,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0482/final-check.md",
+      "final_report_bytes_utf8": 44553,
+      "final_report_git_blob_sha1": "3d6be9f2a1f7ccca9451c0c37b23588cf4e3f04d",
+      "final_report_git_blob_sha1_recomputed": "3d6be9f2a1f7ccca9451c0c37b23588cf4e3f04d",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 235,
+      "final_report_physical_line_count": 235,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0482/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 41,
+          "name": "فصلت",
+          "verse_start": 47,
+          "verse_end": 54,
+          "verse_range_ar": "٤٧–٥٤"
+        }
+      ],
+      "verse_span": "فصلت (41): ٤٧–٥٤",
+      "numbered_verse_sequence": [
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54
+      ],
+      "numbered_verse_count": 8,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        18,
+        24,
+        30,
+        38,
+        46,
+        52,
+        64
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 482,
+          "line": 8,
+          "surah": 41,
+          "verse": 47,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "983c5675573df3221a14bf355512c0758b7fa7e2a442910c9a9797cce93fb826"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٢ — سورة فصلت",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## العلم الذي يرجع إلى الله"
+        },
+        {
+          "line": 22,
+          "old_exact": "## إذا جاءت النعمة، وإذا جاءت الشدة"
+        },
+        {
+          "line": 44,
+          "old_exact": "## ماذا لو كان هذا القرآن حقًا؟"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        20,
+        26,
+        28,
+        32,
+        34,
+        36,
+        40,
+        42,
+        48,
+        50,
+        54,
+        56,
+        58,
+        60,
+        62,
+        66,
+        68,
+        70,
+        72
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 24,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D482-01"
+      ],
+      "flag_ids": [
+        "B25-D482-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "علم الساعة وأمر الخلق بيد الله، واضطراب الإنسان في الرخاء والشدة، ثم دلائل الآفاق والأنفس؛ شرح لا يوهم تحديد موعد الغيب أو ضمانًا بنتيجة شخصية أو دعوى إعجاز علمي جازم.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 483,
+      "page_id": "B25-P0483",
+      "origin": "forward",
+      "reader_path": "pages/p0483/reviewed-v2.md",
+      "reader_bytes_utf8": 17318,
+      "reader_git_blob_sha1": "2c024a44b7e02d252f02a55e2a6d7f13c9db6ab8",
+      "reader_git_blob_sha1_recomputed": "2c024a44b7e02d252f02a55e2a6d7f13c9db6ab8",
+      "reader_sha1_match": true,
+      "reader_lf_count": 78,
+      "reader_physical_line_count": 78,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0483/final-check.md",
+      "final_report_bytes_utf8": 44015,
+      "final_report_git_blob_sha1": "4e1d114d7a30d83aaaf22aceb6fcdb6754f805c7",
+      "final_report_git_blob_sha1_recomputed": "4e1d114d7a30d83aaaf22aceb6fcdb6754f805c7",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 225,
+      "final_report_physical_line_count": 225,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0483/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 1,
+          "verse_end": 10,
+          "verse_range_ar": "١–١٠"
+        }
+      ],
+      "verse_span": "الشورى (42): ١–١٠",
+      "numbered_verse_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbered_verse_count": 10,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        12,
+        14,
+        18,
+        26,
+        32,
+        42,
+        48,
+        56,
+        62,
+        68
+      ],
+      "has_unnumbered_opening_basmala": true,
+      "unnumbered_opening_basmala_line": 10,
+      "unnumbered_opening_basmala_format": "plain",
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٣ — سورة الشورى",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## المُنزِل واحد، والرسل متتابعون"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        8,
+        16,
+        20,
+        22,
+        24,
+        28,
+        30,
+        34,
+        36,
+        38,
+        40,
+        44,
+        46,
+        50,
+        52,
+        54,
+        58,
+        60,
+        64,
+        66,
+        70,
+        72,
+        74,
+        76
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 25,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D483-01"
+      ],
+      "flag_ids": [
+        "B25-D483-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "افتتاح الشورى ببسملة مستقلة وحرفين في آيتين مختلفتين (حم، عسق)، ووحدة أصل الوحي ودعاء الملائكة؛ تُحفظ حدود الآيات، واحتمال المكية وتباين الأقوال بلا خبر مقطوع به.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "historical_fixes_closed": [
+        "M483-01"
+      ]
+    },
+    {
+      "page": 484,
+      "page_id": "B25-P0484",
+      "origin": "forward",
+      "reader_path": "pages/p0484/reviewed-v2.md",
+      "reader_bytes_utf8": 20280,
+      "reader_git_blob_sha1": "da2a77ae2dfd08f06c33d1ae4b08bac8b8f5fe73",
+      "reader_git_blob_sha1_recomputed": "da2a77ae2dfd08f06c33d1ae4b08bac8b8f5fe73",
+      "reader_sha1_match": true,
+      "reader_lf_count": 82,
+      "reader_physical_line_count": 82,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0484/final-check.md",
+      "final_report_bytes_utf8": 48793,
+      "final_report_git_blob_sha1": "9a4da66672fce6649d7f96ae367bb4eb54d46451",
+      "final_report_git_blob_sha1_recomputed": "9a4da66672fce6649d7f96ae367bb4eb54d46451",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 270,
+      "final_report_physical_line_count": 270,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0484/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 11,
+          "verse_end": 15,
+          "verse_range_ar": "١١–١٥"
+        }
+      ],
+      "verse_span": "الشورى (42): ١١–١٥",
+      "numbered_verse_sequence": [
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "numbered_verse_count": 5,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        26,
+        36,
+        54,
+        66
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 484,
+          "line": 36,
+          "surah": 42,
+          "verse": 13,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "cb8bb1b8c172e553a8782c65664e863e3b299336df0661f9c1558a6bac91f213"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٤ من سورة الشورى",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## مَن الرب الذي تُرجع إليه أمرك؟"
+        },
+        {
+          "line": 16,
+          "old_exact": "## نفي المماثلة وإثبات الصفات"
+        },
+        {
+          "line": 24,
+          "old_exact": "## مفاتيح الرزق بيده"
+        },
+        {
+          "line": 34,
+          "old_exact": "## دين الأنبياء واحد في أصله"
+        },
+        {
+          "line": 52,
+          "old_exact": "## كيف وقع التفرق مع وجود العلم؟"
+        },
+        {
+          "line": 64,
+          "old_exact": "## ادعُ إلى الحق واستقم واعدل"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        18,
+        20,
+        22,
+        28,
+        30,
+        32,
+        38,
+        40,
+        42,
+        44,
+        46,
+        48,
+        50,
+        56,
+        58,
+        60,
+        62,
+        68,
+        70,
+        72,
+        74,
+        76,
+        78,
+        80
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 28,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D484-01"
+      ],
+      "flag_ids": [
+        "B25-D484-01"
+      ],
+      "optional_preference_ids": [
+        "B25-O484-028-01"
+      ],
+      "blocked": false,
+      "judgment_reason": "إثبات الصفات من غير تشبيه، ومقاليد الرزق، ووحدة أصل شريعة الأنبياء؛ الأمثلة تعيّن مسؤولية العبد ولا تضع حكمًا قاطعًا على أحوال المحتاجين. عبارة «فلا تتعلق بقلبك بمخلوق» قابلة لتخفيف اختياري موضعي، وليست خطأ معنويًا واجب التصحيح.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 485,
+      "page_id": "B25-P0485",
+      "origin": "forward",
+      "reader_path": "pages/p0485/reviewed-v2.md",
+      "reader_bytes_utf8": 19816,
+      "reader_git_blob_sha1": "62ee7a6f6b23dcfd1929b47e8e6ae6aea0ca8a9a",
+      "reader_git_blob_sha1_recomputed": "62ee7a6f6b23dcfd1929b47e8e6ae6aea0ca8a9a",
+      "reader_sha1_match": true,
+      "reader_lf_count": 82,
+      "reader_physical_line_count": 82,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0485/final-check.md",
+      "final_report_bytes_utf8": 51016,
+      "final_report_git_blob_sha1": "f94d66da073da4d96da9a8de72e58e76a700328b",
+      "final_report_git_blob_sha1_recomputed": "f94d66da073da4d96da9a8de72e58e76a700328b",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 256,
+      "final_report_physical_line_count": 256,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0485/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 16,
+          "verse_end": 22,
+          "verse_range_ar": "١٦–٢٢"
+        }
+      ],
+      "verse_span": "الشورى (42): ١٦–٢٢",
+      "numbered_verse_sequence": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "numbered_verse_count": 7,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        16,
+        26,
+        36,
+        46,
+        56,
+        68
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٥ — سورة الشورى",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## إذا ظهر الحق، وش بقي للحجّة؟"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        18,
+        20,
+        22,
+        24,
+        28,
+        30,
+        32,
+        34,
+        38,
+        40,
+        42,
+        44,
+        48,
+        50,
+        52,
+        54,
+        58,
+        60,
+        62,
+        64,
+        66,
+        70,
+        72,
+        74,
+        76,
+        78,
+        80
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 31,
+      "decision": "Flag",
+      "narrative_flag_ids": [
+        "B25-N485-054-01"
+      ],
+      "display_only_ids": [
+        "B25-D485-01"
+      ],
+      "flag_ids": [
+        "B25-N485-054-01",
+        "B25-D485-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "أثر اللطف والرزق والآخرة والمقصود من الأعمال وتشريع الله وحده؛ في ٤٢:٢٠ ظهر استعمال غير محكم «الخاتم الشديد» يقترح تقييده بـ«الوعيد الشديد» دون لمس الآية، مع حفظ احتراز عدم تنزيل الوعيد على صاحب مال أو عمل مباح. إصلاح M485-01 التاريخي مغلق.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "historical_fixes_closed": [
+        "M485-01"
+      ]
+    },
+    {
+      "page": 486,
+      "page_id": "B25-P0486",
+      "origin": "forward",
+      "reader_path": "pages/p0486/reviewed-v2.md",
+      "reader_bytes_utf8": 19321,
+      "reader_git_blob_sha1": "1ff0d42a79b758537bd0b0f84d82173beda22250",
+      "reader_git_blob_sha1_recomputed": "1ff0d42a79b758537bd0b0f84d82173beda22250",
+      "reader_sha1_match": true,
+      "reader_lf_count": 82,
+      "reader_physical_line_count": 82,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0486/final-check.md",
+      "final_report_bytes_utf8": 46364,
+      "final_report_git_blob_sha1": "8e8fb20cb7deae0d94d3762c0af21399442370ea",
+      "final_report_git_blob_sha1_recomputed": "8e8fb20cb7deae0d94d3762c0af21399442370ea",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 247,
+      "final_report_physical_line_count": 247,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0486/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 23,
+          "verse_end": 31,
+          "verse_range_ar": "٢٣–٣١"
+        }
+      ],
+      "verse_span": "الشورى (42): ٢٣–٣١",
+      "numbered_verse_sequence": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "numbered_verse_count": 9,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        24,
+        30,
+        38,
+        46,
+        52,
+        60,
+        66,
+        74
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 486,
+          "line": 46,
+          "surah": 42,
+          "verse": 27,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "bd7f779371bf505eab222287a3722be22a8e4309bf1e948fd8c11f8e4874764b"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٦ من سورة الشورى",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## بشارة، ثم كلمة عن أجر الرسالة"
+        },
+        {
+          "line": 22,
+          "old_exact": "## من اتهام الرسول إلى فتح باب التوبة"
+        },
+        {
+          "line": 44,
+          "old_exact": "## رزق بمقدار، ومطر بعد الشدة"
+        },
+        {
+          "line": 58,
+          "old_exact": "## من سعة الخلق إلى اليوم الذي يجمعهم الله فيه"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        26,
+        28,
+        32,
+        34,
+        36,
+        40,
+        42,
+        48,
+        50,
+        54,
+        56,
+        62,
+        64,
+        68,
+        70,
+        72,
+        76,
+        78,
+        80
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 26,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D486-01"
+      ],
+      "flag_ids": [
+        "B25-D486-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "حق القربى على ما شرحه المفسرون، معنى العمل والرجوع إلى الله، الرياح والمطر والمصائب؛ أُبقيت الفروق بين الاعتبار واليقين الغيبي والسبب الفردي للبلاء، والربع في ٤٢:٢٧.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 487,
+      "page_id": "B25-P0487",
+      "origin": "forward",
+      "reader_path": "pages/p0487/reviewed-v2.md",
+      "reader_bytes_utf8": 23175,
+      "reader_git_blob_sha1": "a3e6f0b9d91f862e3895771960888fa2304384c1",
+      "reader_git_blob_sha1_recomputed": "a3e6f0b9d91f862e3895771960888fa2304384c1",
+      "reader_sha1_match": true,
+      "reader_lf_count": 115,
+      "reader_physical_line_count": 115,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0487/final-check-v2.md",
+      "final_report_bytes_utf8": 59053,
+      "final_report_git_blob_sha1": "e4a71eadb02e858d1a09f475627e7cd48fb4ac6b",
+      "final_report_git_blob_sha1_recomputed": "e4a71eadb02e858d1a09f475627e7cd48fb4ac6b",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 304,
+      "final_report_physical_line_count": 304,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0487/verification-v3.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 32,
+          "verse_end": 44,
+          "verse_range_ar": "٣٢–٤٤"
+        }
+      ],
+      "verse_span": "الشورى (42): ٣٢–٤٤",
+      "numbered_verse_sequence": [
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44
+      ],
+      "numbered_verse_count": 13,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        15,
+        23,
+        29,
+        35,
+        45,
+        55,
+        67,
+        75,
+        87,
+        91,
+        97,
+        105
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٧ من سورة الشورى",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## سفن مثل الجبال، والريح بأمر الله"
+        },
+        {
+          "line": 33,
+          "old_exact": "## ما يبقى لك فعلًا"
+        },
+        {
+          "line": 43,
+          "old_exact": "## صفة المؤمن عند الغضب"
+        },
+        {
+          "line": 53,
+          "old_exact": "## وأمرهم شورى بينهم"
+        },
+        {
+          "line": 65,
+          "old_exact": "## إذا ظُلم الإنسان، هل يجب عليه أن يسكت؟"
+        },
+        {
+          "line": 103,
+          "old_exact": "## حين يأتي الندم بعد فوات الفرصة"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        17,
+        19,
+        21,
+        25,
+        27,
+        31,
+        37,
+        39,
+        41,
+        47,
+        49,
+        51,
+        57,
+        59,
+        61,
+        63,
+        69,
+        71,
+        73,
+        77,
+        79,
+        81,
+        83,
+        85,
+        89,
+        93,
+        95,
+        99,
+        101,
+        107,
+        109,
+        111,
+        113
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 37,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D487-01"
+      ],
+      "flag_ids": [
+        "B25-D487-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "السفن والبحر والتوكل، وخصال المؤمنين في الاستجابة والشورى والعفو والإنصاف وحدود القصاص؛ توضّح الآيات الجواز وعدم الإلزام في الحقوق، وتصحيح F487-D01 تاريخي خاص بالتحقق وليس بالمتن.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "special_governing_records": {
+        "reader_version": "reviewed-v2.md",
+        "final_report_version": "final-check-v2.md",
+        "verification_version": "verification-v3.md",
+        "status": "Pass_after_historical_F487-D01_verification_only_closed",
+        "historical_closed_not_a_new_flag": true
+      },
+      "special_verification_read_to_eof": true,
+      "special_verification_sha1_match": true,
+      "special_verification_git_blob_sha1": "6258fcce7c72fc9f917c23d2fc5783028471b4ad",
+      "special_verification_bytes_utf8": 95278,
+      "historical_fixes_closed": [
+        "F487-D01"
+      ]
+    },
+    {
+      "page": 488,
+      "page_id": "B25-P0488",
+      "origin": "forward",
+      "reader_path": "pages/p0488/reviewed-v2.md",
+      "reader_bytes_utf8": 18331,
+      "reader_git_blob_sha1": "4d9f665156dacac86bd79fb19c14f4518948d7d5",
+      "reader_git_blob_sha1_recomputed": "4d9f665156dacac86bd79fb19c14f4518948d7d5",
+      "reader_sha1_match": true,
+      "reader_lf_count": 83,
+      "reader_physical_line_count": 83,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0488/final-check.md",
+      "final_report_bytes_utf8": 51596,
+      "final_report_git_blob_sha1": "366f97ded70b783ff6792ecc35242c69d35c3de5",
+      "final_report_git_blob_sha1_recomputed": "366f97ded70b783ff6792ecc35242c69d35c3de5",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 274,
+      "final_report_physical_line_count": 274,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0488/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 45,
+          "verse_end": 51,
+          "verse_range_ar": "٤٥–٥١"
+        }
+      ],
+      "verse_span": "الشورى (42): ٤٥–٥١",
+      "numbered_verse_sequence": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51
+      ],
+      "numbered_verse_count": 7,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        17,
+        21,
+        31,
+        43,
+        51,
+        65
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 488,
+          "line": 65,
+          "surah": 42,
+          "verse": 51,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "ab29132ea261d3462b164c4d06a6896d1150726028110574f1b9499898fb46b5"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٨ من سورة الشورى",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## حين تنكشف الخسارة الحقيقية"
+        },
+        {
+          "line": 29,
+          "old_exact": "## البلاغ، ثم كيف يقابل الإنسان النعمة والشدة"
+        },
+        {
+          "line": 41,
+          "old_exact": "## البنات والبنون، والعطاء الذي ليس بأيدينا"
+        },
+        {
+          "line": 63,
+          "old_exact": "## ثلاث صور لتكليم الله من اصطفاه"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        15,
+        19,
+        23,
+        25,
+        27,
+        33,
+        35,
+        37,
+        39,
+        45,
+        47,
+        49,
+        53,
+        55,
+        57,
+        59,
+        61,
+        67,
+        69,
+        71,
+        73,
+        75,
+        77,
+        79,
+        81
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 29,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D488-01"
+      ],
+      "flag_ids": [
+        "B25-D488-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "أهوال يوم القيامة وعبرة الخسران، وتعدد طرق الوحي، واتباع هدى الله؛ صيغ الغيب لا تُوسّع بتفاصيل من عند الكاتب، ولم تُحذف وسائط الكلام أو احترازات الإسناد.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 489,
+      "page_id": "B25-P0489",
+      "origin": "forward",
+      "reader_path": "pages/p0489/reviewed-v2.md",
+      "reader_bytes_utf8": 21000,
+      "reader_git_blob_sha1": "3dae9cc268802e6021792c825dbd010d79a400b5",
+      "reader_git_blob_sha1_recomputed": "3dae9cc268802e6021792c825dbd010d79a400b5",
+      "reader_sha1_match": true,
+      "reader_lf_count": 94,
+      "reader_physical_line_count": 94,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0489/final-check.md",
+      "final_report_bytes_utf8": 49929,
+      "final_report_git_blob_sha1": "6d4a420f48d5ffd5c012fb8018643f562221dded",
+      "final_report_git_blob_sha1_recomputed": "6d4a420f48d5ffd5c012fb8018643f562221dded",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 235,
+      "final_report_physical_line_count": 235,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0489/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 42,
+          "name": "الشورى",
+          "verse_start": 52,
+          "verse_end": 53,
+          "verse_range_ar": "٥٢–٥٣"
+        },
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 1,
+          "verse_end": 10,
+          "verse_range_ar": "١–١٠"
+        }
+      ],
+      "verse_span": "الشورى (42): ٥٢–٥٣، ثم الزخرف (43): ١–١٠",
+      "numbered_verse_sequence": [
+        52,
+        53,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "numbered_verse_count": 12,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        18,
+        30,
+        34,
+        38,
+        44,
+        54,
+        62,
+        66,
+        70,
+        78,
+        84
+      ],
+      "has_unnumbered_opening_basmala": true,
+      "unnumbered_opening_basmala_line": 28,
+      "unnumbered_opening_basmala_format": "plain",
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٨٩ — ختام الشورى وبداية الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## من كلام الله إلى النور الذي نمشي به"
+        },
+        {
+          "line": 24,
+          "old_exact": "## الزخرف: لا تحسب قيمة الإنسان بما يملك"
+        },
+        {
+          "line": 52,
+          "old_exact": "## هل يترك الله الناس إذا أعرضوا؟"
+        },
+        {
+          "line": 76,
+          "old_exact": "## سؤال يعرف المشركون جوابه"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        20,
+        22,
+        26,
+        32,
+        36,
+        40,
+        42,
+        46,
+        48,
+        50,
+        56,
+        58,
+        60,
+        64,
+        68,
+        72,
+        74,
+        80,
+        82,
+        86,
+        88,
+        90,
+        92
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 28,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D489-01"
+      ],
+      "flag_ids": [
+        "B25-D489-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "خاتمة الشورى ٤٢:٥٢–٥٣ ثم افتتاح الزخرف ٤٣:١–١٠؛ فصل صفحة مشتركة بين السورتين، وعنوان افتتاح الزخرف الحقيقي، وبسملتها المستقلة وآيات الحروف المقطعة. لا يخلط التذييل التاريخي بقسم التفسير أو ببيانات السورتين.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 490,
+      "page_id": "B25-P0490",
+      "origin": "forward",
+      "reader_path": "pages/p0490/reviewed-v2.md",
+      "reader_bytes_utf8": 19364,
+      "reader_git_blob_sha1": "9b5af4fed1616bec2446157904584d3dc1bf0ba9",
+      "reader_git_blob_sha1_recomputed": "9b5af4fed1616bec2446157904584d3dc1bf0ba9",
+      "reader_sha1_match": true,
+      "reader_lf_count": 89,
+      "reader_physical_line_count": 89,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0490/final-check.md",
+      "final_report_bytes_utf8": 57983,
+      "final_report_git_blob_sha1": "d2521f68eeb01110cfa44007057f8efffda4fd6c",
+      "final_report_git_blob_sha1_recomputed": "d2521f68eeb01110cfa44007057f8efffda4fd6c",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 305,
+      "final_report_physical_line_count": 305,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0490/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 11,
+          "verse_end": 22,
+          "verse_range_ar": "١١–٢٢"
+        }
+      ],
+      "verse_span": "الزخرف (43): ١١–٢٢",
+      "numbered_verse_sequence": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "numbered_verse_count": 12,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        19,
+        25,
+        31,
+        41,
+        47,
+        51,
+        55,
+        61,
+        69,
+        77,
+        81
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٠ من سورة الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## مطر يحيي الأرض، ويذكّرك بالبعث"
+        },
+        {
+          "line": 17,
+          "old_exact": "## كل ركوب نعمة، وكل طريق له نهاية"
+        },
+        {
+          "line": 39,
+          "old_exact": "## لِمَن هذه النعم؟ وما الذي قاله المشركون؟"
+        },
+        {
+          "line": 67,
+          "old_exact": "## القدر ليس عذرًا للشرك"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        15,
+        21,
+        23,
+        27,
+        29,
+        33,
+        35,
+        37,
+        43,
+        45,
+        49,
+        53,
+        57,
+        59,
+        63,
+        65,
+        71,
+        73,
+        75,
+        79,
+        83,
+        85,
+        87
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 27,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D490-01"
+      ],
+      "flag_ids": [
+        "B25-D490-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "آيات الرزق والسفن والسفر وسؤال المشركين عن الخالق، ثم إنكارهم الشرك وإيراد النقول؛ سياق الدعاء عند الركوب والتفسير منضبط، ولا إسقاط للانتساب الديني على قوم اليوم.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "historical_fixes_closed": [
+        "M490-01"
+      ]
+    },
+    {
+      "page": 491,
+      "page_id": "B25-P0491",
+      "origin": "forward",
+      "reader_path": "pages/p0491/reviewed-v2.md",
+      "reader_bytes_utf8": 15954,
+      "reader_git_blob_sha1": "a03814d210a2bf1914a5e183d2080bc2b7e4bb69",
+      "reader_git_blob_sha1_recomputed": "a03814d210a2bf1914a5e183d2080bc2b7e4bb69",
+      "reader_sha1_match": true,
+      "reader_lf_count": 95,
+      "reader_physical_line_count": 95,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0491/final-check.md",
+      "final_report_bytes_utf8": 59525,
+      "final_report_git_blob_sha1": "d64fe1106db38693ab79bb3ba1d99bbd87621589",
+      "final_report_git_blob_sha1_recomputed": "d64fe1106db38693ab79bb3ba1d99bbd87621589",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 327,
+      "final_report_physical_line_count": 327,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0491/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 23,
+          "verse_end": 33,
+          "verse_range_ar": "٢٣–٣٣"
+        }
+      ],
+      "verse_span": "الزخرف (43): ٢٣–٣٣",
+      "numbered_verse_sequence": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33
+      ],
+      "numbered_verse_count": 11,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        17,
+        23,
+        31,
+        37,
+        43,
+        53,
+        59,
+        63,
+        69,
+        83
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 491,
+          "line": 17,
+          "surah": 43,
+          "verse": 24,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "03eeae61f0a659f3761de07e0abd882a0e908d6ef1725d7bc800f47354c66b95"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩١ من سورة الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## حجة الآباء تتكرر"
+        },
+        {
+          "line": 27,
+          "old_exact": "## أبوهم إبراهيم لم يتبع الباطل"
+        },
+        {
+          "line": 51,
+          "old_exact": "## لما صار المال عندهم دليل العظمة"
+        },
+        {
+          "line": 81,
+          "old_exact": "## سقف من فضة... وميزان مختلف"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        15,
+        19,
+        21,
+        25,
+        29,
+        33,
+        35,
+        39,
+        41,
+        45,
+        47,
+        49,
+        55,
+        57,
+        61,
+        65,
+        67,
+        71,
+        73,
+        75,
+        77,
+        79,
+        85,
+        87,
+        89,
+        91,
+        93
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 31,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D491-01"
+      ],
+      "flag_ids": [
+        "B25-D491-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "الآباء والتقليد وسؤال الأنبياء والاعتراض على موضع النبوة؛ لا يتوسع الكاتب في سبب نزول خاص غير ثابت، ولا يختزل النقد إلى لوم كل مقلد دون تفريق.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 492,
+      "page_id": "B25-P0492",
+      "origin": "forward",
+      "reader_path": "pages/p0492/reviewed-v2.md",
+      "reader_bytes_utf8": 24693,
+      "reader_git_blob_sha1": "426ccb0b9fe651ba156ce6477ee905d4c22f5515",
+      "reader_git_blob_sha1_recomputed": "426ccb0b9fe651ba156ce6477ee905d4c22f5515",
+      "reader_sha1_match": true,
+      "reader_lf_count": 117,
+      "reader_physical_line_count": 117,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0492/final-check.md",
+      "final_report_bytes_utf8": 46379,
+      "final_report_git_blob_sha1": "340442568f6eb181d8807e2f609331510aa6b048",
+      "final_report_git_blob_sha1_recomputed": "340442568f6eb181d8807e2f609331510aa6b048",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 249,
+      "final_report_physical_line_count": 249,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0492/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 34,
+          "verse_end": 47,
+          "verse_range_ar": "٣٤–٤٧"
+        }
+      ],
+      "verse_span": "الزخرف (43): ٣٤–٤٧",
+      "numbered_verse_sequence": [
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47
+      ],
+      "numbered_verse_count": 14,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        15,
+        29,
+        37,
+        43,
+        49,
+        57,
+        65,
+        67,
+        73,
+        81,
+        89,
+        101,
+        107
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٢ من سورة الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## أبواب من فضة… ثم ماذا؟"
+        },
+        {
+          "line": 27,
+          "old_exact": "## صاحب يصير قرينًا"
+        },
+        {
+          "line": 55,
+          "old_exact": "## عليك البلاغ، والهداية بيد الله"
+        },
+        {
+          "line": 99,
+          "old_exact": "## موسى وفرعون: من بداية الدعوة"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        17,
+        19,
+        21,
+        23,
+        25,
+        31,
+        33,
+        35,
+        39,
+        41,
+        45,
+        47,
+        51,
+        53,
+        59,
+        61,
+        63,
+        69,
+        71,
+        75,
+        77,
+        79,
+        83,
+        85,
+        87,
+        91,
+        93,
+        95,
+        97,
+        103,
+        105,
+        109,
+        111,
+        113,
+        115
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 39,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D492-01"
+      ],
+      "flag_ids": [
+        "B25-D492-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "خيرية الدنيا الآجلة، موضع الخلاف في الملائكة وبنات الله، ومخاصمة المشركين لقومهم، ثم موسى عليه السلام؛ الاحترازات محفوظة، والربع/الوقف لا يتغيران.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 493,
+      "page_id": "B25-P0493",
+      "origin": "forward",
+      "reader_path": "pages/p0493/reviewed-v2.md",
+      "reader_bytes_utf8": 17915,
+      "reader_git_blob_sha1": "354cad9112c679c9cb6bcccf367d1e31fadcc9c3",
+      "reader_git_blob_sha1_recomputed": "354cad9112c679c9cb6bcccf367d1e31fadcc9c3",
+      "reader_sha1_match": true,
+      "reader_lf_count": 87,
+      "reader_physical_line_count": 87,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0493/final-check.md",
+      "final_report_bytes_utf8": 45552,
+      "final_report_git_blob_sha1": "bce7f47569654690574c815843a44a2e81cfe218",
+      "final_report_git_blob_sha1_recomputed": "bce7f47569654690574c815843a44a2e81cfe218",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 250,
+      "final_report_physical_line_count": 250,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0493/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 48,
+          "verse_end": 60,
+          "verse_range_ar": "٤٨–٦٠"
+        }
+      ],
+      "verse_span": "الزخرف (43): ٤٨–٦٠",
+      "numbered_verse_sequence": [
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60
+      ],
+      "numbered_verse_count": 13,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        9,
+        15,
+        17,
+        27,
+        33,
+        39,
+        45,
+        51,
+        53,
+        61,
+        63,
+        73,
+        79
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [
+        {
+          "page": 493,
+          "line": 61,
+          "surah": 43,
+          "verse": 57,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "6741c012642c8c389d713a108f4c4b94359e2a71180776271f0909e52a3f79cb"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٣ من سورة الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 5,
+          "old_exact": "## آيات كثيرة، ووعد لا يثبت"
+        },
+        {
+          "line": 25,
+          "old_exact": "## بأي ميزان كان فرعون يقيس الناس؟"
+        },
+        {
+          "line": 59,
+          "old_exact": "## لماذا جادلوا بمثل عيسى عليه السلام؟"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        3,
+        7,
+        11,
+        13,
+        19,
+        21,
+        23,
+        29,
+        31,
+        35,
+        37,
+        41,
+        43,
+        47,
+        49,
+        55,
+        57,
+        65,
+        67,
+        69,
+        71,
+        75,
+        77,
+        81,
+        83,
+        85
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 26,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D493-01"
+      ],
+      "flag_ids": [
+        "B25-D493-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "آيات موسى وفرعون ونزول العذاب، ومثال ابن مريم في جدال المشركين؛ لا يتهم النص معاصرًا بعينه، ويفصل ما ثبت من التفسير عن تفاصيل لا دليل عليها. D493-S01 سابق موثّق.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "historical_fixes_closed": [
+        "D493-S01"
+      ]
+    },
+    {
+      "page": 494,
+      "page_id": "B25-P0494",
+      "origin": "forward",
+      "reader_path": "pages/p0494/reviewed-v2.md",
+      "reader_bytes_utf8": 23021,
+      "reader_git_blob_sha1": "d6bda356bec2df7aa4851a8ced1cd24013ed6c1a",
+      "reader_git_blob_sha1_recomputed": "d6bda356bec2df7aa4851a8ced1cd24013ed6c1a",
+      "reader_sha1_match": true,
+      "reader_lf_count": 100,
+      "reader_physical_line_count": 100,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0494/final-check.md",
+      "final_report_bytes_utf8": 46616,
+      "final_report_git_blob_sha1": "8b99a6abad9e529a80ead23338defabd56406bda",
+      "final_report_git_blob_sha1_recomputed": "8b99a6abad9e529a80ead23338defabd56406bda",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 254,
+      "final_report_physical_line_count": 254,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0494/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 61,
+          "verse_end": 73,
+          "verse_range_ar": "٦١–٧٣"
+        }
+      ],
+      "verse_span": "الزخرف (43): ٦١–٧٣",
+      "numbered_verse_sequence": [
+        61,
+        62,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73
+      ],
+      "numbered_verse_count": 13,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        18,
+        26,
+        34,
+        40,
+        46,
+        54,
+        62,
+        66,
+        70,
+        76,
+        86,
+        92
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٤ — الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## عيسى عليه السلام: علامة للساعة، ودعوة إلى الله"
+        },
+        {
+          "line": 24,
+          "old_exact": "## ماذا قال عيسى لقومه؟"
+        },
+        {
+          "line": 52,
+          "old_exact": "## أصحاب الدنيا، وأصحاب الآخرة"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        20,
+        22,
+        28,
+        30,
+        32,
+        36,
+        38,
+        42,
+        44,
+        48,
+        50,
+        56,
+        58,
+        60,
+        64,
+        68,
+        72,
+        74,
+        78,
+        80,
+        82,
+        84,
+        88,
+        90,
+        94,
+        96,
+        98
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 32,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D494-01"
+      ],
+      "flag_ids": [
+        "B25-D494-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "ذكر عيسى عليه السلام ومجيء الساعة، وصداقة المؤمنين والنعيم وأهله؛ الاعتبارات في عيسى وأحاديث الساعة معروضة بلا جزم بسبب خاص ولا تسوية بين وجهات القراءة، ولا تبديل لآية.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "historical_fixes_closed": [
+        "D494-S01"
+      ]
+    },
+    {
+      "page": 495,
+      "page_id": "B25-P0495",
+      "origin": "forward",
+      "reader_path": "pages/p0495/reviewed-v2.md",
+      "reader_bytes_utf8": 18563,
+      "reader_git_blob_sha1": "c2e98bd8c2482aac015456c0b921397f45dc83a4",
+      "reader_git_blob_sha1_recomputed": "c2e98bd8c2482aac015456c0b921397f45dc83a4",
+      "reader_sha1_match": true,
+      "reader_lf_count": 104,
+      "reader_physical_line_count": 104,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0495/final-check.md",
+      "final_report_bytes_utf8": 45002,
+      "final_report_git_blob_sha1": "ec0a3ba4689710a7310df2579f53ef7dafe72cb8",
+      "final_report_git_blob_sha1_recomputed": "ec0a3ba4689710a7310df2579f53ef7dafe72cb8",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 259,
+      "final_report_physical_line_count": 259,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0495/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 43,
+          "name": "الزخرف",
+          "verse_start": 74,
+          "verse_end": 89,
+          "verse_range_ar": "٧٤–٨٩"
+        }
+      ],
+      "verse_span": "الزخرف (43): ٧٤–٨٩",
+      "numbered_verse_sequence": [
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89
+      ],
+      "numbered_verse_count": 16,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        6,
+        8,
+        10,
+        20,
+        22,
+        32,
+        34,
+        44,
+        46,
+        56,
+        62,
+        64,
+        74,
+        76,
+        86,
+        88
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٥ من سورة الزخرف",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## بعد نعيم الجنة"
+        },
+        {
+          "line": 18,
+          "old_exact": "## نداء إلى مالك"
+        },
+        {
+          "line": 30,
+          "old_exact": "## أمر يبرمونه وسرّ يخفونه"
+        },
+        {
+          "line": 42,
+          "old_exact": "## حجة تنفي الولد عن الله"
+        },
+        {
+          "line": 60,
+          "old_exact": "## مَن المعبود في السماء والأرض؟"
+        },
+        {
+          "line": 72,
+          "old_exact": "## الشفاعة ليست بيد أحد"
+        },
+        {
+          "line": 84,
+          "old_exact": "## شكوى سمعها الله، وصفح أمر به نبيه"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        12,
+        14,
+        16,
+        24,
+        26,
+        28,
+        36,
+        38,
+        40,
+        48,
+        50,
+        52,
+        54,
+        58,
+        66,
+        68,
+        70,
+        78,
+        80,
+        82,
+        90,
+        92,
+        94,
+        96,
+        98,
+        100,
+        102
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 27,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D495-01"
+      ],
+      "flag_ids": [
+        "B25-D495-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "ختام الزخرف: خلود الكافرين في سياق التكذيب، ومحاورة مالك ودلالة الشفاعة والعلم، وإثبات الوحدانية؛ الجزاء لا يطبّق على مسلم معين، والتوثيق السابق D495-S01 ليس Flag جديدًا.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true,
+      "historical_fixes_closed": [
+        "D495-S01"
+      ]
+    },
+    {
+      "page": 496,
+      "page_id": "B25-P0496",
+      "origin": "forward",
+      "reader_path": "pages/p0496/reviewed-v2.md",
+      "reader_bytes_utf8": 22019,
+      "reader_git_blob_sha1": "9ef49c914a5c2e3a23867aeed9181dd20dd2a85f",
+      "reader_git_blob_sha1_recomputed": "9ef49c914a5c2e3a23867aeed9181dd20dd2a85f",
+      "reader_sha1_match": true,
+      "reader_lf_count": 114,
+      "reader_physical_line_count": 114,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0496/final-check.md",
+      "final_report_bytes_utf8": 54913,
+      "final_report_git_blob_sha1": "152db120f062de1c239382c049bfccb943695c22",
+      "final_report_git_blob_sha1_recomputed": "152db120f062de1c239382c049bfccb943695c22",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 267,
+      "final_report_physical_line_count": 267,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0496/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 44,
+          "name": "الدخان",
+          "verse_start": 1,
+          "verse_end": 18,
+          "verse_range_ar": "١–١٨"
+        }
+      ],
+      "verse_span": "الدخان (44): ١–١٨",
+      "numbered_verse_sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "numbered_verse_count": 18,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        12,
+        14,
+        20,
+        30,
+        38,
+        40,
+        46,
+        48,
+        56,
+        62,
+        64,
+        78,
+        80,
+        82,
+        90,
+        96,
+        102,
+        106
+      ],
+      "has_unnumbered_opening_basmala": true,
+      "unnumbered_opening_basmala_line": 10,
+      "unnumbered_opening_basmala_format": "plain",
+      "separate_quran_markers": [
+        {
+          "page": 496,
+          "line": 102,
+          "surah": 44,
+          "verse": 17,
+          "symbol": "۞",
+          "type": "quarter",
+          "symbol_count": 1,
+          "verse_body_sha256_utf8": "979fa9f96159d17779a1fef4e3663fb3a7f7cc98774d279df773a1377d375247"
+        }
+      ],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٦ — بداية سورة الدخان",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## الكتاب الذي نزل في ليلة مباركة"
+        },
+        {
+          "line": 100,
+          "old_exact": "## موسى عليه السلام أمام فرعون"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        8,
+        16,
+        18,
+        22,
+        24,
+        26,
+        28,
+        32,
+        34,
+        36,
+        42,
+        44,
+        50,
+        52,
+        54,
+        58,
+        60,
+        66,
+        68,
+        70,
+        72,
+        74,
+        76,
+        84,
+        86,
+        88,
+        92,
+        94,
+        98,
+        104,
+        108,
+        110,
+        112
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 34,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D496-01"
+      ],
+      "flag_ids": [
+        "B25-D496-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "افتتاح الدخان ببسملة مستقلة، والليلة المباركة وموقف قريش والدخان في أقوال أهل التفسير؛ صياغة تحمي التمييز بين دخان وقع وبين مشاهد آخر الزمان، ولا تُقطع بساعة أو علامة دون دليل.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 497,
+      "page_id": "B25-P0497",
+      "origin": "forward",
+      "reader_path": "pages/p0497/reviewed-v2.md",
+      "reader_bytes_utf8": 19365,
+      "reader_git_blob_sha1": "4ac3b578ab16829d3c61826f34bfaaaac915a263",
+      "reader_git_blob_sha1_recomputed": "4ac3b578ab16829d3c61826f34bfaaaac915a263",
+      "reader_sha1_match": true,
+      "reader_lf_count": 116,
+      "reader_physical_line_count": 116,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0497/final-check.md",
+      "final_report_bytes_utf8": 50714,
+      "final_report_git_blob_sha1": "e0cc82fd4cb4fe5baa7d2081f87b9db777a776b1",
+      "final_report_git_blob_sha1_recomputed": "e0cc82fd4cb4fe5baa7d2081f87b9db777a776b1",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 264,
+      "final_report_physical_line_count": 264,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0497/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 44,
+          "name": "الدخان",
+          "verse_start": 19,
+          "verse_end": 39,
+          "verse_range_ar": "١٩–٣٩"
+        }
+      ],
+      "verse_span": "الدخان (44): ١٩–٣٩",
+      "numbered_verse_sequence": [
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "numbered_verse_count": 21,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        8,
+        14,
+        18,
+        22,
+        28,
+        32,
+        40,
+        44,
+        48,
+        52,
+        56,
+        64,
+        68,
+        72,
+        76,
+        84,
+        88,
+        92,
+        96,
+        104,
+        108
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٧ من سورة الدخان",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## موسى أمام فرعون: دعوة وحجّة"
+        },
+        {
+          "line": 26,
+          "old_exact": "## النجاة من طريق لم يتوقعوه"
+        },
+        {
+          "line": 38,
+          "old_exact": "## ما بقي من سلطان فرعون؟"
+        },
+        {
+          "line": 62,
+          "old_exact": "## نجاة بني إسرائيل وامتحان النعمة"
+        },
+        {
+          "line": 82,
+          "old_exact": "## إنكار البعث ليس حجة"
+        },
+        {
+          "line": 102,
+          "old_exact": "## الخلق له غاية، والحياة لها حساب"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        6,
+        10,
+        12,
+        16,
+        20,
+        24,
+        30,
+        34,
+        36,
+        42,
+        46,
+        50,
+        54,
+        58,
+        60,
+        66,
+        70,
+        74,
+        78,
+        80,
+        86,
+        90,
+        94,
+        98,
+        100,
+        106,
+        110,
+        112,
+        114
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 29,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D497-01"
+      ],
+      "flag_ids": [
+        "B25-D497-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "إكمال قصة موسى وفرعون والنجاة والابتلاء، ثم قصة قوم تبّع وسائر الأمم، وإنكار البعث؛ لا إقحام لأسماء أو تفاصيل تاريخية متنازع عليها جزمًا، مع الاحتراز في مشاهد الغيب.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    },
+    {
+      "page": 498,
+      "page_id": "B25-P0498",
+      "origin": "forward",
+      "reader_path": "pages/p0498/reviewed-v2.md",
+      "reader_bytes_utf8": 21904,
+      "reader_git_blob_sha1": "60e2369797453069bb77f695219450f0b8050a57",
+      "reader_git_blob_sha1_recomputed": "60e2369797453069bb77f695219450f0b8050a57",
+      "reader_sha1_match": true,
+      "reader_lf_count": 114,
+      "reader_physical_line_count": 114,
+      "reader_has_terminal_lf": true,
+      "reader_read_to_eof": true,
+      "final_report_path": "pages/p0498/final-check.md",
+      "final_report_bytes_utf8": 46009,
+      "final_report_git_blob_sha1": "b33e1a139c597692bd306464a4139a56cee290af",
+      "final_report_git_blob_sha1_recomputed": "b33e1a139c597692bd306464a4139a56cee290af",
+      "final_report_sha1_match": true,
+      "final_report_lf_count": 247,
+      "final_report_physical_line_count": 247,
+      "final_report_has_terminal_lf": true,
+      "final_report_read_to_eof": true,
+      "final_report_governing_decision": "Pass",
+      "verification_path": "pages/p0498/verification-v2.md",
+      "surahs": [
+        {
+          "surah_number": 44,
+          "name": "الدخان",
+          "verse_start": 40,
+          "verse_end": 59,
+          "verse_range_ar": "٤٠–٥٩"
+        }
+      ],
+      "verse_span": "الدخان (44): ٤٠–٥٩",
+      "numbered_verse_sequence": [
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59
+      ],
+      "numbered_verse_count": 20,
+      "numbered_verse_sequence_matches_reader": true,
+      "numbered_verse_line_numbers": [
+        6,
+        8,
+        10,
+        24,
+        26,
+        28,
+        30,
+        42,
+        44,
+        46,
+        48,
+        60,
+        62,
+        64,
+        74,
+        76,
+        84,
+        92,
+        100,
+        102
+      ],
+      "has_unnumbered_opening_basmala": false,
+      "unnumbered_opening_basmala_line": null,
+      "unnumbered_opening_basmala_format": null,
+      "separate_quran_markers": [],
+      "true_heading_line": 1,
+      "true_heading_old_exact": "# مع المصحف | الصفحة ٤٩٨ من سورة الدخان",
+      "real_subheading_lines": [
+        {
+          "line": 4,
+          "old_exact": "## موعد يجتمع فيه الجميع"
+        },
+        {
+          "line": 22,
+          "old_exact": "## طعام في الجحيم، وتذكير قبل أن يفوت الوقت"
+        },
+        {
+          "line": 40,
+          "old_exact": "## العزة التي لا تنفع صاحبها"
+        },
+        {
+          "line": 58,
+          "old_exact": "## مقام آمن لا يُخشى زواله"
+        },
+        {
+          "line": 72,
+          "old_exact": "## نعيم ومعه الطمأنينة"
+        },
+        {
+          "line": 82,
+          "old_exact": "## النعمة التي لا تنتهي بالموت"
+        },
+        {
+          "line": 98,
+          "old_exact": "## كتاب ميسّر، ونهاية فيها وعد"
+        }
+      ],
+      "reader_prose_paragraph_line_numbers_inspected": [
+        12,
+        14,
+        16,
+        18,
+        20,
+        32,
+        34,
+        36,
+        38,
+        50,
+        52,
+        54,
+        56,
+        66,
+        68,
+        70,
+        78,
+        80,
+        86,
+        88,
+        90,
+        94,
+        96,
+        104,
+        106,
+        108,
+        110,
+        112
+      ],
+      "reader_prose_paragraph_lines_inspected_count": 28,
+      "decision": "Flag",
+      "narrative_flag_ids": [],
+      "display_only_ids": [
+        "B25-D498-01"
+      ],
+      "flag_ids": [
+        "B25-D498-01"
+      ],
+      "optional_preference_ids": [],
+      "blocked": false,
+      "judgment_reason": "الفصل بين الفريقين في يوم القيامة ووصف شجرة الزقوم ونعيم المتقين، ثم تيسير القرآن للتذكر؛ حافظ على الاستثناءات العقدية والوعيد المقيّد وسياق سورة الدخان، بلا تخييل يجاوز الوحي.",
+      "display_only_condition": "Only after verifying actual app reader visibility; no app test performed.",
+      "reader_file_unchanged": true
+    }
+  ],
+  "narrative_flags": [
+    {
+      "id": "B25-N485-054-01",
+      "page": 485,
+      "line": 54,
+      "kind": "NARRATIVE",
+      "severity": "localized_compulsory_word_choice",
+      "surah_number": 42,
+      "surah_name": "الشورى",
+      "verse_reference": "٤٢:٢٠",
+      "surah_attribution": "single_surah",
+      "old_exact": "لاحظ الدقة: لم يقل إنه سيحصل على كل ما يتمناه، بل قال ﴿نُؤْتِهِۦ مِنْهَا﴾؛ أي مما قُسم له. وابن كثير نبّه إلى أن الآية يُفهم معها ما جاء في سورة الإسراء: العطاء العاجل يكون بحسب مشيئة الله ولمن يريد. ثم جاء الخاتم الشديد ﴿وَمَا لَهُۥ فِى ٱلْـَٔاخِرَةِ مِن نَّصِيبٍ﴾. هذا وصف لمن لم يُرد بعمله إلا الدنيا على الوجه الذي ذكره المفسرون، وليس حكمًا بأن صاحب المال أو الوظيفة لا نصيب له في الآخرة. اسأل نفسك: أنا أتعب في حياتي، طيب وش المقصد الذي أسعى له من وراء هذا التعب؟",
+      "replace_old_span": "ثم جاء الخاتم الشديد",
+      "replace_new_span": "ثم جاء الوعيد الشديد",
+      "new_proposed_full_line": "لاحظ الدقة: لم يقل إنه سيحصل على كل ما يتمناه، بل قال ﴿نُؤْتِهِۦ مِنْهَا﴾؛ أي مما قُسم له. وابن كثير نبّه إلى أن الآية يُفهم معها ما جاء في سورة الإسراء: العطاء العاجل يكون بحسب مشيئة الله ولمن يريد. ثم جاء الوعيد الشديد ﴿وَمَا لَهُۥ فِى ٱلْـَٔاخِرَةِ مِن نَّصِيبٍ﴾. هذا وصف لمن لم يُرد بعمله إلا الدنيا على الوجه الذي ذكره المفسرون، وليس حكمًا بأن صاحب المال أو الوظيفة لا نصيب له في الآخرة. اسأل نفسك: أنا أتعب في حياتي، طيب وش المقصد الذي أسعى له من وراء هذا التعب؟",
+      "old_span_byte_start_0_based_in_reader": 12562,
+      "old_span_utf8_byte_length": 37,
+      "reason": "«الخاتم الشديد» في هذا السياق تركيب ملتبس وغير مستعمل للوعيد المترتب على حرث الدنيا؛ «الوعيد الشديد» يدل بوضوح على ختام الآية ويصل بينها وبين نتيجة العمل، من دون تحميلها حكمًا جديدًا أو تغيير مرجع آية ٤٢:٢٠.",
+      "meaning_and_evidence_preservation": "يحفظ معنى قصر العطاء الدنيوي على مشيئة الله، ومقارنة الآية بما في سورة الإسراء، والاقتباس القرآني ﴿وَمَا لَهُۥ فِى ٱلْـَٔاخِرَةِ مِن نَّصِيبٍ﴾ حرفيًا، واحتراز عدم الحكم على موظف أو صاحب مال بعينه؛ لا تغيير للتفسير أو الحديث أو المصادر أو أي آية.",
+      "protected_quotes_in_line_sha256_utf8": [
+        "90a9fcd8c86d3e298e2842947275572fd1760084b26edcd48cff88be08586050",
+        "fe8932c06ac3e57cdd9207325c777dd84d5af16153d65dd34f2ac1a2cedbea60"
+      ],
+      "current_reader_unchanged": true
+    }
+  ],
+  "display_only": [
+    {
+      "id": "B25-D479-01",
+      "page": 479,
+      "line": 80,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        41
+      ],
+      "old_exact": "[سجل مصادر الصفحة 479](p0479-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D480-01",
+      "page": 480,
+      "line": 84,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        41
+      ],
+      "old_exact": "[سجل مصادر الصفحة 480](p0480-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D481-01",
+      "page": 481,
+      "line": 87,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        41
+      ],
+      "old_exact": "[سجل مصادر الصفحة 481](p0481-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D482-01",
+      "page": 482,
+      "line": 74,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        41
+      ],
+      "old_exact": "[سجل مصادر الصفحة 482](p0482-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D483-01",
+      "page": 483,
+      "line": 78,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        42
+      ],
+      "old_exact": "[سجل مصادر الصفحة 483](p0483-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D484-01",
+      "page": 484,
+      "line": 82,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        42
+      ],
+      "old_exact": "[سجل مصادر الصفحة 484](p0484-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D485-01",
+      "page": 485,
+      "line": 82,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        42
+      ],
+      "old_exact": "[سجل مصادر الصفحة 485](p0485-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D486-01",
+      "page": 486,
+      "line": 82,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        42
+      ],
+      "old_exact": "[سجل مصادر الصفحة 486](p0486-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D487-01",
+      "page": 487,
+      "line": 115,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        42
+      ],
+      "old_exact": "[سجل مصادر الصفحة 487](p0487-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D488-01",
+      "page": 488,
+      "line": 83,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        42
+      ],
+      "old_exact": "[سجل مصادر الصفحة 488](p0488-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D489-01",
+      "page": 489,
+      "line": 94,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata_shared",
+      "surah_numbers": [
+        42,
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 489](p0489-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D490-01",
+      "page": 490,
+      "line": 89,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 490](p0490-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D491-01",
+      "page": 491,
+      "line": 95,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 491](p0491-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D492-01",
+      "page": 492,
+      "line": 117,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 492](p0492-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D493-01",
+      "page": 493,
+      "line": 87,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 493](p0493-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D494-01",
+      "page": 494,
+      "line": 100,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 494](p0494-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D495-01",
+      "page": 495,
+      "line": 104,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        43
+      ],
+      "old_exact": "[سجل مصادر الصفحة 495](p0495-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D496-01",
+      "page": 496,
+      "line": 114,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        44
+      ],
+      "old_exact": "[سجل مصادر الصفحة 496](p0496-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D497-01",
+      "page": 497,
+      "line": 116,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        44
+      ],
+      "old_exact": "[سجل مصادر الصفحة 497](p0497-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    },
+    {
+      "id": "B25-D498-01",
+      "page": 498,
+      "line": 114,
+      "kind": "DISPLAY_ONLY",
+      "surah_attribution": "page_metadata",
+      "surah_numbers": [
+        44
+      ],
+      "old_exact": "[سجل مصادر الصفحة 498](p0498-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+      "old_exact_utf8_bytes": 181,
+      "reason": "رابط سجل المصادر وحالة «مسودة الكاتب — قيد التحقيق المستقل — غير معتمدة للنشر» تذييل تاريخي/تنقلي ضمن ملف القارئ، لا آية ولا نثر تفسير ولا عنوان سورة ولا نطاق آيات. وجوده في مصدر Markdown وحده لا يثبت ظهوره في واجهة القارئ.",
+      "display_only_proposal": "فقط بعد إثبات ظهوره في واجهة التطبيق: افصل رابط المصادر في تبويب/تنقل المصادر، وسجل حالة المسودة ضمن بيانات حالة الإنتاج خارج نص القراءة. إذا لم يكن ظاهرًا للقارئ فلا إجراء؛ لا تحذف أو تعدّل التذييل داخل Markdown الحاكم.",
+      "meaning_and_evidence_preservation": "يحفظ العنوان الحقيقي والسور ونطاقات آياتها والبسملات المستقلة والآيات المرقمة والاقتباسات القرآنية وغير القرآنية والنقول ومواضع الوقف والسكت والربع والسجدة وبصمات Unicode والاحترازات والحواشي دون تسوية أو نقل أو حذف.",
+      "condition": "unverified_actual_reader_UI_visibility",
+      "reader_file_unchanged": true
+    }
+  ],
+  "optional_preferences": [
+    {
+      "id": "B25-O484-028-01",
+      "page": 484,
+      "line": 28,
+      "kind": "OPTIONAL_STYLE_ONLY",
+      "surah_number": 42,
+      "surah_name": "الشورى",
+      "verse_reference": "٤٢:١٢",
+      "old_exact": "﴿لَهُۥ مَقَالِيدُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ﴾. المقاليد يعني المفاتيح، والمقصود أن خزائن السماوات والأرض وتدبيرها كلها بيده. الطبري يروي عن أهل التفسير معنى المفاتيح، والسعدي يشرح أنها مفاتيح الرحمة والأرزاق والنعم. فلا تتعلق بقلبك بمخلوق وكأنه يملك رزقك من دون الله؛ اشكره إذا أحسن إليك، وخذ بالأسباب، واعرف أن الأصل كله من ربك.",
+      "replace_old_span": "فلا تتعلق بقلبك بمخلوق",
+      "replace_new_span": "فلا تعلّق قلبك بمخلوق",
+      "new_proposed_full_line": "﴿لَهُۥ مَقَالِيدُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ﴾. المقاليد يعني المفاتيح، والمقصود أن خزائن السماوات والأرض وتدبيرها كلها بيده. الطبري يروي عن أهل التفسير معنى المفاتيح، والسعدي يشرح أنها مفاتيح الرحمة والأرزاق والنعم. فلا تعلّق قلبك بمخلوق وكأنه يملك رزقك من دون الله؛ اشكره إذا أحسن إليك، وخذ بالأسباب، واعرف أن الأصل كله من ربك.",
+      "old_span_byte_start_0_based_in_reader": 5473,
+      "old_span_utf8_byte_length": 41,
+      "reason": "التركيب «تتعلق بقلبك بمخلوق» مفهوم وله قصد صحيح (تعلق القلب)، لكن تكرار حرف الجر يثقل الجملة؛ «تعلّق قلبك» أسلس في السعودي الأبيض. لا يؤثر على الفهم فلا يرقى إلى Flag إلزامي.",
+      "meaning_and_evidence_preservation": "معنى أن مقاليد الرزق بيد الله والحث على شكر من أحسن والأخذ بالأسباب والرجوع إلى التفسير، مع إبقاء ﴿لَهُۥ مَقَالِيدُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ﴾ وسائر الآيات حرفيًا.",
+      "current_reader_unchanged": true
+    }
+  ],
+  "quran_protection": {
+    "reader_quran_verse_sequence_checked": true,
+    "unnumbered_basmala_pages": [
+      483,
+      489,
+      496
+    ],
+    "unnumbered_basmala_lines": [
+      {
+        "page": 483,
+        "line": 10,
+        "format": "plain_unenumerated",
+        "old_exact": "بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ"
+      },
+      {
+        "page": 489,
+        "line": 28,
+        "format": "plain_unenumerated",
+        "old_exact": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+      },
+      {
+        "page": 496,
+        "line": 10,
+        "format": "plain_unenumerated",
+        "old_exact": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ"
+      }
+    ],
+    "verse_boundaries_for_mixed_pages": [
+      {
+        "page": 489,
+        "surahs": [
+          {
+            "surah_number": 42,
+            "name": "الشورى",
+            "verse_start": 52,
+            "verse_end": 53,
+            "verse_range_ar": "٥٢–٥٣"
+          },
+          {
+            "surah_number": 43,
+            "name": "الزخرف",
+            "verse_start": 1,
+            "verse_end": 10,
+            "verse_range_ar": "١–١٠"
+          }
+        ],
+        "shared_page_heading_line": 1,
+        "shared_verse_range_overview_line": 2,
+        "first_surah_last_verse_line": 18,
+        "second_surah_true_heading_line": 24,
+        "second_surah_basmala_line": 28,
+        "second_surah_first_verse_line": 30,
+        "shared_page_footer_line": 94
+      }
+    ],
+    "marked_quran_lines_preserved": [
+      {
+        "page": 479,
+        "line": 42,
+        "surah": 41,
+        "verse": 25,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "70baa12bab22c771d2294f8d495304b5b319e911a2bff401dfb2e06200b275eb"
+      },
+      {
+        "page": 480,
+        "line": 76,
+        "surah": 41,
+        "verse": 38,
+        "symbol": "۩",
+        "type": "sajda",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "72bd6682a0103bff2b17053ea6a837ff6dfa5af08d5d05945714eb5409a73a78"
+      },
+      {
+        "page": 482,
+        "line": 8,
+        "surah": 41,
+        "verse": 47,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "983c5675573df3221a14bf355512c0758b7fa7e2a442910c9a9797cce93fb826"
+      },
+      {
+        "page": 484,
+        "line": 36,
+        "surah": 42,
+        "verse": 13,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "cb8bb1b8c172e553a8782c65664e863e3b299336df0661f9c1558a6bac91f213"
+      },
+      {
+        "page": 486,
+        "line": 46,
+        "surah": 42,
+        "verse": 27,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "bd7f779371bf505eab222287a3722be22a8e4309bf1e948fd8c11f8e4874764b"
+      },
+      {
+        "page": 488,
+        "line": 65,
+        "surah": 42,
+        "verse": 51,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "ab29132ea261d3462b164c4d06a6896d1150726028110574f1b9499898fb46b5"
+      },
+      {
+        "page": 491,
+        "line": 17,
+        "surah": 43,
+        "verse": 24,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "03eeae61f0a659f3761de07e0abd882a0e908d6ef1725d7bc800f47354c66b95"
+      },
+      {
+        "page": 493,
+        "line": 61,
+        "surah": 43,
+        "verse": 57,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "6741c012642c8c389d713a108f4c4b94359e2a71180776271f0909e52a3f79cb"
+      },
+      {
+        "page": 496,
+        "line": 102,
+        "surah": 44,
+        "verse": 17,
+        "symbol": "۞",
+        "type": "quarter",
+        "symbol_count": 1,
+        "verse_body_sha256_utf8": "979fa9f96159d17779a1fef4e3663fb3a7f7cc98774d279df773a1377d375247"
+      }
+    ],
+    "protected_exact_quran_hadith_quotations": true,
+    "printed_mushaf_check_pending": true,
+    "font_rendering_rtl_check_pending": true,
+    "quran_text_unchanged": true,
+    "pending_special_render_issues": [
+      {
+        "page": 480,
+        "code": "B25-Q-SAJDA-480",
+        "status": "سجدة ٤١:٣٨ «۩» محفوظة داخل نص الآية؛ تحقق العرض والمصحف المطبوع لم ينفذ، لا تعديل ولا نقل رمز."
+      }
+    ]
+  },
+  "editorial_method": {
+    "reader_files_opened_to_EOF": 20,
+    "governing_final_reports_opened_to_EOF": 20,
+    "special_487_verification_v3_opened_to_EOF": true,
+    "git_blob_sha1_recomputed_from_full_content_bytes": true,
+    "git_blob_sha1_and_size_mismatches": 0,
+    "physical_lines_lf_and_terminal_lf_recorded": true,
+    "exact_production_commit_git_identity_verified_for_40_files": true,
+    "review_all_paragraphs_in_context": true,
+    "keep_real_surah_titles_and_verse_ranges": true,
+    "flags_are_reader_modification_instructions": false,
+    "conditional_display_only_not_verified_in_application": true,
+    "protected_signs_no_normalization": true,
+    "reader_and_github_unchanged": true,
+    "library_reopen_to_EOF_status": "verified_both_artifacts_after_first_library_upload",
+    "source_old_exact_literal_items_verified_after_upload": 22,
+    "source_old_exact_literal_items_mismatched_after_upload": 0,
+    "manifest_identity_fields_compared_after_upload": 40,
+    "manifest_identity_fields_mismatched_after_upload": 0,
+    "numbered_verse_sequences_reverified_from_pinned_readers_after_upload": 235,
+    "numbered_verse_sequence_mismatches_after_upload": 0,
+    "protected_quarter_and_sajda_markers_verified_after_upload": 9,
+    "protected_quarter_and_sajda_marker_mismatches_after_upload": 0,
+    "unnumbered_opening_basmalas_reverified_after_upload": 3,
+    "unnumbered_opening_basmala_mismatches_after_upload": 0,
+    "library_editor_review_lines_reopened": 443,
+    "library_editor_review_reached_EOF": true,
+    "library_coverage_json_reopened_after_first_upload": true,
+    "verification_record_created_after_actual_source_and_library_checks": true,
+    "governing_special_cases": [
+      {
+        "page": 483,
+        "status": "historical_M483-01_closed"
+      },
+      {
+        "page": 485,
+        "status": "historical_M485-01_closed_not_485_new_editorial_flag"
+      },
+      {
+        "page": 487,
+        "reader": "pages/p0487/reviewed-v2.md",
+        "final_report": "pages/p0487/final-check-v2.md",
+        "verification": "pages/p0487/verification-v3.md",
+        "status": "historical_F487-D01_closed_verification_only"
+      },
+      {
+        "page": 490,
+        "status": "historical_M490-01_closed"
+      },
+      {
+        "page": 493,
+        "status": "historical_D493-S01_closed"
+      },
+      {
+        "page": 494,
+        "status": "historical_D494-S01_closed"
+      },
+      {
+        "page": 495,
+        "status": "historical_D495-S01_closed"
+      }
+    ],
+    "source_old_exact_mandatory_literal_items_verified_after_upload": 21,
+    "source_old_exact_optional_literal_items_verified_after_upload": 1,
+    "first_upload_library_md_sha256": "9b643b4c35de034f07a4ad32750efe2a38065a19d9b5d16ac4cc4dcd854240b3",
+    "first_upload_library_coverage_sha256": "c0addba3977853e062a8a1063899c1818cccd09a5aba65c2ffe4e7c1672e3770",
+    "first_upload_library_byte_exact_matches": true
+  },
+  "pending_approvals": {
+    "printed_mushaf_comparison": true,
+    "actual_app_font_and_RTL_rendering": true,
+    "human_sharia_review": true,
+    "explicit_owner_publication_approval": true,
+    "publishing_authorized": false
+  }
+}
