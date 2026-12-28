@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T21:21:01.046Z",
+  "updated_at": "2026-12-28T21:30:46.266Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10495,7 +10495,7 @@
     "human_approval": false,
     "published": false,
     "editor": {
-      "stage": "B17_complete",
+      "stage": "B18_complete",
       "covered_pages": [
         1,
         2,
@@ -10835,24 +10835,44 @@
         336,
         337,
         338,
+        339,
+        340,
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349,
+        350,
+        351,
+        352,
+        353,
+        354,
+        355,
+        356,
+        357,
+        358,
         531,
         532,
         603,
         604
       ],
-      "coverage": 342,
+      "coverage": 362,
       "keep": 125,
-      "flagged_pages": 217,
-      "flags": 374,
+      "flagged_pages": 237,
+      "flags": 414,
       "calibration_file": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
-      "latest_batch": "B17",
+      "latest_batch": "B18",
       "last_batch_files": [
-        "style-audit/B17/mushaf-style-audit-B17-editor-review.md",
-        "style-audit/B17/mushaf-style-audit-B17-coverage.json"
+        "style-audit/B18/mushaf-style-audit-B18-editor-review.md",
+        "style-audit/B18/mushaf-style-audit-B18-coverage.json"
       ],
-      "next_page": 339,
-      "display_only_flags": 326,
-      "display_only_flag_pages": 177
+      "next_page": 359,
+      "display_only_flags": 364,
+      "display_only_flag_pages": 195
     },
     "auditor": {
       "stage": "A15_complete",
@@ -11304,7 +11324,7 @@
       "A15_writer_segments_verified": 658,
       "A15_exact_partition_verified": true
     },
-    "dual_reviewed_pages": 342,
+    "dual_reviewed_pages": 362,
     "any_reviewed_pages": 385
   }
 }
