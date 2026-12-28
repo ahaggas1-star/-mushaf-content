@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:37:21.979Z",
+  "updated_at": "2026-12-28T16:40:41.263Z",
   "total_pages": 604,
-  "automated_final_check_passed": 597,
+  "automated_final_check_passed": 598,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 7,
+  "draft_awaiting_independent_review": 6,
   "not_started": 0,
   "human_sharia_approved": 0,
   "published": 0,
@@ -10307,7 +10307,7 @@
     },
     {
       "page": 597,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10318,17 +10318,17 @@
         "pages/p0597/verification-v2.md",
         "pages/p0597/final-check.md",
         "pages/p0597/reviewed-v3.md",
-        "pages/p0597/verification-v3.md"
+        "pages/p0597/verification-v3.md",
+        "pages/p0597/final-check-v2.md"
       ],
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "stage": "final_revision_closed_awaiting_recheck",
-      "independent_review": "Revise",
       "independent_decision": "Revise",
       "authoritative_reader": "reviewed-v3",
       "authoritative_verification": "verification-v3",
-      "final_decision": "Revise",
-      "historical_final_report": "final-check"
+      "final_decision": "Pass",
+      "historical_final_report": "final-check",
+      "authoritative_final_report": "final-check-v2"
     },
     {
       "page": 598,
@@ -10400,9 +10400,10 @@
       "files": [
         "pages/p0601/draft-v1.md",
         "pages/p0601/sources-v1.md",
-        "pages/p0601/independent-review-v1.md"
+        "pages/p0601/independent-review-v1.md",
+        "pages/p0601/reviewed-v2.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_reader_saved_awaiting_verification",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
       "independent_review": "Pass",
@@ -10431,11 +10432,14 @@
       "published": false,
       "files": [
         "pages/p0603/draft-v1.md",
-        "pages/p0603/sources-v1.md"
+        "pages/p0603/sources-v1.md",
+        "pages/p0603/independent-review-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review",
+      "stage": "independent_review_complete_awaiting_closure",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v1"
+      "authoritative_sources": "sources-v1",
+      "independent_review": "Pass",
+      "independent_decision": "Pass"
     },
     {
       "page": 604,
