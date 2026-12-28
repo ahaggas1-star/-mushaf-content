@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "94b6c7fe9ac93448a51680d9ab5047da945a6b57",
+  "source_archive_commit": "dc99012c77e8993ed01ab7ce583ff0b48d5f15c5",
   "coverage": {
-    "auditor": 435,
+    "auditor": 460,
     "editor": 382,
     "both": 382,
-    "any": 435,
+    "any": 460,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 386,
     "اختياري": 19,
-    "تكرار وإيقاع": 93,
+    "تكرار وإيقاع": 104,
     "نثر": 52
   },
   "items": [
@@ -20715,6 +20715,681 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A18-P0428",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        428
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          206,
+          206
+        ],
+        "verbatim_report": "| 428 | سبأ 34:1–7 | 977 | 18 | 27 | 7 | 9 | 1 | 0 | 0 | 0 | 3 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 428,
+            "line": 68,
+            "type": "إعلان حد الصفحة في صلب الشرح",
+            "literal_quote": "وتنتهي الصفحة على هذا الاعتراض",
+            "reader_line_context": "و﴿مُزِّقْتُمْ كُلَّ مُمَزَّقٍ﴾ معناها تفرّقتم في الأرض بعد الموت. هذه هي الشبهة نفسها التي مرّت بك في سورة السجدة. وما قدمته السورة هنا من علم الله وملكه وقدرته جواب عنها: الذي لا تخفى عليه ذرة، لا يعجزه أن يعيد خلق الإنسان. وتنتهي الصفحة على هذا الاعتراض، وستسمع في الصفحة التالية كيف انتقل بعض المكذبين من السخرية إلى اتهام الرسول ﷺ نفسه.",
+            "reason": "المعنى الأصلي يربط سعة علم الله وقدرته بالرد على استبعاد البعث؛ الجملة المختارة تصف نهاية ملف الصفحة بدل تقديم رابط دلالي بين الاعتراض والاتهام في الآية التالية. لا مساس بالآية أو التفسير.",
+            "source": "pages/p0428/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 34,
+                "name": "سبأ",
+                "first_verse": 1,
+                "last_verse": 7
+              }
+            ],
+            "context_surah": {
+              "number": 34,
+              "name": "سبأ",
+              "verse": 7
+            },
+            "start_byte0": 12371,
+            "end_byte0": 12427,
+            "sha256": "0d92795179be44bc5d074ca4bbb97bbeaae7bf98d469956337554d79c6724c3f",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          68
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0433",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        433
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          211,
+          211
+        ],
+        "verbatim_report": "| 433 | سبأ 34:40–48 | 1,089 | 23 | 30 | 9 | 8 | 0 | 0 | 0 | 0 | 6 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 433,
+            "line": 70,
+            "type": "إحالة إلى أول سطر من الملف التالي",
+            "literal_quote": "أول سطر في الصفحة القادمة",
+            "reader_line_context": "وختم بقوله إنه علّام الغيوب، يعلم ما يخفى في القلوب من شكوك واعتراضات، ويعلم من الحجج ما يزيلها. ويأتي بعدها أول سطر في الصفحة القادمة ليُعلن النتيجة: جاء الحق، ولم يبقَ للباطل ما يبدئه أو يعيده.",
+            "reason": "نهاية 34:48 ترسيخ أن الله علام الغيوب، وربط ذلك بوصول الحق في 34:49 مفيد؛ موضع النظر إرجاع الحجة إلى أول سطر الصفحة القادمة بوصفه ترتيبًا للملف بدل تتابع الآيات.",
+            "source": "pages/p0433/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 34,
+                "name": "سبأ",
+                "first_verse": 40,
+                "last_verse": 48
+              }
+            ],
+            "context_surah": {
+              "number": 34,
+              "name": "سبأ",
+              "verse": 48
+            },
+            "start_byte0": 14011,
+            "end_byte0": 14057,
+            "sha256": "b4454ab6e02246fea2206b52d39f97f50ee0f31e684156830ce618449fa96584",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          70
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0442",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        442
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          220,
+          220
+        ],
+        "verbatim_report": "| 442 | يس 36:28–40 | 1,049 | 17 | 28 | 13 | 7 | 2 | 2 | 0 | 0 | 0 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 442,
+            "line": 26,
+            "type": "تسرّب وصف إجراء حفظ رسم النص",
+            "literal_quote": "النص المحفوظ هنا هو رسم المتصل في مصحف حفص",
+            "reader_line_context": "وفي ﴿وَإِن كُلٌّۭ لَّمَّا جَمِيعٌۭ لَّدَيْنَا مُحْضَرُونَ﴾ اختلاف قراءة معروف في تشديد لفظ لمّا وتخفيفها، ذكره ابن كثير، والمعنى الذي قرره واحد: أن الجميع يُجمعون عند الله. النص المحفوظ هنا هو رسم المتصل في مصحف حفص، ولا نبدّل لفظه بقراءة أخرى داخل الآية.",
+            "reason": "الفصل بين قراءة التشديد والتخفيف في يس 36:32 معرفة علمية تحفظ كما هي. العبارة تصف نسخة الملف وإجراء الضبط لا معنى الآية؛ يحال توثيق الرسم إلى مصدره الشرعي دون اقتراح تعديل تلقائي.",
+            "source": "pages/p0442/reviewed-v3.md",
+            "scope_surahs": [
+              {
+                "number": 36,
+                "name": "يس",
+                "first_verse": 28,
+                "last_verse": 40
+              }
+            ],
+            "context_surah": {
+              "number": 36,
+              "name": "يس",
+              "verse": 32
+            },
+            "start_byte0": 4408,
+            "end_byte0": 4484,
+            "sha256": "83a7a930493657d68505af197619d38f7320fa9496d653c3b3bd3775792759a8",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          26
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          36
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0443",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        443
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          221,
+          221
+        ],
+        "verbatim_report": "| 443 | يس 36:41–54 | 1,262 | 21 | 25 | 14 | 0 | 1 | 3 | 0 | 1 | 6 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 443,
+            "line": 74,
+            "type": "لغة إعلان وقف الصفحة",
+            "literal_quote": "وهنا تقف الصفحة عند الحساب والعدل",
+            "reader_line_context": "وهنا تقف الصفحة عند الحساب والعدل. وفي الصفحة التالية تعرف ماذا أُعدّ لأهل الجنة، وما حال من أعرضوا عن آيات الله. وبعد مشهد الفزع والبعث، يفتح القرآن لك باب الرجاء؛ لأن المطلوب أن تعمل لهذا اليوم، لا أن تكتفي بالخوف منه.",
+            "reason": "العدل بعد البعث والجمع والتفريق بين المؤمنين والمعرضين معانٍ جوهرية. إعلان نقطة توقف الصفحة داخل الخاتمة إجراء عرض يمكن مراجعة ضرورته مع إبقاء تمهيد الآخرة النافع.",
+            "source": "pages/p0443/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 36,
+                "name": "يس",
+                "first_verse": 41,
+                "last_verse": 54
+              }
+            ],
+            "context_surah": {
+              "number": 36,
+              "name": "يس",
+              "verse": 54
+            },
+            "start_byte0": 15151,
+            "end_byte0": 15212,
+            "sha256": "fbe5dad852e0641ba74ee46993d2776d13728dd43187ac6fee8a3232e2fe8263",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          74
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          36
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0444",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        444
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          222,
+          222
+        ],
+        "verbatim_report": "| 444 | يس 36:55–70 | 1,457 | 23 | 37 | 16 | 3 | 9 | 3 | 0 | 0 | 4 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 444,
+            "line": 80,
+            "type": "استدلال على معنى الآية ببنية الصفحة",
+            "literal_quote": "فانظر إلى ما فعلته هذه الصفحة",
+            "reader_line_context": "«إِنْ هُوَ إِلَّا ذِكْرٌۭ وَقُرْءَانٌۭ مُّبِينٌۭ»: هذا هو وصفه الذي ينبغي أن يبقى أمامك. هو ذكر يوقظ القلب إلى ما ينفعه، وقرآن يبيّن الحق. وإذا أردت أن تعرف لماذا وصفه الله بالبيان، فانظر إلى ما فعلته هذه الصفحة: عرضت لك الجزاء، وذكّرتك بالعهد، وبيّنت ما تشهد به الأعمال، ولفتت نظرك إلى ما يتغيّر في حياتك.",
+            "reason": "الآية 36:69 تصف القرآن بالذكر والبيان، ثم يُستشهد بتوزيع فقرات الصفحة نفسها بدل بيان خصائص الوحي من نصه. الملاحظة على العبارة الإجرائية لا على ثبوت وصف الذكر والقرآن.",
+            "source": "pages/p0444/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 36,
+                "name": "يس",
+                "first_verse": 55,
+                "last_verse": 70
+              }
+            ],
+            "context_surah": {
+              "number": 36,
+              "name": "يس",
+              "verse": 69
+            },
+            "start_byte0": 16008,
+            "end_byte0": 16061,
+            "sha256": "6691e41cb448c28ccf0525cfb3b1e421fc13ab33b0a45ca853836bb1dea2045d",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          80
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          36
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0445",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        445
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          223,
+          223
+        ],
+        "verbatim_report": "| 445 | يس 36:71–83 | 1,327 | 23 | 37 | 13 | 10 | 2 | 2 | 0 | 0 | 7 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 445,
+            "line": 80,
+            "type": "تعليمات إدخال نطاق سورة أخرى",
+            "literal_quote": "ولا يدخل من آياتها شيء في هذه الصفحة",
+            "reader_line_context": "بعد هذه الآية تفتح سورة الصافات، ولا يدخل من آياتها شيء في هذه الصفحة.",
+            "reason": "ختام يس 36:83 والتبشير بالصّافات ربط مباح، لكن صيغة لا يدخل من آياتها شيء تتحدث عن نطاق الإنتاج لا عن موضوع الآيات. ينبغي مراجعة ملاءمتها للقارئ دون تغيير حدّ المصحف.",
+            "source": "pages/p0445/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 36,
+                "name": "يس",
+                "first_verse": 71,
+                "last_verse": 83
+              }
+            ],
+            "context_surah": {
+              "number": 36,
+              "name": "يس",
+              "verse": 83
+            },
+            "start_byte0": 15863,
+            "end_byte0": 15928,
+            "sha256": "43e3ea0d933f6f008bc317cd99473b1ff57bce00aa2e2daa858412c259f08bac",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          80
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          36
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0447",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        447
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          225,
+          225
+        ],
+        "verbatim_report": "| 447 | الصافات 37:25–51 | 1,518 | 31 | 43 | 27 | 13 | 1 | 1 | 0 | 0 | 2 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 447,
+            "line": 126,
+            "type": "وصف حد الملف داخل تفسير القرين",
+            "literal_quote": "والآية هنا توقفت عند قوله إنه كان له قرين",
+            "reader_line_context": "والآية هنا توقفت عند قوله إنه كان له قرين، فما ذكرت اسمه ولا سردت بقية حديثه في هذه الصفحة. بتقرأ كلامه في الصفحة التالية. ولحينها يكفي أنك تلاحظ أثر الصاحب في طريقة تفكير الإنسان، وأن الإيمان بالبعث قد يُختبر حتى بكلام يتكرر بين أصحاب قريبين من بعض.",
+            "reason": "الإشارة إلى استكمال حوار القرين في الصفحة التالية تربط النص وتثير التفكير في أثر الصحبة؛ أما إسناد التوقف للآية نفسها فهو وصف للعرض لا للمعنى، فيستحق مراجعة.",
+            "source": "pages/p0447/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 37,
+                "name": "الصافات",
+                "first_verse": 25,
+                "last_verse": 51
+              }
+            ],
+            "context_surah": {
+              "number": 37,
+              "name": "الصافات",
+              "verse": 51
+            },
+            "start_byte0": 18521,
+            "end_byte0": 18595,
+            "sha256": "f24a6c56dc7cc08e8ef4e687b512e82fb712e52d8a4417c9722374b697b7d071",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          },
+          {
+            "page": 447,
+            "line": 126,
+            "type": "إجراء حصر متن الصفحة",
+            "literal_quote": "ولا سردت بقية حديثه في هذه الصفحة",
+            "reader_line_context": "والآية هنا توقفت عند قوله إنه كان له قرين، فما ذكرت اسمه ولا سردت بقية حديثه في هذه الصفحة. بتقرأ كلامه في الصفحة التالية. ولحينها يكفي أنك تلاحظ أثر الصاحب في طريقة تفكير الإنسان، وأن الإيمان بالبعث قد يُختبر حتى بكلام يتكرر بين أصحاب قريبين من بعض.",
+            "reason": "ذكر عدم سرد بقية الكلام في هذا الملف تفصيل من عمل الإنتاج، بينما حفظ قصة القرين وحدود آياتها مطلوب؛ لا يوصى بحذف الدليل أو تغيير حرف من الآية.",
+            "source": "pages/p0447/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 37,
+                "name": "الصافات",
+                "first_verse": 25,
+                "last_verse": 51
+              }
+            ],
+            "context_surah": {
+              "number": 37,
+              "name": "الصافات",
+              "verse": 51
+            },
+            "start_byte0": 18623,
+            "end_byte0": 18683,
+            "sha256": "6c365b0f9f400695e473d0ae7c76039183592d6a90daf6b4c3a4fe7df7789de5",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          126
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          37
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0448",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        448
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          226,
+          226
+        ],
+        "verbatim_report": "| 448 | الصافات 37:52–76 | 1,468 | 24 | 41 | 25 | 2 | 13 | 2 | 2 | 0 | 11 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 448,
+            "line": 110,
+            "type": "إعلان انتهاء صفحة الشرح",
+            "literal_quote": "هكذا انتهت الصفحة",
+            "reader_line_context": "هكذا انتهت الصفحة: مؤمن نجّاه الله من قرين كاد يرديه، ثم أمم لم تنفعها كثرتها ولا عادات آبائها، ثم نبيّ نادى ربه فاستجاب له ونجّاه. وفي الصفحة التالية تستمر قصة نوح، ويظهر أثر ما بقي له بعد النجاة.",
+            "reason": "تسلسل الإنقاذ من القرين ثم الأمم ونوح عليه السلام معقول، لكن عبارة إعلان نهاية الصفحة تسجل بنية الإنتاج داخل خطاب القارئ؛ مراجعة أسلوبية فحسب.",
+            "source": "pages/p0448/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 37,
+                "name": "الصافات",
+                "first_verse": 52,
+                "last_verse": 76
+              }
+            ],
+            "context_surah": {
+              "number": 37,
+              "name": "الصافات",
+              "verse": 76
+            },
+            "start_byte0": 17337,
+            "end_byte0": 17369,
+            "sha256": "6bc5237c55dc32d99aca34bb3eaa274622eea0eb14b73b170d1f38461cc7d420",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          110
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          37
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0449",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        449
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          227,
+          227
+        ],
+        "verbatim_report": "| 449 | الصافات 37:77–102 | 1,383 | 20 | 33 | 26 | 0 | 12 | 0 | 1 | 0 | 10 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 449,
+            "line": 102,
+            "type": "إعلان توقف الصفحة في مشهد إبراهيم",
+            "literal_quote": "وهنا تقف الصفحة عند جواب الابن",
+            "reader_line_context": "وهنا تقف الصفحة عند جواب الابن، وما زلت ما تعرف كيف انتهى الابتلاء. في الصفحة اللي بعدها يكمل القرآن القصة، وتعرف كيف جمع الله بين امتحان إبراهيم وابنه ورحمته بهما. واللي تراه إلى الآن هو صدق الإيمان، وحِلم الابن، واستعانته بالله حتى في أصعب موقف.",
+            "reason": "جواب إسماعيل بالصبر وربط الابتلاء بما بعده معنى تفسيري مقصود، أما توقف الصفحة فهو وصف لتقطيع المواد وليس جزءًا من قصة إبراهيم وابنه.",
+            "source": "pages/p0449/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 37,
+                "name": "الصافات",
+                "first_verse": 77,
+                "last_verse": 102
+              }
+            ],
+            "context_surah": {
+              "number": 37,
+              "name": "الصافات",
+              "verse": 102
+            },
+            "start_byte0": 16486,
+            "end_byte0": 16541,
+            "sha256": "63f036ccaf65d8a65e0388ea11e8a6e538000d13efaeda2f66197fced17f987b",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          102
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          37
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0450",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        450
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          228,
+          228
+        ],
+        "verbatim_report": "| 450 | الصافات 37:103–126 | 1,182 | 20 | 26 | 24 | 4 | 2 | 0 | 0 | 0 | 3 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 450,
+            "line": 96,
+            "type": "إعلان قطع الصفحة قبل جواب قوم إلياس",
+            "literal_quote": "وتنتهي الصفحة قبل أن يذكر القرآن جواب قوم إلياس",
+            "reader_line_context": "ثم يذكّرهم بالله الذي ربّاهم ورزقهم، وهو رب آبائهم الأولين أيضًا. حتى لو كان الأب والجدّ على عادة يتوارثها الناس، فالخالق واحد، ولا تتحوّل العادة إلى حق لمجرد أنها قديمة. ﴿أَتَدْعُونَ بَعْلًۭا وَتَذَرُونَ أَحْسَنَ ٱلْخَـٰلِقِينَ﴾ سؤال يدعوهم أن يراجعوا مَن يستحق العبادة حقًّا. وتنتهي الصفحة قبل أن يذكر القرآن جواب قوم إلياس؛ وستراه في الآية التالية.",
+            "reason": "توضيح انتقال المشهد إلى جواب قوم إلياس يفيد ترتيب الحكاية، لكن العبارة تتحدث عن حدّ الصفحة لا عن الدلالة القرآنية. لا يُسمح بتقديم أو نقل الآيات.",
+            "source": "pages/p0450/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 37,
+                "name": "الصافات",
+                "first_verse": 103,
+                "last_verse": 126
+              }
+            ],
+            "context_surah": {
+              "number": 37,
+              "name": "الصافات",
+              "verse": 126
+            },
+            "start_byte0": 14830,
+            "end_byte0": 14916,
+            "sha256": "e72961991d151b7115831ed7642ce3bf49498e84a71a3deeff919ddd60e81a1e",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          96
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          37
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A18-P0451",
+      "batch": "A18",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        451
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
+      "details": {
+        "report_lines": [
+          229,
+          229
+        ],
+        "verbatim_report": "| 451 | الصافات 37:127–153 | 1,239 | 21 | 30 | 27 | 5 | 1 | 2 | 1 | 0 | 2 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 451,
+            "line": 107,
+            "type": "إحالة تشغيلية إلى موضع قطع الصفحة",
+            "literal_quote": "توقف الصفحة عند السؤال",
+            "reader_line_context": "توقف الصفحة عند السؤال، وتكمل السورة في أول الصفحة التالية كشف فساد حكمهم. وبين قصص إلياس ولوط ويونس وهذا الاعتراض رابط واضح: الرسل يدعون إلى توحيد الله، والله ينصر الحق ويُظهر عاقبة التكذيب، ثم يرجع الخطاب إلى مَن سمع الدعوة في مكة ليفكر في حجته قبل أن يكرر اعتراض من مضى.",
+            "reason": "حفظ رد القرآن على الافتراء وتسلسل الأنبياء في الصافات ضروري، لكن نص العبارة يصف توقف الصفحة بدل سياق السؤال. يراجع بشرط بقاء المعنى والموضع.",
+            "source": "pages/p0451/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 37,
+                "name": "الصافات",
+                "first_verse": 127,
+                "last_verse": 153
+              }
+            ],
+            "context_surah": {
+              "number": 37,
+              "name": "الصافات",
+              "verse": 153
+            },
+            "start_byte0": 15090,
+            "end_byte0": 15131,
+            "sha256": "1f18ac081175fad8e1e7727eed58e58181c3cd4f11f4fb5e2627466690992bc2",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          107
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          37
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -28959,6 +29634,490 @@
       "editor_reviewed": false,
       "item_ids": []
     },
+    "428": {
+      "page": 428,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 1,
+          "last_verse": 7
+        }
+      ],
+      "reader": "pages/p0428/reviewed-v2.md",
+      "reader_git_blob": "0068b65f59316088ad8c05d65008bbf07dab3413",
+      "final_report": "pages/p0428/final-check.md",
+      "verification": "pages/p0428/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0428"
+      ]
+    },
+    "429": {
+      "page": 429,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 8,
+          "last_verse": 14
+        }
+      ],
+      "reader": "pages/p0429/reviewed-v2.md",
+      "reader_git_blob": "c195a7fd76e2a608d3dc4441acd00819c62453fc",
+      "final_report": "pages/p0429/final-check.md",
+      "verification": "pages/p0429/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "430": {
+      "page": 430,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 15,
+          "last_verse": 22
+        }
+      ],
+      "reader": "pages/p0430/reviewed-v2.md",
+      "reader_git_blob": "58851697dd408a1a944b3759ddfc9abbffe95c52",
+      "final_report": "pages/p0430/final-check.md",
+      "verification": "pages/p0430/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "431": {
+      "page": 431,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 23,
+          "last_verse": 31
+        }
+      ],
+      "reader": "pages/p0431/reviewed-v2.md",
+      "reader_git_blob": "d2226fcface88c0bc161fe7f07fbbd598d0eb605",
+      "final_report": "pages/p0431/final-check.md",
+      "verification": "pages/p0431/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "432": {
+      "page": 432,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 32,
+          "last_verse": 39
+        }
+      ],
+      "reader": "pages/p0432/reviewed-v2.md",
+      "reader_git_blob": "8a5c74f8796c179d53ae7a589175400ea024218f",
+      "final_report": "pages/p0432/final-check.md",
+      "verification": "pages/p0432/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "433": {
+      "page": 433,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 40,
+          "last_verse": 48
+        }
+      ],
+      "reader": "pages/p0433/reviewed-v2.md",
+      "reader_git_blob": "efc420fdcc334d8aa716f9c9ea9e8baf50250f11",
+      "final_report": "pages/p0433/final-check.md",
+      "verification": "pages/p0433/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0433"
+      ]
+    },
+    "434": {
+      "page": 434,
+      "surahs": [
+        {
+          "number": 34,
+          "name": "سبأ",
+          "first_verse": 49,
+          "last_verse": 54
+        },
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 1,
+          "last_verse": 3
+        }
+      ],
+      "reader": "pages/p0434/reviewed-v2.md",
+      "reader_git_blob": "b007b42ca68a3f7825270e468ec991408c79d077",
+      "final_report": "pages/p0434/final-check.md",
+      "verification": "pages/p0434/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "435": {
+      "page": 435,
+      "surahs": [
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 4,
+          "last_verse": 11
+        }
+      ],
+      "reader": "pages/p0435/reviewed-v2.md",
+      "reader_git_blob": "be511cdfbd6f5664779664659dae4190518f877b",
+      "final_report": "pages/p0435/final-check.md",
+      "verification": "pages/p0435/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "436": {
+      "page": 436,
+      "surahs": [
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 12,
+          "last_verse": 18
+        }
+      ],
+      "reader": "pages/p0436/reviewed-v2.md",
+      "reader_git_blob": "be36a38a5c909b479b4197cfe76230a7b34f003c",
+      "final_report": "pages/p0436/final-check.md",
+      "verification": "pages/p0436/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "437": {
+      "page": 437,
+      "surahs": [
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 19,
+          "last_verse": 30
+        }
+      ],
+      "reader": "pages/p0437/reviewed-v2.md",
+      "reader_git_blob": "785baa8ad7d4cbd3b58f672c4626260084e05aac",
+      "final_report": "pages/p0437/final-check.md",
+      "verification": "pages/p0437/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "438": {
+      "page": 438,
+      "surahs": [
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 31,
+          "last_verse": 38
+        }
+      ],
+      "reader": "pages/p0438/reviewed-v3.md",
+      "reader_git_blob": "06ffc10d7a391b00c54c50433412c0d3c3ed8161",
+      "final_report": "pages/p0438/final-check-v2.md",
+      "verification": "pages/p0438/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "439": {
+      "page": 439,
+      "surahs": [
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 39,
+          "last_verse": 44
+        }
+      ],
+      "reader": "pages/p0439/reviewed-v2.md",
+      "reader_git_blob": "829d6ecc0d5f8c49c6037ccfdfc6932cf0cd211d",
+      "final_report": "pages/p0439/final-check.md",
+      "verification": "pages/p0439/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "440": {
+      "page": 440,
+      "surahs": [
+        {
+          "number": 35,
+          "name": "فاطر",
+          "first_verse": 45,
+          "last_verse": 45
+        },
+        {
+          "number": 36,
+          "name": "يس",
+          "first_verse": 1,
+          "last_verse": 12
+        }
+      ],
+      "reader": "pages/p0440/reviewed-v2.md",
+      "reader_git_blob": "c8f206219895d1c47de9a071cc22bea203db037f",
+      "final_report": "pages/p0440/final-check.md",
+      "verification": "pages/p0440/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "441": {
+      "page": 441,
+      "surahs": [
+        {
+          "number": 36,
+          "name": "يس",
+          "first_verse": 13,
+          "last_verse": 27
+        }
+      ],
+      "reader": "pages/p0441/reviewed-v2.md",
+      "reader_git_blob": "9366d8cc331d4a13caee650925feef8af52a700f",
+      "final_report": "pages/p0441/final-check.md",
+      "verification": "pages/p0441/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "442": {
+      "page": 442,
+      "surahs": [
+        {
+          "number": 36,
+          "name": "يس",
+          "first_verse": 28,
+          "last_verse": 40
+        }
+      ],
+      "reader": "pages/p0442/reviewed-v3.md",
+      "reader_git_blob": "8fa3f520ebc28034e96bb27f1d2b0f191a0d889f",
+      "final_report": "pages/p0442/final-check-v2.md",
+      "verification": "pages/p0442/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0442"
+      ]
+    },
+    "443": {
+      "page": 443,
+      "surahs": [
+        {
+          "number": 36,
+          "name": "يس",
+          "first_verse": 41,
+          "last_verse": 54
+        }
+      ],
+      "reader": "pages/p0443/reviewed-v2.md",
+      "reader_git_blob": "110b56b075d167b13bb495feb97091afd5301b49",
+      "final_report": "pages/p0443/final-check.md",
+      "verification": "pages/p0443/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0443"
+      ]
+    },
+    "444": {
+      "page": 444,
+      "surahs": [
+        {
+          "number": 36,
+          "name": "يس",
+          "first_verse": 55,
+          "last_verse": 70
+        }
+      ],
+      "reader": "pages/p0444/reviewed-v2.md",
+      "reader_git_blob": "125f113af53aaa942402a003c6990cff4883e5f0",
+      "final_report": "pages/p0444/final-check.md",
+      "verification": "pages/p0444/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0444"
+      ]
+    },
+    "445": {
+      "page": 445,
+      "surahs": [
+        {
+          "number": 36,
+          "name": "يس",
+          "first_verse": 71,
+          "last_verse": 83
+        }
+      ],
+      "reader": "pages/p0445/reviewed-v2.md",
+      "reader_git_blob": "aa067fdabab4f71a360b10d8f68862c20c605ad5",
+      "final_report": "pages/p0445/final-check.md",
+      "verification": "pages/p0445/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0445"
+      ]
+    },
+    "446": {
+      "page": 446,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 1,
+          "last_verse": 24
+        }
+      ],
+      "reader": "pages/p0446/reviewed-v2.md",
+      "reader_git_blob": "b4b7d05b44bc57ace6863707a55d3e626cc7a319",
+      "final_report": "pages/p0446/final-check.md",
+      "verification": "pages/p0446/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "447": {
+      "page": 447,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 25,
+          "last_verse": 51
+        }
+      ],
+      "reader": "pages/p0447/reviewed-v2.md",
+      "reader_git_blob": "8a97633a53c4af75a76b3db61fce926f68cddefc",
+      "final_report": "pages/p0447/final-check.md",
+      "verification": "pages/p0447/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0447"
+      ]
+    },
+    "448": {
+      "page": 448,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 52,
+          "last_verse": 76
+        }
+      ],
+      "reader": "pages/p0448/reviewed-v2.md",
+      "reader_git_blob": "fc3c71cb81c128395f446303693536adf836b536",
+      "final_report": "pages/p0448/final-check.md",
+      "verification": "pages/p0448/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0448"
+      ]
+    },
+    "449": {
+      "page": 449,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 77,
+          "last_verse": 102
+        }
+      ],
+      "reader": "pages/p0449/reviewed-v2.md",
+      "reader_git_blob": "9ee07040ca8879eb95c0547818623bf8d65e009c",
+      "final_report": "pages/p0449/final-check.md",
+      "verification": "pages/p0449/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0449"
+      ]
+    },
+    "450": {
+      "page": 450,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 103,
+          "last_verse": 126
+        }
+      ],
+      "reader": "pages/p0450/reviewed-v2.md",
+      "reader_git_blob": "9c7cfb3e45da4ae3be4c71434e771805090afd77",
+      "final_report": "pages/p0450/final-check.md",
+      "verification": "pages/p0450/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0450"
+      ]
+    },
+    "451": {
+      "page": 451,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 127,
+          "last_verse": 153
+        }
+      ],
+      "reader": "pages/p0451/reviewed-v2.md",
+      "reader_git_blob": "dd284360d3a0cbf180437e1f3e0fe9a40ec137ad",
+      "final_report": "pages/p0451/final-check.md",
+      "verification": "pages/p0451/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A18-P0451"
+      ]
+    },
+    "452": {
+      "page": 452,
+      "surahs": [
+        {
+          "number": 37,
+          "name": "الصافات",
+          "first_verse": 154,
+          "last_verse": 182
+        }
+      ],
+      "reader": "pages/p0452/reviewed-v2.md",
+      "reader_git_blob": "6db22af85c78ad72aff74ae8064e4bbd505863e8",
+      "final_report": "pages/p0452/final-check.md",
+      "verification": "pages/p0452/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
     "531": {
       "page": 531,
       "surahs": [
@@ -29122,6 +30281,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A17 / B19",
+  "latest_batch": "A18 / B19",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
