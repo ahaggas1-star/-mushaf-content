@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "9934b269f5e1c373fc84ad839ccac309b274e8ff",
+  "source_archive_commit": "09f0853da8e5aa7cf62df6f0a918545262965756",
   "coverage": {
-    "auditor": 360,
+    "auditor": 385,
     "editor": 342,
     "both": 342,
-    "any": 360,
+    "any": 385,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 326,
     "اختياري": 19,
-    "تكرار وإيقاع": 80,
+    "تكرار وإيقاع": 87,
     "نثر": 48
   },
   "items": [
@@ -17412,6 +17412,471 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A15-P0353",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        353
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          194,
+          194
+        ],
+        "verbatim_report": "- **ص353، Flag، الأسطر 60:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 353,
+            "line": 60,
+            "type": "حدود الإنتاج/استيراد نص آية",
+            "literal_quote": "أما هنا فنقف عند ختام النور 31",
+            "reader_line_context": "والآية التالية في الصفحة 354 تفتح بابًا آخر في بناء المجتمع والعفة؛ أما هنا فنقف عند ختام النور 31 دون استيراد نص الآية التالية.",
+            "reason": "تحديد موضع ختام الآية مفهوم، لكن عبارة الوقوف عند صفحة محددة تصف إعداد الملف أكثر مما تشرح معنى الاستئذان وغض البصر.",
+            "source": "pages/p0353/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 24,
+                "name": "النور",
+                "first_verse": 28,
+                "last_verse": 31
+              }
+            ],
+            "context_surah": {
+              "number": 24,
+              "name": "النور",
+              "verse": 31
+            },
+            "start_byte0": 13046,
+            "end_byte0": 13098,
+            "sha256": "07aadf82f6f537c8f03cc5bac9f020428bbf892f513a50376b45d74f31c81659",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          },
+          {
+            "page": 353,
+            "line": 60,
+            "type": "عبارة تقنية من إدارة الملفات",
+            "literal_quote": "دون استيراد نص الآية التالية",
+            "reader_line_context": "والآية التالية في الصفحة 354 تفتح بابًا آخر في بناء المجتمع والعفة؛ أما هنا فنقف عند ختام النور 31 دون استيراد نص الآية التالية.",
+            "reason": "تعبير الاستيراد لغة تنفيذية عن توزيع نص الآيات؛ يجوز إبقاء الوصلة المعنوية إلى الزواج، دون تقرير قرار تقني للقارئ.",
+            "source": "pages/p0353/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 24,
+                "name": "النور",
+                "first_verse": 28,
+                "last_verse": 31
+              }
+            ],
+            "context_surah": {
+              "number": 24,
+              "name": "النور",
+              "verse": 31
+            },
+            "start_byte0": 13099,
+            "end_byte0": 13151,
+            "sha256": "d8e358ba6dab3bd4f00016a78c0f2f496eba55986f3659662ab86c7a9db7fba2",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          60
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          24
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A15-P0357",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        357
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          198,
+          198
+        ],
+        "verbatim_report": "- **ص357، Flag، الأسطر 63:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 357,
+            "line": 63,
+            "type": "نهاية نطاق الصفحة داخل الشرح",
+            "literal_quote": "أما هنا فنقف عند أحكام مَن لم يبلغوا الحلم",
+            "reader_line_context": "وخُتمت الآية بأن الله يبين للناس آياته وأنه عليم حكيم؛ شرع هذا الأدب وهو يعلم حاجة أفراد البيت إلى الحركة، وحاجتهم في الوقت نفسه إلى الستر. والآية التالية، في الصفحة 358، ستبيّن حكم الاستئذان إذا بلغ الأطفال، أما هنا فنقف عند أحكام مَن لم يبلغوا الحلم.",
+            "reason": "التمييز الفقهي بين الأطفال دون البلوغ وبعده مهم، لكن عبارة «فنقف» تصف حدود الصفحة؛ مراجعة الإيقاع فقط بلا إسقاط الحكم أو الآية.",
+            "source": "pages/p0357/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 24,
+                "name": "النور",
+                "first_verse": 54,
+                "last_verse": 58
+              }
+            ],
+            "context_surah": {
+              "number": 24,
+              "name": "النور",
+              "verse": 58
+            },
+            "start_byte0": 13839,
+            "end_byte0": 13915,
+            "sha256": "7d8be73c0509972a82f0278ae1c1533addfabbdbdb0a5ff43887f84f5625715a",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          63
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          24
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A15-P0363",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        363
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          204,
+          204
+        ],
+        "verbatim_report": "- **ص363، Flag، الأسطر 83:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 363,
+            "line": 83,
+            "type": "وصف تخطيط الصفحة",
+            "literal_quote": "وتنتهي الصفحة بهذا السؤال",
+            "reader_line_context": "ثم يقول الله لنبيه ﷺ: «أَفَأَنتَ تَكُونُ عَلَيْهِ وَكِيلًا»؟ يعني ما أنت مسيطر على قلبه حتى تجبره على الإيمان. مهمتك البلاغ والإنذار وبيان الحق، أما هداية القلوب بالتوفيق للإيمان وحساب الناس فإلى الله. وتنتهي الصفحة بهذا السؤال، وتبدأ الصفحة التالية بالسؤال عن حال أكثرهم: هل يسمعون أو يعقلون؟",
+            "reason": "المقطع يشرح بعناية عدم ملك النبي ﷺ لهداية القلوب، لكن التوجيه إلى أين تنتهي الصفحة ويبدأ السؤال القادم ترتيب إنتاجي لا دلالة نصية لازمة.",
+            "source": "pages/p0363/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 25,
+                "name": "الفرقان",
+                "first_verse": 33,
+                "last_verse": 43
+              }
+            ],
+            "context_surah": {
+              "number": 25,
+              "name": "الفرقان",
+              "verse": 43
+            },
+            "start_byte0": 12130,
+            "end_byte0": 12177,
+            "sha256": "135b75f7d3c23e5efad19a7d5c2bad8081469278170d4c2f89f6579ded2cb611",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          83
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          25
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A15-P0368",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        368
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          209,
+          209
+        ],
+        "verbatim_report": "- **ص368، Flag، الأسطر 96:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 368,
+            "line": 96,
+            "type": "حدّ صفحة برقم وسؤال",
+            "literal_quote": "وتنتهي صفحتك عند سؤال الحاضرين",
+            "reader_line_context": "اجتمع السحرة في موعد معلن، ودُعي الناس للحضور. وبيّن السعدي أن ذلك كان في «يوم الزينة» المذكور في سورة طه، وأن جمع أهل الصنعة أمام الناس كان من أسباب ظهور الفرق بين معجزة موسى وسحرهم فيما سيأتي. لكن لا نجعل تعيين اليوم من لفظ الآية 38 وحدها؛ الآية هنا قالت «يوم معلوم». وتنتهي صفحتك عند سؤال الحاضرين: هل أنتم مجتمعون؟ أما دوافع الجموع ونتيجة اللقاء فتأتي في الصفحة التالية، وما نستبقها هنا.",
+            "reason": "الحديث عن موعد المواجهة مفيد، غير أن إعلان انتهاء الصفحة بعد سؤال محدد يخرج من شرح الحدث إلى وصف تخطيط النص.",
+            "source": "pages/p0368/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 26,
+                "name": "الشعراء",
+                "first_verse": 20,
+                "last_verse": 39
+              }
+            ],
+            "context_surah": {
+              "number": 26,
+              "name": "الشعراء",
+              "verse": 39
+            },
+            "start_byte0": 11818,
+            "end_byte0": 11874,
+            "sha256": "e5bce019926c01521632589ab456521b9d7ba926ad0d360bf5490e655a00d085",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          },
+          {
+            "page": 368,
+            "line": 96,
+            "type": "توجيه تحريري بعدم الاستباق",
+            "literal_quote": "وما نستبقها هنا",
+            "reader_line_context": "اجتمع السحرة في موعد معلن، ودُعي الناس للحضور. وبيّن السعدي أن ذلك كان في «يوم الزينة» المذكور في سورة طه، وأن جمع أهل الصنعة أمام الناس كان من أسباب ظهور الفرق بين معجزة موسى وسحرهم فيما سيأتي. لكن لا نجعل تعيين اليوم من لفظ الآية 38 وحدها؛ الآية هنا قالت «يوم معلوم». وتنتهي صفحتك عند سؤال الحاضرين: هل أنتم مجتمعون؟ أما دوافع الجموع ونتيجة اللقاء فتأتي في الصفحة التالية، وما نستبقها هنا.",
+            "reason": "الاحتراز من ادّعاء تفاصيل غير ثابتة مفيد؛ لكن تأجيل نتيجة اللقاء إلى موضع تالٍ بعبارة إجراءات الإنتاج ليس شرحًا لازمًا للمضمون.",
+            "source": "pages/p0368/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 26,
+                "name": "الشعراء",
+                "first_verse": 20,
+                "last_verse": 39
+              }
+            ],
+            "context_surah": {
+              "number": 26,
+              "name": "الشعراء",
+              "verse": 39
+            },
+            "start_byte0": 12010,
+            "end_byte0": 12038,
+            "sha256": "9eba52212b28b133909e8d9c0f7dfc2c99011a145efca162271914c641fd2b0f",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          96
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A15-P0369",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        369
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          210,
+          210
+        ],
+        "verbatim_report": "- **ص369، Flag، الأسطر 71:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 369,
+            "line": 71,
+            "type": "نقل إجرائي لمشهد الصفحة التالية",
+            "literal_quote": "هنا ينتهي كلام هذه الصفحة",
+            "reader_line_context": "وفي آخر الصفحة يلحق فرعون وجنوده بموسى وقومه وقت الشروق؛ هذا معنى مشرقين. ومن أول الليل كانت الرحلة، والآن صار المطاردون قريبين. والآية التالية تبدأ بالمشهد الحاسم: الجمعان يشوفون بعضهم، وأصحاب موسى يظنون أنهم أدركوا. هنا ينتهي كلام هذه الصفحة، وتبدأ قصة النجاة عند البحر.",
+            "reason": "شرح مطاردة فرعون ومشرقين صحيح النسبة إلى سياقها؛ تنبيه القارئ إلى موضع الانتهاء هو توجيه تقسيم نص لا معنى الآية نفسها.",
+            "source": "pages/p0369/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 26,
+                "name": "الشعراء",
+                "first_verse": 40,
+                "last_verse": 60
+              }
+            ],
+            "context_surah": {
+              "number": 26,
+              "name": "الشعراء",
+              "verse": 60
+            },
+            "start_byte0": 12962,
+            "end_byte0": 13008,
+            "sha256": "40e33e2e45f14da636042a49036ee4d102eda3fc339cae12ff0df66bb9917cfd",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          71
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A15-P0372",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        372
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          213,
+          213
+        ],
+        "verbatim_report": "- **ص372، Flag، الأسطر 77:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 372,
+            "line": 77,
+            "type": "مصطلح نطاق الصفحة",
+            "literal_quote": "وهنا ينتهي نطاق الصفحة على كلماتهم",
+            "reader_line_context": "وكان جوابهم أن وعظه وترك وعظه عندهم سواء؛ لن يغيّروا موقفهم. انتبه للتعبير: لم يقولوا فقط إنك لو تكلمت أو سكتَّ الأمر واحد؛ بل نفوا أن يفرق معهم أصلًا أن يكون من الواعظين. ابن كثير والسعدي بيّنا شدة عنادهم في هذا الرد. وهنا ينتهي نطاق الصفحة على كلماتهم، وتأتي بقية القصة بعدها. تذكّرك الآية أن من صور قسوة القلب أن يصبح سماع الحق أمرًا معتادًا لا يحرّك الإنسان إلى مراجعة نفسه، لكنها لا تعطينا حق تشخيص قلوب أناس بأسمائهم.",
+            "reason": "السياق يبين عناد قوم عاد وردهم على نبيهم؛ عبارة نطاق الصفحة صريحة في تنظيم الملفات، مع ضرورة حفظ بقية المعنى والسياق.",
+            "source": "pages/p0372/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 26,
+                "name": "الشعراء",
+                "first_verse": 112,
+                "last_verse": 136
+              }
+            ],
+            "context_surah": {
+              "number": 26,
+              "name": "الشعراء",
+              "verse": 136
+            },
+            "start_byte0": 12489,
+            "end_byte0": 12552,
+            "sha256": "a86a23d08684b675cbff4829e067ee27b5a6a9e2b37167ef282c5d68e2c511db",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          77
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A15-P0374",
+      "batch": "A15",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        374
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
+      "details": {
+        "report_lines": [
+          215,
+          215
+        ],
+        "verbatim_report": "- **ص374، Flag، الأسطر 89:** لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 374,
+            "line": 89,
+            "type": "إعلان رقم آية ونهاية الصفحة",
+            "literal_quote": "وتوقفت هذه الصفحة عند الآية 183 قبل أن يتم شعيب حديثه مع قومه",
+            "reader_line_context": "وتوقفت هذه الصفحة عند الآية 183 قبل أن يتم شعيب حديثه مع قومه. مرّت بك قصص هود وصالح ولوط ثم شعيب، وكل واحد منهم دعا إلى الله، ثم عالج ما ظهر في قومه من تجاوزات. ومع كل هذه المواقف لا تنس أن ميزان القصة في القرآن هو الحق والعدل، لا شهرة الناس ولا نسبهم ولا قدرتهم على فرض رأيهم.",
+            "reason": "إحالة القارئ إلى بقية قصة شعيب مفيدة؛ إعلان قطع الصفحة عند رقم آية هو لغة حدود تحريرية، لا يستوجب تعديل الآيات أو حذف التوثيق.",
+            "source": "pages/p0374/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 26,
+                "name": "الشعراء",
+                "first_verse": 160,
+                "last_verse": 183
+              }
+            ],
+            "context_surah": {
+              "number": 26,
+              "name": "الشعراء",
+              "verse": 183
+            },
+            "start_byte0": 12100,
+            "end_byte0": 12207,
+            "sha256": "417c0848d9b13f0c95697e53881d2435418c8eab0ca80bc32c976463a1318ae5",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          89
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          26
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -24161,6 +24626,476 @@
       "editor_reviewed": false,
       "item_ids": []
     },
+    "353": {
+      "page": 353,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 28,
+          "last_verse": 31
+        }
+      ],
+      "reader": "pages/p0353/reviewed-v2.md",
+      "reader_git_blob": "6bed0e71d0292fc80bb70b85b0741988d618e69e",
+      "final_report": "pages/p0353/final-check.md",
+      "verification": "pages/p0353/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0353"
+      ]
+    },
+    "354": {
+      "page": 354,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 32,
+          "last_verse": 36
+        }
+      ],
+      "reader": "pages/p0354/reviewed-v2.md",
+      "reader_git_blob": "43715b05f4eed6b9419153afd70feb4ece8f9c5f",
+      "final_report": "pages/p0354/final-check.md",
+      "verification": "pages/p0354/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "355": {
+      "page": 355,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 37,
+          "last_verse": 43
+        }
+      ],
+      "reader": "pages/p0355/reviewed-v2.md",
+      "reader_git_blob": "0f278d93f0ecc45512f72781f025f3ab477835e4",
+      "final_report": "pages/p0355/final-check.md",
+      "verification": "pages/p0355/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "356": {
+      "page": 356,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 44,
+          "last_verse": 53
+        }
+      ],
+      "reader": "pages/p0356/reviewed-v2.md",
+      "reader_git_blob": "36bb8e739331098d1db05792e3057b5608c330ff",
+      "final_report": "pages/p0356/final-check.md",
+      "verification": "pages/p0356/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "357": {
+      "page": 357,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 54,
+          "last_verse": 58
+        }
+      ],
+      "reader": "pages/p0357/reviewed-v2.md",
+      "reader_git_blob": "6e2715d2503a1a3348a1ce36f466522c408c31b9",
+      "final_report": "pages/p0357/final-check.md",
+      "verification": "pages/p0357/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0357"
+      ]
+    },
+    "358": {
+      "page": 358,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 59,
+          "last_verse": 61
+        }
+      ],
+      "reader": "pages/p0358/reviewed-v2.md",
+      "reader_git_blob": "bef74aebb157769e9f3333e5e1025aec1fae0830",
+      "final_report": "pages/p0358/final-check.md",
+      "verification": "pages/p0358/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "359": {
+      "page": 359,
+      "surahs": [
+        {
+          "number": 24,
+          "name": "النور",
+          "first_verse": 62,
+          "last_verse": 64
+        },
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 1,
+          "last_verse": 2
+        }
+      ],
+      "reader": "pages/p0359/reviewed-v2.md",
+      "reader_git_blob": "3fe4c9f7fa641c849ad53cc9b1837589056624e0",
+      "final_report": "pages/p0359/final-check.md",
+      "verification": "pages/p0359/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "360": {
+      "page": 360,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 3,
+          "last_verse": 11
+        }
+      ],
+      "reader": "pages/p0360/reviewed-v2.md",
+      "reader_git_blob": "64836e173f4d969a752a7e1f2235ee9d2271cbd1",
+      "final_report": "pages/p0360/final-check.md",
+      "verification": "pages/p0360/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "361": {
+      "page": 361,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 12,
+          "last_verse": 20
+        }
+      ],
+      "reader": "pages/p0361/reviewed-v2.md",
+      "reader_git_blob": "8237c2cd9acc8a6f7cdfc1065b8060762f233f64",
+      "final_report": "pages/p0361/final-check.md",
+      "verification": "pages/p0361/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "362": {
+      "page": 362,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 21,
+          "last_verse": 32
+        }
+      ],
+      "reader": "pages/p0362/reviewed-v2.md",
+      "reader_git_blob": "627ad299be77afd40756de6375270377b76df72b",
+      "final_report": "pages/p0362/final-check.md",
+      "verification": "pages/p0362/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "363": {
+      "page": 363,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 33,
+          "last_verse": 43
+        }
+      ],
+      "reader": "pages/p0363/reviewed-v2.md",
+      "reader_git_blob": "532e486261352e78d4b29f86f84319e3cfae5aff",
+      "final_report": "pages/p0363/final-check.md",
+      "verification": "pages/p0363/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0363"
+      ]
+    },
+    "364": {
+      "page": 364,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 44,
+          "last_verse": 55
+        }
+      ],
+      "reader": "pages/p0364/reviewed-v2.md",
+      "reader_git_blob": "e6e699f8a9b6c7df7928cc2024b890398464e101",
+      "final_report": "pages/p0364/final-check.md",
+      "verification": "pages/p0364/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "365": {
+      "page": 365,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 56,
+          "last_verse": 67
+        }
+      ],
+      "reader": "pages/p0365/reviewed-v2.md",
+      "reader_git_blob": "86a1521065a7d0dc6b1a29be56fbb37f878c0fa3",
+      "final_report": "pages/p0365/final-check.md",
+      "verification": "pages/p0365/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "366": {
+      "page": 366,
+      "surahs": [
+        {
+          "number": 25,
+          "name": "الفرقان",
+          "first_verse": 68,
+          "last_verse": 77
+        }
+      ],
+      "reader": "pages/p0366/style-reviewed-v2.md",
+      "reader_git_blob": "235ec3bb70d5e45421b58db83b3c13793044d1c8",
+      "final_report": "pages/p0366/style-final-check.md",
+      "verification": "pages/p0366/style-verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "367": {
+      "page": 367,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 1,
+          "last_verse": 19
+        }
+      ],
+      "reader": "pages/p0367/reviewed-v2.md",
+      "reader_git_blob": "b43dcfe45bc3e2b8f63439e17be1843dd80e8f33",
+      "final_report": "pages/p0367/final-check.md",
+      "verification": "pages/p0367/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "368": {
+      "page": 368,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 20,
+          "last_verse": 39
+        }
+      ],
+      "reader": "pages/p0368/reviewed-v2.md",
+      "reader_git_blob": "cafe2e9ba97b3c4be73ca8da2a4fbe2355998672",
+      "final_report": "pages/p0368/final-check.md",
+      "verification": "pages/p0368/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0368"
+      ]
+    },
+    "369": {
+      "page": 369,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 40,
+          "last_verse": 60
+        }
+      ],
+      "reader": "pages/p0369/reviewed-v2.md",
+      "reader_git_blob": "489900c47ac19737ac6ef7fab3df539e9bf22b2a",
+      "final_report": "pages/p0369/final-check.md",
+      "verification": "pages/p0369/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0369"
+      ]
+    },
+    "370": {
+      "page": 370,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 61,
+          "last_verse": 83
+        }
+      ],
+      "reader": "pages/p0370/reviewed-v2.md",
+      "reader_git_blob": "a2ff9526287dda9e661c902d12759f2d211117f9",
+      "final_report": "pages/p0370/final-check.md",
+      "verification": "pages/p0370/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "371": {
+      "page": 371,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 84,
+          "last_verse": 111
+        }
+      ],
+      "reader": "pages/p0371/reviewed-v2.md",
+      "reader_git_blob": "74e12666ceef25db398e7389536d036afc42502f",
+      "final_report": "pages/p0371/final-check.md",
+      "verification": "pages/p0371/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "372": {
+      "page": 372,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 112,
+          "last_verse": 136
+        }
+      ],
+      "reader": "pages/p0372/reviewed-v2.md",
+      "reader_git_blob": "c86ec0738fd1c784a95b5566c92659714d813200",
+      "final_report": "pages/p0372/final-check.md",
+      "verification": "pages/p0372/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0372"
+      ]
+    },
+    "373": {
+      "page": 373,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 137,
+          "last_verse": 159
+        }
+      ],
+      "reader": "pages/p0373/reviewed-v2.md",
+      "reader_git_blob": "543e0e9b3740e901f148fa8f1f4bcd214efeb6c7",
+      "final_report": "pages/p0373/final-check.md",
+      "verification": "pages/p0373/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "374": {
+      "page": 374,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 160,
+          "last_verse": 183
+        }
+      ],
+      "reader": "pages/p0374/reviewed-v2.md",
+      "reader_git_blob": "31bf3af36446ea92fc59a017a0a7b4ebe42fdfe6",
+      "final_report": "pages/p0374/final-check.md",
+      "verification": "pages/p0374/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A15-P0374"
+      ]
+    },
+    "375": {
+      "page": 375,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 184,
+          "last_verse": 206
+        }
+      ],
+      "reader": "pages/p0375/reviewed-v2.md",
+      "reader_git_blob": "783b953165f690008f40139a9ddc94c181b2a22c",
+      "final_report": "pages/p0375/final-check.md",
+      "verification": "pages/p0375/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "376": {
+      "page": 376,
+      "surahs": [
+        {
+          "number": 26,
+          "name": "الشعراء",
+          "first_verse": 207,
+          "last_verse": 227
+        }
+      ],
+      "reader": "pages/p0376/reviewed-v2.md",
+      "reader_git_blob": "5a55e1c3e79758a55eadbe9da16f4e896c62a15b",
+      "final_report": "pages/p0376/final-check.md",
+      "verification": "pages/p0376/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "377": {
+      "page": 377,
+      "surahs": [
+        {
+          "number": 27,
+          "name": "النمل",
+          "first_verse": 1,
+          "last_verse": 13
+        }
+      ],
+      "reader": "pages/p0377/reviewed-v2.md",
+      "reader_git_blob": "0a4427c7d31e3b16519e9286f6986a11e529a230",
+      "final_report": "pages/p0377/final-check.md",
+      "verification": "pages/p0377/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
     "531": {
       "page": 531,
       "surahs": [
@@ -24324,6 +25259,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A14 / B17",
+  "latest_batch": "A15 / B17",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
