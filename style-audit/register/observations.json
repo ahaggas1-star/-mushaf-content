@@ -2,20 +2,20 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "79714e75e3d240a42457352788ae82141888d905",
+  "source_archive_commit": "c6e7516df41e7a2f6bbfecbfb75a3f40b1945bf6",
   "coverage": {
     "auditor": 510,
-    "editor": 422,
-    "both": 422,
+    "editor": 442,
+    "both": 442,
     "any": 510,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 430,
+    "عرض فقط": 450,
     "اختياري": 19,
     "تكرار وإيقاع": 119,
-    "نثر": 55
+    "نثر": 56
   },
   "items": [
     {
@@ -23953,6 +23953,704 @@
           45
         ]
       }
+    },
+    {
+      "id": "B22-D419-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        419
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D419-01",
+        "page": 419,
+        "line": 69,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة 419](p0419-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D420-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        420
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D420-01",
+        "page": 420,
+        "line": 63,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة 420](p0420-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D421-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        421
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D421-01",
+        "page": 421,
+        "line": 62,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٢١](p0421-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D422-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        422
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D422-01",
+        "page": 422,
+        "line": 58,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٢٢](p0422-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D423-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        423
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D423-01",
+        "page": 423,
+        "line": 64,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة 423](p0423-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D424-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        424
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D424-01",
+        "page": 424,
+        "line": 58,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة 424](p0424-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D425-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        425
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D425-01",
+        "page": 425,
+        "line": 50,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٢٥](p0425-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D426-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        426
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D426-01",
+        "page": 426,
+        "line": 64,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٢٦](p0426-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D427-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        427
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D427-01",
+        "page": 427,
+        "line": 80,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          33
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٢٧](p0427-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D428-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        428
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D428-01",
+        "page": 428,
+        "line": 72,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٢٨](p0428-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D429-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        429
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D429-01",
+        "page": 429,
+        "line": 64,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34
+        ],
+        "old_exact": "[سجل مصادر الصفحة 429](p0429-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D430-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        430
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D430-01",
+        "page": 430,
+        "line": 68,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34
+        ],
+        "old_exact": "[سجل مصادر الصفحة 430](p0430-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D431-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        431
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D431-01",
+        "page": 431,
+        "line": 64,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣١](p0431-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D432-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        432
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D432-01",
+        "page": 432,
+        "line": 62,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٢](p0432-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D433-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        433
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D433-01",
+        "page": 433,
+        "line": 74,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٣](p0433-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          34
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D434-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        434
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D434-01",
+        "page": 434,
+        "line": 84,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          34,
+          35
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٤](p0434-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٣، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          34,
+          35
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B22-D435-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        435
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D435-01",
+        "page": 435,
+        "line": 72,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          35
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٥](p0435-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٤، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          35
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-N435-054-01",
+      "batch": "B22",
+      "category": "نثر",
+      "pages": [
+        435
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-N435-054-01",
+        "page": 435,
+        "line": 54,
+        "kind": "NARRATIVE",
+        "severity": "localized_compulsory_clarity",
+        "surah_number": 35,
+        "surah_name": "فاطر",
+        "verse_reference": "٣٥:١٠",
+        "surah_attribution": "single_surah",
+        "old_exact": "وفي حديث النعمان بن بشير، الذي رواه ابن ماجه (٣٨٠٩) وأحمد، أن كلمات الذكر تكون حول العرش ولها دويّ كدويّ النحل، وتذكّر بصاحبها. رواية ابن ماجه تذكر التسبيح والتهليل والتحميد، وفي لفظ أحمد ذُكر التكبير كذلك؛ فلا نركّب اللفظين في اقتباس واحد. صحّح الألباني رواية ابن ماجه، ومعها يُذكر اختلاف «عن أبيه أو عن أخيه» في الإسناد؛ وتفصيل الحكم موضَّح في سجل المصادر. الحديث في فضل الذكر، ولا يلزم أن نتخيّل كيفيته الغيبية بما لم يثبت.",
+        "replace_old_span": "وتفصيل الحكم موضَّح في سجل المصادر.",
+        "replace_new_span": "وهذا الاختلاف يؤخذ في الحسبان عند النظر في الإسناد.",
+        "reason": "إحالة إلى سجل إنتاج إداري تقطع استرسال شرح فضل الذكر، رغم أن السياق ذكر سند الحديث والفرق بين رواية ابن ماجه وأحمد أصلًا. البديل يذكر أهمية اختلاف الإسناد للقارئ دون إحالته إلى ملف داخلي.",
+        "meaning_and_evidence_preservation": "الإبقاء على نسبة حديث النعمان إلى ابن ماجه (٣٨٠٩) وأحمد، وحكم الألباني على رواية ابن ماجه، وعدم تركيب لفظ التسبيح والتهليل والتحميد والتكبير من طريقين، وذكر اختلاف «عن أبيه أو عن أخيه» كما هو، مع عدم وصف كيفيات الغيب بما لم يثبت. الآية ٣٥:١٠ وجميع المقتطفات والضبط لا تُمس.",
+        "current_reader_unchanged": true,
+        "new_proposed_full_line": "وفي حديث النعمان بن بشير، الذي رواه ابن ماجه (٣٨٠٩) وأحمد، أن كلمات الذكر تكون حول العرش ولها دويّ كدويّ النحل، وتذكّر بصاحبها. رواية ابن ماجه تذكر التسبيح والتهليل والتحميد، وفي لفظ أحمد ذُكر التكبير كذلك؛ فلا نركّب اللفظين في اقتباس واحد. صحّح الألباني رواية ابن ماجه، ومعها يُذكر اختلاف «عن أبيه أو عن أخيه» في الإسناد؛ وهذا الاختلاف يؤخذ في الحسبان عند النظر في الإسناد. الحديث في فضل الذكر، ولا يلزم أن نتخيّل كيفيته الغيبية بما لم يثبت."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          35
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D436-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        436
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D436-01",
+        "page": 436,
+        "line": 60,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          35
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٦](p0436-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٤، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          35
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D437-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        437
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D437-01",
+        "page": 437,
+        "line": 74,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          35
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٧](p0437-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٤، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          35
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B22-D438-01",
+      "batch": "B22",
+      "category": "عرض فقط",
+      "pages": [
+        438
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
+      "details": {
+        "id": "B22-D438-01",
+        "page": 438,
+        "line": 66,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          35
+        ],
+        "old_exact": "[سجل مصادر الصفحة ٤٣٨](p0438-sources-v1.md) · مسودة الكاتب — الدفعة ٠٤٤، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "reason": "تذييل محفوظ تاريخيًا يتضمن رابط سجل الكاتب وحالة «مسودة الكاتب — الدفعة ... قيد التحقيق المستقل، غير معتمدة للنشر»؛ هذا لا يعني أن التطبيق الحالي يعرضه، وليس عيبًا في تفسير الآيات.",
+        "display_only_proposal": "إذا ظهر التذييل فعلًا في واجهة القارئ فقط: اعرض حالة المسودة ورابط السجل في طبقة بيانات التحرير أو التنقل، لا داخل شرح الآيات. أبق عنوان الصفحة ونطاق السورة وآياتها والعناوين الموضوعية النافعة؛ لا تغيير للنص التاريخي أو رابط مصدره.",
+        "meaning_and_evidence_preservation": "لا مسّ للنص القرآني أو الحديث أو المقتطف أو النقل أو وقف أو ربع أو بسملة أو رقم، ولا تطبيع للأرقام الشرقية/الغربية التي في النص القديم.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          35
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -32131,8 +32829,10 @@
       "final_report": "pages/p0419/final-check.md",
       "verification": "pages/p0419/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D419-01"
+      ]
     },
     "420": {
       "page": 420,
@@ -32149,8 +32849,10 @@
       "final_report": "pages/p0420/final-check.md",
       "verification": "pages/p0420/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D420-01"
+      ]
     },
     "421": {
       "page": 421,
@@ -32167,8 +32869,10 @@
       "final_report": "pages/p0421/final-check-v2.md",
       "verification": "pages/p0421/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D421-01"
+      ]
     },
     "422": {
       "page": 422,
@@ -32185,8 +32889,10 @@
       "final_report": "pages/p0422/final-check.md",
       "verification": "pages/p0422/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D422-01"
+      ]
     },
     "423": {
       "page": 423,
@@ -32203,8 +32909,10 @@
       "final_report": "pages/p0423/final-check.md",
       "verification": "pages/p0423/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D423-01"
+      ]
     },
     "424": {
       "page": 424,
@@ -32221,8 +32929,10 @@
       "final_report": "pages/p0424/final-check.md",
       "verification": "pages/p0424/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D424-01"
+      ]
     },
     "425": {
       "page": 425,
@@ -32239,8 +32949,10 @@
       "final_report": "pages/p0425/final-check-v2.md",
       "verification": "pages/p0425/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D425-01"
+      ]
     },
     "426": {
       "page": 426,
@@ -32257,8 +32969,10 @@
       "final_report": "pages/p0426/final-check-v2.md",
       "verification": "pages/p0426/verification-v4.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D426-01"
+      ]
     },
     "427": {
       "page": 427,
@@ -32275,8 +32989,10 @@
       "final_report": "pages/p0427/final-check-v2.md",
       "verification": "pages/p0427/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D427-01"
+      ]
     },
     "428": {
       "page": 428,
@@ -32293,9 +33009,10 @@
       "final_report": "pages/p0428/final-check.md",
       "verification": "pages/p0428/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A18-P0428"
+        "A18-P0428",
+        "B22-D428-01"
       ]
     },
     "429": {
@@ -32313,8 +33030,10 @@
       "final_report": "pages/p0429/final-check.md",
       "verification": "pages/p0429/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D429-01"
+      ]
     },
     "430": {
       "page": 430,
@@ -32331,8 +33050,10 @@
       "final_report": "pages/p0430/final-check.md",
       "verification": "pages/p0430/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D430-01"
+      ]
     },
     "431": {
       "page": 431,
@@ -32349,8 +33070,10 @@
       "final_report": "pages/p0431/final-check.md",
       "verification": "pages/p0431/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D431-01"
+      ]
     },
     "432": {
       "page": 432,
@@ -32367,8 +33090,10 @@
       "final_report": "pages/p0432/final-check.md",
       "verification": "pages/p0432/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D432-01"
+      ]
     },
     "433": {
       "page": 433,
@@ -32385,9 +33110,10 @@
       "final_report": "pages/p0433/final-check.md",
       "verification": "pages/p0433/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A18-P0433"
+        "A18-P0433",
+        "B22-D433-01"
       ]
     },
     "434": {
@@ -32411,8 +33137,10 @@
       "final_report": "pages/p0434/final-check.md",
       "verification": "pages/p0434/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D434-01"
+      ]
     },
     "435": {
       "page": 435,
@@ -32429,8 +33157,11 @@
       "final_report": "pages/p0435/final-check.md",
       "verification": "pages/p0435/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D435-01",
+        "B22-N435-054-01"
+      ]
     },
     "436": {
       "page": 436,
@@ -32447,8 +33178,10 @@
       "final_report": "pages/p0436/final-check.md",
       "verification": "pages/p0436/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D436-01"
+      ]
     },
     "437": {
       "page": 437,
@@ -32465,8 +33198,10 @@
       "final_report": "pages/p0437/final-check.md",
       "verification": "pages/p0437/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D437-01"
+      ]
     },
     "438": {
       "page": 438,
@@ -32483,8 +33218,10 @@
       "final_report": "pages/p0438/final-check-v2.md",
       "verification": "pages/p0438/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B22-D438-01"
+      ]
     },
     "439": {
       "page": 439,
@@ -33879,6 +34616,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A20 / B21",
+  "latest_batch": "A20 / B22",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
