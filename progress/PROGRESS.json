@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T17:35:51.841Z",
+  "updated_at": "2026-12-28T17:41:04.429Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10554,9 +10554,33 @@
       "display_only_flags": 2
     },
     "auditor": {
-      "stage": "calibration_complete_pending_high_effort_check",
+      "stage": "A01_complete",
       "covered_pages": [
+        1,
+        2,
+        3,
+        4,
         5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
         83,
         87,
         531,
@@ -10568,16 +10592,24 @@
         603,
         604
       ],
-      "coverage": 11,
-      "keep": 9,
-      "flagged_pages": 2,
+      "coverage": 35,
+      "keep": 31,
+      "flagged_pages": 4,
       "calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md",
       "fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures-v2.json",
       "metrics": "style-audit/A00/mushaf-style-audit-A00-metrics.csv",
       "historical_calibration_file": "style-audit/A00/mushaf-style-audit-A00-preflight.md",
       "historical_fixtures": "style-audit/A00/mushaf-style-audit-A00-fixtures.json",
-      "writer_words": 17746,
-      "protected_spans_exact_verified_by_management": true
+      "writer_words": 36103,
+      "protected_spans_exact_verified_by_management": true,
+      "latest_batch": "A01",
+      "last_batch_files": [
+        "style-audit/A01/mushaf-style-audit-A01-report.md",
+        "style-audit/A01/mushaf-style-audit-A01-data.json"
+      ],
+      "next_page": 26,
+      "A01_protected_spans_verified": 325,
+      "A01_writer_segments_verified": 515
     }
   }
 }
