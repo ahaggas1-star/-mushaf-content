@@ -2,11 +2,11 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "8478f7a62591e7c019286c48673e9f8c22db35e3",
+  "source_archive_commit": "0ed981723453416569510a3249cdf40e6c71c50b",
   "coverage": {
-    "auditor": 160,
+    "auditor": 185,
     "editor": 202,
-    "both": 156,
+    "both": 181,
     "any": 206,
     "total": 604
   },
@@ -14,7 +14,7 @@
     "توثيق": 2,
     "عرض فقط": 110,
     "اختياري": 17,
-    "تكرار وإيقاع": 13,
+    "تكرار وإيقاع": 18,
     "نثر": 21
   },
   "items": [
@@ -2276,6 +2276,31 @@
       }
     },
     {
+      "id": "A07-P0158",
+      "batch": "A07",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        158
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
+      "details": {
+        "report_lines": [
+          75,
+          75
+        ],
+        "verbatim_report": "- **Flag ص158، س70 وس88:** شرح علامة الربع ووصل هود بالصفحة التالية يتضمنان داخل متن القارئ لفظ «طبقة المصحف» وعبارة «هذه المسودة». تبقى الآية والعلامة والتفسير والتتابع التاريخي كما هي؛ ملاحظة على تسرب لغة إدارة النص لا خطأ في الدليل.",
+        "decision": "Flag",
+        "reason": "ص70 يشرح علامة الربع بمصطلح إنتاجي «طبقة المصحف»، وص88 يخاطب إدارة «هذه المسودة»؛ صلة هود بقومه والمعلومة عن الوقف نافعتان، لكن اللغة الإجرائية تتخلل شرح القارئ. مراجعة تحريرية بشرية بلا تغيير آلي.",
+        "witness_lines": [
+          70,
+          88
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B08-D158-002",
       "batch": "B08",
       "category": "عرض فقط",
@@ -2434,6 +2459,32 @@
       }
     },
     {
+      "id": "A07-P0162",
+      "batch": "A07",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        162
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
+      "details": {
+        "report_lines": [
+          76,
+          76
+        ],
+        "verbatim_report": "- **Flag ص162، س88:** «هنا ينتهي نطاق ص162» و«ما نأخذ نصها ولا نستبق شرحها» صيغ حدود تحريرية في نثر القارئ؛ عبرت كقالب إلى ص173 من دون أن تكون آيات أو أدلة. يظل ملخص الابتلاء مفيدًا ويُحفظ.",
+        "decision": "Flag",
+        "reason": "ص88 ترد صيغة إنتاجية «هنا ينتهي نطاق ص162» ثم «ما نأخذ نصها ولا نستبق شرحها»؛ شرح ابتلاء قوم شعيب والمراجع إلى هود والشعراء باقٍ كما هو، والمراجعة للغة الحدود داخل متن القارئ.",
+        "witness_lines": [
+          46,
+          62,
+          88
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B09-D162-092",
       "batch": "B09",
       "category": "عرض فقط",
@@ -2523,6 +2574,32 @@
         "old_line_sha256": "1aff4915d14a1a09bf660f2087c5316dbeea07a800512bd53db6bc920d38e6b5",
         "reader_only_proposal": true,
         "applied": false
+      }
+    },
+    {
+      "id": "A07-P0167",
+      "batch": "A07",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        167
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
+      "details": {
+        "report_lines": [
+          77,
+          77
+        ],
+        "verbatim_report": "- **Flag ص167، س77:** «لا نستبق تفاصيل تلك الأحداث في متن هذه الصفحة» لغة تخص تقسيم العمل لا تفسير التكليم والرؤية؛ تُراجع صياغتها بشريًا دون أي مساس بالمعنى الشرعي.",
+        "decision": "Flag",
+        "reason": "س77 «لا نستبق تفاصيل تلك الأحداث في متن هذه الصفحة» عبارة مخاطبة لسير الإنتاج داخل نهاية شرح موسى؛ لا تمس أدلة تكليم الله والرؤية ولا عَزو تفسير الصعق إلى ابن كثير.",
+        "witness_lines": [
+          63,
+          71,
+          77
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -2728,6 +2805,31 @@
       }
     },
     {
+      "id": "A07-P0173",
+      "batch": "A07",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        173
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
+      "details": {
+        "report_lines": [
+          78,
+          78
+        ],
+        "verbatim_report": "- **Flag ص173، س64:** «ينتهي نطاق ص١٧٣» و«وصل من ترتيب الآيات» صيغ عمل تحريري داخل الشرح. الصلة الموضوعية بين الآيتين 7:178 و7:179 ذات فائدة ولا تُحذف؛ يراجع الأسلوب فقط.",
+        "decision": "Flag",
+        "reason": "س64 يقول «هنا ينتهي نطاق ص١٧٣» و«هذا وصل من ترتيب الآيات»، وهو خطاب عن حدود الإنتاج داخل الفقرة التفسيرية. الترابط بين 7:178 و7:179 مفيد ويُحفظ، لكن الإطار الإجرائي يحتاج مراجعة.",
+        "witness_lines": [
+          62,
+          64
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B09-D173-068",
       "batch": "B09",
       "category": "عرض فقط",
@@ -2769,6 +2871,32 @@
         "meaning_and_evidence_impact": "DISPLAY_ONLY مشروط بالواجهة؛ لا تعديل ولا نقل ولا إصلاح مؤثر في نص القارئ أو سجلات الأدلة.",
         "conditional_on_UI_render": true,
         "historical_reader_file_unchanged": true
+      }
+    },
+    {
+      "id": "A07-P0176",
+      "batch": "A07",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        176
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
+      "details": {
+        "report_lines": [
+          79,
+          79
+        ],
+        "verbatim_report": "- **Flag ص176، س80:** «ولا تدخل في هذه الصفحة» عبارة من حدود الإنتاج داخل خاتمة السورة؛ تبقى معلومة انتقال الأعراف إلى الأنفال، والبسملة المستقلة والسجدة ونقول الخلاف الفقهي في السجود كما وثّقها الكاتب.",
+        "decision": "Flag",
+        "reason": "س80 عبارة «ولا تدخل في هذه الصفحة» تتعلق بحدّ الصفحة التالي وتتخلل خلاصة الأعراف. يُحفظ الشرح الصحيح لسجدة التلاوة في س76 ووصل الأعراف بالأنفال؛ الملاحظة على لغة تحديد النطاق لا الفائدة.",
+        "witness_lines": [
+          76,
+          78,
+          80
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -6310,7 +6438,7 @@
       "reader_git_blob": "66eb4d357065f7c4a87c5b477a99fdb7eda07255",
       "final_report": "pages/p0153/final-check-v2.md",
       "verification": "pages/p0153/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B08-D153-072"
@@ -6328,7 +6456,7 @@
       "reader_git_blob": "3091649db7092bca316fe4496afe020a5e10e949",
       "final_report": "pages/p0154/final-check-v2.md",
       "verification": "pages/p0154/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B08-D154-066"
@@ -6346,7 +6474,7 @@
       "reader_git_blob": "98d0daad2dfafdd05d7a61deb046fdad181b04fe",
       "final_report": "pages/p0155/final-check.md",
       "verification": "pages/p0155/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -6362,7 +6490,7 @@
       "reader_git_blob": "9edb0ea6f3456b61989d137a7df133fd166c5388",
       "final_report": "pages/p0156/final-check.md",
       "verification": "pages/p0156/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -6378,7 +6506,7 @@
       "reader_git_blob": "2594149abad953441da4b43e7ad59d3a7f07db48",
       "final_report": "pages/p0157/final-check.md",
       "verification": "pages/p0157/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B08-D157-002"
@@ -6396,10 +6524,11 @@
       "reader_git_blob": "913fbdbb528a765e16029394ea8cd5d0bf5847db",
       "final_report": "pages/p0158/final-check.md",
       "verification": "pages/p0158/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B08-D158-002"
+        "B08-D158-002",
+        "A07-P0158"
       ]
     },
     "159": {
@@ -6414,7 +6543,7 @@
       "reader_git_blob": "f18f678329874f74af512cd27c457223197238eb",
       "final_report": "pages/p0159/final-check.md",
       "verification": "pages/p0159/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-N159-022-01",
@@ -6434,7 +6563,7 @@
       "reader_git_blob": "30b83144b2217292aeb045e2e4f579776eed29e3",
       "final_report": "pages/p0160/final-check.md",
       "verification": "pages/p0160/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D160-002",
@@ -6453,7 +6582,7 @@
       "reader_git_blob": "f2def8bb52289625508875d1412931faf0478270",
       "final_report": "pages/p0161/final-check.md",
       "verification": "pages/p0161/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D161-076"
@@ -6471,10 +6600,11 @@
       "reader_git_blob": "74a3f601e1e1f284b02ec54c06f0dae0963dacaa",
       "final_report": "pages/p0162/final-check.md",
       "verification": "pages/p0162/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B09-D162-092"
+        "B09-D162-092",
+        "A07-P0162"
       ]
     },
     "163": {
@@ -6489,7 +6619,7 @@
       "reader_git_blob": "c8b4c7ac70b134dd1209e5df0b9e506d1d7c53c4",
       "final_report": "pages/p0163/final-check.md",
       "verification": "pages/p0163/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D163-077"
@@ -6507,7 +6637,7 @@
       "reader_git_blob": "c8ed957ae5d1fde92cb2dc6199e8a606fdb9eb7b",
       "final_report": "pages/p0164/final-check.md",
       "verification": "pages/p0164/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-N164-075-01",
@@ -6526,7 +6656,7 @@
       "reader_git_blob": "81e0f6f4d62a581774105dfc365d06ae9a1fd3a8",
       "final_report": "pages/p0165/final-check.md",
       "verification": "pages/p0165/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -6542,7 +6672,7 @@
       "reader_git_blob": "b33ec92194c19960cfe886a820e6da6e501802c2",
       "final_report": "pages/p0166/final-check.md",
       "verification": "pages/p0166/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -6558,11 +6688,12 @@
       "reader_git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
       "final_report": "pages/p0167/final-check.md",
       "verification": "pages/p0167/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-N167-017-01",
-        "B09-D167-003"
+        "B09-D167-003",
+        "A07-P0167"
       ]
     },
     "168": {
@@ -6577,7 +6708,7 @@
       "reader_git_blob": "5e0042c06be74d2d6a62a2f936bbfaf2b04d322d",
       "final_report": "pages/p0168/final-check.md",
       "verification": "pages/p0168/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D168-003"
@@ -6595,7 +6726,7 @@
       "reader_git_blob": "921164ac691791975ff1b4dd0205c8fcc09e15b1",
       "final_report": "pages/p0169/final-check.md",
       "verification": "pages/p0169/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D169-002",
@@ -6614,7 +6745,7 @@
       "reader_git_blob": "bf2fb05cea806e1a1cdd1a5516d694e734ed5585",
       "final_report": "pages/p0170/final-check.md",
       "verification": "pages/p0170/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D170-002",
@@ -6633,7 +6764,7 @@
       "reader_git_blob": "658444862b299c05d2efffa8534b549e9c9d771e",
       "final_report": "pages/p0171/final-check.md",
       "verification": "pages/p0171/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D171-064"
@@ -6651,7 +6782,7 @@
       "reader_git_blob": "7e6fbd1d05a7552bce1ab31dbe12daab04bf91a7",
       "final_report": "pages/p0172/final-check.md",
       "verification": "pages/p0172/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D172-086"
@@ -6669,10 +6800,11 @@
       "reader_git_blob": "c1dbe905cf5239bf4e224f2e3190c60ea2cb5563",
       "final_report": "pages/p0173/final-check.md",
       "verification": "pages/p0173/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B09-D173-068"
+        "B09-D173-068",
+        "A07-P0173"
       ]
     },
     "174": {
@@ -6687,7 +6819,7 @@
       "reader_git_blob": "2953a9bb416098ee46e17984e8b8baf6aea812d2",
       "final_report": "pages/p0174/final-check.md",
       "verification": "pages/p0174/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D174-078"
@@ -6705,7 +6837,7 @@
       "reader_git_blob": "a875d247a712665be563877841a79c9c3e10990d",
       "final_report": "pages/p0175/final-check.md",
       "verification": "pages/p0175/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -6721,10 +6853,11 @@
       "reader_git_blob": "ea1509762f45f0742320d6b8888992e880967453",
       "final_report": "pages/p0176/final-check.md",
       "verification": "pages/p0176/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B09-N176-070-01"
+        "B09-N176-070-01",
+        "A07-P0176"
       ]
     },
     "177": {
@@ -6739,7 +6872,7 @@
       "reader_git_blob": "7e40e938a06e7f9db947eaf402ddefe5a774b376",
       "final_report": "pages/p0177/final-check.md",
       "verification": "pages/p0177/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B09-D177-002"
@@ -7293,5 +7426,6 @@
       ]
     }
   },
-  "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر."
+  "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
+  "latest_batch": "A07/B10"
 }
