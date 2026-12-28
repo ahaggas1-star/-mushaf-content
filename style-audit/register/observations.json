@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "729ab43473c132cd39e8787d30190c55685bb77a",
+  "source_archive_commit": "03d5aab0894bc15d8d275ff7bf2b3d65712c931a",
   "coverage": {
-    "auditor": 210,
+    "auditor": 235,
     "editor": 222,
-    "both": 206,
-    "any": 226,
+    "both": 222,
+    "any": 235,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 138,
     "اختياري": 18,
-    "تكرار وإيقاع": 25,
+    "تكرار وإيقاع": 36,
     "نثر": 25
   },
   "items": [
@@ -4259,6 +4259,44 @@
       }
     },
     {
+      "id": "A09-P0208",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        208
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          139,
+          139
+        ],
+        "verbatim_report": "- **ص208 — Flag، س68:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          68
+        ],
+        "flag_evidence": [
+          {
+            "page": 208,
+            "line": 68,
+            "type": "إجرائي: استباق الآيات",
+            "literal_quote": "نقرأها في الصفحة التالية دون استباق آياتها هنا",
+            "reader_line_context": "وهكذا افتُتحت يونس بالقرآن الذي جاء به رسول من البشر، ثم بالخالق الذي يملك التدبير والبعث، ثم بدلائل يراها الناس في الشمس والقمر والليل والنهار. وبعد هذه الآيات تأتي أوصاف مَن لا يرجو لقاء الله ويرضى بالحياة الدنيا؛ نقرأها في الصفحة التالية دون استباق آياتها هنا.",
+            "reason": "صلة الافتتاح بوصف الغافلين من يونس نافعة، أما عبارة عدم استباق الآيات فهي وصف لحد الإنتاج.",
+            "source": "pages/p0208/reviewed-v2.md",
+            "start_byte0": 15077,
+            "end_byte0": 15162,
+            "sha256": "ed07574962ab34a8ae7aa1d5b6099a77eea8b74a332d4fe7245dc814d2482075"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B11-D208-006",
       "batch": "B11",
       "category": "عرض فقط",
@@ -4306,6 +4344,44 @@
         "conditional_on_UI_render": true,
         "current_UI_render_verified": false,
         "historical_reader_file_unchanged": true
+      }
+    },
+    {
+      "id": "A09-P0211",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        211
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          142,
+          142
+        ],
+        "verbatim_report": "- **ص211 — Flag، س68:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          68
+        ],
+        "flag_evidence": [
+          {
+            "page": 211,
+            "line": 68,
+            "type": "إجرائي: إدراج الآية",
+            "literal_quote": "نترك نص الآية التالية لصفحتها",
+            "reader_line_context": "بعد هذا كله، الصفحة التالية ما راح تبدأ بوصف جديد للدنيا؛ بل ستبدأ بالثواب لمن أحسن. وستجد فيها كلمة تفتح بابًا عظيمًا من نعيم الآخرة: «وزيادة». نترك نص الآية التالية لصفحتها.",
+            "reason": "الإشارة إلى زيادة النعيم في يونس 10:26 تمهيد تفسيري، لكن منع نقل الآية وصف لإجراء الصفحة.",
+            "source": "pages/p0211/reviewed-v2.md",
+            "start_byte0": 18784,
+            "end_byte0": 18838,
+            "sha256": "e1d54debe5a9d51f0857bc8ceb41ed7fd7db8e6cc5027bc2068747141c3daf0d"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -4384,6 +4460,57 @@
         "applied": false,
         "new_proposed_full_line": "وبعد القصة جاء نداء أوسع: ﴿إِنَّمَا بَغْيُكُمْ عَلَىٰٓ أَنفُسِكُم﴾. لا يعني أن الظالم لا يؤذي غيره؛ قد تذهب حقوق أشخاص ويتألمون فعلًا من عدوانه. المعنى أن وبال هذا العدوان وعاقبته يرجعان على صاحبه في النهاية، وأنه لا يُفلت من حساب الله. وفي سنن أبي داود (4902)، عن أبي بكرة رضي الله عنه، حديث مرفوع في تعجيل عقوبة البغي وقطيعة الرحم، وصححه الألباني؛ فالحديث شاهد مستقل على خطر العدوان، وليس وعدًا بأننا سنرى عقوبة كل ظالم فورًا.",
         "old_line_sha256": "ab011df459dd19e25a7c0adc2546ca95e1ff7f3835074af5019add6f22dc2bde"
+      }
+    },
+    {
+      "id": "A09-P0212",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        212
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          143,
+          143
+        ],
+        "verbatim_report": "- **ص212 — Flag، س48, 78:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          48,
+          78
+        ],
+        "flag_evidence": [
+          {
+            "page": 212,
+            "line": 48,
+            "type": "إجرائي: مصطلحات استيراد القراءات",
+            "literal_quote": "لم نستوردها هنا",
+            "reader_line_context": "تقول الآية ﴿هُنَالِكَ تَبْلُوا۟ كُلُّ نَفْسٍۢ مَّآ أَسْلَفَتْ﴾. «تبلو» هنا بمعنى تختبر النفس وتعرف ما سبق لها من عمل، كما قال ابن كثير، وفسّر السعدي ذلك بأنها تتفقد أعمالها وتتبع جزاءها. يومها تنكشف قيمة ما قدمه الإنسان، حتى العمل الذي ظن الناس أنه صغير. وفي كتب التفسير من ذكر أوجه قراءة أخرى، لكن الآية المكتوبة أمامنا هي النص المتصل الذي نلتزمه؛ لا ننقل إلى القرآن لفظًا من طبقة أو قراءة لم نستوردها هنا.",
+            "reason": "تمييز القراءة المنقولة عن الرسم العثماني واجب الحفظ؛ الملاحظة فقط على مصطلح تقني «استوردها» في خطاب القارئ.",
+            "source": "pages/p0212/reviewed-v2.md",
+            "start_byte0": 11787,
+            "end_byte0": 11815,
+            "sha256": "a4e264942870d953be2a257b410d08f04ed4889702d7fe505dcf710c82da4df4"
+          },
+          {
+            "page": 212,
+            "line": 78,
+            "type": "إجرائي: منع إدراج آية",
+            "literal_quote": "ولا ندخل نصها هنا",
+            "reader_line_context": "والسؤال التالي في السورة سيرجع إلى المعنى نفسه من جهة أخرى: هل يقدر ما تعبدون من دون الله على أن يبدأ الخلق ثم يعيده؟ هذا سؤال الآية 10:34 في ص213، ولا ندخل نصها هنا.",
+            "reason": "المسألة المتصلة ببدء الخلق وإعادته مفيدة، لكن الجملة الأخيرة إرشاد تحرير حدود ص213.",
+            "source": "pages/p0212/reviewed-v2.md",
+            "start_byte0": 19259,
+            "end_byte0": 19290,
+            "sha256": "565d962fb50579cbd7f5ac1280dd15a78f05a9570e3e1b8685af24411cd972f9"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -4512,6 +4639,44 @@
         "conditional_on_UI_render": true,
         "current_UI_render_verified": false,
         "historical_reader_file_unchanged": true
+      }
+    },
+    {
+      "id": "A09-P0214",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        214
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          145,
+          145
+        ],
+        "verbatim_report": "- **ص214 — Flag، س68:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          68
+        ],
+        "flag_evidence": [
+          {
+            "page": 214,
+            "line": 68,
+            "type": "إجرائي: حدود الآية التالية",
+            "literal_quote": "ونتركها لصفحتها",
+            "reader_line_context": "وفي صدر الآية علامة الربع `۞` كما هي في العرض العثماني المتصل، داخل قوسي الآية وقبل أول لفظ منها، وليست كلمة ولا علامة وقف. أما المعنى الأخير فهو أن الله الذي بدأ الخلق لا يعجز عن إعادته، ولن يعجزه الناس بالهرب من قضائه. وقفت الآيات هنا عند ٥٣؛ والآية التالية تذكر الحسرة يوم يرون العذاب، ونتركها لصفحتها، مع بقاء مجال التوبة والعمل ما دام الإنسان في زمن التكليف.",
+            "reason": "التنبيه إلى علامة الربع وعاقبة البعث مهم، لكن هذه العبارة تعلّم القارئ إجراء فصل المتن بين الصفحات.",
+            "source": "pages/p0214/reviewed-v2.md",
+            "start_byte0": 14199,
+            "end_byte0": 14228,
+            "sha256": "20019e2a7a3477e402fc15d461d08b0c0d44a43d9f2f0b402e88dff057f4598c"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -4669,6 +4834,44 @@
       }
     },
     {
+      "id": "A09-P0218",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        218
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          149,
+          149
+        ],
+        "verbatim_report": "- **ص218 — Flag، س75:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          75
+        ],
+        "flag_evidence": [
+          {
+            "page": 218,
+            "line": 75,
+            "type": "إجرائي: حالة مسودة",
+            "literal_quote": "ولا نستبق الآيات التالية بنصوص لم تُدرج في هذه المسودة",
+            "reader_line_context": "وتقف الصفحة عند دعاء موسى. وفي الصفحة التالية يأتي الجواب الإلهي له ولهارون، ويظهر معنى أن هارون أمّن على دعاء أخيه كما نقل السعدي. فحتى عند ربط الصفحتين نحفظ حدّهما: الآية 88 هي آخر آية مرقمة هنا، ولا نستبق الآيات التالية بنصوص لم تُدرج في هذه المسودة.",
+            "reason": "ذكر جواب دعاء موسى في الصفحة التالية وصلة صحيحة، أما عبارة «هذه المسودة» فتخرج عن متن القارئ.",
+            "source": "pages/p0218/reviewed-v2.md",
+            "start_byte0": 15974,
+            "end_byte0": 16073,
+            "sha256": "2be00b234fde106e10352371f40c2685aead4404dd4d6623c1a5d4647526f626"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
       "id": "B11-D218-003",
       "batch": "B11",
       "category": "عرض فقط",
@@ -4744,6 +4947,278 @@
         "applied": false,
         "new_proposed_full_line": "وتقف الصفحة عند دعاء موسى. وفي الصفحة التالية يأتي الجواب الإلهي له ولهارون، ويظهر معنى أن هارون أمّن على دعاء أخيه كما نقل السعدي. فحتى عند ربط الصفحتين نحفظ حدّهما: الآية 88 هي آخر آية مرقمة هنا، ونترك تفصيل الآيات التالية لصفحتها.",
         "old_line_sha256": "7ba6771273c5d27bbcd4f0aaf205565bd67d94ec0ce98e5be4eefcf57a905818"
+      }
+    },
+    {
+      "id": "A09-P0220",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        220
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          151,
+          151
+        ],
+        "verbatim_report": "- **ص220 — Flag، س70:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          70
+        ],
+        "flag_evidence": [
+          {
+            "page": 220,
+            "line": 70,
+            "type": "إجرائي: عدم إضافة الآية",
+            "literal_quote": "ما نضيفها هنا ولا نخلط حدّها بختام هذه الصفحة",
+            "reader_line_context": "والآية التالية في يونس ستؤكد أن دفع الضر وجلب الخير كله بيد الله، لكنها بداية الصفحة القادمة؛ ما نضيفها هنا ولا نخلط حدّها بختام هذه الصفحة.",
+            "reason": "معنى كشف الضر وجلب الخير تمهيد صحيح ليونس 10:107، ولكن العبارة تصف سياسة إدراج النص.",
+            "source": "pages/p0220/reviewed-v2.md",
+            "start_byte0": 15381,
+            "end_byte0": 15463,
+            "sha256": "77c7625ec71a4ceb5ef48547fa32406eef75a3fa30a939dc5a53954d9ff7a5d8"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
+      "id": "A09-P0221",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        221
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          152,
+          152
+        ],
+        "verbatim_report": "- **ص221 — Flag، س77, 81:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          77,
+          81
+        ],
+        "flag_evidence": [
+          {
+            "page": 221,
+            "line": 77,
+            "type": "إجرائي: الاستيراد الرقمي للمتن",
+            "literal_quote": "المعتمد في المتن هو العرض العثماني المتصل الذي استُورد",
+            "reader_line_context": "وفي صحيح البخاري (٤٦٨١) خبر عن ابن عباس رضي الله عنهما في أناس كانوا يستحيون عند قضاء الحاجة أو معاشرة زوجاتهم أن ينكشفوا والسماء فوقهم؛ فذُكرت الآية في هذا السياق. ويذكر الحديث لفظًا في قراءة ابن عباس لا نُنقله إلى نص الآية المرقم هنا، لأن المعتمد في المتن هو العرض العثماني المتصل الذي استُورد. الخبر موقوف على ابن عباس في تفسير الآية، جاء بإسناد صحيح في البخاري، وليس حديثًا يصف فيه النبي ﷺ أولئك الناس بلفظه.",
+            "reason": "تمييز أثر ابن عباس الموقوف ولفظ القراءة عن الآية الحاكمة مهم ولا يُمس؛ صيغة الاستيراد التقني فقط هي محل المراجعة.",
+            "source": "pages/p0221/reviewed-v2.md",
+            "start_byte0": 17548,
+            "end_byte0": 17648,
+            "sha256": "33d9bda84ebca1fff71e366ef26295ecfcef25cd7ac2cf48b094dd0234b23b57"
+          },
+          {
+            "page": 221,
+            "line": 81,
+            "type": "إجرائي: نقل الآية",
+            "literal_quote": "نترك نص الآية التالية لصفحتها",
+            "reader_line_context": "ثم يختم ﴿إِنَّهُۥ عَلِيمٌۢ بِذَاتِ ٱلصُّدُورِ﴾. الله يعلم حتى الإرادات والخواطر اللي ما نطق بها الإنسان. ومعرفة الله لها لا تعني أننا نملك الحكم على نيات غيرنا، ولا أن كل خاطر عابر يأثم به صاحبه؛ أحكام المسؤولية لها أدلتها وتفصيلها. فالمعنى اللي يبقى معك هو صدق مراقبة الله في الخفاء، وأمانتك فيما لا يشاهده الناس. وفي الصفحة التالية ستتسع صورة علم الله من أسرار الصدور إلى أرزاق الدواب وأماكنها؛ نترك نص الآية التالية لصفحتها.",
+            "reason": "الانتقال من علم الصدور إلى علم الله بأرزاق الدواب مفهوم، لكن منع إدراج نصها إشارة لإدارة الإنتاج.",
+            "source": "pages/p0221/reviewed-v2.md",
+            "start_byte0": 19272,
+            "end_byte0": 19326,
+            "sha256": "e1d54debe5a9d51f0857bc8ceb41ed7fd7db8e6cc5027bc2068747141c3daf0d"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval",
+        "affected_surah": {
+          "number": 11,
+          "name": "هود",
+          "note": "السطران 77 و81 في سياق هود بعد افتتاحها؛ إحالة صفحة مشتركة تحت يونس لا تعني ملاحظة على نثر يونس."
+        }
+      }
+    },
+    {
+      "id": "A09-P0222",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        222
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          153,
+          153
+        ],
+        "verbatim_report": "- **ص222 — Flag، س72, 74:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          72,
+          74
+        ],
+        "flag_evidence": [
+          {
+            "page": 222,
+            "line": 72,
+            "type": "إجرائي: طبقة الاقتباس",
+            "literal_quote": "اللفظ هناك اقتباس تحريري للتذكير بالمعنى، وليس نقلًا عثمانيًا داخل هذه الصفحة",
+            "reader_line_context": "والختام ﴿إِنَّمَآ أَنتَ نَذِيرٌۭ﴾، ثم ﴿وَٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ وَكِيلٌ﴾. النبي ﷺ يبلّغ ويحذر، والله يحفظ الأعمال ويتولى الجزاء. وتذكّر آخر يونس في الصفحة الماضية حين جاء: «وما أنا عليكم بوكيل». اللفظ هناك اقتباس تحريري للتذكير بالمعنى، وليس نقلًا عثمانيًا داخل هذه الصفحة. فالمسؤولية عند كل إنسان أن يسمع ويتبع الحق، والمرجع إلى الله، دون أن يملك داعية هداية القلوب أو حساب الناس.",
+            "reason": "تمييز المقتطف عن الرسم العثماني مهم، لكن مصطلح «اقتباس تحريري» و«داخل هذه الصفحة» يخرجان عن أسلوب شرح القارئ.",
+            "source": "pages/p0222/reviewed-v2.md",
+            "start_byte0": 17566,
+            "end_byte0": 17709,
+            "sha256": "982fc5a38fd89a2fecb9a0c3ca59ec3b2d3369cec99b59a3d9e9c3da4b63135a"
+          },
+          {
+            "page": 222,
+            "line": 74,
+            "type": "إجرائي: حدود الصفحة",
+            "literal_quote": "لكن نصها في ص٢٢٣، لذلك نقف هنا عند نهاية الآية الثانية عشرة",
+            "reader_line_context": "وإذا واجهك اعتراض على حق تعرف دليله، فالمعنى الذي يقربه لك هذا الموضع هو أن تظل أمينًا في بيان ما تعرفه، وتقرّ بما لا تعرفه، ولا تجعل السخرية سببًا لتبديل الكلام. هذه فائدة تربوية من الكاتب، لا قياس لحال أحد على مقام النبي ﷺ. والآية التالية ستبدأ باتهام آخر للقرآن، لكن نصها في ص٢٢٣، لذلك نقف هنا عند نهاية الآية الثانية عشرة.",
+            "reason": "رابط التحدي في مطلع الصفحة التالية نافع، أما تعليل الوقف بحد الصفحة فهو تعليمات ترتيب.",
+            "source": "pages/p0222/reviewed-v2.md",
+            "start_byte0": 18388,
+            "end_byte0": 18495,
+            "sha256": "4689db1738b68468f19466a649b02d1ff69e16717aa8fb64efcec83ad5ad068e"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
+      "id": "A09-P0223",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        223
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          154,
+          154
+        ],
+        "verbatim_report": "- **ص223 — Flag، س64:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          64
+        ],
+        "flag_evidence": [
+          {
+            "page": 223,
+            "line": 64,
+            "type": "إجرائي: حد الصفحة",
+            "literal_quote": "ونقف هنا حتى تبقى حدود الآيات واضحة",
+            "reader_line_context": "وهنا ينتهي المقطع عند كفرهم بالآخرة، لكن سياق الجزاء مستمر. سؤال الصفحة التالية بيكون: إذا كان هؤلاء يصدّون ويكذّبون، فهل يستطيعون الإفلات من الله؟ تبدأ ص٢٢٤ بالإجابة، ونقف هنا حتى تبقى حدود الآيات واضحة.",
+            "reason": "سؤال الآية التالية عن إفلات المكذبين من الله وصلة تفسيرية، لكن التعليل الإداري بحدود الصفحات غير لازم لفهمها.",
+            "source": "pages/p0223/reviewed-v2.md",
+            "start_byte0": 15052,
+            "end_byte0": 15116,
+            "sha256": "5fbe8c5a89a918db6d81493e14343d98bbfd1603e8641665165cce2a17e7f846"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
+      "id": "A09-P0224",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        224
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          155,
+          155
+        ],
+        "verbatim_report": "- **ص224 — Flag، س68:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          68
+        ],
+        "flag_evidence": [
+          {
+            "page": 224,
+            "line": 68,
+            "type": "إجرائي: حدود الآية التالية",
+            "literal_quote": "فلا نسبق الكلام ولا ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة",
+            "reader_line_context": "وهنا نقف مع نوح عند نهاية الآية ٢٨. الصفحة التالية تواصل جوابه لقومه وتبيّن أنه لا يطلب منهم مالًا على دعوته؛ فلا نسبق الكلام ولا ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة.",
+            "reason": "تقديم رسالة نوح دون طلب مال مناسب، لكن منع إدخال الآية 29 تعليمات ملف لا تفسير.",
+            "source": "pages/p0224/reviewed-v2.md",
+            "start_byte0": 15415,
+            "end_byte0": 15518,
+            "sha256": "a22eb427378b24798094d13c3f8bc0b0d130c74cc0c581906586468c3c14312c"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      }
+    },
+    {
+      "id": "A09-P0226",
+      "batch": "A09",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        226
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
+      "details": {
+        "report_lines": [
+          157,
+          157
+        ],
+        "verbatim_report": "- **ص226 — Flag، س25, 69:** حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "decision": "Flag",
+        "reason": "حضور لغة ضبط/إدارة النص في الشرح مع بقاء الصلة العلمية؛ مراجعة تحريرية بشرية فقط، بلا إحلال آلي.",
+        "witness_lines": [
+          25,
+          69
+        ],
+        "flag_evidence": [
+          {
+            "page": 226,
+            "line": 25,
+            "type": "إجرائي: استباق الصفحة",
+            "literal_quote": "فلا نسبقه هنا",
+            "reader_line_context": "وأمر الله نوحًا أن يحمل من كل زوجين اثنين، أي ذكرًا وأنثى من الأصناف التي أُمر بحملها، وأن يحمل أهله إلا من سبق عليه القول، ومعهم المؤمنون. الاستثناء له أثر مهم: مجرد القرب من نوح بالنسب ما كان ضمانًا للنجاة ممن استُثني من حكم الوعد. ونعرف من سياق هذه الصفحة أن ابنه لم يستجب للركوب، أما تفصيل خطاب الله لنوح عن أهل بيته فسيأتي في الصفحة التالية، فلا نسبقه هنا.",
+            "reason": "التمييز بين أهل نوح المستثنين ووعد النجاة معنى مهم؛ الملاحظة تتعلق بصيغة حجب التفصيل حسب الصفحة.",
+            "source": "pages/p0226/reviewed-v2.md",
+            "start_byte0": 4426,
+            "end_byte0": 4450,
+            "sha256": "03c85ee3651c6cd7236789402dcd12efb22e30212eb9fcda12d2821f1e6c91d1"
+          },
+          {
+            "page": 226,
+            "line": 69,
+            "type": "إجرائي: عدم إضافة جواب الآية",
+            "literal_quote": "لا نضيف جواب الله الآن",
+            "reader_line_context": "ومن جمال الأدب في الدعاء هنا أن نوحًا ما قال إن الله أخلف وعده؛ أكد بنفسه أن وعد ربه حق، وأن حكمه أحكم الأحكام. وفي الوقت نفسه يظهر أن قلب الأب قد يتألم على ولده حتى وهو نبي كريم. لا نضيف جواب الله الآن، لأن الآية التي تليه في الصفحة القادمة ستوضح حد الوعد ومن يدخل في الأهل المذكورين. هكذا تبقى القصة في ترتيبها الذي أنزله الله.",
+            "reason": "تأخر بيان حقيقة الأهل حتى هود 11:46 وصل تاريخي تفسيري نافع، لكن وصف عدم إضافة الجواب يخص تنظيم ملف العمل.",
+            "source": "pages/p0226/reviewed-v2.md",
+            "start_byte0": 12806,
+            "end_byte0": 12846,
+            "sha256": "ee87f2b76142688fd45142e30aab6d370c80bd5ab5f4ce30b33c154a62fc5517"
+          }
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
       }
     },
     {
@@ -8494,7 +8969,7 @@
       "reader_git_blob": "56e32b144235f84d0b68f118a1d3e191bf2b726b",
       "final_report": "pages/p0203/final-check.md",
       "verification": "pages/p0203/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D203-002",
@@ -8515,7 +8990,7 @@
       "reader_git_blob": "5ed07907ae749fe0ae6fa4b53e29064bff1da8f2",
       "final_report": "pages/p0204/final-check.md",
       "verification": "pages/p0204/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D204-002",
@@ -8536,7 +9011,7 @@
       "reader_git_blob": "7ab0f86b08c65436ffc5cf1df4701dd12d289197",
       "final_report": "pages/p0205/final-check.md",
       "verification": "pages/p0205/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -8554,7 +9029,7 @@
       "reader_git_blob": "724397db2cf613e06a4237f74188960ee844d6a9",
       "final_report": "pages/p0206/final-check.md",
       "verification": "pages/p0206/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -8572,7 +9047,7 @@
       "reader_git_blob": "1e4305bda44b0fdbafa46d0bc45ee687ee2fda8c",
       "final_report": "pages/p0207/final-check.md",
       "verification": "pages/p0207/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D207-002",
@@ -8593,11 +9068,12 @@
       "reader_git_blob": "fbc2a6386f0a8272165ac5c7398f2c509373b434",
       "final_report": "pages/p0208/final-check.md",
       "verification": "pages/p0208/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D208-006",
-        "B11-D208-072"
+        "B11-D208-072",
+        "A09-P0208"
       ]
     },
     "209": {
@@ -8614,7 +9090,7 @@
       "reader_git_blob": "896aaa15b4919930e7c558d48fc724c533ea048b",
       "final_report": "pages/p0209/final-check.md",
       "verification": "pages/p0209/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -8632,7 +9108,7 @@
       "reader_git_blob": "ad6e16b1209f21b21a6c42432dd1eca4a3f20233",
       "final_report": "pages/p0210/final-check.md",
       "verification": "pages/p0210/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -8650,12 +9126,13 @@
       "reader_git_blob": "234e794f2821bd3be8a3e6abce2410b4137b70a4",
       "final_report": "pages/p0211/final-check.md",
       "verification": "pages/p0211/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-N211-038",
         "B11-D211-002",
-        "B11-D211-072"
+        "B11-D211-072",
+        "A09-P0211"
       ]
     },
     "212": {
@@ -8672,12 +9149,13 @@
       "reader_git_blob": "5285f69ba3af7c199f048773f8592151958df926",
       "final_report": "pages/p0212/final-check.md",
       "verification": "pages/p0212/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-N212-048",
         "B11-D212-002",
-        "B11-D212-082"
+        "B11-D212-082",
+        "A09-P0212"
       ]
     },
     "213": {
@@ -8694,7 +9172,7 @@
       "reader_git_blob": "a35d07311ad08e56b98ab466f230ebd823b80248",
       "final_report": "pages/p0213/final-check.md",
       "verification": "pages/p0213/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D213-002",
@@ -8715,12 +9193,13 @@
       "reader_git_blob": "9c91e59c7ab9cc0b6d255e599e4762eb241242bb",
       "final_report": "pages/p0214/final-check.md",
       "verification": "pages/p0214/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D214-002",
         "B11-D214-072",
-        "B11-O214-068-01"
+        "B11-O214-068-01",
+        "A09-P0214"
       ]
     },
     "215": {
@@ -8737,7 +9216,7 @@
       "reader_git_blob": "e238750a9aa63a35eb53ba4967b35c1986541da0",
       "final_report": "pages/p0215/final-check.md",
       "verification": "pages/p0215/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": []
     },
@@ -8755,7 +9234,7 @@
       "reader_git_blob": "08913c2a0c63269430693fb873979fbdcc57e0a7",
       "final_report": "pages/p0216/final-check.md",
       "verification": "pages/p0216/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-N216-038"
@@ -8775,7 +9254,7 @@
       "reader_git_blob": "77154bb38f5c5e869e07c4842e0217b461e733ea",
       "final_report": "pages/p0217/final-check.md",
       "verification": "pages/p0217/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-D217-003",
@@ -8796,13 +9275,194 @@
       "reader_git_blob": "4f0892de170e67def806a12672b576ab473232c4",
       "final_report": "pages/p0218/final-check.md",
       "verification": "pages/p0218/verification-v2.md",
-      "auditor_reviewed": false,
+      "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
         "B11-N218-075",
         "B11-D218-003",
-        "B11-D218-079"
+        "B11-D218-079",
+        "A09-P0218"
       ]
+    },
+    "219": {
+      "page": 219,
+      "surahs": [
+        {
+          "number": 10,
+          "name": "يونس",
+          "first_verse": 89,
+          "last_verse": 97
+        }
+      ],
+      "reader": "pages/p0219/reviewed-v2.md",
+      "reader_git_blob": "12e90d2f1e3a0d13dd4b7e36e91d79d2303b3ae0",
+      "final_report": "pages/p0219/final-check.md",
+      "verification": "pages/p0219/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "220": {
+      "page": 220,
+      "surahs": [
+        {
+          "number": 10,
+          "name": "يونس",
+          "first_verse": 98,
+          "last_verse": 106
+        }
+      ],
+      "reader": "pages/p0220/reviewed-v2.md",
+      "reader_git_blob": "2f3fcf50860a1f4c73b7ae0d6dd0a9e16a01c96c",
+      "final_report": "pages/p0220/final-check.md",
+      "verification": "pages/p0220/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A09-P0220"
+      ]
+    },
+    "221": {
+      "page": 221,
+      "surahs": [
+        {
+          "number": 10,
+          "name": "يونس",
+          "first_verse": 107,
+          "last_verse": 109
+        },
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 1,
+          "last_verse": 5
+        }
+      ],
+      "reader": "pages/p0221/reviewed-v2.md",
+      "reader_git_blob": "73d08ad3504b7e7b9f9e8afb032952d8795da6da",
+      "final_report": "pages/p0221/final-check.md",
+      "verification": "pages/p0221/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A09-P0221"
+      ]
+    },
+    "222": {
+      "page": 222,
+      "surahs": [
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 6,
+          "last_verse": 12
+        }
+      ],
+      "reader": "pages/p0222/reviewed-v2.md",
+      "reader_git_blob": "95f002110f8cc7f7928e4ab3afb22bc214357b86",
+      "final_report": "pages/p0222/final-check.md",
+      "verification": "pages/p0222/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A09-P0222"
+      ]
+    },
+    "223": {
+      "page": 223,
+      "surahs": [
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 13,
+          "last_verse": 19
+        }
+      ],
+      "reader": "pages/p0223/reviewed-v2.md",
+      "reader_git_blob": "d06d0a22f9ad074ef2790bcf56d6904afe5f0ad7",
+      "final_report": "pages/p0223/final-check.md",
+      "verification": "pages/p0223/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A09-P0223"
+      ]
+    },
+    "224": {
+      "page": 224,
+      "surahs": [
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 20,
+          "last_verse": 28
+        }
+      ],
+      "reader": "pages/p0224/reviewed-v2.md",
+      "reader_git_blob": "23f312d4876228b00874864ff51ac7458b40bac8",
+      "final_report": "pages/p0224/final-check.md",
+      "verification": "pages/p0224/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A09-P0224"
+      ]
+    },
+    "225": {
+      "page": 225,
+      "surahs": [
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 29,
+          "last_verse": 37
+        }
+      ],
+      "reader": "pages/p0225/reviewed-v2.md",
+      "reader_git_blob": "8a341005e335840c9fa974d8d220a6a608282fbe",
+      "final_report": "pages/p0225/final-check.md",
+      "verification": "pages/p0225/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "226": {
+      "page": 226,
+      "surahs": [
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 38,
+          "last_verse": 45
+        }
+      ],
+      "reader": "pages/p0226/reviewed-v2.md",
+      "reader_git_blob": "b20299f48c6c5f6f74fa2104237f78e10df38e0a",
+      "final_report": "pages/p0226/final-check.md",
+      "verification": "pages/p0226/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A09-P0226"
+      ]
+    },
+    "227": {
+      "page": 227,
+      "surahs": [
+        {
+          "number": 11,
+          "name": "هود",
+          "first_verse": 46,
+          "last_verse": 53
+        }
+      ],
+      "reader": "pages/p0227/reviewed-v4.md",
+      "reader_git_blob": "5f3b9ad6569d91bc230aace844afa728f2c25c29",
+      "final_report": "pages/p0227/final-check-v3.md",
+      "verification": "pages/p0227/verification-v5.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
     },
     "531": {
       "page": 531,
@@ -8967,5 +9627,5 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A08/B11"
+  "latest_batch": "A09/B11"
 }

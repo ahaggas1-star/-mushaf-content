@@ -48,3 +48,5 @@
 - [A08/mushaf-style-audit-A08-data.json](../A08/mushaf-style-audit-A08-data.json) · 2222378 بايت
 - [B11/mushaf-style-audit-B11-editor-review.md](../B11/mushaf-style-audit-B11-editor-review.md) · 72195 بايت
 - [B11/mushaf-style-audit-B11-coverage.json](../B11/mushaf-style-audit-B11-coverage.json) · 101516 بايت
+- [A09/mushaf-style-audit-A09-report.md](../A09/mushaf-style-audit-A09-report.md) · 22918 بايت
+- [A09/mushaf-style-audit-A09-data.json](../A09/mushaf-style-audit-A09-data.json) · 2060570 بايت
