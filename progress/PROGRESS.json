@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:30:46.435Z",
+  "updated_at": "2026-12-28T16:37:21.979Z",
   "total_pages": 604,
   "automated_final_check_passed": 597,
   "calibration_to_revisit": 0,
@@ -10415,11 +10415,14 @@
       "published": false,
       "files": [
         "pages/p0602/draft-v1.md",
-        "pages/p0602/sources-v1.md"
+        "pages/p0602/sources-v1.md",
+        "pages/p0602/independent-review-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review",
+      "stage": "independent_review_complete_awaiting_closure",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v1"
+      "authoritative_sources": "sources-v1",
+      "independent_review": "Revise",
+      "independent_decision": "Revise"
     },
     {
       "page": 603,
@@ -10441,11 +10444,14 @@
       "published": false,
       "files": [
         "pages/p0604/draft-v1.md",
-        "pages/p0604/sources-v1.md"
+        "pages/p0604/sources-v1.md",
+        "pages/p0604/independent-review-v1.md"
       ],
-      "stage": "draft_complete_awaiting_independent_review",
+      "stage": "independent_review_complete_awaiting_closure",
       "authoritative_draft": "draft-v1",
-      "authoritative_sources": "sources-v1"
+      "authoritative_sources": "sources-v1",
+      "independent_review": "Pass",
+      "independent_decision": "Pass"
     }
   ],
   "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر."
