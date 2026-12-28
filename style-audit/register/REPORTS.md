@@ -84,3 +84,5 @@
 - B19 — الصفحات 359–378؛ 20 صفحة، 1 Keep و19 Flag. [التقرير](../B19/mushaf-style-audit-B19-editor-review.md) (68914 بايت) · [بيانات التدقيق](../B19/mushaf-style-audit-B19-coverage.json) (106969 بايت).
 
 - A18 — الصفحات 428–452؛ 25 صفحة، 14 Keep و11 Flag. [التقرير](../A18/mushaf-style-audit-A18-report.md) (42334 بايت) · [بيانات التدقيق](../A18/mushaf-style-audit-A18-data.json) (2088764 بايت).
+
+- B20 — الصفحات 379–398؛ 20 صفحة، 0 Keep و20 Flag. [التقرير](../B20/mushaf-style-audit-B20-editor-review.md) (64051 بايت) · [بيانات التدقيق](../B20/mushaf-style-audit-B20-coverage.json) (91652 بايت).
