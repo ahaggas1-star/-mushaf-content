@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-28T16:40:41.263Z",
+  "updated_at": "2026-12-28T16:45:21.732Z",
   "total_pages": 604,
-  "automated_final_check_passed": 598,
+  "automated_final_check_passed": 600,
   "calibration_to_revisit": 0,
-  "draft_awaiting_independent_review": 6,
+  "draft_awaiting_independent_review": 4,
   "not_started": 0,
   "human_sharia_approved": 0,
   "published": 0,
@@ -10353,7 +10353,7 @@
     },
     {
       "page": 599,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10362,19 +10362,20 @@
         "pages/p0599/independent-review-v1.md",
         "pages/p0599/reviewed-v2.md",
         "pages/p0599/sources-v2.md",
-        "pages/p0599/verification-v2.md"
+        "pages/p0599/verification-v2.md",
+        "pages/p0599/final-check.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v2",
-      "independent_review": "Revise",
       "independent_decision": "Revise",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 600,
-      "status": "draft_awaiting_independent_review",
+      "status": "automated_final_checked",
       "human_sharia_approval": false,
       "published": false,
       "files": [
@@ -10382,15 +10383,16 @@
         "pages/p0600/sources-v1.md",
         "pages/p0600/independent-review-v1.md",
         "pages/p0600/reviewed-v2.md",
-        "pages/p0600/verification-v2.md"
+        "pages/p0600/verification-v2.md",
+        "pages/p0600/final-check.md"
       ],
-      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
-      "independent_review": "Revise",
       "independent_decision": "Revise",
       "authoritative_reader": "reviewed-v2",
-      "authoritative_verification": "verification-v2"
+      "authoritative_verification": "verification-v2",
+      "final_decision": "Pass",
+      "authoritative_final_report": "final-check"
     },
     {
       "page": 601,
@@ -10401,13 +10403,16 @@
         "pages/p0601/draft-v1.md",
         "pages/p0601/sources-v1.md",
         "pages/p0601/independent-review-v1.md",
-        "pages/p0601/reviewed-v2.md"
+        "pages/p0601/reviewed-v2.md",
+        "pages/p0601/verification-v2.md"
       ],
-      "stage": "closure_reader_saved_awaiting_verification",
+      "stage": "closure_complete_awaiting_final_check",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
       "independent_review": "Pass",
-      "independent_decision": "Pass"
+      "independent_decision": "Pass",
+      "authoritative_reader": "reviewed-v2",
+      "authoritative_verification": "verification-v2"
     },
     {
       "page": 602,
@@ -10417,9 +10422,10 @@
       "files": [
         "pages/p0602/draft-v1.md",
         "pages/p0602/sources-v1.md",
-        "pages/p0602/independent-review-v1.md"
+        "pages/p0602/independent-review-v1.md",
+        "pages/p0602/reviewed-v2.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_reader_saved_awaiting_verification",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
       "independent_review": "Revise",
@@ -10449,9 +10455,10 @@
       "files": [
         "pages/p0604/draft-v1.md",
         "pages/p0604/sources-v1.md",
-        "pages/p0604/independent-review-v1.md"
+        "pages/p0604/independent-review-v1.md",
+        "pages/p0604/reviewed-v2.md"
       ],
-      "stage": "independent_review_complete_awaiting_closure",
+      "stage": "closure_reader_saved_awaiting_verification",
       "authoritative_draft": "draft-v1",
       "authoritative_sources": "sources-v1",
       "independent_review": "Pass",
