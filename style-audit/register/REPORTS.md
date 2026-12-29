@@ -121,3 +121,5 @@
 - B29 — الصفحات 561–580؛ 20 صفحة، 0 Keep و20 Flag. [التقرير](../B29/mushaf-style-audit-B29-editor-review.md) (50442 بايت) · [بيانات التدقيق](../B29/mushaf-style-audit-B29-coverage.json) (328262 بايت).
 
 - B30 — الصفحات 581–600؛ 20 صفحة، 1 Keep و19 Flag. [التقرير](../B30/mushaf-style-audit-B30-editor-review.md) (45744 بايت) · [بيانات التدقيق](../B30/mushaf-style-audit-B30-coverage.json) (307270 بايت).
+
+- B31 — الصفحات 601–602؛ 2 صفحة، 0 Keep و2 Flag. [التقرير](../B31/mushaf-style-audit-B31-editor-review.md) (14372 بايت) · [بيانات التدقيق](../B31/mushaf-style-audit-B31-coverage.json) (72398 بايت).

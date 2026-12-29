@@ -2,17 +2,17 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "bda0c693d8cf2973f650658bf406d048d0899749",
+  "source_archive_commit": "41a4ccb12a0d2d65f9129842dbda568a8f5a1be4",
   "coverage": {
     "auditor": 604,
-    "editor": 602,
-    "both": 602,
+    "editor": 604,
+    "both": 604,
     "any": 604,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 660,
+    "عرض فقط": 662,
     "اختياري": 21,
     "تكرار وإيقاع": 158,
     "نثر": 68,
@@ -36755,6 +36755,90 @@
         "reference_surahs": [],
         "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
       }
+    },
+    {
+      "id": "B31-D601-01",
+      "batch": "B31",
+      "category": "عرض فقط",
+      "pages": [
+        601
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B31/mushaf-style-audit-B31-coverage.json",
+      "details": {
+        "id": "B31-D601-01",
+        "page": 601,
+        "line": 124,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer_shared_all_surahs",
+        "surah_numbers": [
+          103,
+          104,
+          105
+        ],
+        "old_exact": "[سجل مصادر الصفحة 601](p0601-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "old_exact_utf8_sha256": "3a81eee9338abd8cac5ded0b5c3743507f42853ea45af4e844ad8b2b9ea41cd3",
+        "byte0": 20843,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 601](p0601-sources-v1.md)",
+        "reason": "التذييل الإداري التاريخي يصف حالة مسودة الكاتب والدفعة، وقد لا يصلح كنص قارئ منشور؛ رابط المصادر مفيد ويُحفظ حرفيًا. لا يُحذف نص من Markdown؛ التحقق من ظهور البند في التطبيق شرط قبل الإخفاء الطبقي.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link, all real headings and verse spans.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          103,
+          104,
+          105
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B31-D602-01",
+      "batch": "B31",
+      "category": "عرض فقط",
+      "pages": [
+        602
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B31/mushaf-style-audit-B31-coverage.json",
+      "details": {
+        "id": "B31-D602-01",
+        "page": 602,
+        "line": 109,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer_shared_all_surahs",
+        "surah_numbers": [
+          106,
+          107,
+          108
+        ],
+        "old_exact": "[سجل مصادر الصفحة 602](p0602-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "old_exact_utf8_sha256": "a2d9acdaee26c93b181e0fbbe4a07936f09bc3757ef3198ab2e54c873a107320",
+        "byte0": 18956,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 602](p0602-sources-v1.md)",
+        "reason": "التذييل الإداري التاريخي يصف حالة مسودة الكاتب والدفعة، وقد لا يصلح كنص قارئ منشور؛ رابط المصادر مفيد ويُحفظ حرفيًا. لا يُحذف نص من Markdown؛ التحقق من ظهور البند في التطبيق شرط قبل الإخفاء الطبقي.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link, all real headings and verse spans.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          106,
+          107,
+          108
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
     }
   ],
   "pages": {
@@ -48973,8 +49057,10 @@
       "final_report": "pages/p0601/final-check.md",
       "verification": "pages/p0601/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B31-D601-01"
+      ]
     },
     "602": {
       "page": 602,
@@ -49003,8 +49089,10 @@
       "final_report": "pages/p0602/final-check.md",
       "verification": "pages/p0602/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B31-D602-01"
+      ]
     },
     "603": {
       "page": 603,
@@ -49061,7 +49149,7 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A24 / B30",
+  "latest_batch": "A24 / B31",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة.",
   "corpus_statistics": {
     "stage": "complete",
