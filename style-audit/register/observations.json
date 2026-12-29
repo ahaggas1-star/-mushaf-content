@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "d0814aaa8cf25e3c73c8c467811df04ee213ead9",
+  "source_archive_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -16940,7 +16940,7 @@
       "pages": [
         603
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -16959,6 +16959,42 @@
           111
         ],
         "note": "الملاحظة في سياق السورة المحددة، والصفحة مشتركة."
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J19",
+        "decision": "Revise",
+        "reason": "في الكافرون 109:3 و109:5 آيتان مستقلتا الموضع والرقم، متطابقتا النص عن قصد. عبارة «ليست آيات مختلفة» قد توهم إنكار استقلالهما، و«أخبارًا مستقلة» فهرسة إنتاجية. إعادة الصياغة توضّح أن الاختلاف بين وجوه التفسير لا بين ثبوت الآيات، وتبقي مقصد إخلاص العبادة.",
+        "source": "style-audit/adjudication/J19/mushaf-style-adjudication-J19-decisions.json",
+        "witnesses": [
+          {
+            "page": 603,
+            "line": 38,
+            "surah_number": 109,
+            "verse": "٢–٥",
+            "old_exact": "هذه أوجه تفسيرية في سر التكرار، وليست آيات مختلفة ولا أخبارًا مستقلة عن قصة حدثت. والمعنى المشترك بينها واضح: لا تنازل عن إخلاص العبادة لله."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J19-P0603-01",
+            "page": 603,
+            "line": 38,
+            "old_exact": "هذه أوجه تفسيرية في سر التكرار، وليست آيات مختلفة ولا أخبارًا مستقلة عن قصة حدثت. والمعنى المشترك بينها واضح: لا تنازل عن إخلاص العبادة لله.",
+            "new_exact": "ومع اختلاف أقوال المفسرين في سرّ التكرار، يبقى المعنى الذي تجتمع عليه واضحًا: لا تنازل عن إخلاص العبادة لله.",
+            "old_byte_start": 5616,
+            "old_byte_end": 5869,
+            "old_utf8_bytes": 253,
+            "new_utf8_bytes": 196,
+            "intended_occurrences": 1,
+            "reason": "توضيح أن أقوال المفسرين في سر التكرار متعددة مع حفظ استقلال الآيات المتطابقة نصًا.",
+            "preserved_meaning_and_evidence": "لا تمس 109:3 ولا 109:5، ولا يتغيّر النص المشترك أو الرقم الشرقي أو موضع أي منهما. تبقى أوجه ابن كثير وابن تيمية في اختلاف المعبود والعبادة والحال والاستقبال والتأكيد، والاحتراز من الجزم بمصير أفراد المشركين. لا تعديل على أي بسملة.",
+            "admin_patch_key": "J19-P0603-01-L038"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16968,7 +17004,7 @@
       "pages": [
         603
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -16987,6 +17023,42 @@
           110
         ],
         "note": "الملاحظة في سياق السورة المحددة، والصفحة مشتركة."
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J19",
+        "decision": "Revise",
+        "reason": "سطر 94 يُقرر بالفعل ضرورة معرفة سبب النزول من خبر ثابت، وسطر 96 يسند خبر الصفا إلى الصحيحين عن ابن عباس ويحفظ كلام أبي لهب مقتبسًا. إعادة «لا نعتمد على الظن بل على البخاري ومسلم» تكرار لموقف المحقق بعد ثبوت الخبر، فحذفها وحدها يستبقي القصة كاملة دون إضعاف الاحتراز.",
+        "source": "style-audit/adjudication/J19/mushaf-style-adjudication-J19-decisions.json",
+        "witnesses": [
+          {
+            "page": 603,
+            "line": 96,
+            "surah_number": 111,
+            "verse": "١ (سبب النزول)",
+            "old_exact": "في هذا الموقف تحديدًا لا نعتمد على الظن، بل على رواية البخاري ومسلم."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J19-P0603-02",
+            "page": 603,
+            "line": 96,
+            "old_exact": " في هذا الموقف تحديدًا لا نعتمد على الظن، بل على رواية البخاري ومسلم.",
+            "new_exact": "",
+            "old_byte_start": 15592,
+            "old_byte_end": 15716,
+            "old_utf8_bytes": 124,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "حذف تقرير تحقيق مكرر بعد عزو قصة الصفا للصحيحين وقبل الآية القرآنية.",
+            "preserved_meaning_and_evidence": "يبقى سبب نزول المسد 111:1 في خبر الصفا من البخاري ومسلم، وعزو ابن عباس، وحوار أبي لهب «تَبًّا لَكَ...»، والتحذير السابق من القصص الشائعة غير الثابتة؛ لا إضافة لتفاصيل تاريخية ولا تغيير لآية.",
+            "admin_patch_key": "J19-P0603-02-L096"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -39659,7 +39731,7 @@
       "pages": [
         580
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -39711,6 +39783,42 @@
         "reference_surahs": [
           76
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J19",
+        "decision": "Revise",
+        "reason": "المرسلات 77:19 تنتهي بوعيد المكذبين، ثم تنتقل إلى الاستدلال بخلق الإنسان في 77:20. إعلان «الصفحة تنتهي هنا» ليس بيانًا تفسيريًا؛ الإحلال يحفظ وصلة الإنذار بالخلق، ويترك جملة الربط الثرية بين خاتمة الإنسان ومطلع المرسلات دون اختصار.",
+        "source": "style-audit/adjudication/J19/mushaf-style-adjudication-J19-decisions.json",
+        "witnesses": [
+          {
+            "page": 580,
+            "line": 133,
+            "surah_number": 77,
+            "verse": "١٩",
+            "old_exact": "والصفحة تنتهي هنا، قبل أن يبدأ المقطع التالي من السورة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J19-P0580-01",
+            "page": 580,
+            "line": 133,
+            "old_exact": "والصفحة تنتهي هنا، قبل أن يبدأ المقطع التالي من السورة.",
+            "new_exact": "وبعد هذا الوعيد تنتقل السورة إلى تذكير الإنسان بخلقه.",
+            "old_byte_start": 21428,
+            "old_byte_end": 21528,
+            "old_utf8_bytes": 100,
+            "new_utf8_bytes": 97,
+            "intended_occurrences": 1,
+            "reason": "إحلال وصف انتهاء صفحة الإنتاج بوصلة معنوية إلى خلق الإنسان في المرسلات 77:20.",
+            "preserved_meaning_and_evidence": "خاتمة الإنسان 76:26–31 والمرسلات 77:1–19 والوعيد المتكرر وتفصيل اليوم الآخر؛ الصلة إلى 77:20 قائمة دون إدراج أي آية من ص581 أو تغيير علامة أو نص.",
+            "admin_patch_key": "J19-P0580-01-L133"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -39720,7 +39828,7 @@
       "pages": [
         582
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -39770,6 +39878,42 @@
           78
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J19",
+        "decision": "Revise",
+        "reason": "في النبأ 78:30 يكتمل هذا المقطع من وعيد المكذبين، ثم تذكر 78:31 نعيم المتقين. لفظ «مقطع هذه الصفحة» يصف توزيع الملفات؛ «وصلت الآيات إلى بيان...» يبقي الحركة الدلالية من السؤال إلى الأدلة فالجزاء والرجاء، دون تسوية الوعد بالوعيد.",
+        "source": "style-audit/adjudication/J19/mushaf-style-adjudication-J19-decisions.json",
+        "witnesses": [
+          {
+            "page": 582,
+            "line": 156,
+            "surah_number": 78,
+            "verse": "٣٠",
+            "old_exact": "انتهى مقطع هذه الصفحة ببيان عاقبة من كذب بالخبر"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J19-P0582-01",
+            "page": 582,
+            "line": 156,
+            "old_exact": "انتهى مقطع هذه الصفحة ببيان عاقبة من كذب بالخبر",
+            "new_exact": "وصلت الآيات إلى بيان عاقبة من كذب بالخبر",
+            "old_byte_start": 24568,
+            "old_byte_end": 24654,
+            "old_utf8_bytes": 86,
+            "new_utf8_bytes": 73,
+            "intended_occurrences": 1,
+            "reason": "إبقاء مسار النبأ من السؤال إلى عاقبة التكذيب دون وصف نطاق الصفحة.",
+            "preserved_meaning_and_evidence": "يبقى وعيد النبأ 78:30 مع الاحتراز من إسقاطه على أفراد اليوم، وسياق نعيم المتقين في 78:31 وما بعدها. لا تغيير للآية أو أثر عبد الله بن عمرو أو أقوال الطبري وابن كثير.",
+            "admin_patch_key": "J19-P0582-01-L156"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -41761,7 +41905,7 @@
       "pages": [
         588
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A24/mushaf-style-audit-A24-report.md",
       "details": {
         "report_lines": [
@@ -41824,6 +41968,42 @@
           83
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J19",
+        "decision": "Revise",
+        "reason": "التقرير الصحيح يورد بالفعل ترمذي 3334 وحكم الترمذي «حسن صحيح» وحكمًا آخر «حسن»؛ عبارة «تفصيل اختلاف الحكم محفوظ في سجل المصادر» إحالة إدارية لا تضيف معلومة بعد هذا البيان. حذفها موضعي، مع إبقاء درجتي الحديث والتحذير من تراكم الذنوب وفتح باب التوبة.",
+        "source": "style-audit/adjudication/J19/mushaf-style-adjudication-J19-decisions.json",
+        "witnesses": [
+          {
+            "page": 588,
+            "line": 37,
+            "surah_number": 83,
+            "verse": "١٤",
+            "old_exact": "وتفصيل اختلاف الحكم محفوظ في سجل المصادر"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J19-P0588-01",
+            "page": 588,
+            "line": 37,
+            "old_exact": "، وتفصيل اختلاف الحكم محفوظ في سجل المصادر",
+            "new_exact": "",
+            "old_byte_start": 7146,
+            "old_byte_end": 7223,
+            "old_utf8_bytes": 77,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "إزالة إحالة داخلية مكررة؛ يبقى النص الذي يثبت درجتَي الرواية وعزو الترمذي.",
+            "preserved_meaning_and_evidence": "يبقى حديث أبي هريرة عند الترمذي (٣٣٣٤) مع التمييز بين حكمه وحكم غيره، وشرح «الرَّان» ومثال المرآة، وعدم الجزم بحال قلب إنسان بعينه أو غلق باب توبته.",
+            "admin_patch_key": "J19-P0588-01-L037"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -41833,7 +42013,7 @@
       "pages": [
         595
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A24/mushaf-style-audit-A24-report.md",
       "details": {
         "report_lines": [
@@ -41885,6 +42065,42 @@
         "reference_surahs": [
           91
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J19",
+        "decision": "Revise",
+        "reason": "في الليل 92:14–15 سبقت العبارةَ جملةٌ تربط الإنذار بتفصيل من يصلى النار ومن يُجنّبها في الآيات اللاحقة. «فخاتمة هذه الصفحة متصلة بما بعدها» تكرر الوصلة نفسها بلغة ملفية؛ حذف الجملة الأخيرة فقط يترك الانتقال طبيعيًا ودون فقد ثراء.",
+        "source": "style-audit/adjudication/J19/mushaf-style-adjudication-J19-decisions.json",
+        "witnesses": [
+          {
+            "page": 595,
+            "line": 116,
+            "surah_number": 92,
+            "verse": "١٤",
+            "old_exact": "فخاتمة هذه الصفحة متصلة بما بعدها"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J19-P0595-01",
+            "page": 595,
+            "line": 116,
+            "old_exact": " فخاتمة هذه الصفحة متصلة بما بعدها.",
+            "new_exact": "",
+            "old_byte_start": 14150,
+            "old_byte_end": 14213,
+            "old_utf8_bytes": 63,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "رفع جملة تكرّر الوصلة إلى الآيات التالية، مع إبقاء الشرح الذي يحدد الوعد والوعيد.",
+            "preserved_meaning_and_evidence": "تظل سورة الشمس 91:1–15 والليل 92:1–14 كاملة، والربط بما يرد في الليل 92:15–21، والإنذار والرحمة دون نقل آية تالية أو تعديل بسملة أو رسم.",
+            "admin_patch_key": "J19-P0595-01-L116"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -61788,10 +62004,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 269,
+    "decisions_completed": 275,
     "decision_counts": {
       "Keep": 54,
-      "Revise": 200,
+      "Revise": 206,
       "Optional": 13,
       "Document": 2,
       "Blocked": 0
@@ -61815,9 +62031,10 @@
       "J15",
       "J16",
       "J17",
-      "J18"
+      "J18",
+      "J19"
     ],
-    "revision_candidates": 228,
+    "revision_candidates": 234,
     "verified_revision_pages": 81,
     "revision_candidates_written": 161,
     "held_patch_count": 1,

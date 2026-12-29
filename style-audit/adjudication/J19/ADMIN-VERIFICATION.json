@@ -1,0 +1,132 @@
+{
+  "source_register": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "verified_batch": {
+    "batch": "J19",
+    "ids": 6,
+    "exactIds": true,
+    "identities": 5,
+    "identityErrors": [],
+    "witnesses": 6,
+    "witnessErrors": [],
+    "patches": [
+      {
+        "id": "J19-P0580-01",
+        "key": "J19-P0580-01-L133",
+        "decision_id": "A23-P0580",
+        "page": 580,
+        "line": 133,
+        "okay": true,
+        "expected": [
+          21428,
+          21528
+        ],
+        "actual": [
+          21428,
+          21528
+        ],
+        "old": "والصفحة تنتهي هنا، قبل أن يبدأ المقطع التالي من السورة.",
+        "new": "وبعد هذا الوعيد تنتقل السورة إلى تذكير الإنسان بخلقه."
+      },
+      {
+        "id": "J19-P0582-01",
+        "key": "J19-P0582-01-L156",
+        "decision_id": "A23-P0582",
+        "page": 582,
+        "line": 156,
+        "okay": true,
+        "expected": [
+          24568,
+          24654
+        ],
+        "actual": [
+          24568,
+          24654
+        ],
+        "old": "انتهى مقطع هذه الصفحة ببيان عاقبة من كذب بالخبر",
+        "new": "وصلت الآيات إلى بيان عاقبة من كذب بالخبر"
+      },
+      {
+        "id": "J19-P0588-01",
+        "key": "J19-P0588-01-L037",
+        "decision_id": "A24-P0588",
+        "page": 588,
+        "line": 37,
+        "okay": true,
+        "expected": [
+          7146,
+          7223
+        ],
+        "actual": [
+          7146,
+          7223
+        ],
+        "old": "، وتفصيل اختلاف الحكم محفوظ في سجل المصادر",
+        "new": ""
+      },
+      {
+        "id": "J19-P0595-01",
+        "key": "J19-P0595-01-L116",
+        "decision_id": "A24-P0595",
+        "page": 595,
+        "line": 116,
+        "okay": true,
+        "expected": [
+          14150,
+          14213
+        ],
+        "actual": [
+          14150,
+          14213
+        ],
+        "old": " فخاتمة هذه الصفحة متصلة بما بعدها.",
+        "new": ""
+      },
+      {
+        "id": "J19-P0603-01",
+        "key": "J19-P0603-01-L038",
+        "decision_id": "B00-F603-01",
+        "page": 603,
+        "line": 38,
+        "okay": true,
+        "expected": [
+          5616,
+          5869
+        ],
+        "actual": [
+          5616,
+          5869
+        ],
+        "old": "هذه أوجه تفسيرية في سر التكرار، وليست آيات مختلفة ولا أخبارًا مستقلة عن قصة حدثت. والمعنى المشترك بينها واضح: لا تنازل عن إخلاص العبادة لله.",
+        "new": "ومع اختلاف أقوال المفسرين في سرّ التكرار، يبقى المعنى الذي تجتمع عليه واضحًا: لا تنازل عن إخلاص العبادة لله."
+      },
+      {
+        "id": "J19-P0603-02",
+        "key": "J19-P0603-02-L096",
+        "decision_id": "B00-F603-02",
+        "page": 603,
+        "line": 96,
+        "okay": true,
+        "expected": [
+          15592,
+          15716
+        ],
+        "actual": [
+          15592,
+          15716
+        ],
+        "old": " في هذا الموقف تحديدًا لا نعتمد على الظن، بل على رواية البخاري ومسلم.",
+        "new": ""
+      }
+    ]
+  },
+  "records": 6,
+  "counts": {
+    "Keep": 0,
+    "Revise": 6,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0
+  },
+  "patch_id_rule": "Retain original agent identifiers; unique administrative key patch_id+line. Distinct spans sharing ID are not merged; no source rewrite.",
+  "no_edits_applied": true
+}

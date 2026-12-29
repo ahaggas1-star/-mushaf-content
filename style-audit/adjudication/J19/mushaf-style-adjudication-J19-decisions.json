@@ -1,0 +1,594 @@
+{
+  "batch_id": "J19",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 580,
+      "reader_path": "pages/p0580/reviewed-v2.md",
+      "reader_git_blob": "7d1990a7994ccf26385b14fcdc3571e196b3694b",
+      "reader_bytes": 22163,
+      "final_report_path": "pages/p0580/final-check.md",
+      "verification_path": "pages/p0580/verification-v2.md"
+    },
+    {
+      "page": 582,
+      "reader_path": "pages/p0582/reviewed-v2.md",
+      "reader_git_blob": "b9cee13db5b125bfd3fea6a6502c9d785d561536",
+      "reader_bytes": 25238,
+      "final_report_path": "pages/p0582/final-check.md",
+      "verification_path": "pages/p0582/verification-v2.md"
+    },
+    {
+      "page": 588,
+      "reader_path": "pages/p0588/reviewed-v2.md",
+      "reader_git_blob": "900975619bc4cca9b2abf5d49495632eeaf02d9b",
+      "reader_bytes": 22998,
+      "final_report_path": "pages/p0588/final-check.md",
+      "verification_path": "pages/p0588/verification-v2.md"
+    },
+    {
+      "page": 595,
+      "reader_path": "pages/p0595/style-reviewed-v2.md",
+      "reader_git_blob": "10b6bc187a2fac2bd7ed341e34f2f6718725d80f",
+      "reader_bytes": 14214,
+      "final_report_path": "pages/p0595/style-final-check.md",
+      "verification_path": "pages/p0595/style-verification-v2.md"
+    },
+    {
+      "page": 603,
+      "reader_path": "pages/p0603/reviewed-v2.md",
+      "reader_git_blob": "2016ecea98ba8ab3c4583d29421eca6c5012d67b",
+      "reader_bytes": 22228,
+      "final_report_path": "pages/p0603/final-check.md",
+      "verification_path": "pages/p0603/verification-v2.md"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "A23-P0580",
+      "page": 580,
+      "linked_pages": [
+        580
+      ],
+      "decision": "Revise",
+      "reason": "المرسلات 77:19 تنتهي بوعيد المكذبين، ثم تنتقل إلى الاستدلال بخلق الإنسان في 77:20. إعلان «الصفحة تنتهي هنا» ليس بيانًا تفسيريًا؛ الإحلال يحفظ وصلة الإنذار بالخلق، ويترك جملة الربط الثرية بين خاتمة الإنسان ومطلع المرسلات دون اختصار.",
+      "witnesses": [
+        {
+          "page": 580,
+          "line": 133,
+          "surah_number": 77,
+          "verse": "١٩",
+          "old_exact": "والصفحة تنتهي هنا، قبل أن يبدأ المقطع التالي من السورة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J19-P0580-01",
+          "page": 580,
+          "line": 133,
+          "old_exact": "والصفحة تنتهي هنا، قبل أن يبدأ المقطع التالي من السورة.",
+          "new_exact": "وبعد هذا الوعيد تنتقل السورة إلى تذكير الإنسان بخلقه.",
+          "old_byte_start": 21428,
+          "old_byte_end": 21528,
+          "old_utf8_bytes": 100,
+          "new_utf8_bytes": 97,
+          "intended_occurrences": 1,
+          "reason": "إحلال وصف انتهاء صفحة الإنتاج بوصلة معنوية إلى خلق الإنسان في المرسلات 77:20.",
+          "preserved_meaning_and_evidence": "خاتمة الإنسان 76:26–31 والمرسلات 77:1–19 والوعيد المتكرر وتفصيل اليوم الآخر؛ الصلة إلى 77:20 قائمة دون إدراج أي آية من ص581 أو تغيير علامة أو نص."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A23-P0582",
+      "page": 582,
+      "linked_pages": [
+        582
+      ],
+      "decision": "Revise",
+      "reason": "في النبأ 78:30 يكتمل هذا المقطع من وعيد المكذبين، ثم تذكر 78:31 نعيم المتقين. لفظ «مقطع هذه الصفحة» يصف توزيع الملفات؛ «وصلت الآيات إلى بيان...» يبقي الحركة الدلالية من السؤال إلى الأدلة فالجزاء والرجاء، دون تسوية الوعد بالوعيد.",
+      "witnesses": [
+        {
+          "page": 582,
+          "line": 156,
+          "surah_number": 78,
+          "verse": "٣٠",
+          "old_exact": "انتهى مقطع هذه الصفحة ببيان عاقبة من كذب بالخبر"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J19-P0582-01",
+          "page": 582,
+          "line": 156,
+          "old_exact": "انتهى مقطع هذه الصفحة ببيان عاقبة من كذب بالخبر",
+          "new_exact": "وصلت الآيات إلى بيان عاقبة من كذب بالخبر",
+          "old_byte_start": 24568,
+          "old_byte_end": 24654,
+          "old_utf8_bytes": 86,
+          "new_utf8_bytes": 73,
+          "intended_occurrences": 1,
+          "reason": "إبقاء مسار النبأ من السؤال إلى عاقبة التكذيب دون وصف نطاق الصفحة.",
+          "preserved_meaning_and_evidence": "يبقى وعيد النبأ 78:30 مع الاحتراز من إسقاطه على أفراد اليوم، وسياق نعيم المتقين في 78:31 وما بعدها. لا تغيير للآية أو أثر عبد الله بن عمرو أو أقوال الطبري وابن كثير."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A24-P0588",
+      "page": 588,
+      "linked_pages": [
+        588
+      ],
+      "decision": "Revise",
+      "reason": "التقرير الصحيح يورد بالفعل ترمذي 3334 وحكم الترمذي «حسن صحيح» وحكمًا آخر «حسن»؛ عبارة «تفصيل اختلاف الحكم محفوظ في سجل المصادر» إحالة إدارية لا تضيف معلومة بعد هذا البيان. حذفها موضعي، مع إبقاء درجتي الحديث والتحذير من تراكم الذنوب وفتح باب التوبة.",
+      "witnesses": [
+        {
+          "page": 588,
+          "line": 37,
+          "surah_number": 83,
+          "verse": "١٤",
+          "old_exact": "وتفصيل اختلاف الحكم محفوظ في سجل المصادر"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J19-P0588-01",
+          "page": 588,
+          "line": 37,
+          "old_exact": "، وتفصيل اختلاف الحكم محفوظ في سجل المصادر",
+          "new_exact": "",
+          "old_byte_start": 7146,
+          "old_byte_end": 7223,
+          "old_utf8_bytes": 77,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "إزالة إحالة داخلية مكررة؛ يبقى النص الذي يثبت درجتَي الرواية وعزو الترمذي.",
+          "preserved_meaning_and_evidence": "يبقى حديث أبي هريرة عند الترمذي (٣٣٣٤) مع التمييز بين حكمه وحكم غيره، وشرح «الرَّان» ومثال المرآة، وعدم الجزم بحال قلب إنسان بعينه أو غلق باب توبته."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A24-P0595",
+      "page": 595,
+      "linked_pages": [
+        595
+      ],
+      "decision": "Revise",
+      "reason": "في الليل 92:14–15 سبقت العبارةَ جملةٌ تربط الإنذار بتفصيل من يصلى النار ومن يُجنّبها في الآيات اللاحقة. «فخاتمة هذه الصفحة متصلة بما بعدها» تكرر الوصلة نفسها بلغة ملفية؛ حذف الجملة الأخيرة فقط يترك الانتقال طبيعيًا ودون فقد ثراء.",
+      "witnesses": [
+        {
+          "page": 595,
+          "line": 116,
+          "surah_number": 92,
+          "verse": "١٤",
+          "old_exact": "فخاتمة هذه الصفحة متصلة بما بعدها"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J19-P0595-01",
+          "page": 595,
+          "line": 116,
+          "old_exact": " فخاتمة هذه الصفحة متصلة بما بعدها.",
+          "new_exact": "",
+          "old_byte_start": 14150,
+          "old_byte_end": 14213,
+          "old_utf8_bytes": 63,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "رفع جملة تكرّر الوصلة إلى الآيات التالية، مع إبقاء الشرح الذي يحدد الوعد والوعيد.",
+          "preserved_meaning_and_evidence": "تظل سورة الشمس 91:1–15 والليل 92:1–14 كاملة، والربط بما يرد في الليل 92:15–21، والإنذار والرحمة دون نقل آية تالية أو تعديل بسملة أو رسم."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F603-01",
+      "page": 603,
+      "linked_pages": [
+        603
+      ],
+      "decision": "Revise",
+      "reason": "في الكافرون 109:3 و109:5 آيتان مستقلتا الموضع والرقم، متطابقتا النص عن قصد. عبارة «ليست آيات مختلفة» قد توهم إنكار استقلالهما، و«أخبارًا مستقلة» فهرسة إنتاجية. إعادة الصياغة توضّح أن الاختلاف بين وجوه التفسير لا بين ثبوت الآيات، وتبقي مقصد إخلاص العبادة.",
+      "witnesses": [
+        {
+          "page": 603,
+          "line": 38,
+          "surah_number": 109,
+          "verse": "٢–٥",
+          "old_exact": "هذه أوجه تفسيرية في سر التكرار، وليست آيات مختلفة ولا أخبارًا مستقلة عن قصة حدثت. والمعنى المشترك بينها واضح: لا تنازل عن إخلاص العبادة لله."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J19-P0603-01",
+          "page": 603,
+          "line": 38,
+          "old_exact": "هذه أوجه تفسيرية في سر التكرار، وليست آيات مختلفة ولا أخبارًا مستقلة عن قصة حدثت. والمعنى المشترك بينها واضح: لا تنازل عن إخلاص العبادة لله.",
+          "new_exact": "ومع اختلاف أقوال المفسرين في سرّ التكرار، يبقى المعنى الذي تجتمع عليه واضحًا: لا تنازل عن إخلاص العبادة لله.",
+          "old_byte_start": 5616,
+          "old_byte_end": 5869,
+          "old_utf8_bytes": 253,
+          "new_utf8_bytes": 196,
+          "intended_occurrences": 1,
+          "reason": "توضيح أن أقوال المفسرين في سر التكرار متعددة مع حفظ استقلال الآيات المتطابقة نصًا.",
+          "preserved_meaning_and_evidence": "لا تمس 109:3 ولا 109:5، ولا يتغيّر النص المشترك أو الرقم الشرقي أو موضع أي منهما. تبقى أوجه ابن كثير وابن تيمية في اختلاف المعبود والعبادة والحال والاستقبال والتأكيد، والاحتراز من الجزم بمصير أفراد المشركين. لا تعديل على أي بسملة."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F603-02",
+      "page": 603,
+      "linked_pages": [
+        603
+      ],
+      "decision": "Revise",
+      "reason": "سطر 94 يُقرر بالفعل ضرورة معرفة سبب النزول من خبر ثابت، وسطر 96 يسند خبر الصفا إلى الصحيحين عن ابن عباس ويحفظ كلام أبي لهب مقتبسًا. إعادة «لا نعتمد على الظن بل على البخاري ومسلم» تكرار لموقف المحقق بعد ثبوت الخبر، فحذفها وحدها يستبقي القصة كاملة دون إضعاف الاحتراز.",
+      "witnesses": [
+        {
+          "page": 603,
+          "line": 96,
+          "surah_number": 111,
+          "verse": "١ (سبب النزول)",
+          "old_exact": "في هذا الموقف تحديدًا لا نعتمد على الظن، بل على رواية البخاري ومسلم."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J19-P0603-02",
+          "page": 603,
+          "line": 96,
+          "old_exact": " في هذا الموقف تحديدًا لا نعتمد على الظن، بل على رواية البخاري ومسلم.",
+          "new_exact": "",
+          "old_byte_start": 15592,
+          "old_byte_end": 15716,
+          "old_utf8_bytes": 124,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "حذف تقرير تحقيق مكرر بعد عزو قصة الصفا للصحيحين وقبل الآية القرآنية.",
+          "preserved_meaning_and_evidence": "يبقى سبب نزول المسد 111:1 في خبر الصفا من البخاري ومسلم، وعزو ابن عباس، وحوار أبي لهب «تَبًّا لَكَ...»، والتحذير السابق من القصص الشائعة غير الثابتة؛ لا إضافة لتفاصيل تاريخية ولا تغيير لآية."
+        }
+      ],
+      "linked_ids": []
+    }
+  ],
+  "counts": {
+    "total": 6,
+    "main_pages": 5,
+    "Keep": 0,
+    "Revise": 6,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0,
+    "witnesses": 6,
+    "unique_replacement_patches": 6,
+    "pages_with_replacements": 5,
+    "shared_replacement_groups": 0,
+    "implementation_count": 0,
+    "excluded_display_records": 662
+  },
+  "protected_scope_checks": {
+    "source_blobs": {
+      "queue": "1785bca27c1c2ab66aac362d1dccf97d3cb11af5",
+      "register": "b1f71fcfbb7b857ec7875fe6598b2362361b26f6",
+      "manifest": "76317a1e17822a722b404a98f95f7af24a85fba4"
+    },
+    "source_archives_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+    "source_archives": {
+      "A23": {
+        "path": "style-audit/A23/mushaf-style-audit-A23-report.md",
+        "git_blob_sha1": "5c97722767c225764034ffd752be96dc80dc62c3",
+        "utf8_bytes": 35221,
+        "commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c"
+      },
+      "A24": {
+        "path": "style-audit/A24/mushaf-style-audit-A24-report.md",
+        "git_blob_sha1": "4d27b5f139e0a760df7a9c85f387e4a3fd589a9b",
+        "utf8_bytes": 28281,
+        "commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c"
+      },
+      "B00": {
+        "path": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
+        "git_blob_sha1": "8ce038db550befba7209662b5900cd3e1bd6afba",
+        "utf8_bytes": 32946,
+        "commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c"
+      },
+      "A-MERGE": {
+        "path": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+        "git_blob_sha1": "4a54ef9ddca0b29b038c83346effc4dac10b78c9",
+        "utf8_bytes": 2307193,
+        "commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c"
+      }
+    },
+    "main_reader_independent_Git_blob_SHA1_from_UTF8_and_size_vs_manifest": {
+      "passed": 5,
+      "total": 5
+    },
+    "final_reports_independent_Git_blob_SHA1_from_UTF8_and_size_vs_manifest": {
+      "passed": 5,
+      "total": 5
+    },
+    "verification_reports_independent_Git_blob_SHA1_from_UTF8_and_size_vs_manifest": {
+      "passed": 5,
+      "total": 5
+    },
+    "source_file_identity_proofs": {
+      "580": {
+        "reader_path": "pages/p0580/reviewed-v2.md",
+        "reader_git_blob": "7d1990a7994ccf26385b14fcdc3571e196b3694b",
+        "reader_bytes": 22163,
+        "final_report_path": "pages/p0580/final-check.md",
+        "final_report_git_blob": "a805e0d15dc5b156a38a670bd2ce327eb6c8cb52",
+        "final_report_bytes": 59714,
+        "verification_path": "pages/p0580/verification-v2.md",
+        "verification_git_blob": "e2e18a31dcd5269f91c89e6eb4d85340662cc86b",
+        "verification_bytes": 101815
+      },
+      "582": {
+        "reader_path": "pages/p0582/reviewed-v2.md",
+        "reader_git_blob": "b9cee13db5b125bfd3fea6a6502c9d785d561536",
+        "reader_bytes": 25238,
+        "final_report_path": "pages/p0582/final-check.md",
+        "final_report_git_blob": "55d2ed4138c7d6959ac7c03ffcf5ca41e0e91270",
+        "final_report_bytes": 59924,
+        "verification_path": "pages/p0582/verification-v2.md",
+        "verification_git_blob": "6ab872ee2b352b947cc6e18d7d08c74ae4dc5e15",
+        "verification_bytes": 98359
+      },
+      "588": {
+        "reader_path": "pages/p0588/reviewed-v2.md",
+        "reader_git_blob": "900975619bc4cca9b2abf5d49495632eeaf02d9b",
+        "reader_bytes": 22998,
+        "final_report_path": "pages/p0588/final-check.md",
+        "final_report_git_blob": "c17c35584a7030b4efb8736f8ceb5a262a451fc2",
+        "final_report_bytes": 49639,
+        "verification_path": "pages/p0588/verification-v2.md",
+        "verification_git_blob": "d929fe7b3490bf5d4279751645c29593cee4cd86",
+        "verification_bytes": 79786
+      },
+      "595": {
+        "reader_path": "pages/p0595/style-reviewed-v2.md",
+        "reader_git_blob": "10b6bc187a2fac2bd7ed341e34f2f6718725d80f",
+        "reader_bytes": 14214,
+        "final_report_path": "pages/p0595/style-final-check.md",
+        "final_report_git_blob": "b1b8280c46dbd98f97c1afcc85013916327a952b",
+        "final_report_bytes": 35210,
+        "verification_path": "pages/p0595/style-verification-v2.md",
+        "verification_git_blob": "2458a2846f91717b386538269c185be461fb63f7",
+        "verification_bytes": 64329
+      },
+      "603": {
+        "reader_path": "pages/p0603/reviewed-v2.md",
+        "reader_git_blob": "2016ecea98ba8ab3c4583d29421eca6c5012d67b",
+        "reader_bytes": 22228,
+        "final_report_path": "pages/p0603/final-check.md",
+        "final_report_git_blob": "1586e97ca7dc21d4ea525b0ca4d8f4d7dff09dcf",
+        "final_report_bytes": 51410,
+        "verification_path": "pages/p0603/verification-v2.md",
+        "verification_git_blob": "89e11b9dc8fa6ed6e4ffb232394c845036608a0a",
+        "verification_bytes": 108131
+      }
+    },
+    "additional_context_readers_Git_SHA1_and_size_against_manifest": {
+      "passed": 9,
+      "total": 9,
+      "proofs": {
+        "579": {
+          "reader_path": "pages/p0579/reviewed-v2.md",
+          "reader_git_blob": "9cb36cc00e162b42a75745f3d2ec1163b44caeae",
+          "reader_bytes": 23581,
+          "purpose": "الإنسان 76:6–25 قبل الانتقال إلى ختامها",
+          "sha_and_size_verified": true
+        },
+        "581": {
+          "reader_path": "pages/p0581/reviewed-v2.md",
+          "reader_git_blob": "3690632b8d9fd5a44ecb3adb5a476d9bd34df0e8",
+          "reader_bytes": 18809,
+          "purpose": "المرسلات 77:20–50؛ الخلق بعد الوعيد",
+          "sha_and_size_verified": true
+        },
+        "583": {
+          "reader_path": "pages/p0583/reviewed-v2.md",
+          "reader_git_blob": "f4c3d270323d0d29c632b549b71b67c005edfb62",
+          "reader_bytes": 23620,
+          "purpose": "النبأ 78:31 وما بعدها؛ نعيم المتقين عقب الوعيد",
+          "sha_and_size_verified": true
+        },
+        "587": {
+          "reader_path": "pages/p0587/reviewed-v2.md",
+          "reader_git_blob": "744c5205e9b45a01f9697c3ab452fb675fc04670",
+          "reader_bytes": 22562,
+          "purpose": "مطلع المطففين والتهيئة للران",
+          "sha_and_size_verified": true
+        },
+        "589": {
+          "reader_path": "pages/p0589/reviewed-v2.md",
+          "reader_git_blob": "0d375c2d738eff538d2b1e79cc7c1885811cf0a1",
+          "reader_bytes": 20930,
+          "purpose": "ختام المطففين وانتقالها للانشقاق",
+          "sha_and_size_verified": true
+        },
+        "594": {
+          "reader_path": "pages/p0594/reviewed-v2.md",
+          "reader_git_blob": "4f0a2620f26fd1b9aae9591bd5f308830bb817aa",
+          "reader_bytes": 17308,
+          "purpose": "الفجر والبلد السابقان لبداية الشمس والليل",
+          "sha_and_size_verified": true
+        },
+        "596": {
+          "reader_path": "pages/p0596/reviewed-v2.md",
+          "reader_git_blob": "8db6dd15d3d4a05f1ce7e3e703a684e33e5f6839",
+          "reader_bytes": 23252,
+          "purpose": "الليل 92:15–21 في بيان مَن يصلى النار ومَن يُجنّبها",
+          "sha_and_size_verified": true
+        },
+        "602": {
+          "reader_path": "pages/p0602/reviewed-v2.md",
+          "reader_git_blob": "55831639cb54b25660121e79064e0cfb7a10ba68",
+          "reader_bytes": 19138,
+          "purpose": "سور قريش والماعون والكوثر قبل ص603",
+          "sha_and_size_verified": true
+        },
+        "604": {
+          "reader_path": "pages/p0604/reviewed-v2.md",
+          "reader_git_blob": "501f21f25086d0ebeb726bc84e84f5fa1a4a17bf",
+          "reader_bytes": 19929,
+          "purpose": "سور الإخلاص والفلق والناس بعد ص603؛ حدود المصحف",
+          "sha_and_size_verified": true
+        }
+      }
+    },
+    "queue_closure": {
+      "batch_count": 19,
+      "queue_ids": 275,
+      "queue_unique_ids": 275,
+      "queue_duplicates": 0,
+      "register_non_display_records": 275,
+      "queue_register_set_equality": true,
+      "excluded_display_records": 662,
+      "prior_J01_to_J18_from_management": 269,
+      "this_batch": 6,
+      "cumulative_decided": 275,
+      "remaining": 0,
+      "cumulative_categories": {
+        "Keep": 54,
+        "Revise": 206,
+        "Optional": 13,
+        "Document": 2,
+        "Blocked": 0
+      },
+      "prior_269_decisions_individually_reopened_in_this_batch": false
+    },
+    "witnesses_exact_line_and_one_occurrence_vs_governing_readers": {
+      "passed": 6,
+      "total": 6
+    },
+    "source_register_ranges_for_A23_A24_verified": {
+      "passed": 4,
+      "total": 4
+    },
+    "local_B00_original_spans_verified": {
+      "passed": 2,
+      "total": 2
+    },
+    "unique_patches_nonoverlapping_halfopen_one_occurrence": {
+      "passed": 6,
+      "total": 6,
+      "proofs": [
+        {
+          "page": 580,
+          "patch_id": "J19-P0580-01",
+          "half_open_byte_range": [
+            21428,
+            21528
+          ],
+          "old_utf8_bytes": 100,
+          "new_utf8_bytes": 97,
+          "original_reader_occurrences": 1,
+          "line_verified": 133,
+          "protected_tokens_in_old": 0
+        },
+        {
+          "page": 582,
+          "patch_id": "J19-P0582-01",
+          "half_open_byte_range": [
+            24568,
+            24654
+          ],
+          "old_utf8_bytes": 86,
+          "new_utf8_bytes": 73,
+          "original_reader_occurrences": 1,
+          "line_verified": 156,
+          "protected_tokens_in_old": 0
+        },
+        {
+          "page": 588,
+          "patch_id": "J19-P0588-01",
+          "half_open_byte_range": [
+            7146,
+            7223
+          ],
+          "old_utf8_bytes": 77,
+          "new_utf8_bytes": 0,
+          "original_reader_occurrences": 1,
+          "line_verified": 37,
+          "protected_tokens_in_old": 0
+        },
+        {
+          "page": 595,
+          "patch_id": "J19-P0595-01",
+          "half_open_byte_range": [
+            14150,
+            14213
+          ],
+          "old_utf8_bytes": 63,
+          "new_utf8_bytes": 0,
+          "original_reader_occurrences": 1,
+          "line_verified": 116,
+          "protected_tokens_in_old": 0
+        },
+        {
+          "page": 603,
+          "patch_id": "J19-P0603-01",
+          "half_open_byte_range": [
+            5616,
+            5869
+          ],
+          "old_utf8_bytes": 253,
+          "new_utf8_bytes": 196,
+          "original_reader_occurrences": 1,
+          "line_verified": 38,
+          "protected_tokens_in_old": 0
+        },
+        {
+          "page": 603,
+          "patch_id": "J19-P0603-02",
+          "half_open_byte_range": [
+            15592,
+            15716
+          ],
+          "old_utf8_bytes": 124,
+          "new_utf8_bytes": 0,
+          "original_reader_occurrences": 1,
+          "line_verified": 96,
+          "protected_tokens_in_old": 0
+        }
+      ]
+    },
+    "virtual_unwritten_candidate_compared_to_original": {
+      "pages": 5,
+      "numbered_quran_verse_lines_unchanged": true,
+      "quran_excerpts_unchanged": true,
+      "quotes_between_guillemets_unchanged": true,
+      "headings_unchanged": true,
+      "unicode_waqf_sakt_sajda_quarter_unchanged": true,
+      "line_count_and_final_LF_unchanged": true
+    },
+    "kafirun_109_3_and_5": {
+      "reader_page": 603,
+      "first_line": 22,
+      "second_line": 32,
+      "same_canonical_quran_body": true,
+      "distinct_verse_numbers": [
+        "٣",
+        "٥"
+      ],
+      "both_lines_identical_before_and_after_virtual_patches": true,
+      "source_reader_git_blob_recomputed_from_local_identical_draft": "2016ecea98ba8ab3c4583d29421eca6c5012d67b"
+    },
+    "scope": {
+      "files_mutated": 0,
+      "github_mutated": false,
+      "original_mushaf_mutated": false,
+      "application_mutated": false,
+      "publication_approval": false,
+      "sharia_human_review_performed": false
+    }
+  },
+  "unresolved": []
+}
