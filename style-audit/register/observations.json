@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "2210b6cbf4a7a633b2c3e85741d224edef0e80fa",
+  "source_archive_commit": "cf01a05535178ff67ad7d276c8c4282cf8f3e27c",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -20264,7 +20264,7 @@
       "pages": [
         321
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
       "details": {
         "report_lines": [
@@ -20314,6 +20314,42 @@
           20
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — خاتمة طه ص321 تشرح حدود عنوان سورة الأنبياء في الملف التاريخي، والصواب للقارئ ربط نهاية طه بسورة الأنبياء المستقلة من غير وصف ملفات التصدير.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 321,
+            "line": 74,
+            "surah_number": 20,
+            "verse": "135",
+            "old_exact": "عنوان سورة الأنبياء بعد ذلك يبدأ صفحة جديدة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0321-01",
+            "page": 321,
+            "line": 74,
+            "old_exact": "وهنا انتهت طه عند الآية ١٣٥. عنوان سورة الأنبياء بعد ذلك يبدأ صفحة جديدة، وليس آية إضافية ولا بسملة من هذا النطاق.",
+            "new_exact": "وهنا خُتمت سورة طه عند الآية ١٣٥، وبعدها تبدأ سورة الأنبياء بآياتها المستقلة.",
+            "old_byte_start": 14962,
+            "old_byte_end": 15167,
+            "old_utf8_bytes": 205,
+            "new_utf8_bytes": 141,
+            "intended_occurrences": 1,
+            "reason": "تصف الجملة الأصلية عنوانًا في ملف تاريخي وحدّ إدراج صفحات. البديل يثبت نهاية طه واستقلال افتتاح الأنبياء بعبارة طبيعية للقارئ.",
+            "preserved_meaning_and_evidence": "تبقى طه 20:135 خاتمة السورة في هذا القارئ، وتبدأ الأنبياء 21:1 في ص322 الحاكمة؛ لا يُنقل عنوان أو آية أو بسملة إلى ص321، وتبقى دلالة الهداية والحساب في الفقرة السابقة.",
+            "admin_patch_key": "J11-P0321-01-L074"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -22083,7 +22119,7 @@
       "pages": [
         329
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
       "details": {
         "report_lines": [
@@ -22133,6 +22169,42 @@
           21
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «فنتركه لها» في آخر فقرة ص329 توجيه لإنشاء صفحة أخرى، بينما الاتصال من أدعية الرسل إلى قصة مريم صالح؛ يُبقى الرابط ويُرفع الإجراء.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 329,
+            "line": 64,
+            "surah_number": 21,
+            "verse": "90",
+            "old_exact": "فنتركه لها"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0329-02",
+            "page": 329,
+            "line": 64,
+            "old_exact": "وتبدأ الصفحة التالية بخبر مريم عليها السلام؛ فنتركه لها.",
+            "new_exact": "وبعدها تنتقل الآيات إلى خبر مريم عليها السلام.",
+            "old_byte_start": 14606,
+            "old_byte_end": 14709,
+            "old_utf8_bytes": 103,
+            "new_utf8_bytes": 84,
+            "intended_occurrences": 1,
+            "reason": "العبارة تذكر «ترك» المحتوى لملف آخر؛ البديل يُبقي الوصل المقصود من دعاء زكريا إلى خبر مريم دون لغة تقطيع إنتاج.",
+            "preserved_meaning_and_evidence": "تبقى خلاصة أدعية نوح وأيوب ويونس وزكريا، واختلاف الابتلاء وافتقار الرسل لله، وافتتاح ص330 بخبر مريم 21:91؛ لا تُنقل آيتها إلى القارئ الحالي.",
+            "admin_patch_key": "J11-P0329-02-L064"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -22142,7 +22214,7 @@
       "pages": [
         331
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
       "details": {
         "report_lines": [
@@ -22192,6 +22264,42 @@
           21
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — الحديث عن موضع «عنوان الحج في الصفحة القديمة» تاريخ إدارة نصوص، لا تفسير ختام الأنبياء؛ يُكتفى بالانتقال بين السورتين دون حذف عنوان أو آية من موضعهما.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 331,
+            "line": 63,
+            "surah_number": 21,
+            "verse": "112",
+            "old_exact": "أما عنوان سورة الحج الذي في نهاية الصفحة القديمة، فهو بداية السورة التالية وليس آية من هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0331-01",
+            "page": 331,
+            "line": 63,
+            "old_exact": "وهنا ينتهي نص سورة الأنبياء. أما عنوان سورة الحج الذي في نهاية الصفحة القديمة، فهو بداية السورة التالية وليس آية من هذه الصفحة.",
+            "new_exact": "وهنا تُختَم سورة الأنبياء، وبعدها تبدأ سورة الحج بآياتها المستقلة.",
+            "old_byte_start": 11782,
+            "old_byte_end": 12012,
+            "old_utf8_bytes": 230,
+            "new_utf8_bytes": 122,
+            "intended_occurrences": 1,
+            "reason": "نقل عنوان تاريخي وإعلانه «ليس آية» معلومات تنظيمية من سجل النص، لا معنى ختام الأنبياء. بقي انتقال السورتين معروفًا دون مساس بالعناوين المحمية نفسها.",
+            "preserved_meaning_and_evidence": "يبقى ختام الأنبياء 21:112 والدعاء بالحق والرحمة والعون في الفقرة السابقة، وافتتاح الحج 22:1 في ص332 دون إدراج جديد أو تعديل عنوان أو بسملة أو آية.",
+            "admin_patch_key": "J11-P0331-01-L063"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -22201,7 +22309,7 @@
       "pages": [
         341
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
       "details": {
         "report_lines": [
@@ -22290,6 +22398,33 @@
           22
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Keep",
+        "reason": "Keep — «داخل القوس» بيان موضعي دقيق لعلامة سجدة التلاوة ۩ في الحج 22:77 لا خطأ في النثر، و«في المصحف المعروض» احتراز مناسب مع وجود خلاف فقهي في سجدة الحج الثانية؛ التقليل من التفاصيل سيضعف الفرق بين وجود الرمز وحكم السجود.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 341,
+            "line": 38,
+            "surah_number": 22,
+            "verse": "77",
+            "old_exact": "داخل القوس"
+          },
+          {
+            "page": 341,
+            "line": 38,
+            "surah_number": 22,
+            "verse": "77",
+            "old_exact": "في المصحف المعروض"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -22451,7 +22586,7 @@
       "pages": [
         320
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
       "details": {
         "page": 320,
@@ -22480,6 +22615,42 @@
           20
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «عما ما فهمته» تعثر نحوي لا وظيفة له في إيقاع الشرح؛ يُصحَّح في ثلاث كلمات دون المساس بنصيحة الإصغاء والسؤال أو إحالة السعدي.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 320,
+            "line": 18,
+            "surah_number": 20,
+            "verse": "114",
+            "old_exact": "عما ما فهمته"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0320-01",
+            "page": 320,
+            "line": 18,
+            "old_exact": "عما ما فهمته",
+            "new_exact": "عما لم تفهمه",
+            "old_byte_start": 3055,
+            "old_byte_end": 3077,
+            "old_utf8_bytes": 22,
+            "new_utf8_bytes": 22,
+            "intended_occurrences": 1,
+            "reason": "تكرار «ما» تركيب معيب هنا، وتغييره إلى «لم تفهمه» يحفظ السؤال بعد الاستماع دون تثقيل أو تغيير النبرة.",
+            "preserved_meaning_and_evidence": "يبقى دعاء رب زدني علمًا في طه 20:114، وطلب العلم النافع والإصغاء وفائدة السعدي، واحتراز ألا يكون توجيه الإصغاء منعًا للسؤال الصادق؛ لا تغيير لنص آية أو حديث.",
+            "admin_patch_key": "J11-P0320-01-L018"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -23097,7 +23268,7 @@
       "pages": [
         329
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
       "details": {
         "page": 329,
@@ -23126,6 +23297,42 @@
           21
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «نُـۨجِى» محفوظة برسمها وضبطها، لكن ذكر «العرض العثماني المتصل» والكشيدة داخل التفسير يثقل السرد؛ نحتفظ بالإشارة إلى علامة ضبط خاصة ونوضح المعنى.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 329,
+            "line": 50,
+            "surah_number": 21,
+            "verse": "88",
+            "old_exact": "كلمة «نُـۨجِى» في العرض العثماني المتصل لها ضبط خاص فوق الكشيدة، لكن معناها واضح: الله ينجي المؤمنين."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0329-01",
+            "page": 329,
+            "line": 50,
+            "old_exact": "في العرض العثماني المتصل لها ضبط خاص فوق الكشيدة، لكن معناها واضح: الله ينجي المؤمنين.",
+            "new_exact": "فيها علامة ضبط دقيقة، ومعناها أن الله ينجي المؤمنين.",
+            "old_byte_start": 10250,
+            "old_byte_end": 10406,
+            "old_utf8_bytes": 156,
+            "new_utf8_bytes": 95,
+            "intended_occurrences": 1,
+            "reason": "تقريب شرح الكلمة دون وصف طبقة العرض والكشيدة الفنيّة داخل القصة، مع عدم إخفاء وجود علامة ضبط خاصة.",
+            "preserved_meaning_and_evidence": "تبقى «نُـۨجِى» U+0640 مع U+06E8 حرفًا وضبطًا في الآية 21:88 والمقتطف بين «» دون أي تغيير؛ تقرير التحقق يثبت موضع العلامة فوق الكشيدة. يبقى دعاء يونس وبشارة عامة مشروطة بمشيئة الله، وعدم ضمان زوال البلاء فورًا أو نتيجة مادية بعينها.",
+            "admin_patch_key": "J11-P0329-01-L050"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -23743,7 +23950,7 @@
       "pages": [
         353
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -23819,6 +24026,51 @@
           24
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — عبارتا «فنقف عند ختام النور 31» و«دون استيراد نص» تعليمتا فصل ملفات، مع صلاحية الانتقال إلى الزواج 24:32؛ إحلال واحد مشترك مع B18-N353-060-01.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 353,
+            "line": 60,
+            "surah_number": 24,
+            "verse": "31",
+            "old_exact": "أما هنا فنقف عند ختام النور 31"
+          },
+          {
+            "page": 353,
+            "line": 60,
+            "surah_number": 24,
+            "verse": "31",
+            "old_exact": "دون استيراد نص الآية التالية"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0353-01",
+            "page": 353,
+            "line": 60,
+            "old_exact": "والآية التالية في الصفحة 354 تفتح بابًا آخر في بناء المجتمع والعفة؛ أما هنا فنقف عند ختام النور 31 دون استيراد نص الآية التالية.",
+            "new_exact": "والآية اللي بعدها تفتح بابًا آخر في بناء المجتمع والعفة: الزواج وتيسيره.",
+            "old_byte_start": 12925,
+            "old_byte_end": 13152,
+            "old_utf8_bytes": 227,
+            "new_utf8_bytes": 131,
+            "intended_occurrences": 1,
+            "reason": "استبدال وصف إجراء «استيراد» وحد ملف 353 بوصلة دلالية ثابتة إلى الحث على النكاح في النور 24:32، مع حفظ انتقال العفة من غض البصر إلى الزواج.",
+            "preserved_meaning_and_evidence": "تبقى النور 24:28–31 وجميع أحكام الاستئذان وغض البصر والزينة والمحارم والتوبة دون تغيير، والآية 24:32 في ص354 وحدها؛ لا نسخ أو إدراج آية. هذا إحلال واحد يجمع A15-P0353 وB18-N353-060-01.",
+            "admin_patch_key": "J11-P0353-01-L060"
+          }
+        ],
+        "linked_ids": [
+          "B18-N353-060-01"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -23828,7 +24080,7 @@
       "pages": [
         357
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -23878,6 +24130,42 @@
           24
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «فنقف» عبارة تحكم بنهاية الصفحة، ووجوب التفريق بين الأطفال قبل الحلم وبعد بلوغهم محفوظ في صياغة تشرح حكم الآيتين 24:58–59.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 357,
+            "line": 63,
+            "surah_number": 24,
+            "verse": "58",
+            "old_exact": "أما هنا فنقف عند أحكام مَن لم يبلغوا الحلم"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0357-01",
+            "page": 357,
+            "line": 63,
+            "old_exact": "والآية التالية، في الصفحة 358، ستبيّن حكم الاستئذان إذا بلغ الأطفال، أما هنا فنقف عند أحكام مَن لم يبلغوا الحلم.",
+            "new_exact": "وهذه الآية تبيّن استئذان الأطفال قبل البلوغ، والآية اللي بعدها تبيّن الحكم إذا بلغوا.",
+            "old_byte_start": 13715,
+            "old_byte_end": 13916,
+            "old_utf8_bytes": 201,
+            "new_utf8_bytes": 156,
+            "intended_occurrences": 1,
+            "reason": "أزال وصف حدود الصفحة «فنقف» مع حفظ الفرق الفقهي بين الاستئذان في الطفولة قبل الاحتلام وبعد البلوغ.",
+            "preserved_meaning_and_evidence": "تحفظ ثلاث عورات النور 24:58 ومواعيد الخصوصية دون تعميم على العمال أو المماليك اليوم؛ تبقى 24:59 في ص358، والتفسير المأثور عن ابن عباس في التقرير دون رفعه قولًا نبويًا. لا فتوى فردية.",
+            "admin_patch_key": "J11-P0357-01-L063"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -23887,7 +24175,7 @@
       "pages": [
         363
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -23950,6 +24238,42 @@
           25
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — سؤال «هل يسمعون أو يعقلون» استمرار طبيعي لسؤال الوكالة عن القلوب؛ لا حاجة لشرح أين تبدأ وتنتهي الصفحة، وتبقى نبرة السؤال السعودي.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 363,
+            "line": 83,
+            "surah_number": 25,
+            "verse": "43",
+            "old_exact": "وتنتهي الصفحة بهذا السؤال"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0363-01",
+            "page": 363,
+            "line": 83,
+            "old_exact": "وتنتهي الصفحة بهذا السؤال، وتبدأ الصفحة التالية بالسؤال عن حال أكثرهم: هل يسمعون أو يعقلون؟",
+            "new_exact": "وبعد هذا السؤال يأتي سؤال آخر عن حال أكثرهم: هل يسمعون أو يعقلون؟",
+            "old_byte_start": 12130,
+            "old_byte_end": 12297,
+            "old_utf8_bytes": 167,
+            "new_utf8_bytes": 117,
+            "intended_occurrences": 1,
+            "reason": "الوصلة السابقة ربط صحيح بين سؤالَي الفرقان 25:43–44، لكن الصياغة تصف التخطيط لا المعنى؛ البديل يحفظ الربط والتدرج.",
+            "preserved_meaning_and_evidence": "يبقى نفي سلطة النبي ﷺ على القلوب، وبيان مسؤوليته في البلاغ، واحتراز عدم تكفير أفراد لأجل هواية/رغبة مباحة في الفقرة السابقة، ولا نقل لأي آية من ص364.",
+            "admin_patch_key": "J11-P0363-01-L083"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -23959,7 +24283,7 @@
       "pages": [
         368
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -24035,6 +24359,49 @@
           26
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — وصف «تنتهي صفحتك» و«ما نستبقها» يقطع السرد التاريخي؛ البديل يحفظ سؤال الحاضرين وانتقال مواجهة موسى والسحرة مع التحفظ بشأن مصدر «يوم الزينة».",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 368,
+            "line": 96,
+            "surah_number": 26,
+            "verse": "39",
+            "old_exact": "وتنتهي صفحتك عند سؤال الحاضرين"
+          },
+          {
+            "page": 368,
+            "line": 96,
+            "surah_number": 26,
+            "verse": "39",
+            "old_exact": "وما نستبقها هنا"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0368-01",
+            "page": 368,
+            "line": 96,
+            "old_exact": "وتنتهي صفحتك عند سؤال الحاضرين: هل أنتم مجتمعون؟ أما دوافع الجموع ونتيجة اللقاء فتأتي في الصفحة التالية، وما نستبقها هنا.",
+            "new_exact": "وجاء سؤال الحاضرين: هل أنتم مجتمعون؟ والآيات التالية تبيّن سبب اجتماعهم وما انتهى إليه اللقاء.",
+            "old_byte_start": 11818,
+            "old_byte_end": 12039,
+            "old_utf8_bytes": 221,
+            "new_utf8_bytes": 172,
+            "intended_occurrences": 1,
+            "reason": "أزيل وصف «انتهاء صفحتك» وتأجيل بيان المشهد بإجراء إنتاجي، وبقي السؤال في سياقه والتدرج إلى دعوة الناس ومواجهة السحرة.",
+            "preserved_meaning_and_evidence": "يبقى في أول السطر خبر جمع السحرة و«يوم الزينة» من تفسير السعدي لا من نص الشعراء 26:38، مع احتراز أن الآية ذكرت «يوم معلوم»؛ ولا يُحكى انتهاء المواجهة قبل قراءة ما يلي.",
+            "admin_patch_key": "J11-P0368-01-L096"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -24044,7 +24411,7 @@
       "pages": [
         369
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -24094,6 +24461,42 @@
           26
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — نهاية المطاردة في 26:60 تفتح قصة النجاة، ووصف «ينتهي كلام هذه الصفحة» إجراء كتابي زائد؛ تُستبقى وصلة البحر والمشهد التالي دون زيادة خبر غير منصوص.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 369,
+            "line": 71,
+            "surah_number": 26,
+            "verse": "60",
+            "old_exact": "هنا ينتهي كلام هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0369-01",
+            "page": 369,
+            "line": 71,
+            "old_exact": "هنا ينتهي كلام هذه الصفحة، وتبدأ قصة النجاة عند البحر.",
+            "new_exact": "وبعد هذا المشهد تبدأ قصة النجاة عند البحر في الآيات التالية.",
+            "old_byte_start": 12962,
+            "old_byte_end": 13060,
+            "old_utf8_bytes": 98,
+            "new_utf8_bytes": 109,
+            "intended_occurrences": 1,
+            "reason": "إزالة عبارة تقسيم النص «ينتهي كلام هذه الصفحة» والإبقاء على التشويق إلى نجاة موسى في الشعراء 26:61 وما بعدها.",
+            "preserved_meaning_and_evidence": "يبقى شرح «مشرقين» 26:60 بأنه وقت شروق الشمس، وخبر اقتراب جيش فرعون، وسياق ظهور الجمعين؛ لا نص من آية 61 داخل ص369 ولا حكاية تفاصيل الغيب من غير دليل.",
+            "admin_patch_key": "J11-P0369-01-L071"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -24918,7 +25321,7 @@
       "pages": [
         347
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B18/mushaf-style-audit-B18-coverage.json",
       "details": {
         "page": 347,
@@ -24947,6 +25350,42 @@
           23
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «ألّفه الكاتب» يقحم شخصية المنتج في شرح احتجاج قرآني ثابت؛ استبداله بـ«مو حوارًا متخيّلًا» يحفظ نسبة الحوار للقرآن وحجته.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 347,
+            "line": 58,
+            "surah_number": 23,
+            "verse": "84–85",
+            "old_exact": "مو حوارًا خياليًا ألّفه الكاتب"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0347-01",
+            "page": 347,
+            "line": 58,
+            "old_exact": "مو حوارًا خياليًا ألّفه الكاتب",
+            "new_exact": "مو حوارًا متخيّلًا",
+            "old_byte_start": 11041,
+            "old_byte_end": 11097,
+            "old_utf8_bytes": 56,
+            "new_utf8_bytes": 34,
+            "intended_occurrences": 1,
+            "reason": "إزالة إسناد الحوار إلى عملية تأليف الكاتب مع الإبقاء على الفرق بين حجاج القرآن والمشهد المتخيّل.",
+            "preserved_meaning_and_evidence": "يبقى سؤال المؤمنون 23:84 وجوابه في 23:85 ضمن الغلاف القرآني المحمي، وإقرار المشركين أن الملك لله، واستدلال السعدي وردّ الإشراك. لا اختراع خبر تاريخي أو تغيير للنقل.",
+            "admin_patch_key": "J11-P0347-01-L058"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -25336,7 +25775,7 @@
       "pages": [
         353
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B18/mushaf-style-audit-B18-coverage.json",
       "details": {
         "page": 353,
@@ -25365,6 +25804,44 @@
           24
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «استيراد نص» مصطلح تقني أظهر في الشرح، ولا تكفي إعادة صياغته تعليمات توزيع الصفحة؛ التحكيم يُبدله بوصل واضح إلى الزواج دون إسقاط الاستئذان وغض البصر.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 353,
+            "line": 60,
+            "surah_number": 24,
+            "verse": "31",
+            "old_exact": "دون استيراد نص الآية التالية"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0353-01",
+            "page": 353,
+            "line": 60,
+            "old_exact": "والآية التالية في الصفحة 354 تفتح بابًا آخر في بناء المجتمع والعفة؛ أما هنا فنقف عند ختام النور 31 دون استيراد نص الآية التالية.",
+            "new_exact": "والآية اللي بعدها تفتح بابًا آخر في بناء المجتمع والعفة: الزواج وتيسيره.",
+            "old_byte_start": 12925,
+            "old_byte_end": 13152,
+            "old_utf8_bytes": 227,
+            "new_utf8_bytes": 131,
+            "intended_occurrences": 1,
+            "reason": "استبدال وصف إجراء «استيراد» وحد ملف 353 بوصلة دلالية ثابتة إلى الحث على النكاح في النور 24:32، مع حفظ انتقال العفة من غض البصر إلى الزواج.",
+            "preserved_meaning_and_evidence": "تبقى النور 24:28–31 وجميع أحكام الاستئذان وغض البصر والزينة والمحارم والتوبة دون تغيير، والآية 24:32 في ص354 وحدها؛ لا نسخ أو إدراج آية. هذا إحلال واحد يجمع A15-P0353 وB18-N353-060-01.",
+            "admin_patch_key": "J11-P0353-01-L060"
+          }
+        ],
+        "linked_ids": [
+          "A15-P0353"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -26504,7 +26981,7 @@
       "pages": [
         367
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
       "details": {
         "page": 367,
@@ -26532,6 +27009,42 @@
           26
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J11",
+        "decision": "Revise",
+        "reason": "Revise — «ويتكذّبون» تعثر صرفي؛ البديل «ويكذّبون» يحافظ على معنى تكذيب الوحي مع الاحتراز من اتهام نيات الآخرين.",
+        "source": "style-audit/adjudication/J11/mushaf-style-adjudication-J11-decisions.json",
+        "witnesses": [
+          {
+            "page": 367,
+            "line": 38,
+            "surah_number": 26,
+            "verse": "5–6",
+            "old_exact": "ويتكذّبون"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J11-P0367-01",
+            "page": 367,
+            "line": 38,
+            "old_exact": "ويتكذّبون",
+            "new_exact": "ويكذّبون",
+            "old_byte_start": 5248,
+            "old_byte_end": 5266,
+            "old_utf8_bytes": 18,
+            "new_utf8_bytes": 16,
+            "intended_occurrences": 1,
+            "reason": "إصلاح صرفي لفظي محدد: الفعل «ويتكذّبون» غير مناسب هنا، والمراد التكذيب بعد الإعراض؛ «يكذّبون» أدق وأخف.",
+            "preserved_meaning_and_evidence": "يبقى التفريق بين سؤال من يريد الفهم ورفض المكذبين في الشعراء 26:5–6، مع منع الحكم على نيات أشخاص معاصرين. لا تغيير لأي آية أو قول منقول.",
+            "admin_patch_key": "J11-P0367-01-L038"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -56487,10 +57000,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 158,
+    "decisions_completed": 172,
     "decision_counts": {
-      "Keep": 35,
-      "Revise": 110,
+      "Keep": 36,
+      "Revise": 123,
       "Optional": 11,
       "Document": 2,
       "Blocked": 0
@@ -56506,9 +57019,10 @@
       "J07",
       "J08",
       "J09",
-      "J10"
+      "J10",
+      "J11"
     ],
-    "revision_candidates": 125,
+    "revision_candidates": 138,
     "verified_revision_pages": 27,
     "revision_candidates_written": 82,
     "held_patch_count": 1,
