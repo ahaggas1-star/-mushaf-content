@@ -1,0 +1,247 @@
+{
+  "schema": "mushaf-style-revision-proof-v2",
+  "source_adjudication_commit": "bf718b3e50449cb0451655c856a6fe9bbab93be0",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "status": "candidate_only_not_approved",
+  "pages": [
+    {
+      "page": 580,
+      "baseline_path": "pages/p0580/reviewed-v2.md",
+      "baseline_git_blob": "7d1990a7994ccf26385b14fcdc3571e196b3694b",
+      "baseline_sha256": "1305f0d2b50c32eadea3f1d71fa3f4733c349343925d0b139cd3bdd0a2d7a30d",
+      "baseline_bytes": 22163,
+      "candidate_filename": "p0580-style-revised-candidate-v1.md",
+      "candidate_sha256": "b809a7a31224bef30e8b2a06a8d5bfb55656c33ee4a07f38ae55a46d3a98569f",
+      "candidate_git_blob": "72ca0ceb06c23cf05d407b036961efaacc85b045",
+      "candidate_bytes": 22160,
+      "patches": [
+        {
+          "id": "J19-P0580-01",
+          "key": "J19-P0580-01-L133",
+          "decision_id": "A23-P0580",
+          "page": 580,
+          "line": 133,
+          "okay": true,
+          "expected": [
+            21428,
+            21528
+          ],
+          "actual": [
+            21428,
+            21528
+          ],
+          "old": "والصفحة تنتهي هنا، قبل أن يبدأ المقطع التالي من السورة.",
+          "new": "وبعد هذا الوعيد تنتقل السورة إلى تذكير الإنسان بخلقه.",
+          "after_byte_start": 21428,
+          "after_byte_end": 21525,
+          "old_bytes": 100,
+          "new_bytes": 97
+        }
+      ],
+      "before_lf": 137,
+      "after_lf": 137,
+      "protected_spans_exact": 67,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R10/p0580-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 582,
+      "baseline_path": "pages/p0582/reviewed-v2.md",
+      "baseline_git_blob": "b9cee13db5b125bfd3fea6a6502c9d785d561536",
+      "baseline_sha256": "98aa8101e9e4c5a04a6f98ac5b6ab3c3fec935279dc74f38aeb4ac239afde462",
+      "baseline_bytes": 25238,
+      "candidate_filename": "p0582-style-revised-candidate-v1.md",
+      "candidate_sha256": "e99e4a82239ba86dde98717bf6d357ee9791aa3960949205c38beb33dc2760b7",
+      "candidate_git_blob": "fbcaddbd8f91adc21c04ac5bd9021fd0c6604b16",
+      "candidate_bytes": 25225,
+      "patches": [
+        {
+          "id": "J19-P0582-01",
+          "key": "J19-P0582-01-L156",
+          "decision_id": "A23-P0582",
+          "page": 582,
+          "line": 156,
+          "okay": true,
+          "expected": [
+            24568,
+            24654
+          ],
+          "actual": [
+            24568,
+            24654
+          ],
+          "old": "انتهى مقطع هذه الصفحة ببيان عاقبة من كذب بالخبر",
+          "new": "وصلت الآيات إلى بيان عاقبة من كذب بالخبر",
+          "after_byte_start": 24568,
+          "after_byte_end": 24641,
+          "old_bytes": 86,
+          "new_bytes": 73
+        }
+      ],
+      "before_lf": 160,
+      "after_lf": 160,
+      "protected_spans_exact": 74,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R10/p0582-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 588,
+      "baseline_path": "pages/p0588/reviewed-v2.md",
+      "baseline_git_blob": "900975619bc4cca9b2abf5d49495632eeaf02d9b",
+      "baseline_sha256": "7caf3e76e416788b7e8031acac222cda46c9da0c52603c08772131c96aeda8eb",
+      "baseline_bytes": 22998,
+      "candidate_filename": "p0588-style-revised-candidate-v1.md",
+      "candidate_sha256": "9ae3eeb27b93507551ed916844f686328f054906e6c11ca821cc4e6142a7e9fc",
+      "candidate_git_blob": "4f095bdd29f8c2494eeaa7847bfd3d657bdd9e7f",
+      "candidate_bytes": 22921,
+      "patches": [
+        {
+          "id": "J19-P0588-01",
+          "key": "J19-P0588-01-L037",
+          "decision_id": "A24-P0588",
+          "page": 588,
+          "line": 37,
+          "okay": true,
+          "expected": [
+            7146,
+            7223
+          ],
+          "actual": [
+            7146,
+            7223
+          ],
+          "old": "، وتفصيل اختلاف الحكم محفوظ في سجل المصادر",
+          "new": "",
+          "after_byte_start": 7146,
+          "after_byte_end": 7146,
+          "old_bytes": 77,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 115,
+      "after_lf": 115,
+      "protected_spans_exact": 38,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R10/p0588-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 595,
+      "baseline_path": "pages/p0595/style-reviewed-v2.md",
+      "baseline_git_blob": "10b6bc187a2fac2bd7ed341e34f2f6718725d80f",
+      "baseline_sha256": "9c868fa04b1d73e758067fee3f7378abc73777f35c1f4c83200578e68b60328e",
+      "baseline_bytes": 14214,
+      "candidate_filename": "p0595-style-revised-candidate-v1.md",
+      "candidate_sha256": "bb05138ca58c3e2848e7423c565c8e4e613c3ea35b554d9015fa5ec559b10299",
+      "candidate_git_blob": "631b38ba95e3faea22c329091712365a2090b3f2",
+      "candidate_bytes": 14151,
+      "patches": [
+        {
+          "id": "J19-P0595-01",
+          "key": "J19-P0595-01-L116",
+          "decision_id": "A24-P0595",
+          "page": 595,
+          "line": 116,
+          "okay": true,
+          "expected": [
+            14150,
+            14213
+          ],
+          "actual": [
+            14150,
+            14213
+          ],
+          "old": " فخاتمة هذه الصفحة متصلة بما بعدها.",
+          "new": "",
+          "after_byte_start": 14150,
+          "after_byte_end": 14150,
+          "old_bytes": 63,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 116,
+      "after_lf": 116,
+      "protected_spans_exact": 37,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R10/p0595-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 603,
+      "baseline_path": "pages/p0603/reviewed-v2.md",
+      "baseline_git_blob": "2016ecea98ba8ab3c4583d29421eca6c5012d67b",
+      "baseline_sha256": "f1f172eb9cb908c452185879f5d3a19e5490d1c41dee32642b11524e3f9fabfc",
+      "baseline_bytes": 22228,
+      "candidate_filename": "p0603-style-revised-candidate-v1.md",
+      "candidate_sha256": "eb37a27ee3dcc6b1e6277aa8419422d732c9cbaf299d04d16f7a66bdfc30f746",
+      "candidate_git_blob": "89093e1e4b549b5b64caea6412f51e0aaaa9d471",
+      "candidate_bytes": 22047,
+      "patches": [
+        {
+          "id": "J19-P0603-01",
+          "key": "J19-P0603-01-L038",
+          "decision_id": "B00-F603-01",
+          "page": 603,
+          "line": 38,
+          "okay": true,
+          "expected": [
+            5616,
+            5869
+          ],
+          "actual": [
+            5616,
+            5869
+          ],
+          "old": "هذه أوجه تفسيرية في سر التكرار، وليست آيات مختلفة ولا أخبارًا مستقلة عن قصة حدثت. والمعنى المشترك بينها واضح: لا تنازل عن إخلاص العبادة لله.",
+          "new": "ومع اختلاف أقوال المفسرين في سرّ التكرار، يبقى المعنى الذي تجتمع عليه واضحًا: لا تنازل عن إخلاص العبادة لله.",
+          "after_byte_start": 5616,
+          "after_byte_end": 5812,
+          "old_bytes": 253,
+          "new_bytes": 196
+        },
+        {
+          "id": "J19-P0603-02",
+          "key": "J19-P0603-02-L096",
+          "decision_id": "B00-F603-02",
+          "page": 603,
+          "line": 96,
+          "okay": true,
+          "expected": [
+            15592,
+            15716
+          ],
+          "actual": [
+            15592,
+            15716
+          ],
+          "old": " في هذا الموقف تحديدًا لا نعتمد على الظن، بل على رواية البخاري ومسلم.",
+          "new": "",
+          "after_byte_start": 15535,
+          "after_byte_end": 15535,
+          "old_bytes": 124,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 140,
+      "after_lf": 140,
+      "protected_spans_exact": 36,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R10/p0603-style-revised-candidate-v1.md"
+    }
+  ],
+  "held": [],
+  "protected_spans_exact": 252,
+  "patch_count": 6,
+  "linked_decisions_covered": 0,
+  "all_inverse_exact": true,
+  "published": false,
+  "baseline_readers_modified": false
+}
