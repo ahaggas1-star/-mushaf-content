@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:26:19.973Z",
+  "updated_at": "2026-12-29T02:30:22.664Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11831,7 +11831,7 @@
       "display_items": 662,
       "decisions_completed": 238,
       "revision_pages_completed": 118,
-      "verified_revision_pages": 56,
+      "verified_revision_pages": 69,
       "batches_total": 19,
       "batches_complete": [
         "J01",
@@ -11859,7 +11859,7 @@
         "Document": 2,
         "Blocked": 0
       },
-      "revision_stage": "R07_candidates_written",
+      "revision_stage": "independent_review_in_progress",
       "revision_batches": [
         {
           "batch": "R01",
@@ -11955,7 +11955,7 @@
           "proof": "style-audit/revisions/R04/PATCH-PROOF.json",
           "patch_count": 30,
           "held_patch_count": 0,
-          "status": "12_pass_12_reviewed_18_total"
+          "status": "18_pass_18_reviewed_18_total"
         },
         {
           "batch": "R05",
@@ -11984,7 +11984,7 @@
           "proof": "style-audit/revisions/R05/PATCH-PROOF.json",
           "patch_count": 31,
           "held_patch_count": 0,
-          "status": "pending_independent_final_check"
+          "status": "7_pass_7_reviewed_20_total"
         },
         {
           "batch": "R06",
@@ -12107,6 +12107,20 @@
           "batch": "R02-P0167-v2",
           "pages": 1,
           "Pass": 1,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R04C",
+          "pages": 6,
+          "Pass": 6,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R05A",
+          "pages": 7,
+          "Pass": 7,
           "Revise": 0,
           "Keep_original": 0
         }

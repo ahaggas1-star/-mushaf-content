@@ -1,0 +1,103 @@
+{
+  "batch": "R05A",
+  "source_report_files": [
+    {
+      "name": "mushaf-style-revision-R05A-final-check.md",
+      "library_id": "libfile_d6795ed9b71c81918194e09e7d1dfd79",
+      "bytes": 31899
+    },
+    {
+      "name": "mushaf-style-revision-R05A-final-check.json",
+      "library_id": "libfile_9e9334bc047881919421a6ea21bf91b9",
+      "bytes": 57209
+    }
+  ],
+  "checked": [
+    {
+      "batch": "R05A",
+      "page": 281,
+      "decision": "Pass",
+      "candidate_sha256": "142235db3c8ca12dfa3766664780c3671d502440c6e9c4998b4bff30a82a0c4b",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 21,
+      "patches": 1,
+      "library_file_id": "libfile_b2f79a572ab481918ee966ff1c47a04c",
+      "library_copy_admin_verified": true
+    },
+    {
+      "batch": "R05A",
+      "page": 283,
+      "decision": "Pass",
+      "candidate_sha256": "30baa559e68d5430c9e8592f9f29e82d4ee5740fa0b0c71be6e560d5b7f38110",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 15,
+      "patches": 1,
+      "library_file_id": "libfile_810922ce20208191aa4c2668e95e12d2",
+      "library_copy_admin_verified": true
+    },
+    {
+      "batch": "R05A",
+      "page": 285,
+      "decision": "Pass",
+      "candidate_sha256": "2dddf494885fa0a063cd3e11aba666817ea9e7aff0d2e49c9fdbaed80d04850e",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 37,
+      "patches": 2,
+      "library_file_id": "libfile_72842a79e99c819191d25f76e98c94ff",
+      "library_copy_admin_verified": true
+    },
+    {
+      "batch": "R05A",
+      "page": 289,
+      "decision": "Pass",
+      "candidate_sha256": "57f58e788413a03472f4d30c8851ea7bb4a35a037b0a63d1deaf39fa1e08d36a",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 41,
+      "patches": 1,
+      "library_file_id": "libfile_6431d131d34481918ac0120fbad78c2b",
+      "library_copy_admin_verified": true
+    },
+    {
+      "batch": "R05A",
+      "page": 291,
+      "decision": "Pass",
+      "candidate_sha256": "b7987284c8250462818fc2a6486420c22f5181154daa4b159f3b4d2e95ddd511",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 18,
+      "patches": 1,
+      "library_file_id": "libfile_46e7f60306ac8191b7a48d52bcb6ec63",
+      "library_copy_admin_verified": true
+    },
+    {
+      "batch": "R05A",
+      "page": 293,
+      "decision": "Pass",
+      "candidate_sha256": "2e0f5274d2918cb1f652c7c92c5aa0ff2563709f6acf4223cc55e392b25a2655",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 19,
+      "patches": 3,
+      "library_file_id": "libfile_14da6fe9b2048191ba56028cbc6ae60e",
+      "library_copy_admin_verified": true
+    },
+    {
+      "batch": "R05A",
+      "page": 294,
+      "decision": "Pass",
+      "candidate_sha256": "86930fa9c17e6384b7c0eb9e350dc8eb88a8519ee487a6c28ed7f449bddb0856",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 17,
+      "patches": 1,
+      "library_file_id": "libfile_70e8e1a04d3c819197bbd9ad0bb5799a",
+      "library_copy_admin_verified": true
+    }
+  ],
+  "baseline_and_candidate_verified": true,
+  "style_review_not_human_approval": true
+}

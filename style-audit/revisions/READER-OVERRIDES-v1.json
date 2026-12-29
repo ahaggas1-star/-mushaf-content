@@ -980,6 +980,253 @@
         "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
         "admin_verified": true
       }
+    },
+    "261": {
+      "page": 261,
+      "baseline_path": "pages/p0261/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R04/p0261-style-revised-candidate-v1.md",
+      "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+      "git_blob": "0248cefd657731bdbd856487b2b26aef20b0d5de",
+      "sha256": "cc57343cffb009c8d8553193b44f1df745fb4dc1e9389247fc344179d9094742",
+      "bytes": 14418,
+      "library_file_id": "libfile_fd6b1605cb648191a57f7db447528199",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R04C",
+        "decision": "Pass",
+        "reason": "حُذف القيد الإجرائي «ولا ندخلها في هذه الصفحة» فقط، وأُبقيت الجملة الطبيعية التي تعرّف القارئ أن افتتاح الحجر وبسملتها يأتيان بعد ختام إبراهيم 14:52. لا إدراج لبسملة أو آية 15:1 في هذه الصفحة؛ لم يتغير وصف مشاهد القيامة أو التوثيق المتحفظ للأحاديث.",
+        "report": "style-audit/revisions/R04/R04C-final-check/mushaf-style-revision-R04C-final-check.md",
+        "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+        "admin_verified": true
+      }
+    },
+    "262": {
+      "page": 262,
+      "baseline_path": "pages/p0262/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R04/p0262-style-revised-candidate-v1.md",
+      "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+      "git_blob": "6fa23c90ccb8c33429876f17fb16d28fe97c0cf3",
+      "sha256": "57fb28e8ae926f1cdd8da406d7cffe0688ecd9b0b92dbabf000be5eeb6a67efe",
+      "bytes": 14361,
+      "library_file_id": "libfile_2fb3846b7c908191b96da988b216b2cf",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R04C",
+        "decision": "Pass",
+        "reason": "أُبدلت جملة تقنية تشير إلى «تحقيق النص والطبقات» بعبارة للقارئ تنبّه لاختلاف طريقة العرض وضرورة التثبت دون تغيير حرف من الآية بالظن. تبقى البسملة العربية مستقلة غير مرقمة قبل 15:1، وتبقى آية حفظ الذكر 15:9 على لفظها وضبطها. لا يُزعم تساوي الرسم العثماني مع العرض الحاسوبي أو صحة كل برنامج دون فحص.",
+        "report": "style-audit/revisions/R04/R04C-final-check/mushaf-style-revision-R04C-final-check.md",
+        "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+        "admin_verified": true
+      }
+    },
+    "264": {
+      "page": 264,
+      "baseline_path": "pages/p0264/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R04/p0264-style-revised-candidate-v1.md",
+      "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+      "git_blob": "81c2cc5376c76b7f563d241aa72603c970fa37c5",
+      "sha256": "46c8a00c62b9f2e68e846d1890061457ced2d71e406f02749445e4c34f22be19",
+      "bytes": 14933,
+      "library_file_id": "libfile_43e88e4a9458819199d73c0c019ea5c2",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R04C",
+        "decision": "Pass",
+        "reason": "انتقل الشرح من حديث عن «العرض المتصل» و«تبديل الرسم» إلى فصل طبيعي بين القراءات التي أوردها المفسرون وبين لفظ الآية المقروءة هنا. بقي النص التالي «عَلَىَّ» في موضعه بلا تغيير، كما بقي اقتباس 15:41 وذكر الاختلاف في توجيه المعنى. لم يُنشأ قول جديد لإبليس أو وصف لجهنم.",
+        "report": "style-audit/revisions/R04/R04C-final-check/mushaf-style-revision-R04C-final-check.md",
+        "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+        "admin_verified": true
+      }
+    },
+    "265": {
+      "page": 265,
+      "baseline_path": "pages/p0265/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R04/p0265-style-revised-candidate-v1.md",
+      "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+      "git_blob": "12d8cc6dc89faaecbc6d20b31c1e421ca2e7cf3f",
+      "sha256": "742214940b99cca5e8d67bed7ec17f2cf3b3fce5043b42b12db30c56b0ed64d3",
+      "bytes": 12949,
+      "library_file_id": "libfile_56179f29dba88191935ad7ae1ef37940",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R04C",
+        "decision": "Pass",
+        "reason": "استبدل التنبيه التشغيلي بعدم إضافة الآية التالية بتمهيد صحيح: لوط يواصل جوابه لقومه في الحجر 15:71. لم يُقتبس نص الآية التالية، وبقيت أقوال إبراهيم ولوط والملائكة المحصورة في 15:52–70 كما هي، مع الاحتراز من حكاية زمنية أو حوار مخترع أو تعميم على الناس.",
+        "report": "style-audit/revisions/R04/R04C-final-check/mushaf-style-revision-R04C-final-check.md",
+        "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+        "admin_verified": true
+      }
+    },
+    "269": {
+      "page": 269,
+      "baseline_path": "pages/p0269/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R04/p0269-style-revised-candidate-v1.md",
+      "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+      "git_blob": "e89a040bd0978a1c0c74f129fca04631d920befb",
+      "sha256": "365a3c11cd71ba4a224175118dfeda31831ac138c664793e410bc9b431cd1fd4",
+      "bytes": 15081,
+      "library_file_id": "libfile_2d6959015a708191852e49e4709b5014",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R04C",
+        "decision": "Pass",
+        "reason": "الإحلال الأول يصرح بأن مقارنة أوزار الضلال بأثقال السفر تأمل تحريري، وليست تفسيرًا لفظيًا منقولًا عن المفسرين. والإحلال الثاني يزيل عبارة ملفات إجرائية عن عدم إدخال آيات الصفحة التالية مع بقاء التمهيد لموقف الحساب. لا تغيير في تفسير الأوزار أو الحديث المنقول من مسلم 2674 أو احتراز الأحاديث.",
+        "report": "style-audit/revisions/R04/R04C-final-check/mushaf-style-revision-R04C-final-check.md",
+        "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+        "admin_verified": true
+      }
+    },
+    "272": {
+      "page": 272,
+      "baseline_path": "pages/p0272/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R04/p0272-style-revised-candidate-v1.md",
+      "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+      "git_blob": "4a6bf4301e67b8034ea6834461d38390225abe7c",
+      "sha256": "2d80aa77b4dfdde11d90885b52094c8301dcb9eacbeb7f843701709ed7a1cc6f",
+      "bytes": 15532,
+      "library_file_id": "libfile_5dab470659bc8191a3218f49396bbce9",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R04C",
+        "decision": "Pass",
+        "reason": "أربعة إحلالات محصورة: اثنان في س58 يوضحان وجود سجدة التلاوة بعد 16:50 قبل رقم الآية ويفصلان أحكامها العملية عن فتوى فردية؛ وثالث في س64 يشرح أن علامة الربع في أول 16:51 للتقسيم وليست لفظًا قرآنيًا؛ والرابع يسقط عبارة إجرائية من خاتمة 16:54. لم تُنقل العلامتان ولم تتغير الآيات ولا شرح علو الله أو خضوع الملائكة أو قيد «فريق» في 16:54.",
+        "report": "style-audit/revisions/R04/R04C-final-check/mushaf-style-revision-R04C-final-check.md",
+        "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+        "admin_verified": true
+      }
+    },
+    "281": {
+      "page": 281,
+      "baseline_path": "pages/p0281/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0281-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "688d87bd99c27b37ff9c05ad959e02463a51eeba",
+      "sha256": "142235db3c8ca12dfa3766664780c3671d502440c6e9c4998b4bff30a82a0c4b",
+      "bytes": 16612,
+      "library_file_id": "libfile_b2f79a572ab481918ee966ff1c47a04c",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "إحلال س82 يحذف خطاب إدارة الصفحات ويصل ختام النحل ببدء الإسراء طبيعيًا؛ بقي الربط بين التقوى والإحسان، ولا تظهر بسملة الإسراء أو آيتها الأولى في آيات ص281.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "283": {
+      "page": 283,
+      "baseline_path": "pages/p0283/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0283-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "4812558ee627ec8f45af74f64a05c44d7327e789",
+      "sha256": "30baa559e68d5430c9e8592f9f29e82d4ee5740fa0b0c71be6e560d5b7f38110",
+      "bytes": 13897,
+      "library_file_id": "libfile_810922ce20208191aa4c2668e95e12d2",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "حذف س51 جملة تتعلق ببوابة المراجعة البشرية، لا بصحة معنى الإسراء 17:15. بقيت روايتا أطفال المشركين والتفريق بينهما وامتناع الجزم بمصير شخص بعينه؛ وظلت المراجعة البشرية شرطًا خارج النثر.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "285": {
+      "page": 285,
+      "baseline_path": "pages/p0285/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0285-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "aa8215cb371342df7bf3dc02486cbe5635301b9d",
+      "sha256": "2dddf494885fa0a063cd3e11aba666817ea9e7aff0d2e49c9fdbaed80d04850e",
+      "bytes": 15402,
+      "library_file_id": "libfile_72842a79e99c819191d25f76e98c94ff",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "الإحلالان يُبقِيان الفرق بين لفظ 17:38 المعروض «سَيِّئُهُۥ» والوجه المنقول «سيئةً» عند المفسرين، دون دمج قراءة في النص القرآني؛ ويربطان الوصايا بالحكمة في 17:39، دون استيرادها.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "289": {
+      "page": 289,
+      "baseline_path": "pages/p0289/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0289-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "722b8206d2f1f80bd819e916a59861cae3f089a8",
+      "sha256": "57f58e788413a03472f4d30c8851ea7bb4a35a037b0a63d1deaf39fa1e08d36a",
+      "bytes": 15857,
+      "library_file_id": "libfile_6431d131d34481918ac0120fbad78c2b",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "خاتمة الثبات في 17:73–75 بقيت تفسيرًا لآيات الشرط دون نسبة وقوع افتِراء إلى النبي ﷺ، والإحلال يربطها بمحاولة الإخراج والدعاء في الآيات اللاحقة دون اختلاق واقعة أو دخول نص 17:76–80 في الصفحة.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "291": {
+      "page": 291,
+      "baseline_path": "pages/p0291/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0291-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "c062f87c29d2075a63be1c9f11528a20dc149afd",
+      "sha256": "b7987284c8250462818fc2a6486420c22f5181154daa4b159f3b4d2e95ddd511",
+      "bytes": 12383,
+      "library_file_id": "libfile_46e7f60306ac8191b7a48d52bcb6ec63",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "المقتطف يحافظ على أن القرآن رحمة وحجة، ويعقبها سؤال الهداية والجزاء في الآيات اللاحقة دون انتزاع جواب أو إدخال نص آية خارج 17:87–96.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "293": {
+      "page": 293,
+      "baseline_path": "pages/p0293/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0293-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "bd317585c3f22cac14c24de9234205949ba4944f",
+      "sha256": "2e0f5274d2918cb1f652c7c92c5aa0ff2563709f6acf4223cc55e392b25a2655",
+      "bytes": 16370,
+      "library_file_id": "libfile_14da6fe9b2048191ba56028cbc6ae60e",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "الإحلالات الثلاثة تبدّل لغة إحالة المصدر والبايتات وتعليمات حدود الصفحة إلى شرح موضع السجدة والسكت وانتقال الرد، دون أي تعديل في آية أو سكت أو سجدة أو بسملة أو عناوين. تحقق الحصر في كامل بايتات الملف لا في توقيع أو تجزئة نصية مجردة.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "294": {
+      "page": 294,
+      "baseline_path": "pages/p0294/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0294-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "a7342214f66741721d551e8ddf624c020b610d5e",
+      "sha256": "86930fa9c17e6384b7c0eb9e350dc8eb88a8519ee487a6c28ed7f449bddb0856",
+      "bytes": 15541,
+      "library_file_id": "libfile_70e8e1a04d3c819197bbd9ad0bb5799a",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05A",
+        "decision": "Pass",
+        "reason": "يستمر تسلسل قصة الفتية كما في الكهف 18:5–15: بطلان قول من نسب الولد، ثم الإيمان والدعاء والحفظ والثبات والحجة؛ الإحلال يربط بآيات الاعتزال والكهف من غير اختلاق اسم أو تاريخ سياسي أو حوار.",
+        "report": "style-audit/revisions/R05/R05A-final-check/mushaf-style-revision-R05A-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
     }
   },
   "pending_corrections": []
