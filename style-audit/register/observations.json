@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "c262ef85ca1ac141d54baeaac4e1dbc3cea24c2e",
+  "source_archive_commit": "dd0fc15003fbabd5aeb78f67e65c98416a899e4c",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -16274,7 +16274,7 @@
       "pages": [
         281
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16323,6 +16323,42 @@
           16
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "بعد آخر النحل جاء ربط مفيد بين افتتاح السورة بالتقوى وختامها بالإحسان. أما عبارة منع إدراج بسملة الإسراء فمخاطبة للمحرر، لا للقارئ. تُستبدل بجسر طبيعي يثبت استقلال افتتاح الإسراء دون نقل أي آية.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 281,
+            "line": 82,
+            "surah_number": 16,
+            "verse": "١٢٨",
+            "old_exact": "ولا نُدخل بسملة الإسراء ولا آيتها الأولى في هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0281-01",
+            "page": 281,
+            "line": 82,
+            "old_exact": "هذه معانٍ تصحب القارئ وهو يقلب الصفحة، لكننا نقف هنا عند تمام النحل، ولا نُدخل بسملة الإسراء ولا آيتها الأولى في هذه الصفحة.",
+            "new_exact": "وهذي معانٍ تبقى معك بعد ختام النحل، وأنت تبدأ سورة الإسراء ببسملتها وأول آياتها.",
+            "old_byte_start": 16247,
+            "old_byte_end": 16472,
+            "old_utf8_bytes": 225,
+            "new_utf8_bytes": 146,
+            "intended_occurrences": 1,
+            "reason": "قلب لغة المنع التقني «لا نُدخل» إلى انتقال طبيعي من خاتمة النحل إلى افتتاح الإسراء، مع حفظ استقلال بسملة السورة اللاحقة.",
+            "preserved_meaning_and_evidence": "حفظ ربط أول النحل بالتقوى وآخره بالإحسان، وحفظ ذكر الأمن والرزق وشكر إبراهيم والدعوة والصبر في الجمل السابقة؛ بسملة الإسراء وآياتها ما زالتا من الصفحة ٢٨٢ ولا يُضاف شيء إلى ٢٨١.",
+            "admin_patch_key": "J09-P0281-01-L082"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16332,7 +16368,7 @@
       "pages": [
         283
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16381,6 +16417,42 @@
           17
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "دور المراجعة الشرعية البشرية في مسار الاعتماد قائم ومنفصل؛ إدخاله في خاتمة شرح مصير أطفال المشركين يخرج عن الحديث. يظل الخلاف العلمي وروايتا البخاري ومسلم والتوقف عن مصير الطفل المعين بنصّها في السطر نفسه.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 283,
+            "line": 51,
+            "surah_number": 17,
+            "verse": "١٥",
+            "old_exact": "هذا موضع يحتاج إلى مراجعة شرعية بشرية متخصصة قبل أي اعتماد"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0283-01",
+            "page": 283,
+            "line": 51,
+            "old_exact": " هذا موضع يحتاج إلى مراجعة شرعية بشرية متخصصة قبل أي اعتماد.",
+            "new_exact": "",
+            "old_byte_start": 11057,
+            "old_byte_end": 11165,
+            "old_utf8_bytes": 108,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "العبارة تحدد حالة اعتماد داخل المشروع ولا تزيد فهم حديث أطفال المشركين؛ تبقى المراجعة الشرعية البشرية إلزامية في حوكمة التقرير لا داخل شرح القارئ.",
+            "preserved_meaning_and_evidence": "بقيت روايتا ابن عباس في البخاري ١٣٨٣ وأبي هريرة في مسلم ٢٦٦٠، واختلاف اللفظين، وعدم الجزم بمصير طفل بعينه، وفصل القول عن حكمٍ مقطوع؛ لا تدخل في رأي ابن كثير أو السعدي ولا ادعاء اعتماد شرعي.",
+            "admin_patch_key": "J09-P0283-01-L051"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16390,7 +16462,7 @@
       "pages": [
         285
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16439,6 +16511,42 @@
           17
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "رابط الوصايا بـ«الحكمة» في ١٧:٣٩ ضروري، لكن عبارة «نقف» و«فلا نستبق» توجيه لحدود إنتاج الصفحة. يُصاغ الرابط بوصف معنى الآية التالية لا تعليمات الملف.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 285,
+            "line": 62,
+            "surah_number": 17,
+            "verse": "٣٨",
+            "old_exact": "ونقف عند الإسراء ٣٨"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0285-02",
+            "page": 285,
+            "line": 62,
+            "old_exact": "ونقف عند الإسراء ٣٨. الصفحة التالية تصف هذه الوصايا بأنها مما أوحاه الله من الحكمة، فلا نستبقها هنا.",
+            "new_exact": "والآية اللي بعدها تبيّن أن هالوصايا من الحكمة اللي أوحاها الله.",
+            "old_byte_start": 14744,
+            "old_byte_end": 14925,
+            "old_utf8_bytes": 181,
+            "new_utf8_bytes": 115,
+            "intended_occurrences": 1,
+            "reason": "حذف تعليمات نطاق الصفحة مع إبقاء رابط الوصايا بالإسراء ١٧:٣٩ الذي يشرح الحكمة.",
+            "preserved_meaning_and_evidence": "يحفظ تسلسل الوصايا وقيمة فهم الحكمة والعمل بها واحتراز عدم استخدامها اتهامًا للناس؛ لا نقل لنص ١٧:٣٩ أو إضافة إلى الآيات المحمية.",
+            "admin_patch_key": "J09-P0285-02-L062"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16448,7 +16556,7 @@
       "pages": [
         289
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16497,6 +16605,42 @@
           17
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "ختام ص٢٨٩ ذو مضمون تربوي مهم عن سؤال التثبيت والأسباب المشروعة؛ الجملة اللاحقة تصف حالة «المسودة» وحدودها، فاستُبدلت بوصلة سياقية صحيحة إلى محاولة الإخراج في الآيات التالية.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 289,
+            "line": 67,
+            "surah_number": 17,
+            "verse": "٧٥",
+            "old_exact": "ولا ندخله في هذه المسودة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0289-01",
+            "page": 289,
+            "line": 67,
+            "old_exact": "وهنا نقف عند الآية 75؛ أمّا كلام الصفحة التالية فله موضعه ولا ندخله في هذه المسودة.",
+            "new_exact": "وبعد هالتذكير بالثبات، يجي الحديث عن محاولات المشركين إخراج النبي ﷺ، وكيف واجهها بالوحي والدعاء.",
+            "old_byte_start": 15487,
+            "old_byte_end": 15635,
+            "old_utf8_bytes": 148,
+            "new_utf8_bytes": 178,
+            "intended_occurrences": 1,
+            "reason": "استبدال لفظ «هذه المسودة» وما يدخل فيها بوصل تفسيري إلى محاولة الإخراج والصلاة والدعاء في ص٢٩٠.",
+            "preserved_meaning_and_evidence": "تبقى دعوة الاستعانة بالله والتثبيت والاستفادة من النصح والعلم والعمل، وتنزيه مقام النبي عن وقوع الافتراء المذكور شرطًا؛ لا نص من ١٧:٧٦ يُنقل إلى المتن ولا تعديل لعزو.",
+            "admin_patch_key": "J09-P0289-01-L067"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16506,7 +16650,7 @@
       "pages": [
         291
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16555,6 +16699,42 @@
           17
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "خلاصة أن القرآن رحمة وحجة محفوظة، وربطها بالهداية والجزاء في أول ص٢٩٢ سليم. حذف توجيه نقل الآيات بين الملفات لا يضعف السؤال أو المعنى.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 291,
+            "line": 58,
+            "surah_number": 17,
+            "verse": "٩٦",
+            "old_exact": "فلا ننقل آياتها إلى هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0291-01",
+            "page": 291,
+            "line": 58,
+            "old_exact": "والصفحة التالية ستنتقل إلى الهداية والجزاء؛ فلا ننقل آياتها إلى هذه الصفحة، ولا نغلق هنا سؤال الهداية بجواب مبتور عن سياقه.",
+            "new_exact": "والآيات التالية تكمل الكلام عن الهداية والجزاء، فلا تفصل سؤال الهداية عن الجواب اللي يجي بعده.",
+            "old_byte_start": 12016,
+            "old_byte_end": 12241,
+            "old_utf8_bytes": 225,
+            "new_utf8_bytes": 172,
+            "intended_occurrences": 1,
+            "reason": "صياغة انتقال تفسيري بين الإسراء ١٧:٩٦ و١٧:٩٧ دون تعليمات نسخ آيات بين الملفات.",
+            "preserved_meaning_and_evidence": "تبقى معاني القرآن رحمةً وحجةً وعجز المعاندين عن تغيير وظيفة الرسول، واتصال الهداية والجزاء؛ لا إسقاط لحجة أو تكرار غير لازم.",
+            "admin_patch_key": "J09-P0291-01-L058"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16564,7 +16744,7 @@
       "pages": [
         293
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16698,6 +16878,89 @@
         ],
         "reference_surahs": [],
         "note": "ص293: السطر 31 في الإسراء 17:109، والسطران 63 و75 في الكهف 18:1 و18:4؛ السجل المجمّع للصفحة يُحسب مرة واحدة."
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "ثلاثة مواضع مستقلة في الصفحة المشتركة بين الإسراء والكهف: إحالة موقع لعلامة سجدة ١٧:١٠٩، وعبارة بايتات في شرح سكت ١٨:١، وتوجيه منع إدخال آية ١٨:٥. تُراجع لغة الإجراءات مع حفظ الرمزَين والتفسير ورابط نفي الولد تمامًا.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 293,
+            "line": 31,
+            "surah_number": 17,
+            "verse": "١٠٩",
+            "old_exact": "العلامة محفوظة داخل قوس الآية، كما ظهرت في Quran.com"
+          },
+          {
+            "page": 293,
+            "line": 63,
+            "surah_number": 18,
+            "verse": "١",
+            "old_exact": "أما في الملف فهي محفوظة بايتًا ببايت بعد الكلمة وقبل قوس الآية ورقمها"
+          },
+          {
+            "page": 293,
+            "line": 75,
+            "surah_number": 18,
+            "verse": "٤",
+            "old_exact": "فلا ننقل نصها إلى هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0293-01",
+            "page": 293,
+            "line": 31,
+            "old_exact": "العلامة محفوظة داخل قوس الآية، كما ظهرت في Quran.com.",
+            "new_exact": "وموضع علامة السجدة هنا داخل قوس الآية، بعد آخر كلمة وقبل رقمها.",
+            "old_byte_start": 6151,
+            "old_byte_end": 6239,
+            "old_utf8_bytes": 88,
+            "new_utf8_bytes": 114,
+            "intended_occurrences": 1,
+            "reason": "نقل إحالة المنصة من نثر القارئ إلى سجل التحقق، مع الإخبار بالموقع المرئي الحقيقي للعلامة لا بوصف إجراء فحص.",
+            "preserved_meaning_and_evidence": "تظل علامة ۩ في الآية ١٧:١٠٩ داخل الغلاف قبل ﴾ والعدد ١٠٩، ولا تُمس؛ تبقى فروق السجدة عن كلمة ووقف، وإرجاع أحكام سجود التلاوة للفقه دون فتوى.",
+            "admin_patch_key": "J09-P0293-01-L031"
+          },
+          {
+            "patch_id": "J09-P0293-02",
+            "page": 293,
+            "line": 63,
+            "old_exact": "أما في الملف فهي محفوظة بايتًا ببايت بعد الكلمة وقبل قوس الآية ورقمها.",
+            "new_exact": "وتبقى علامة السكت بعد الكلمة، قبل قوس الآية ورقمها.",
+            "old_byte_start": 13652,
+            "old_byte_end": 13779,
+            "old_utf8_bytes": 127,
+            "new_utf8_bytes": 93,
+            "intended_occurrences": 1,
+            "reason": "استبعاد عبارة «في الملف ... بايتًا ببايت» من نثر القارئ، وإثبات موضع السكت من دون أي تدخل في حروف الآية أو تعليم الأداء.",
+            "preserved_meaning_and_evidence": "الرمز U+06DC (ۜ) بعد عِوَجَا في الكهف ١٨:١ بقي كما ورد في النص المتصل، مع الفصل بين السكت وأحكام الوقف؛ لا تُمس علامة U+06DC أو كلمات الآية أو الإحالة إلى أهل القراءة.",
+            "admin_patch_key": "J09-P0293-02-L063"
+          },
+          {
+            "patch_id": "J09-P0293-03",
+            "page": 293,
+            "line": 75,
+            "old_exact": "والآية التالية ستكمل الرد، فلا ننقل نصها إلى هذه الصفحة.",
+            "new_exact": "والآية اللي بعدها تكمل الردّ على هالقول.",
+            "old_byte_start": 16073,
+            "old_byte_end": 16175,
+            "old_utf8_bytes": 102,
+            "new_utf8_bytes": 73,
+            "intended_occurrences": 1,
+            "reason": "الإبقاء على الرابط التفسيري بين آخر الإسراء وأول الكهف، وحذف تعليمات عدم نقل نص ١٨:٥.",
+            "preserved_meaning_and_evidence": "بقيت حجة نفي الولد عن الله والإنذار لمن نسب إليه الولد، والتنبيه إلى عدم التنقيص بالأشخاص حسب هويتهم أو الحكم على بواطنهم؛ الآيات ١٨:١–٤ ومقتطفاتها لا تمس.",
+            "admin_patch_key": "J09-P0293-03-L075"
+          }
+        ],
+        "linked_ids": [
+          "B15-N293-031-01",
+          "B15-N293-063-01"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16707,7 +16970,7 @@
       "pages": [
         294
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16756,6 +17019,42 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "خاتمة الفتية تشمل الإيمان والدعاء والحفظ وإظهار الحجة، لكن صيغة توقف ملف ص٢٩٤ تتكرر بلا حاجة. يعاد وصل القصة مباشرة بحديث اعتزال الفتية في الآيات التالية، مع حفظ منع اختراع أسماء أو أحداث سياسية.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 294,
+            "line": 68,
+            "surah_number": 18,
+            "verse": "١٥",
+            "old_exact": "وهكذا تنتهي ص٢٩٤ عند موقفهم من عقيدة قومهم"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0294-01",
+            "page": 294,
+            "line": 68,
+            "old_exact": "وهكذا تنتهي ص٢٩٤ عند موقفهم من عقيدة قومهم، قبل أن نرى ما قاله بعضهم لبعض عن الاعتزال والكهف في الصفحة التالية. وفي القصة تسلسل واضح: إيمان، فدعاء، فحفظ من الله، ثم بيان لثباتهم وحجتهم. ونقف عند الآية الخامسة عشرة؛ ما نضيف لها أسماءً أو صراعًا سياسيًا أو تفاصيل ما جاء بها نص صحيح.",
+            "new_exact": "وبعد ما بيّن الفتية موقفهم من عقيدة قومهم، تبدأ الآيات اللي بعدها تروي كلامهم عن الاعتزال والكهف. وفي القصة تسلسل واضح: إيمان، فدعاء، فحفظ من الله، ثم بيان لثباتهم وحجتهم. وما نزيد عليها أسماءً أو صراعًا سياسيًا أو تفاصيل ما جاء بها نص صحيح.",
+            "old_byte_start": 14777,
+            "old_byte_end": 15283,
+            "old_utf8_bytes": 506,
+            "new_utf8_bytes": 435,
+            "intended_occurrences": 1,
+            "reason": "إزالة عبارتي «تنتهي ص٢٩٤» و«نقف عند الآية» من ختام الشرح، مع بقاء التسلسل الحجاجي والتحذير من القصص المضافة.",
+            "preserved_meaning_and_evidence": "تبقى عقيدة الفتية وطلب البرهان والتمييز بين الموروث والدليل، والدعاء والحفظ والثبات؛ لا تعيين لأسماء الفتية أو المكان أو نزاع سياسي تاريخي بلا دليل، ولا اقتطاع من ١٨:١٦.",
+            "admin_patch_key": "J09-P0294-01-L068"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16765,7 +17064,7 @@
       "pages": [
         295
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16814,6 +17113,42 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "س٤٦ يحوي توجيه حدّ الملف، ويمكن بدلًا منه بيان أن تفاصيل وصول المرسَل وشراء الطعام لم تظهر بعد. يبقى احتراز س٤٤ تفريقًا صريحًا بين ترك الإيمان اختيارًا وبين إظهار الكفر تحت الإكراه مع اطمئنان القلب.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 295,
+            "line": 46,
+            "surah_number": 18,
+            "verse": "٢٠",
+            "old_exact": "ونقف عند الآية العشرين"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0295-01",
+            "page": 295,
+            "line": 46,
+            "old_exact": "ونقف عند الآية العشرين. لم يذكر الله هنا هل استطاع المرسل شراء الطعام، ولا ما حدث حين وصل المدينة؛ ذلك يأتي بعد هذه الصفحة.",
+            "new_exact": "الآيات هنا ما تخبرنا هل قدر المرسل يشتري الطعام، ولا وش صار لما وصل المدينة؛ هالمشهد تكمله الآيات اللي بعدها.",
+            "old_byte_start": 11569,
+            "old_byte_end": 11790,
+            "old_utf8_bytes": 221,
+            "new_utf8_bytes": 198,
+            "intended_occurrences": 1,
+            "reason": "التحول من وصف نطاق الإنتاج إلى حدّ المعلومة القرآنية نفسه، مع ربط السرد بما سيأتي دون استباق وقائع.",
+            "preserved_meaning_and_evidence": "يُحفظ حرفيًا ص٢٩٥ س٤٤: خطر ترك الإيمان والرضا بملة القوم منفصل عن المكره على إظهار الكفر وقلبه مطمئن بالإيمان كما في النحل ١٦:١٠٦؛ لا تغيير لرواية أصحاب الكهف ولا تفاصيل شراء لم تظهر بعد.",
+            "admin_patch_key": "J09-P0295-01-L046"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -16823,7 +17158,7 @@
       "pages": [
         299
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A12/mushaf-style-audit-A12-report.md",
       "details": {
         "report_lines": [
@@ -16922,6 +17257,66 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "مرشحان في الصفحة الواحدة: ترميز Unicode الربع في س٦٠ يزاح لصالح وصف موضع علامته، ووصف نهاية ملف ٢٩٩ في س٧٤ يتحول إلى وصل بالآيات التالية. بقي شرح العضد والبعث والاحتراز من تعيين مصير الغير.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 299,
+            "line": 60,
+            "surah_number": 18,
+            "verse": "٥١",
+            "old_exact": "وعلامة الربع U+06DE في صدر هذه الآية من علامات تقسيم المصحف داخل القوس"
+          },
+          {
+            "page": 299,
+            "line": 74,
+            "surah_number": 18,
+            "verse": "٥٣",
+            "old_exact": "وتنتهي الصفحة عند الآية 53"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0299-01",
+            "page": 299,
+            "line": 60,
+            "old_exact": "وعلامة الربع U+06DE في صدر هذه الآية من علامات تقسيم المصحف داخل القوس، وليست لفظًا نتلوه ولا سجدة.",
+            "new_exact": "وفي أول الآية علامة ربع الحزب داخل القوس القرآني؛ وهي علامة تقسيم للمصحف، مو كلمة نتلوها ولا علامة سجدة.",
+            "old_byte_start": 13393,
+            "old_byte_end": 13567,
+            "old_utf8_bytes": 174,
+            "new_utf8_bytes": 189,
+            "intended_occurrences": 1,
+            "reason": "إزالة الترميز U+06DE من شرح المعنى، مع إبقاء شرح مرئية الربع وما ليست عليه العلامة؛ إحلال مشترك بين A12 وB16.",
+            "preserved_meaning_and_evidence": "يبقى ۞ في أول الكهف ١٨:٥١ داخل الغلاف القرآني ثابتًا؛ لا مساس بمقتطف «العضد» ولا ببيان أن الله غني عن المعين أو بنقل الحديث.",
+            "admin_patch_key": "J09-P0299-01-L060"
+          },
+          {
+            "patch_id": "J09-P0299-02",
+            "page": 299,
+            "line": 74,
+            "old_exact": "وتنتهي الصفحة عند الآية 53، والكلام عن تصريف الأمثال في القرآن سيأتي في الصفحة التالية.",
+            "new_exact": "وبعد هالمشهد يجي الكلام عن تصريف الأمثال في القرآن.",
+            "old_byte_start": 16239,
+            "old_byte_end": 16396,
+            "old_utf8_bytes": 157,
+            "new_utf8_bytes": 93,
+            "intended_occurrences": 1,
+            "reason": "تنقية خاتمة الفقرة من إرشادات انتهاء ملف الصفحة، مع حفظ ربط مشهد الحساب بآيات تصريف الأمثال.",
+            "preserved_meaning_and_evidence": "بقي وصف مآل المكذبين والاحتراز من الحكم على ميت معيّن أو دعوى مصير الغير؛ لم يُنقل نص الكهف ١٨:٥٤ إلى هذه الصفحة.",
+            "admin_patch_key": "J09-P0299-02-L074"
+          }
+        ],
+        "linked_ids": [
+          "B16-N299-060-01"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -17435,7 +17830,7 @@
       "pages": [
         285
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json",
       "details": {
         "id": "B15-N285-060-01",
@@ -17462,6 +17857,42 @@
           17
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "فصل قراءة «سَيِّئُهُۥ» عن الوجه المنقول «سيئةً» والتقييد بأن المكروه هو السيئ دون إحسان الوالدين واجب. الذي يُراجع فقط اصطلاح «النص العثماني الحاكم» لصياغة طبيعية مع المحافظة على العزو والدقة.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 285,
+            "line": 60,
+            "surah_number": 17,
+            "verse": "٣٨",
+            "old_exact": "لكننا لا نستبدل بها حرفًا في النص العثماني الحاكم."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0285-01",
+            "page": 285,
+            "line": 60,
+            "old_exact": "لكننا لا نستبدل بها حرفًا في النص العثماني الحاكم.",
+            "new_exact": "لكن القراءة الأخرى تُذكر في الشرح، وما تحلّ محل الآية اللي تقرؤها هنا.",
+            "old_byte_start": 14372,
+            "old_byte_end": 14463,
+            "old_utf8_bytes": 91,
+            "new_utf8_bytes": 127,
+            "intended_occurrences": 1,
+            "reason": "استبدال اصطلاح ملف النص «الحاكم» ببيان لقارئ القرآن يميز بين القراءة المذكورة تفسيرًا والرسم المعروض.",
+            "preserved_meaning_and_evidence": "يبقى نص الإسراء ١٧:٣٨ ولفظ «سَيِّئُهُۥ» والمقتطف بين «» وعزو وجه قراءة «سيئةً» إلى النقل عند ابن كثير والطبري، وأن المذموم هو السيئ لا البر والعدل.",
+            "admin_patch_key": "J09-P0285-01-L060"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -17909,7 +18340,7 @@
       "pages": [
         293
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json",
       "details": {
         "id": "B15-N293-031-01",
@@ -17938,6 +18369,44 @@
         "reference_surahs": [
           18
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "الشرح الصحيح لعلامة سجدة التلاوة وأحكامها باقٍ؛ يستبدل اسم منصة التحقق بوصف مكان العلامة في الآية، وهو نفس موضع A12-P0293. لا نكرر إحلالًا.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 293,
+            "line": 31,
+            "surah_number": 17,
+            "verse": "١٠٩",
+            "old_exact": "العلامة محفوظة داخل قوس الآية، كما ظهرت في Quran.com."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0293-01",
+            "page": 293,
+            "line": 31,
+            "old_exact": "العلامة محفوظة داخل قوس الآية، كما ظهرت في Quran.com.",
+            "new_exact": "وموضع علامة السجدة هنا داخل قوس الآية، بعد آخر كلمة وقبل رقمها.",
+            "old_byte_start": 6151,
+            "old_byte_end": 6239,
+            "old_utf8_bytes": 88,
+            "new_utf8_bytes": 114,
+            "intended_occurrences": 1,
+            "reason": "نقل إحالة المنصة من نثر القارئ إلى سجل التحقق، مع الإخبار بالموقع المرئي الحقيقي للعلامة لا بوصف إجراء فحص.",
+            "preserved_meaning_and_evidence": "تظل علامة ۩ في الآية ١٧:١٠٩ داخل الغلاف قبل ﴾ والعدد ١٠٩، ولا تُمس؛ تبقى فروق السجدة عن كلمة ووقف، وإرجاع أحكام سجود التلاوة للفقه دون فتوى.",
+            "admin_patch_key": "J09-P0293-01-L031"
+          }
+        ],
+        "linked_ids": [
+          "A12-P0293"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -17947,7 +18416,7 @@
       "pages": [
         293
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json",
       "details": {
         "id": "B15-N293-063-01",
@@ -17989,6 +18458,44 @@
         "reference_surahs": [
           17
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "السكت `ۜ U+06DC` في ١٨:١ لا يمسّه العمل إطلاقًا. الملاحظة على وصف استبقاء الملف «بايتًا ببايت» في سطر الشرح، ويكفي وصف موضع العلامة؛ نفس موضع A12-P0293.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 293,
+            "line": 63,
+            "surah_number": 18,
+            "verse": "١",
+            "old_exact": "أما في الملف فهي محفوظة بايتًا ببايت بعد الكلمة وقبل قوس الآية ورقمها."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0293-02",
+            "page": 293,
+            "line": 63,
+            "old_exact": "أما في الملف فهي محفوظة بايتًا ببايت بعد الكلمة وقبل قوس الآية ورقمها.",
+            "new_exact": "وتبقى علامة السكت بعد الكلمة، قبل قوس الآية ورقمها.",
+            "old_byte_start": 13652,
+            "old_byte_end": 13779,
+            "old_utf8_bytes": 127,
+            "new_utf8_bytes": 93,
+            "intended_occurrences": 1,
+            "reason": "استبعاد عبارة «في الملف ... بايتًا ببايت» من نثر القارئ، وإثبات موضع السكت من دون أي تدخل في حروف الآية أو تعليم الأداء.",
+            "preserved_meaning_and_evidence": "الرمز U+06DC (ۜ) بعد عِوَجَا في الكهف ١٨:١ بقي كما ورد في النص المتصل، مع الفصل بين السكت وأحكام الوقف؛ لا تُمس علامة U+06DC أو كلمات الآية أو الإحالة إلى أهل القراءة.",
+            "admin_patch_key": "J09-P0293-02-L063"
+          }
+        ],
+        "linked_ids": [
+          "A12-P0293"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -18286,7 +18793,7 @@
       "pages": [
         298
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json",
       "details": {
         "id": "B15-N298-032-01",
@@ -18313,6 +18820,42 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "المعلومة اللغوية عن «لَكِنَّا» وتعليق البخاري ووجوه الطبري باقية. عبارة طبقة الكلمات والمتصل هي إجراءات ضبط؛ ينقل مضمون الحفاظ على الرسم بعبارة قريبة من القارئ.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 298,
+            "line": 32,
+            "surah_number": 18,
+            "verse": "٣٨",
+            "old_exact": "في عرض حفص المتصل بقي رسم الكلمة بضبطه كما هو، ولا نستبدله برسم من طبقة الكلمات."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0298-01",
+            "page": 298,
+            "line": 32,
+            "old_exact": "في عرض حفص المتصل بقي رسم الكلمة بضبطه كما هو، ولا نستبدله برسم من طبقة الكلمات.",
+            "new_exact": "وفي الآية اللي تقرؤها برواية حفص تبقى الكلمة برسمها وضبطها؛ وأوجه القراءات الأخرى تُذكر في الشرح من غير تبديل لفظ الآية.",
+            "old_byte_start": 5828,
+            "old_byte_end": 5972,
+            "old_utf8_bytes": 144,
+            "new_utf8_bytes": 219,
+            "intended_occurrences": 1,
+            "reason": "إبعاد مفردات معالجة طبقات المصحف من تعليق لغوي يستفيد منه القارئ، مع إبقاء التمييز بين الروايات والرسم.",
+            "preserved_meaning_and_evidence": "تبقى «لَكِنَّا» وتفسير أصلها «لكنْ أنا»، ويظل ما أورده البخاري تعليقًا لغويًا لا مرفوعًا، وقول الطبري في الألف وصلًا ووقفًا محفوظًا؛ لا يمس نص ١٨:٣٨ أو ضبطه.",
+            "admin_patch_key": "J09-P0298-01-L032"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -19165,7 +19708,7 @@
       "pages": [
         299
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
       "details": {
         "page": 299,
@@ -19205,6 +19748,44 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "ذكر U+06DE في نثر شرح العضد غير لازم ما دامت العلامة موجودة في الآية نفسها، لكن لا يُلغى شرح ربع الحزب وما يختلف به عن الكلمة والسجدة. هذا إحلال A12-P0299 نفسه لا نسخة ثانية.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 299,
+            "line": 60,
+            "surah_number": 18,
+            "verse": "٥١",
+            "old_exact": "وعلامة الربع U+06DE في صدر هذه الآية"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0299-01",
+            "page": 299,
+            "line": 60,
+            "old_exact": "وعلامة الربع U+06DE في صدر هذه الآية من علامات تقسيم المصحف داخل القوس، وليست لفظًا نتلوه ولا سجدة.",
+            "new_exact": "وفي أول الآية علامة ربع الحزب داخل القوس القرآني؛ وهي علامة تقسيم للمصحف، مو كلمة نتلوها ولا علامة سجدة.",
+            "old_byte_start": 13393,
+            "old_byte_end": 13567,
+            "old_utf8_bytes": 174,
+            "new_utf8_bytes": 189,
+            "intended_occurrences": 1,
+            "reason": "إزالة الترميز U+06DE من شرح المعنى، مع إبقاء شرح مرئية الربع وما ليست عليه العلامة؛ إحلال مشترك بين A12 وB16.",
+            "preserved_meaning_and_evidence": "يبقى ۞ في أول الكهف ١٨:٥١ داخل الغلاف القرآني ثابتًا؛ لا مساس بمقتطف «العضد» ولا ببيان أن الله غني عن المعين أو بنقل الحديث.",
+            "admin_patch_key": "J09-P0299-01-L060"
+          }
+        ],
+        "linked_ids": [
+          "A12-P0299"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -19430,7 +20011,7 @@
       "pages": [
         302
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
       "details": {
         "page": 302,
@@ -19457,6 +20038,42 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Revise",
+        "reason": "المقابلة بين ترقيم عبد الباقي وترقيم منصة الحديث معلومة توثيقية موضعها سجل التحقق. يُحفظ في السرد أن رواية أُبيّ في غلام الخضر خاصة بقصته ومختلفة عن سؤال أطفال المشركين، ولا يُتخذ الحديثان حكمًا واحدًا أو إذنًا بتعميم غيبي.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 302,
+            "line": 45,
+            "surah_number": 18,
+            "verse": "٨٠–٨١",
+            "old_exact": "جاء الحديث في ترقيم عبد الباقي برقم ٢٦٦١، لكن في Sunnah.com تجده برقم ٢٦٦٢a؛ فلا نخلط هذا الخبر بحديث أطفال المشركين المعروض هناك تحت ٢٦٦١."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J09-P0302-01",
+            "page": 302,
+            "line": 45,
+            "old_exact": "جاء الحديث في ترقيم عبد الباقي برقم ٢٦٦١، لكن في Sunnah.com تجده برقم ٢٦٦٢a؛ فلا نخلط هذا الخبر بحديث أطفال المشركين المعروض هناك تحت ٢٦٦١.",
+            "new_exact": "وهذا خبر خاص بقصة موسى والخضر، فلا نخلطه بالحديث الآخر عن أطفال المشركين، فلكل حديث سياقه ومعناه.",
+            "old_byte_start": 7478,
+            "old_byte_end": 7720,
+            "old_utf8_bytes": 242,
+            "new_utf8_bytes": 177,
+            "intended_occurrences": 1,
+            "reason": "إخراج مقارنة ترقيم الحديث من سرد قصة الغلام مع إبقاء التفريق الدلالي بين حديث الغلام وحديث أطفال المشركين.",
+            "preserved_meaning_and_evidence": "يبقى مسلم ٢٦٦٢a حديث أُبيّ بن كعب في غلام الخضر خاصًا بالقصة، ومسلم ٢٦٦١/٢٦٦٠ عن أطفال المشركين منفصل؛ لا تعميم ولا فتوى على طفل معاصر، وجدول اختلاف ترقيم عبد الباقي والمنصة يبقى في سجل التحقق لا يُحذف منه.",
+            "admin_patch_key": "J09-P0302-01-L045"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -39830,7 +40447,7 @@
       "pages": [
         301
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 72,
@@ -39859,6 +40476,26 @@
           18
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J09",
+        "decision": "Keep",
+        "reason": "Keep: «وتنتهي الصفحة عند اعتراض موسى» هنا وصف نقطة توقف القصة بلا كشف تعليل فعل الخضر. والجملة التالية تصرح بأن بيان الحكمة لم يأت بعد؛ الاحتراز يمنع توهم شرعية إيذاء الأطفال من توقعات بشرية. «تنتهي الصفحة» مستعمل رابطًا سرديًا حقيقيًا، وليس تعليمات نسخ أو تحرير؛ لا موجب لإزالة العبارة لمجرد رصدها.",
+        "source": "style-audit/adjudication/J09/mushaf-style-adjudication-J09-decisions.json",
+        "witnesses": [
+          {
+            "page": 301,
+            "line": 72,
+            "surah_number": 18,
+            "verse": "٧٤",
+            "old_exact": "تنتهي الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -54855,10 +55492,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 126,
+    "decisions_completed": 142,
     "decision_counts": {
-      "Keep": 31,
-      "Revise": 83,
+      "Keep": 32,
+      "Revise": 98,
       "Optional": 10,
       "Document": 2,
       "Blocked": 0
@@ -54872,9 +55509,10 @@
       "J05",
       "J06",
       "J07",
-      "J08"
+      "J08",
+      "J09"
     ],
-    "revision_candidates": 91,
+    "revision_candidates": 109,
     "verified_revision_pages": 13,
     "revision_candidates_written": 62,
     "held_patch_count": 1,
