@@ -1,0 +1,32 @@
+{
+  "page": 303,
+  "baseline_git_blob": "8f4ae319117772d360550516d53df021ab226f2d",
+  "baseline_sha256": "5f56a478a28fb031ea6c51035adba7ab9e32e09f901040495f9ef956a2fe7779",
+  "candidate_v1_git_blob": "ba8e1e7bf9256902be63da20e7f95fce6792da0b",
+  "candidate_v2_git_blob": "c2ed19db419c99056ec3af83185cf66831c19849",
+  "candidate_v2_sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0",
+  "candidate_v2_bytes": 11570,
+  "candidate_v2_lf": 67,
+  "candidate_v1_to_v2_inverse_exact": true,
+  "baseline_to_v2_forward_exact": true,
+  "protected_scope_unchanged": true,
+  "candidate_v1_span": [
+    6107,
+    6233
+  ],
+  "candidate_v2_span": [
+    6107,
+    6187
+  ],
+  "source_r05b_final_report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.json",
+  "baseline_path": "pages/p0303/reviewed-v2.md",
+  "baseline_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "candidate_v1_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
+  "candidate_v1_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+  "candidate_v2_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v2.md",
+  "old_exact": " فيربط الكلام بما سبق من خبره، ثم تؤكد الآية أن علم الله محيط بما لديه.",
+  "new_exact": " فيربط هذا المشهد بما قبله من خبر ذي القرنين.",
+  "patch_key": "J10-R0303-02-L037",
+  "status": "pending_independent_final_check",
+  "published": false
+}

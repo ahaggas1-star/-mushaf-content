@@ -19820,7 +19820,7 @@
       "pages": [
         303
       ],
-      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
+      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
       "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
       "details": {
         "report_lines": [
@@ -19953,14 +19953,14 @@
         "linked_ids": [
           "B16-N303-037-01"
         ],
-        "execution_status": "correction_required_after_independent_check",
+        "execution_status": "corrected_candidate_v2_pending_independent_check",
         "verified_witnesses": true,
         "candidate": {
-          "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
-          "git_blob": "ba8e1e7bf9256902be63da20e7f95fce6792da0b",
-          "sha256": "71c8d2a279b7dcbe57bd266a9c9caa3e469e3ac4a536cd06bb7f03e28980604c",
-          "bytes": 11616,
-          "verification": "style-audit/revisions/R05/PATCH-PROOF.json"
+          "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v2.md",
+          "git_blob": "c2ed19db419c99056ec3af83185cf66831c19849",
+          "sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0",
+          "bytes": 11570,
+          "verification": "style-audit/revisions/R05/P0303-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
           "batch": "R05B",
@@ -19969,7 +19969,16 @@
           "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
           "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
           "admin_verified": true
-        }
+        },
+        "candidate_history": [
+          {
+            "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
+            "git_blob": "ba8e1e7bf9256902be63da20e7f95fce6792da0b",
+            "sha256": "71c8d2a279b7dcbe57bd266a9c9caa3e469e3ac4a536cd06bb7f03e28980604c",
+            "bytes": 11616,
+            "verification": "style-audit/revisions/R05/PATCH-PROOF.json"
+          }
+        ]
       }
     },
     {
@@ -21705,7 +21714,7 @@
       "pages": [
         303
       ],
-      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
+      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
       "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json",
       "details": {
         "page": 303,
@@ -21790,14 +21799,14 @@
         "linked_ids": [
           "A13-P0303"
         ],
-        "execution_status": "correction_required_after_independent_check",
+        "execution_status": "corrected_candidate_v2_pending_independent_check",
         "verified_witnesses": true,
         "candidate": {
-          "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
-          "git_blob": "ba8e1e7bf9256902be63da20e7f95fce6792da0b",
-          "sha256": "71c8d2a279b7dcbe57bd266a9c9caa3e469e3ac4a536cd06bb7f03e28980604c",
-          "bytes": 11616,
-          "verification": "style-audit/revisions/R05/PATCH-PROOF.json"
+          "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v2.md",
+          "git_blob": "c2ed19db419c99056ec3af83185cf66831c19849",
+          "sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0",
+          "bytes": 11570,
+          "verification": "style-audit/revisions/R05/P0303-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
           "batch": "R05B",
@@ -21806,7 +21815,16 @@
           "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
           "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
           "admin_verified": true
-        }
+        },
+        "candidate_history": [
+          {
+            "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
+            "git_blob": "ba8e1e7bf9256902be63da20e7f95fce6792da0b",
+            "sha256": "71c8d2a279b7dcbe57bd266a9c9caa3e469e3ac4a536cd06bb7f03e28980604c",
+            "bytes": 11616,
+            "verification": "style-audit/revisions/R05/PATCH-PROOF.json"
+          }
+        ]
       }
     },
     {

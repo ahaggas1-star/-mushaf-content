@@ -1475,7 +1475,12 @@
         "reason": "يكفي شرح علم الله في صدر السطر 37؛ البديل يحتفظ بمرجع «كَذَٰلِكَ» دون تكرار الدعوى ثلاثًا.",
         "not_applied": true
       },
-      "candidate_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md"
+      "candidate_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
+      "correction_candidate": {
+        "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v2.md",
+        "proof": "style-audit/revisions/R05/P0303-CORRECTION-PROOF-v2.json",
+        "sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0"
+      }
     }
   ]
 }
