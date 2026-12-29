@@ -1,0 +1,771 @@
+{
+  "batch_id": "J12",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 372,
+      "reader_path": "pages/p0372/reviewed-v2.md",
+      "reader_git_blob": "c86ec0738fd1c784a95b5566c92659714d813200",
+      "reader_bytes": 13048,
+      "final_report_path": "pages/p0372/final-check.md",
+      "verification_path": "pages/p0372/verification-v2.md"
+    },
+    {
+      "page": 374,
+      "reader_path": "pages/p0374/reviewed-v2.md",
+      "reader_git_blob": "31bf3af36446ea92fc59a017a0a7b4ebe42fdfe6",
+      "reader_bytes": 12784,
+      "final_report_path": "pages/p0374/final-check.md",
+      "verification_path": "pages/p0374/verification-v2.md"
+    },
+    {
+      "page": 377,
+      "reader_path": "pages/p0377/reviewed-v2.md",
+      "reader_git_blob": "0a4427c7d31e3b16519e9286f6986a11e529a230",
+      "reader_bytes": 13446,
+      "final_report_path": "pages/p0377/final-check.md",
+      "verification_path": "pages/p0377/verification-v2.md"
+    },
+    {
+      "page": 379,
+      "reader_path": "pages/p0379/reviewed-v2.md",
+      "reader_git_blob": "fa55adfde8d307bdfc34c6fc76620aaf7781977d",
+      "reader_bytes": 12203,
+      "final_report_path": "pages/p0379/final-check.md",
+      "verification_path": "pages/p0379/verification-v2.md"
+    },
+    {
+      "page": 383,
+      "reader_path": "pages/p0383/reviewed-v2.md",
+      "reader_git_blob": "f33880207c2b63be1c9167e592f4722911e3c5cf",
+      "reader_bytes": 13985,
+      "final_report_path": "pages/p0383/final-check.md",
+      "verification_path": "pages/p0383/verification-v2.md"
+    },
+    {
+      "page": 395,
+      "reader_path": "pages/p0395/reviewed-v2.md",
+      "reader_git_blob": "48a28f0348c1ca3cc245bfdf70ea12b1df7caa61",
+      "reader_bytes": 13589,
+      "final_report_path": "pages/p0395/final-check.md",
+      "verification_path": "pages/p0395/verification-v2.md"
+    },
+    {
+      "page": 399,
+      "reader_path": "pages/p0399/reviewed-v2.md",
+      "reader_git_blob": "71314adf1dbe87d2291afee0b49eba287da0e6bd",
+      "reader_bytes": 12954,
+      "final_report_path": "pages/p0399/final-check.md",
+      "verification_path": "pages/p0399/verification-v2.md"
+    },
+    {
+      "page": 400,
+      "reader_path": "pages/p0400/reviewed-v2.md",
+      "reader_git_blob": "39931be456120d3dbcc6ddd13ef0ef04761f789d",
+      "reader_bytes": 11564,
+      "final_report_path": "pages/p0400/final-check.md",
+      "verification_path": "pages/p0400/verification-v2.md"
+    },
+    {
+      "page": 403,
+      "reader_path": "pages/p0403/reviewed-v2.md",
+      "reader_git_blob": "84378561dd9f61149f9ea17d493c766fe1d4de63",
+      "reader_bytes": 12915,
+      "final_report_path": "pages/p0403/final-check.md",
+      "verification_path": "pages/p0403/verification-v2.md"
+    },
+    {
+      "page": 406,
+      "reader_path": "pages/p0406/reviewed-v2.md",
+      "reader_git_blob": "16a213067c586dfc902accc9ea1ad4bd7c321135",
+      "reader_bytes": 11341,
+      "final_report_path": "pages/p0406/final-check.md",
+      "verification_path": "pages/p0406/verification-v2.md"
+    },
+    {
+      "page": 407,
+      "reader_path": "pages/p0407/reviewed-v2.md",
+      "reader_git_blob": "08269a8ea2ca6a0ddf9708207763db0115af91cc",
+      "reader_bytes": 15802,
+      "final_report_path": "pages/p0407/final-check.md",
+      "verification_path": "pages/p0407/verification-v2.md"
+    },
+    {
+      "page": 416,
+      "reader_path": "pages/p0416/reviewed-v2.md",
+      "reader_git_blob": "cab11ea517a4db7f2622e6485289f0d04d13ef92",
+      "reader_bytes": 12807,
+      "final_report_path": "pages/p0416/final-check.md",
+      "verification_path": "pages/p0416/verification-v2.md"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "A15-P0372",
+      "page": 372,
+      "linked_pages": [
+        372
+      ],
+      "decision": "Revise",
+      "reason": "كلمة «نطاق الصفحة» تكشف تقسيم العمل بدل أن تخاطب القارئ؛ إبقاء تدرّج قصة هود واحتراز الحكم على قلوب الناس واجب.",
+      "witnesses": [
+        {
+          "page": 372,
+          "line": 77,
+          "surah_number": 26,
+          "verse": 136,
+          "old_exact": "وهنا ينتهي نطاق الصفحة على كلماتهم، وتأتي بقية القصة بعدها."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0372-01",
+          "page": 372,
+          "line": 77,
+          "old_exact": "وهنا ينتهي نطاق الصفحة على كلماتهم، وتأتي بقية القصة بعدها.",
+          "new_exact": "وبهذا يكتمل ردّهم، وتتابع الآيات بعده بقية القصة.",
+          "old_byte_start": 12489,
+          "old_byte_end": 12597,
+          "old_utf8_bytes": 108,
+          "new_utf8_bytes": 90,
+          "intended_occurrences": 1,
+          "reason": "استبدال لفظ «نطاق الصفحة» الإداري بوصل قصصي طبيعي؛ يُبقى ترتيب جواب عاد وما يأتي بعده.",
+          "preserved_meaning_and_evidence": "الشعراء 26:136؛ إصرار القوم على عدم الاستجابة، ونسبة شرح الرد إلى ابن كثير والسعدي، واحتراز عدم تشخيص قلوب المعاصرين كلها باقية."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A15-P0374",
+      "page": 374,
+      "linked_pages": [
+        374
+      ],
+      "decision": "Keep",
+      "reason": "التعبير عن توقف القارئ عند الآية 183 يُنبّه إلى أن شعيبًا لم يتم كلامه، وتليه خلاصة مفيدة للعدل والإنصاف. لا يظهر فيه أمر بنسخ النص أو حالة مسودة أو تكرار يُضعف الإيقاع؛ تغييرُه بلا ضرورة يخالف معيار عدم التنويع الآلي.",
+      "witnesses": [
+        {
+          "page": 374,
+          "line": 89,
+          "surah_number": 26,
+          "verse": 183,
+          "old_exact": "وتوقفت هذه الصفحة عند الآية 183 قبل أن يتم شعيب حديثه مع قومه."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "B19-N377-012-01",
+      "page": 377,
+      "linked_pages": [
+        377
+      ],
+      "decision": "Revise",
+      "reason": "ثبت خلل نحوي: «نقرأ» يستدعي المفعول المنصوب «حرفين»، كما أن «يُتليان» غير موفقة في سياق القراءة. الإحلالان دقيقان منفصلان كي لا يدخلا التوضيح الصوتي المحمي «طا، سين» ضمن نطاق تغيير.",
+      "witnesses": [
+        {
+          "page": 377,
+          "line": 12,
+          "surah_number": 27,
+          "verse": 1,
+          "old_exact": "حرفان مقطّعان"
+        },
+        {
+          "page": 377,
+          "line": 12,
+          "surah_number": 27,
+          "verse": 1,
+          "old_exact": "يُتليان"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0377-01",
+          "page": 377,
+          "line": 12,
+          "old_exact": "حرفان مقطّعان",
+          "new_exact": "حرفين مقطّعين",
+          "old_byte_start": 1235,
+          "old_byte_end": 1260,
+          "old_utf8_bytes": 25,
+          "new_utf8_bytes": 25,
+          "intended_occurrences": 1,
+          "reason": "تصحيح نصب مفعول الفعل «نقرأ» من غير الاقتراب من اسمَي الحرفين أو الآية.",
+          "preserved_meaning_and_evidence": "النمل 27:1؛ التوضيح الصوتي «طا، سين» والحروف المقطعة ووجوب التوقف عن تعيين معناها دون دليل محفوظة."
+        },
+        {
+          "patch_id": "J12-R0377-02",
+          "page": 377,
+          "line": 12,
+          "old_exact": "يُتليان",
+          "new_exact": "ونتلوهما",
+          "old_byte_start": 1282,
+          "old_byte_end": 1296,
+          "old_utf8_bytes": 14,
+          "new_utf8_bytes": 16,
+          "intended_occurrences": 1,
+          "reason": "تحويل التركيب غير المألوف «يُتليان» إلى فعل مفهوم للقارئ، دون لمس «طا، سين» المجاور.",
+          "preserved_meaning_and_evidence": "النمل 27:1؛ لا تغيير للتلاوة أو للبسملة أو للاحتراز من التخمين الغيبي أو لمقتطف ﴿تِلْكَ ءَايَـٰتُ ٱلْقُرْءَانِ﴾."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A16-P0379",
+      "page": 379,
+      "linked_pages": [
+        379
+      ],
+      "decision": "Revise",
+      "reason": "«تُغلق الصفحة» وصف إداري ملتصق بقصة الملكة، بينما الترقب لجواب سليمان رابطٌ أصيل بين الآيتين؛ يستبدل الجزء الإجرائي بسؤال قارئي.",
+      "witnesses": [
+        {
+          "page": 379,
+          "line": 66,
+          "surah_number": 27,
+          "verse": 35,
+          "old_exact": "وتُغلق الصفحة والهدية في طريقها، والجواب نقرؤه في أول الصفحة التالية."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0379-01",
+          "page": 379,
+          "line": 66,
+          "old_exact": "وتُغلق الصفحة والهدية في طريقها، والجواب نقرؤه في أول الصفحة التالية.",
+          "new_exact": "ويبقى السؤال: وش بيرجع به المرسلون؟ نقرأ جواب سليمان في أول الصفحة التالية.",
+          "old_byte_start": 11887,
+          "old_byte_end": 12014,
+          "old_utf8_bytes": 127,
+          "new_utf8_bytes": 136,
+          "intended_occurrences": 1,
+          "reason": "الانتقال من «إغلاق الصفحة» إلى تساؤل الملكة الذي تفسّره الآية التالية من غير افتراض وصول الهدية في الآية الحالية.",
+          "preserved_meaning_and_evidence": "النمل 27:35 ثم 27:36؛ مقصد اختبار سليمان بالهدية، والفرق بين الإكرام العادي والهدية ذات المقصد الخاص محفوظ. سجدة 27:26 خارج النطاق."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B20-N383-025-01",
+      "page": 383,
+      "linked_pages": [
+        383
+      ],
+      "decision": "Revise",
+      "reason": "«المتصل» مصطلح تقني لطبقة المصحف، ولا حاجة له مع بقاء التمييز الضروري بين قراءة «ادّارك» والقراءة المنقولة «أدرك»؛ نغيّر اللفظ الإداري فقط.",
+      "witnesses": [
+        {
+          "page": 383,
+          "line": 25,
+          "surah_number": 27,
+          "verse": 66,
+          "old_exact": "اللفظ المتصل أمامك فيه تشديد الدال"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0383-01",
+          "page": 383,
+          "line": 25,
+          "old_exact": "اللفظ المتصل أمامك فيه تشديد الدال",
+          "new_exact": "الكلمة اللي أمامك فيها تشديد الدال",
+          "old_byte_start": 5487,
+          "old_byte_end": 5550,
+          "old_utf8_bytes": 63,
+          "new_utf8_bytes": 63,
+          "intended_occurrences": 1,
+          "reason": "رفع مصطلح طبقة العرض «المتصل» وحده بلغة قارئية بسيطة.",
+          "preserved_meaning_and_evidence": "النمل 27:66؛ لفظ الشرح «ادّارك» والقراءة المنقولة «أدرك» والوجوه التفسيرية الثلاثة ونسبة القراءة للطبري محفوظة."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0395-L056-B12217",
+      "page": 395,
+      "linked_pages": [
+        395
+      ],
+      "decision": "Keep",
+      "reason": "«تنتهي الصفحة بميزان الجزاء» في هذا الموضع تلخيص طبيعي لمضمون آية الجزاء، ليس تعليمة إنتاج أو استيراد نص. الفقرة تضيف تفسير السعدي في قبول الحسنة مع احتراز عدم الحكم على أعمال الأفراد؛ لا مبرر لإحلال.",
+      "witnesses": [
+        {
+          "page": 395,
+          "line": 56,
+          "surah_number": 28,
+          "verse": 84,
+          "old_exact": "تنتهي الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A16-P0399",
+      "page": 399,
+      "linked_pages": [
+        399
+      ],
+      "decision": "Revise",
+      "reason": "التركيب «والصفحة تنتهي عند دعائه» يقدّم القطع الملفي على سياق جواب دعاء لوط؛ نستبقي التدرج من الدعاء إلى خبر الملائكة في الصفحة التالية بعبارة طبيعية.",
+      "witnesses": [
+        {
+          "page": 399,
+          "line": 53,
+          "surah_number": 29,
+          "verse": 30,
+          "old_exact": "والصفحة تنتهي عند دعائه، أما الجواب فستقرأه في أول الصفحة التالية: الملائكة تأتي أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0399-01",
+          "page": 399,
+          "line": 53,
+          "old_exact": "والصفحة تنتهي عند دعائه، أما الجواب فستقرأه في أول الصفحة التالية: الملائكة تأتي أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط.",
+          "new_exact": "وبعد دعائه يجي الجواب في الآيات التالية: تأتي الملائكة أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط.",
+          "old_byte_start": 12536,
+          "old_byte_end": 12762,
+          "old_utf8_bytes": 226,
+          "new_utf8_bytes": 178,
+          "intended_occurrences": 1,
+          "reason": "تحويل الإعلان عن موضع القطع إلى انتقال في القصة، دون إلغاء التمهيد للجواب أو تغيير ترتيب مرور الملائكة بإبراهيم ثم لوط.",
+          "preserved_meaning_and_evidence": "العنكبوت 29:30–31؛ دعاء لوط ونعت القوم بالمفسدين وتتابع القصة في آياتها، بلا تنزيل أحكام على معاصرين."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A16-P0400",
+      "page": 400,
+      "linked_pages": [
+        400
+      ],
+      "decision": "Revise",
+      "reason": "تسمية موضع انتهاء الصفحة قبل ذكر عاد وثمود ليست لازمة، وتحتاج الجملة إلى إحلالين متباعدين كي تبقى أسماء الأمم حرفيًا كما هي ويحفظ سؤال التأمل بعدها.",
+      "witnesses": [
+        {
+          "page": 400,
+          "line": 55,
+          "surah_number": 29,
+          "verse": 38,
+          "old_exact": "وبهذا تنتهي الصفحة عند آثار "
+        },
+        {
+          "page": 400,
+          "line": 55,
+          "surah_number": 29,
+          "verse": 38,
+          "old_exact": "، وبعدها تكمل السورة تعداد أمم أخرى."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0400-01",
+          "page": 400,
+          "line": 55,
+          "old_exact": "وبهذا تنتهي الصفحة عند آثار ",
+          "new_exact": "وبعد ذكر آثار ",
+          "old_byte_start": 11028,
+          "old_byte_end": 11079,
+          "old_utf8_bytes": 51,
+          "new_utf8_bytes": 25,
+          "intended_occurrences": 1,
+          "reason": "تغيير افتتاح الجملة الإداري إلى عبارة تتصل بذكر آثار الأمم، بإحلال ينتهي قبل اسمَي عاد وثمود المحميين.",
+          "preserved_meaning_and_evidence": "العنكبوت 29:38؛ اسمَا عاد وثمود دون تغيير ووجها تفسير «مستبصرين» محفوظان."
+        },
+        {
+          "patch_id": "J12-R0400-02",
+          "page": 400,
+          "line": 55,
+          "old_exact": "، وبعدها تكمل السورة تعداد أمم أخرى.",
+          "new_exact": "، تواصل السورة ذكر أمم أخرى.",
+          "old_byte_start": 11096,
+          "old_byte_end": 11161,
+          "old_utf8_bytes": 65,
+          "new_utf8_bytes": 50,
+          "intended_occurrences": 1,
+          "reason": "استكمال إصلاح إيقاع الجملة بعد اسمَي عاد وثمود، وتجنّب تكرار «بعد» من غير حذف الصلة بما يلي.",
+          "preserved_meaning_and_evidence": "العنكبوت 29:38–39؛ استمرار عرض الأمم والسؤال التربوي عن فحص المألوف والحق باقٍ."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A17-P0403",
+      "page": 403,
+      "linked_pages": [
+        403
+      ],
+      "decision": "Revise",
+      "reason": "«انتهت الصفحة عند المطر والرزق» إعلان قطْع؛ الأنسب تقديم الصلة بين الاستدلال بالمطر وحقيقة الحياة الآخرة في آية العنكبوت التالية، دون حذف الحجة أو الأمر بالحمد.",
+      "witnesses": [
+        {
+          "page": 403,
+          "line": 60,
+          "surah_number": 29,
+          "verse": 63,
+          "old_exact": "انتهت الصفحة عند المطر والرزق، والصفحة القادمة تفتح معنى أكبر: كيف ننظر إلى هذه الحياة كلها أمام الحياة الآخرة؟"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0403-01",
+          "page": 403,
+          "line": 60,
+          "old_exact": "انتهت الصفحة عند المطر والرزق، والصفحة القادمة تفتح معنى أكبر: كيف ننظر إلى هذه الحياة كلها أمام الحياة الآخرة؟",
+          "new_exact": "وبعد التذكير بالمطر والرزق، تفتح الآية التالية سؤالًا أوسع: كيف ننظر إلى الحياة الدنيا أمام الآخرة؟",
+          "old_byte_start": 12523,
+          "old_byte_end": 12726,
+          "old_utf8_bytes": 203,
+          "new_utf8_bytes": 182,
+          "intended_occurrences": 1,
+          "reason": "وصل اعترافهم بمن ينزل المطر بميزان الدنيا والآخرة دون لغة إغلاق الصفحة.",
+          "preserved_meaning_and_evidence": "العنكبوت 29:63–64؛ الإقرار بأن الله يحيي الأرض، أمر الحمد، والحديث التالي عن حقيقة الآخرة، كلّه محفوظ دون إعادة تفسير."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A17-P0406",
+      "page": 406,
+      "linked_pages": [
+        406
+      ],
+      "decision": "Revise",
+      "reason": "الملاحظة الإحصائية رصدت جملتين في س43 عن «ما غيّرنا رسم المتصل» و«سجل الصفحة». هما أجزاء من نطاق واحد يحكم عليه B21 أيضًا؛ يُحفظ إحلال J12-R0406-01 مرة واحدة تحت معرّف B21، مع هذا الربط، دون تكرار سجل الإحلال.",
+      "witnesses": [
+        {
+          "page": 406,
+          "line": 43,
+          "surah_number": 30,
+          "verse": 22,
+          "old_exact": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى"
+        },
+        {
+          "page": 406,
+          "line": 43,
+          "surah_number": 30,
+          "verse": 22,
+          "old_exact": "التفصيل موثّق في سجل الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [
+        "B21-N406-043-01"
+      ]
+    },
+    {
+      "id": "B21-N406-043-01",
+      "page": 406,
+      "linked_pages": [
+        406
+      ],
+      "decision": "Revise",
+      "reason": "الموضع نفسه الذي رصده A17: تمييز فتح اللام وكسرها صحيح، لكن وصف قرار حفظ الملف وإحالة سجل التحقق لا ينتمي إلى شرح القارئ. هذا المعرف يملك الإحلال المشترك الوحيد.",
+      "witnesses": [
+        {
+          "page": 406,
+          "line": 43,
+          "surah_number": 30,
+          "verse": 22,
+          "old_exact": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى، والتفصيل موثّق في سجل الصفحة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0406-01",
+          "page": 406,
+          "line": 43,
+          "old_exact": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى، والتفصيل موثّق في سجل الصفحة.",
+          "new_exact": "والآية التي أمامك بقراءة حفص كما هي، فلا نخلط حركاتها بحركات القراءة الأخرى.",
+          "old_byte_start": 8101,
+          "old_byte_end": 8241,
+          "old_utf8_bytes": 140,
+          "new_utf8_bytes": 139,
+          "intended_occurrences": 1,
+          "reason": "إحلال واحد مشترك لـ A17-P0406 وB21-N406-043-01، يزيل وصف عمل النسخ والإحالة إلى سجل إداري مع تثبيت اختلاف القراءات.",
+          "preserved_meaning_and_evidence": "الروم 30:22؛ ﴿لِّلْعَـٰلِمِينَ﴾ بكسرة حفص، والقراءة الأخرى بالفتح، والعزو لكتب القراءات والتفسير والمعنى التربوي باقية حرفيًا خارج النطاق."
+        }
+      ],
+      "linked_ids": [
+        "A17-P0406"
+      ]
+    },
+    {
+      "id": "A17-P0407",
+      "page": 407,
+      "linked_pages": [
+        407
+      ],
+      "decision": "Keep",
+      "reason": "«لاحظ كيف انتهت الصفحة» هنا مخاطبة سردية تجمع تسلسل الفطرة والإنابة والتحذير من التعصب، وتفتح مفارقة الروم 30:33 مع الشدة. ليست أمرًا للكاتب ولا إحالة لطبقة نص، وتخدم فهم السياق؛ الإبقاء أولى.",
+      "witnesses": [
+        {
+          "page": 407,
+          "line": 63,
+          "surah_number": 30,
+          "verse": 32,
+          "old_exact": "لاحظ كيف انتهت الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "B21-N416-060-01",
+      "page": 416,
+      "linked_pages": [
+        416
+      ],
+      "decision": "Revise",
+      "reason": "«ما يحتاج الكاتب يضيف من عنده» وصف لعملية التأليف داخل شرح الجزاء. يقتصر التعديل على إعادة الاحتراز إلى القارئ دون إلغاء التفريق بين المؤمنين والمكذبين أو أي مشهد قرآني.",
+      "witnesses": [
+        {
+          "page": 416,
+          "line": 60,
+          "surah_number": 32,
+          "verse": 20,
+          "old_exact": "ما وصفته هنا جاء في النص نفسه، وما يحتاج الكاتب يضيف من عنده مشاهد لم يثبت بها خبر."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J12-R0416-01",
+          "page": 416,
+          "line": 60,
+          "old_exact": "ما وصفته هنا جاء في النص نفسه، وما يحتاج الكاتب يضيف من عنده مشاهد لم يثبت بها خبر.",
+          "new_exact": "هذا هو الوصف الذي جاء في القرآن، فلا نزيد عليه مشاهد لم يثبت بها خبر.",
+          "old_byte_start": 11952,
+          "old_byte_end": 12100,
+          "old_utf8_bytes": 148,
+          "new_utf8_bytes": 123,
+          "intended_occurrences": 1,
+          "reason": "إزالة إحالة الكاتب إلى إجراءات التأليف مع إبقاء الاحتراز من الزيادة على الخبر القرآني.",
+          "preserved_meaning_and_evidence": "السجدة 32:20؛ المأوى والنار وإعادة الخارجين والعلاقة بين العمل والجزاء محفوظة؛ سجدة 32:15 والحديث والنقول الأخرى خارج الإحلال."
+        }
+      ],
+      "linked_ids": []
+    }
+  ],
+  "counts": {
+    "total": 13,
+    "main_pages": 12,
+    "Keep": 3,
+    "Revise": 10,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0,
+    "witnesses": 16,
+    "unique_replacement_patches": 11,
+    "pages_with_replacements": 9,
+    "shared_replacement_groups": 1,
+    "implementation_count": 0,
+    "excluded_display_records": 662
+  },
+  "protected_scope_checks": {
+    "production_unchanged": true,
+    "root_reader_sha1_recomputed_over_utf8_git_blob": {
+      "matched": 12,
+      "of": 12
+    },
+    "final_reports_sha1_bytes_match_manifest": {
+      "matched": 12,
+      "of": 12
+    },
+    "verification_records_sha1_bytes_match_manifest": {
+      "matched": 12,
+      "of": 12
+    },
+    "context_reader_sha1_bytes_match_manifest": {
+      "matched": 15,
+      "of": 15,
+      "pages": [
+        371,
+        373,
+        375,
+        378,
+        380,
+        382,
+        394,
+        396,
+        398,
+        401,
+        404,
+        405,
+        408,
+        415,
+        417
+      ]
+    },
+    "source_archive_sha1_bytes": {
+      "A15": {
+        "path": "style-audit/A15/mushaf-style-audit-A15-report.md",
+        "sha1": "8f8ccf16b7a6943b0524c06a5303320d6e0b2f00",
+        "bytes": 45700
+      },
+      "A16": {
+        "path": "style-audit/A16/mushaf-style-audit-A16-report.md",
+        "sha1": "291e44355e754d0746fa55cf563224f2b796ee7e",
+        "bytes": 33332
+      },
+      "A17": {
+        "path": "style-audit/A17/mushaf-style-audit-A17-report.md",
+        "sha1": "ccbc93e384ea81d113054dd34f2f29a6dd8057e5",
+        "bytes": 40169
+      },
+      "B19": {
+        "path": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
+        "sha1": "519a57d42130cb91cebf97a93cf35e1c97a4afcb",
+        "bytes": 106969
+      },
+      "B20": {
+        "path": "style-audit/B20/mushaf-style-audit-B20-coverage.json",
+        "sha1": "ccf78f5f08b721d08b274c7ea2b70f796b3440ab",
+        "bytes": 91652
+      },
+      "B21": {
+        "path": "style-audit/B21/mushaf-style-audit-B21-coverage.json",
+        "sha1": "47bfbd20a50eec7d78cf8b10d0ffc363bb7b4e5f",
+        "bytes": 94410
+      },
+      "A-MERGE": {
+        "path": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+        "sha1": "4a54ef9ddca0b29b038c83346effc4dac10b78c9",
+        "bytes": 2307193
+      }
+    },
+    "decisions_in_queue_order": true,
+    "no_display_only_662_records_adjudicated": true,
+    "protected_quran_line_wrappers_before_after_memory_simulation_equal": true,
+    "protected_guillemet_quotes_and_quran_quotes_before_after_equal": true,
+    "protected_headings_before_after_equal": true,
+    "protected_sajda_rub_stop_mark_sequence_before_after_equal": true,
+    "patched_original_spans_overlap_count": 0,
+    "patch_old_exact_occurs_once_in_reader_each": true,
+    "patches_inside_verse_line_or_quote_count": 0,
+    "shared_patch_groups": {
+      "J12-R0406-01": [
+        "A17-P0406",
+        "B21-N406-043-01"
+      ]
+    },
+    "identity_metadata": {
+      "372": {
+        "reader_git_blob": "c86ec0738fd1c784a95b5566c92659714d813200",
+        "reader_bytes": 13048,
+        "final_report_git_blob": "8dbb013d8b8a31f1046a2ab8d15a2f560f40dadf",
+        "final_report_bytes": 31120,
+        "verification_git_blob": "16fdcf5de71a4a9a323dd3ca73e210492a5916fe",
+        "verification_bytes": 42977
+      },
+      "374": {
+        "reader_git_blob": "31bf3af36446ea92fc59a017a0a7b4ebe42fdfe6",
+        "reader_bytes": 12784,
+        "final_report_git_blob": "f2a226088698b4e9f8098fdf270014458727d5c0",
+        "final_report_bytes": 30961,
+        "verification_git_blob": "f86dabc25b23bb1fe80ca8b0f80bf3aa9d96e0f1",
+        "verification_bytes": 55825
+      },
+      "377": {
+        "reader_git_blob": "0a4427c7d31e3b16519e9286f6986a11e529a230",
+        "reader_bytes": 13446,
+        "final_report_git_blob": "b8a444ddcd630784c4017f4206c58a29c56c24bf",
+        "final_report_bytes": 31891,
+        "verification_git_blob": "3438b3ff7cdbd7f94c22ba74b8d3c1bb3339be88",
+        "verification_bytes": 57772
+      },
+      "379": {
+        "reader_git_blob": "fa55adfde8d307bdfc34c6fc76620aaf7781977d",
+        "reader_bytes": 12203,
+        "final_report_git_blob": "127fe8a23991bd7e24c6b46c6ad9a05a1129431b",
+        "final_report_bytes": 31462,
+        "verification_git_blob": "ef74c9697e15f45f6af2a10c4357373005638f34",
+        "verification_bytes": 48247
+      },
+      "383": {
+        "reader_git_blob": "f33880207c2b63be1c9167e592f4722911e3c5cf",
+        "reader_bytes": 13985,
+        "final_report_git_blob": "6d7f01755f56d49a4e3b7fa4add0757b79d84340",
+        "final_report_bytes": 27998,
+        "verification_git_blob": "054b10c40c3e29211c68b3aa25d2e25dbac3625f",
+        "verification_bytes": 47144
+      },
+      "395": {
+        "reader_git_blob": "48a28f0348c1ca3cc245bfdf70ea12b1df7caa61",
+        "reader_bytes": 13589,
+        "final_report_git_blob": "76ab474a1c8fc9411febe80a6ce8df90a0e54cb8",
+        "final_report_bytes": 28259,
+        "verification_git_blob": "06624662c8fb002d7459dae14fc7a51d96ebbda7",
+        "verification_bytes": 52898
+      },
+      "399": {
+        "reader_git_blob": "71314adf1dbe87d2291afee0b49eba287da0e6bd",
+        "reader_bytes": 12954,
+        "final_report_git_blob": "ddc08e3ff29cc4e6dcb937c0c9edc3e1488e324f",
+        "final_report_bytes": 29379,
+        "verification_git_blob": "37f8146ac9db12a8620e0de024f00bcca96639a5",
+        "verification_bytes": 52406
+      },
+      "400": {
+        "reader_git_blob": "39931be456120d3dbcc6ddd13ef0ef04761f789d",
+        "reader_bytes": 11564,
+        "final_report_git_blob": "16af74033bdbc92a4aead0ead2de97dedcc47885",
+        "final_report_bytes": 28962,
+        "verification_git_blob": "5e006529e697f84ed52e746c8a20b3808d68a605",
+        "verification_bytes": 53122
+      },
+      "403": {
+        "reader_git_blob": "84378561dd9f61149f9ea17d493c766fe1d4de63",
+        "reader_bytes": 12915,
+        "final_report_git_blob": "7e877bfb56eef09a27c1e66bc47867cbc0e441c1",
+        "final_report_bytes": 27409,
+        "verification_git_blob": "d499ee7274bf4a13e795e7f99b54f54cd58b76d9",
+        "verification_bytes": 46483
+      },
+      "406": {
+        "reader_git_blob": "16a213067c586dfc902accc9ea1ad4bd7c321135",
+        "reader_bytes": 11341,
+        "final_report_git_blob": "19f6da3fca415453ccc44867d943adfd11bb3ae7",
+        "final_report_bytes": 23247,
+        "verification_git_blob": "61693a7a49ad2016cc8072c78b84e36de6d4ddab",
+        "verification_bytes": 46851
+      },
+      "407": {
+        "reader_git_blob": "08269a8ea2ca6a0ddf9708207763db0115af91cc",
+        "reader_bytes": 15802,
+        "final_report_git_blob": "937a179a68c497da630bc7f48208101d9f1aeb7d",
+        "final_report_bytes": 27095,
+        "verification_git_blob": "9b49f6b890210bd2b0d2c2d33438c9db597aba04",
+        "verification_bytes": 56283
+      },
+      "416": {
+        "reader_git_blob": "cab11ea517a4db7f2622e6485289f0d04d13ef92",
+        "reader_bytes": 12807,
+        "final_report_git_blob": "37d6bb625998edfe3ef355ebbf95c5aa51827441",
+        "final_report_bytes": 31353,
+        "verification_git_blob": "8b407e60659c9e083d46f8be611105a3d0c54705",
+        "verification_bytes": 54912
+      }
+    },
+    "a_merge_source_anchor": {
+      "id": "AM-P0395-L056-B12217",
+      "page": 395,
+      "line": 56,
+      "old_exact": "تنتهي الصفحة",
+      "old_byte_start": 12217,
+      "old_byte_end": 12240,
+      "git_blob_sha1": "48a28f0348c1ca3cc245bfdf70ea12b1df7caa61",
+      "confirmed_in_register_and_archive": true
+    },
+    "no_changes_to_protected_names": true,
+    "baseline_byte_offsets_are_half_open_and_pre_patch": true,
+    "patches_not_executed": true,
+    "shariatic_human_review_pending": true,
+    "printed_mushaf_and_app_font_pending": true
+  },
+  "unresolved": []
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "cf01a05535178ff67ad7d276c8c4282cf8f3e27c",
+  "source_archive_commit": "2d149516a2f619129259c92bd925b3979e8f8b13",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -24506,7 +24506,7 @@
       "pages": [
         372
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -24569,6 +24569,42 @@
           26
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "كلمة «نطاق الصفحة» تكشف تقسيم العمل بدل أن تخاطب القارئ؛ إبقاء تدرّج قصة هود واحتراز الحكم على قلوب الناس واجب.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 372,
+            "line": 77,
+            "surah_number": 26,
+            "verse": 136,
+            "old_exact": "وهنا ينتهي نطاق الصفحة على كلماتهم، وتأتي بقية القصة بعدها."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0372-01",
+            "page": 372,
+            "line": 77,
+            "old_exact": "وهنا ينتهي نطاق الصفحة على كلماتهم، وتأتي بقية القصة بعدها.",
+            "new_exact": "وبهذا يكتمل ردّهم، وتتابع الآيات بعده بقية القصة.",
+            "old_byte_start": 12489,
+            "old_byte_end": 12597,
+            "old_utf8_bytes": 108,
+            "new_utf8_bytes": 90,
+            "intended_occurrences": 1,
+            "reason": "استبدال لفظ «نطاق الصفحة» الإداري بوصل قصصي طبيعي؛ يُبقى ترتيب جواب عاد وما يأتي بعده.",
+            "preserved_meaning_and_evidence": "الشعراء 26:136؛ إصرار القوم على عدم الاستجابة، ونسبة شرح الرد إلى ابن كثير والسعدي، واحتراز عدم تشخيص قلوب المعاصرين كلها باقية.",
+            "admin_patch_key": "J12-R0372-01-L077"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -24578,7 +24614,7 @@
       "pages": [
         374
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -24628,6 +24664,26 @@
           26
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Keep",
+        "reason": "التعبير عن توقف القارئ عند الآية 183 يُنبّه إلى أن شعيبًا لم يتم كلامه، وتليه خلاصة مفيدة للعدل والإنصاف. لا يظهر فيه أمر بنسخ النص أو حالة مسودة أو تكرار يُضعف الإيقاع؛ تغييرُه بلا ضرورة يخالف معيار عدم التنويع الآلي.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 374,
+            "line": 89,
+            "surah_number": 26,
+            "verse": 183,
+            "old_exact": "وتوقفت هذه الصفحة عند الآية 183 قبل أن يتم شعيب حديثه مع قومه."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -26231,7 +26287,7 @@
       "pages": [
         379
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
       "details": {
         "report_lines": [
@@ -26281,6 +26337,42 @@
           27
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "«تُغلق الصفحة» وصف إداري ملتصق بقصة الملكة، بينما الترقب لجواب سليمان رابطٌ أصيل بين الآيتين؛ يستبدل الجزء الإجرائي بسؤال قارئي.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 379,
+            "line": 66,
+            "surah_number": 27,
+            "verse": 35,
+            "old_exact": "وتُغلق الصفحة والهدية في طريقها، والجواب نقرؤه في أول الصفحة التالية."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0379-01",
+            "page": 379,
+            "line": 66,
+            "old_exact": "وتُغلق الصفحة والهدية في طريقها، والجواب نقرؤه في أول الصفحة التالية.",
+            "new_exact": "ويبقى السؤال: وش بيرجع به المرسلون؟ نقرأ جواب سليمان في أول الصفحة التالية.",
+            "old_byte_start": 11887,
+            "old_byte_end": 12014,
+            "old_utf8_bytes": 127,
+            "new_utf8_bytes": 136,
+            "intended_occurrences": 1,
+            "reason": "الانتقال من «إغلاق الصفحة» إلى تساؤل الملكة الذي تفسّره الآية التالية من غير افتراض وصول الهدية في الآية الحالية.",
+            "preserved_meaning_and_evidence": "النمل 27:35 ثم 27:36؛ مقصد اختبار سليمان بالهدية، والفرق بين الإكرام العادي والهدية ذات المقصد الخاص محفوظ. سجدة 27:26 خارج النطاق.",
+            "admin_patch_key": "J12-R0379-01-L066"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -26290,7 +26382,7 @@
       "pages": [
         399
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
       "details": {
         "report_lines": [
@@ -26340,6 +26432,42 @@
           29
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "التركيب «والصفحة تنتهي عند دعائه» يقدّم القطع الملفي على سياق جواب دعاء لوط؛ نستبقي التدرج من الدعاء إلى خبر الملائكة في الصفحة التالية بعبارة طبيعية.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 399,
+            "line": 53,
+            "surah_number": 29,
+            "verse": 30,
+            "old_exact": "والصفحة تنتهي عند دعائه، أما الجواب فستقرأه في أول الصفحة التالية: الملائكة تأتي أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0399-01",
+            "page": 399,
+            "line": 53,
+            "old_exact": "والصفحة تنتهي عند دعائه، أما الجواب فستقرأه في أول الصفحة التالية: الملائكة تأتي أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط.",
+            "new_exact": "وبعد دعائه يجي الجواب في الآيات التالية: تأتي الملائكة أولًا إلى إبراهيم بالبشرى، ثم تمضي إلى لوط.",
+            "old_byte_start": 12536,
+            "old_byte_end": 12762,
+            "old_utf8_bytes": 226,
+            "new_utf8_bytes": 178,
+            "intended_occurrences": 1,
+            "reason": "تحويل الإعلان عن موضع القطع إلى انتقال في القصة، دون إلغاء التمهيد للجواب أو تغيير ترتيب مرور الملائكة بإبراهيم ثم لوط.",
+            "preserved_meaning_and_evidence": "العنكبوت 29:30–31؛ دعاء لوط ونعت القوم بالمفسدين وتتابع القصة في آياتها، بلا تنزيل أحكام على معاصرين.",
+            "admin_patch_key": "J12-R0399-01-L053"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -26349,7 +26477,7 @@
       "pages": [
         400
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
       "details": {
         "report_lines": [
@@ -26412,6 +26540,64 @@
           29
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "تسمية موضع انتهاء الصفحة قبل ذكر عاد وثمود ليست لازمة، وتحتاج الجملة إلى إحلالين متباعدين كي تبقى أسماء الأمم حرفيًا كما هي ويحفظ سؤال التأمل بعدها.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 400,
+            "line": 55,
+            "surah_number": 29,
+            "verse": 38,
+            "old_exact": "وبهذا تنتهي الصفحة عند آثار "
+          },
+          {
+            "page": 400,
+            "line": 55,
+            "surah_number": 29,
+            "verse": 38,
+            "old_exact": "، وبعدها تكمل السورة تعداد أمم أخرى."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0400-01",
+            "page": 400,
+            "line": 55,
+            "old_exact": "وبهذا تنتهي الصفحة عند آثار ",
+            "new_exact": "وبعد ذكر آثار ",
+            "old_byte_start": 11028,
+            "old_byte_end": 11079,
+            "old_utf8_bytes": 51,
+            "new_utf8_bytes": 25,
+            "intended_occurrences": 1,
+            "reason": "تغيير افتتاح الجملة الإداري إلى عبارة تتصل بذكر آثار الأمم، بإحلال ينتهي قبل اسمَي عاد وثمود المحميين.",
+            "preserved_meaning_and_evidence": "العنكبوت 29:38؛ اسمَا عاد وثمود دون تغيير ووجها تفسير «مستبصرين» محفوظان.",
+            "admin_patch_key": "J12-R0400-01-L055"
+          },
+          {
+            "patch_id": "J12-R0400-02",
+            "page": 400,
+            "line": 55,
+            "old_exact": "، وبعدها تكمل السورة تعداد أمم أخرى.",
+            "new_exact": "، تواصل السورة ذكر أمم أخرى.",
+            "old_byte_start": 11096,
+            "old_byte_end": 11161,
+            "old_utf8_bytes": 65,
+            "new_utf8_bytes": 50,
+            "intended_occurrences": 1,
+            "reason": "استكمال إصلاح إيقاع الجملة بعد اسمَي عاد وثمود، وتجنّب تكرار «بعد» من غير حذف الصلة بما يلي.",
+            "preserved_meaning_and_evidence": "العنكبوت 29:38–39؛ استمرار عرض الأمم والسؤال التربوي عن فحص المألوف والحق باقٍ.",
+            "admin_patch_key": "J12-R0400-02-L055"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -26421,7 +26607,7 @@
       "pages": [
         403
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A17/mushaf-style-audit-A17-report.md",
       "details": {
         "report_lines": [
@@ -26471,6 +26657,42 @@
           29
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "«انتهت الصفحة عند المطر والرزق» إعلان قطْع؛ الأنسب تقديم الصلة بين الاستدلال بالمطر وحقيقة الحياة الآخرة في آية العنكبوت التالية، دون حذف الحجة أو الأمر بالحمد.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 403,
+            "line": 60,
+            "surah_number": 29,
+            "verse": 63,
+            "old_exact": "انتهت الصفحة عند المطر والرزق، والصفحة القادمة تفتح معنى أكبر: كيف ننظر إلى هذه الحياة كلها أمام الحياة الآخرة؟"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0403-01",
+            "page": 403,
+            "line": 60,
+            "old_exact": "انتهت الصفحة عند المطر والرزق، والصفحة القادمة تفتح معنى أكبر: كيف ننظر إلى هذه الحياة كلها أمام الحياة الآخرة؟",
+            "new_exact": "وبعد التذكير بالمطر والرزق، تفتح الآية التالية سؤالًا أوسع: كيف ننظر إلى الحياة الدنيا أمام الآخرة؟",
+            "old_byte_start": 12523,
+            "old_byte_end": 12726,
+            "old_utf8_bytes": 203,
+            "new_utf8_bytes": 182,
+            "intended_occurrences": 1,
+            "reason": "وصل اعترافهم بمن ينزل المطر بميزان الدنيا والآخرة دون لغة إغلاق الصفحة.",
+            "preserved_meaning_and_evidence": "العنكبوت 29:63–64؛ الإقرار بأن الله يحيي الأرض، أمر الحمد، والحديث التالي عن حقيقة الآخرة، كلّه محفوظ دون إعادة تفسير.",
+            "admin_patch_key": "J12-R0403-01-L060"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -26480,7 +26702,7 @@
       "pages": [
         406
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A17/mushaf-style-audit-A17-report.md",
       "details": {
         "report_lines": [
@@ -26556,6 +26778,35 @@
           30
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "الملاحظة الإحصائية رصدت جملتين في س43 عن «ما غيّرنا رسم المتصل» و«سجل الصفحة». هما أجزاء من نطاق واحد يحكم عليه B21 أيضًا؛ يُحفظ إحلال J12-R0406-01 مرة واحدة تحت معرّف B21، مع هذا الربط، دون تكرار سجل الإحلال.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 406,
+            "line": 43,
+            "surah_number": 30,
+            "verse": 22,
+            "old_exact": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى"
+          },
+          {
+            "page": 406,
+            "line": 43,
+            "surah_number": 30,
+            "verse": 22,
+            "old_exact": "التفصيل موثّق في سجل الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "B21-N406-043-01"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -26565,7 +26816,7 @@
       "pages": [
         407
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A17/mushaf-style-audit-A17-report.md",
       "details": {
         "report_lines": [
@@ -26615,6 +26866,26 @@
           30
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Keep",
+        "reason": "«لاحظ كيف انتهت الصفحة» هنا مخاطبة سردية تجمع تسلسل الفطرة والإنابة والتحذير من التعصب، وتفتح مفارقة الروم 30:33 مع الشدة. ليست أمرًا للكاتب ولا إحالة لطبقة نص، وتخدم فهم السياق؛ الإبقاء أولى.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 407,
+            "line": 63,
+            "surah_number": 30,
+            "verse": 32,
+            "old_exact": "لاحظ كيف انتهت الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -27522,7 +27793,7 @@
       "pages": [
         377
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
       "details": {
         "page": 377,
@@ -27550,6 +27821,64 @@
           27
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "ثبت خلل نحوي: «نقرأ» يستدعي المفعول المنصوب «حرفين»، كما أن «يُتليان» غير موفقة في سياق القراءة. الإحلالان دقيقان منفصلان كي لا يدخلا التوضيح الصوتي المحمي «طا، سين» ضمن نطاق تغيير.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 377,
+            "line": 12,
+            "surah_number": 27,
+            "verse": 1,
+            "old_exact": "حرفان مقطّعان"
+          },
+          {
+            "page": 377,
+            "line": 12,
+            "surah_number": 27,
+            "verse": 1,
+            "old_exact": "يُتليان"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0377-01",
+            "page": 377,
+            "line": 12,
+            "old_exact": "حرفان مقطّعان",
+            "new_exact": "حرفين مقطّعين",
+            "old_byte_start": 1235,
+            "old_byte_end": 1260,
+            "old_utf8_bytes": 25,
+            "new_utf8_bytes": 25,
+            "intended_occurrences": 1,
+            "reason": "تصحيح نصب مفعول الفعل «نقرأ» من غير الاقتراب من اسمَي الحرفين أو الآية.",
+            "preserved_meaning_and_evidence": "النمل 27:1؛ التوضيح الصوتي «طا، سين» والحروف المقطعة ووجوب التوقف عن تعيين معناها دون دليل محفوظة.",
+            "admin_patch_key": "J12-R0377-01-L012"
+          },
+          {
+            "patch_id": "J12-R0377-02",
+            "page": 377,
+            "line": 12,
+            "old_exact": "يُتليان",
+            "new_exact": "ونتلوهما",
+            "old_byte_start": 1282,
+            "old_byte_end": 1296,
+            "old_utf8_bytes": 14,
+            "new_utf8_bytes": 16,
+            "intended_occurrences": 1,
+            "reason": "تحويل التركيب غير المألوف «يُتليان» إلى فعل مفهوم للقارئ، دون لمس «طا، سين» المجاور.",
+            "preserved_meaning_and_evidence": "النمل 27:1؛ لا تغيير للتلاوة أو للبسملة أو للاحتراز من التخمين الغيبي أو لمقتطف ﴿تِلْكَ ءَايَـٰتُ ٱلْقُرْءَانِ﴾.",
+            "admin_patch_key": "J12-R0377-02-L012"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28530,7 +28859,7 @@
       "pages": [
         383
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B20/mushaf-style-audit-B20-coverage.json",
       "details": {
         "id": "B20-N383-025-01",
@@ -28556,6 +28885,42 @@
           27
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "«المتصل» مصطلح تقني لطبقة المصحف، ولا حاجة له مع بقاء التمييز الضروري بين قراءة «ادّارك» والقراءة المنقولة «أدرك»؛ نغيّر اللفظ الإداري فقط.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 383,
+            "line": 25,
+            "surah_number": 27,
+            "verse": 66,
+            "old_exact": "اللفظ المتصل أمامك فيه تشديد الدال"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0383-01",
+            "page": 383,
+            "line": 25,
+            "old_exact": "اللفظ المتصل أمامك فيه تشديد الدال",
+            "new_exact": "الكلمة اللي أمامك فيها تشديد الدال",
+            "old_byte_start": 5487,
+            "old_byte_end": 5550,
+            "old_utf8_bytes": 63,
+            "new_utf8_bytes": 63,
+            "intended_occurrences": 1,
+            "reason": "رفع مصطلح طبقة العرض «المتصل» وحده بلغة قارئية بسيطة.",
+            "preserved_meaning_and_evidence": "النمل 27:66؛ لفظ الشرح «ادّارك» والقراءة المنقولة «أدرك» والوجوه التفسيرية الثلاثة ونسبة القراءة للطبري محفوظة.",
+            "admin_patch_key": "J12-R0383-01-L025"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -29867,7 +30232,7 @@
       "pages": [
         406
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B21/mushaf-style-audit-B21-coverage.json",
       "details": {
         "id": "B21-N406-043-01",
@@ -29893,6 +30258,44 @@
           30
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "الموضع نفسه الذي رصده A17: تمييز فتح اللام وكسرها صحيح، لكن وصف قرار حفظ الملف وإحالة سجل التحقق لا ينتمي إلى شرح القارئ. هذا المعرف يملك الإحلال المشترك الوحيد.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 406,
+            "line": 43,
+            "surah_number": 30,
+            "verse": 22,
+            "old_exact": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى، والتفصيل موثّق في سجل الصفحة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0406-01",
+            "page": 406,
+            "line": 43,
+            "old_exact": "ما غيّرنا رسم المتصل ولا حركاته لأي قراءة أخرى، والتفصيل موثّق في سجل الصفحة.",
+            "new_exact": "والآية التي أمامك بقراءة حفص كما هي، فلا نخلط حركاتها بحركات القراءة الأخرى.",
+            "old_byte_start": 8101,
+            "old_byte_end": 8241,
+            "old_utf8_bytes": 140,
+            "new_utf8_bytes": 139,
+            "intended_occurrences": 1,
+            "reason": "إحلال واحد مشترك لـ A17-P0406 وB21-N406-043-01، يزيل وصف عمل النسخ والإحالة إلى سجل إداري مع تثبيت اختلاف القراءات.",
+            "preserved_meaning_and_evidence": "الروم 30:22؛ ﴿لِّلْعَـٰلِمِينَ﴾ بكسرة حفص، والقراءة الأخرى بالفتح، والعزو لكتب القراءات والتفسير والمعنى التربوي باقية حرفيًا خارج النطاق.",
+            "admin_patch_key": "J12-R0406-01-L043"
+          }
+        ],
+        "linked_ids": [
+          "A17-P0406"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -30232,7 +30635,7 @@
       "pages": [
         416
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B21/mushaf-style-audit-B21-coverage.json",
       "details": {
         "id": "B21-N416-060-01",
@@ -30258,6 +30661,42 @@
           32
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Revise",
+        "reason": "«ما يحتاج الكاتب يضيف من عنده» وصف لعملية التأليف داخل شرح الجزاء. يقتصر التعديل على إعادة الاحتراز إلى القارئ دون إلغاء التفريق بين المؤمنين والمكذبين أو أي مشهد قرآني.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 416,
+            "line": 60,
+            "surah_number": 32,
+            "verse": 20,
+            "old_exact": "ما وصفته هنا جاء في النص نفسه، وما يحتاج الكاتب يضيف من عنده مشاهد لم يثبت بها خبر."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J12-R0416-01",
+            "page": 416,
+            "line": 60,
+            "old_exact": "ما وصفته هنا جاء في النص نفسه، وما يحتاج الكاتب يضيف من عنده مشاهد لم يثبت بها خبر.",
+            "new_exact": "هذا هو الوصف الذي جاء في القرآن، فلا نزيد عليه مشاهد لم يثبت بها خبر.",
+            "old_byte_start": 11952,
+            "old_byte_end": 12100,
+            "old_utf8_bytes": 148,
+            "new_utf8_bytes": 123,
+            "intended_occurrences": 1,
+            "reason": "إزالة إحالة الكاتب إلى إجراءات التأليف مع إبقاء الاحتراز من الزيادة على الخبر القرآني.",
+            "preserved_meaning_and_evidence": "السجدة 32:20؛ المأوى والنار وإعادة الخارجين والعلاقة بين العمل والجزاء محفوظة؛ سجدة 32:15 والحديث والنقول الأخرى خارج الإحلال.",
+            "admin_patch_key": "J12-R0416-01-L060"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -42127,7 +42566,7 @@
       "pages": [
         395
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 56,
@@ -42156,6 +42595,26 @@
           28
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J12",
+        "decision": "Keep",
+        "reason": "«تنتهي الصفحة بميزان الجزاء» في هذا الموضع تلخيص طبيعي لمضمون آية الجزاء، ليس تعليمة إنتاج أو استيراد نص. الفقرة تضيف تفسير السعدي في قبول الحسنة مع احتراز عدم الحكم على أعمال الأفراد؛ لا مبرر لإحلال.",
+        "source": "style-audit/adjudication/J12/mushaf-style-adjudication-J12-decisions.json",
+        "witnesses": [
+          {
+            "page": 395,
+            "line": 56,
+            "surah_number": 28,
+            "verse": 84,
+            "old_exact": "تنتهي الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -57000,10 +57459,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 172,
+    "decisions_completed": 185,
     "decision_counts": {
-      "Keep": 36,
-      "Revise": 123,
+      "Keep": 39,
+      "Revise": 133,
       "Optional": 11,
       "Document": 2,
       "Blocked": 0
@@ -57020,9 +57479,10 @@
       "J08",
       "J09",
       "J10",
-      "J11"
+      "J11",
+      "J12"
     ],
-    "revision_candidates": 138,
+    "revision_candidates": 149,
     "verified_revision_pages": 27,
     "revision_candidates_written": 82,
     "held_patch_count": 1,
