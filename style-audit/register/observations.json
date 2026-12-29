@@ -1347,7 +1347,7 @@
       "pages": [
         58
       ],
-      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json",
       "details": {
         "id": "B04-N058-01",
@@ -1428,7 +1428,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "corrected_candidate_v2_pending_independent_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0058-style-revised-candidate-v2.md",
@@ -1438,11 +1438,11 @@
           "verification": "style-audit/revisions/R01/P0058-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
-          "batch": "R01",
-          "decision": "Revise",
-          "reason": "النسخة صادقة في أصل الخبر وعزوه، لكنها تحذف التصريح بأن العاقب والسيّد جاءا إلى النبي ﷺ، فتقول فقط «جاءا يريدان المباهلة». الصلة ثابتة في ص57، لكن استقلال ص58 وفاءً بشرط الحفظ الدلالي يقتضي إعادة الجهة الصريحة، والأدق أيضًا إبقاء طلبهما إرساله معهما.",
-          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
-          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "batch": "R01-P0058-v2",
+          "decision": "Pass",
+          "reason": "تصحيح v2 يعيد جهة مجيء الرجلين صراحة إلى النبي ﷺ ويصرّح أن طلبهما إرساله رجلًا أمينًا معهما، وهو تمام ما لزم من أصل البخاري 4380؛ لم يحذف أي قيد كان في v1 بشأن المباهلة والخشية على الذرية والرجوع عن المباهلة وإرسال أبي عبيدة. لا حاجة إلى تصحيح إضافي.",
+          "report": "style-audit/revisions/R01/R01-P0058-v2-final-check/mushaf-style-revision-R01-P0058-v2-final-check.md",
+          "candidate_commit": "dd0fc15003fbabd5aeb78f67e65c98416a899e4c",
           "admin_verified": true
         },
         "candidate_history": [
@@ -1452,6 +1452,16 @@
             "sha256": "2adcd424756fe9f2e951d493ff923eda7c3ca229222bd753739dbfda4956d694",
             "bytes": 15487,
             "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+          }
+        ],
+        "final_review_history": [
+          {
+            "batch": "R01",
+            "decision": "Revise",
+            "reason": "النسخة صادقة في أصل الخبر وعزوه، لكنها تحذف التصريح بأن العاقب والسيّد جاءا إلى النبي ﷺ، فتقول فقط «جاءا يريدان المباهلة». الصلة ثابتة في ص57، لكن استقلال ص58 وفاءً بشرط الحفظ الدلالي يقتضي إعادة الجهة الصريحة، والأدق أيضًا إبقاء طلبهما إرساله معهما.",
+            "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+            "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+            "admin_verified": true
           }
         ]
       }
@@ -8030,7 +8040,7 @@
       "pages": [
         208
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -8104,7 +8114,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0208-style-revised-candidate-v1.md",
@@ -8112,6 +8122,14 @@
           "sha256": "7c3408927c0df93678dd8e4ef54642963a76303f6913f72f9e9780f288f2a5a7",
           "bytes": 15397,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "الإحلال يحذف عبارة إدارية عن عدم استباق الصفحة التالية ويحوّل الفاصلة المنقوطة إلى نقطة. تبقى نهاية شرح دلائل الشمس والقمر والليل والنهار، والإحالة إلى حال من لا يرجو لقاء الله دون استيراد آية جديدة.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -8186,7 +8204,7 @@
       "pages": [
         211
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -8273,7 +8291,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0211-style-revised-candidate-v1.md",
@@ -8281,6 +8299,14 @@
           "sha256": "994c3fdb0bc5f207e2c8788fac4554500eb4a47f2007bde7778f6baaa0b698e6",
           "bytes": 18934,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "تعيين درجة حديث أبي داود 4902 بالألباني ثابت من خانة الدرجة في المصدر العربي/الإنجليزي مباشرة؛ حذف تعليمات الصفحة في س68 لا يمس وعد دار السلام ولا طبيعة الهداية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -8355,7 +8381,7 @@
       "pages": [
         211
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json",
       "details": {
         "id": "B11-N211-038",
@@ -8419,7 +8445,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0211-style-revised-candidate-v1.md",
@@ -8427,6 +8453,14 @@
           "sha256": "994c3fdb0bc5f207e2c8788fac4554500eb4a47f2007bde7778f6baaa0b698e6",
           "bytes": 18934,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "تعيين درجة حديث أبي داود 4902 بالألباني ثابت من خانة الدرجة في المصدر العربي/الإنجليزي مباشرة؛ حذف تعليمات الصفحة في س68 لا يمس وعد دار السلام ولا طبيعة الهداية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -8437,7 +8471,7 @@
       "pages": [
         212
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -8547,7 +8581,7 @@
         "linked_ids": [
           "B11-N212-048"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0212-style-revised-candidate-v1.md",
@@ -8555,6 +8589,14 @@
           "sha256": "1b47e17732da835b2a2a3140e667230b813afe0ec4b6451017900b713873c744",
           "bytes": 19337,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "تفسير وجوه القراءة في 10:30 يُفصل بعبارة يفهمها القارئ دون خلطها بالنص العثماني المثبت. وحذف تعليق ص213 في س78 يبقي السؤال عن بدء الخلق وإعادته مع عدم إقحام 10:34.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -8629,7 +8671,7 @@
       "pages": [
         212
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json",
       "details": {
         "id": "B11-N212-048",
@@ -8695,7 +8737,7 @@
         "linked_ids": [
           "A09-P0212"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0212-style-revised-candidate-v1.md",
@@ -8703,6 +8745,14 @@
           "sha256": "1b47e17732da835b2a2a3140e667230b813afe0ec4b6451017900b713873c744",
           "bytes": 19337,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "تفسير وجوه القراءة في 10:30 يُفصل بعبارة يفهمها القارئ دون خلطها بالنص العثماني المثبت. وحذف تعليق ص213 في س78 يبقي السؤال عن بدء الخلق وإعادته مع عدم إقحام 10:34.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -8777,7 +8827,7 @@
       "pages": [
         214
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -8851,7 +8901,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0214-style-revised-candidate-v1.md",
@@ -8859,6 +8909,14 @@
           "sha256": "2e4eb89ba98a4aff7228d1b4d242d8cefab33ef267dcd95089282165ee387886",
           "bytes": 14635,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "تحويل حدّ الآية 53 إلى وصلة عن الحسرة التي تأتي في 10:54 مع الحفاظ على التفريق بين زمن التكليف وزمن معاينة العذاب. لا يُنقل نص الآية الرابعة والخمسين إلى المتن، ولا يدّعي ضمانًا للتوبة بعد فوات وقتها.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -8987,7 +9045,7 @@
       "pages": [
         216
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json",
       "details": {
         "id": "B11-N216-038",
@@ -9047,7 +9105,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0216-style-revised-candidate-v1.md",
@@ -9055,6 +9113,14 @@
           "sha256": "d7a43a16a7296cee5591c60b52c5e8c026b5ba3fd06abfda38f15dbc038e9cee",
           "bytes": 12519,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "حذف تقرير عملية نقل علامة الوقف لا يزيل شرح الوقف اللازم «ۘ» بعد «قولهم» في يونس 65، ولا التفريق بين كلام المكذبين وتطمين الله لنبيه ﷺ. العلامة والعنوان والتفسير محفوظة.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9129,7 +9195,7 @@
       "pages": [
         218
       ],
-      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9185,7 +9251,7 @@
         "linked_ids": [
           "B11-N218-075"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0218-style-revised-candidate-v1.md",
@@ -9194,7 +9260,15 @@
           "bytes": 16144,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
         },
-        "shared_patch_key": "J06-R0218-01-L075"
+        "shared_patch_key": "J06-R0218-01-L075",
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "حذف تعليمات «حفظ حد الصفحتين» لا يسقط الحساسية الشرعية في دعاء موسى على فرعون: دعاء نبيّ على قوم أخبر الوحي بحالهم، لا إذن لأحد بأن يحكم على خواتيم المعاصرين أو يدعو بحرمانهم من الإيمان. صلة جواب الدعاء في الآية التالية باقية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
+        }
       }
     },
     {
@@ -9268,7 +9342,7 @@
       "pages": [
         218
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json",
       "details": {
         "id": "B11-N218-075",
@@ -9330,7 +9404,7 @@
         "linked_ids": [
           "A09-P0218"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0218-style-revised-candidate-v1.md",
@@ -9338,6 +9412,14 @@
           "sha256": "1895ac63d7c59fd1ebc314073a0f23e1ca05420fbeecb9d26f276c578a8e09c5",
           "bytes": 16144,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "حذف تعليمات «حفظ حد الصفحتين» لا يسقط الحساسية الشرعية في دعاء موسى على فرعون: دعاء نبيّ على قوم أخبر الوحي بحالهم، لا إذن لأحد بأن يحكم على خواتيم المعاصرين أو يدعو بحرمانهم من الإيمان. صلة جواب الدعاء في الآية التالية باقية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9348,7 +9430,7 @@
       "pages": [
         220
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9418,7 +9500,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0220-style-revised-candidate-v1.md",
@@ -9426,6 +9508,14 @@
           "sha256": "f27be8582747a934297be90a93fbd599c2c4679a750cfbd6323f08a4dc204809",
           "bytes": 15508,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "الانتقال من النهي عن دعاء غير الله في يونس 10:106 إلى 10:107 يذكر كشف الضر وإيصال الخير وحده دون استيراد نص آية خارجة عن المدى. الفقرة الجديدة تنمي المعنى وتزيل لغة تنظيم الصفحة.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9436,7 +9526,7 @@
       "pages": [
         221
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9549,7 +9639,7 @@
         "linked_ids": [
           "B12-N221-077"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0221-style-revised-candidate-v1.md",
@@ -9557,6 +9647,14 @@
           "sha256": "b4ff18d9a044e972a154941ad4a0759bbff8f0844130d87e9b1f93c18acd752b",
           "bytes": 19398,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "حديث «شيّبتني هود» في الترمذي 3297 ثبت بلفظه وحكم الترمذي «حسن غريب» وبتصنيف «صحيح (دار السلام)» مباشرة؛ إحلال السطر 36 يترك نسبتيهما منفصلتين. وس77 يحفظ اختلاف لفظ قراءة ابن عباس في البخاري 4681 دون تغيير الآية 11:5، وس81 يزيل التعليق التشغيلي مع نقطة ختامية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9633,7 +9731,7 @@
       "pages": [
         221
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N221-036",
@@ -9694,7 +9792,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0221-style-revised-candidate-v1.md",
@@ -9702,6 +9800,14 @@
           "sha256": "b4ff18d9a044e972a154941ad4a0759bbff8f0844130d87e9b1f93c18acd752b",
           "bytes": 19398,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "حديث «شيّبتني هود» في الترمذي 3297 ثبت بلفظه وحكم الترمذي «حسن غريب» وبتصنيف «صحيح (دار السلام)» مباشرة؛ إحلال السطر 36 يترك نسبتيهما منفصلتين. وس77 يحفظ اختلاف لفظ قراءة ابن عباس في البخاري 4681 دون تغيير الآية 11:5، وس81 يزيل التعليق التشغيلي مع نقطة ختامية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9712,7 +9818,7 @@
       "pages": [
         221
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N221-077",
@@ -9775,7 +9881,7 @@
         "linked_ids": [
           "A09-P0221"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0221-style-revised-candidate-v1.md",
@@ -9783,6 +9889,14 @@
           "sha256": "b4ff18d9a044e972a154941ad4a0759bbff8f0844130d87e9b1f93c18acd752b",
           "bytes": 19398,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03B",
+          "decision": "Pass",
+          "reason": "حديث «شيّبتني هود» في الترمذي 3297 ثبت بلفظه وحكم الترمذي «حسن غريب» وبتصنيف «صحيح (دار السلام)» مباشرة؛ إحلال السطر 36 يترك نسبتيهما منفصلتين. وس77 يحفظ اختلاف لفظ قراءة ابن عباس في البخاري 4681 دون تغيير الآية 11:5، وس81 يزيل التعليق التشغيلي مع نقطة ختامية.",
+          "report": "style-audit/revisions/R03/R03B-final-check/mushaf-style-revision-R03B-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9793,7 +9907,7 @@
       "pages": [
         222
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9885,7 +9999,7 @@
         "linked_ids": [
           "B12-N222-072"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0222-style-revised-candidate-v1.md",
@@ -9893,6 +10007,14 @@
           "sha256": "0965827c0fe8ce4bb0d7c1f65b3fb3c7dd225e554a729ceff37edc6e56e0ea1e",
           "bytes": 18644,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "العبارة الجديدة في س72 تميّز الاقتباس «وما أنا عليكم بوكيل» من يونس 10:108 عن آيات هود 11:6–12 من غير إنكار أصله القرآني أو تغيير اللفظ. وفي س74 حلت وصلة سردية عن اعتراض 11:13 وجوابه مكان تعليمات تحرير الصفحة؛ بقيت رسالة النبي ﷺ في البلاغ، وأن الحساب لله وحده.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -9965,7 +10087,7 @@
       "pages": [
         222
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N222-072",
@@ -10025,7 +10147,7 @@
         "linked_ids": [
           "A09-P0222"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0222-style-revised-candidate-v1.md",
@@ -10033,6 +10155,14 @@
           "sha256": "0965827c0fe8ce4bb0d7c1f65b3fb3c7dd225e554a729ceff37edc6e56e0ea1e",
           "bytes": 18644,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "العبارة الجديدة في س72 تميّز الاقتباس «وما أنا عليكم بوكيل» من يونس 10:108 عن آيات هود 11:6–12 من غير إنكار أصله القرآني أو تغيير اللفظ. وفي س74 حلت وصلة سردية عن اعتراض 11:13 وجوابه مكان تعليمات تحرير الصفحة؛ بقيت رسالة النبي ﷺ في البلاغ، وأن الحساب لله وحده.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10043,7 +10173,7 @@
       "pages": [
         223
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -10113,7 +10243,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0223-style-revised-candidate-v1.md",
@@ -10121,6 +10251,14 @@
           "sha256": "1e6173b6034ec4469812108d3301b507d5abc33ad817fbf76aec78cea3179839",
           "bytes": 15431,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "جاء التفسير الجديد س64 بأن الآية التالية تبيّن عدم قدرتهم على الإفلات من حساب الله، وهو صحيح مع هود 11:20 «لم يكونوا معجزين في الأرض»؛ بقي قبل الإحلال سؤال العدول عن الحق والصدّ عنه، ولا نص من آية 20 أضيف لآيات ص223.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10193,7 +10331,7 @@
       "pages": [
         224
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -10276,7 +10414,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0224-style-revised-candidate-v1.md",
@@ -10284,6 +10422,14 @@
           "sha256": "b8a4ee976cf9456275ee209d89f6e86b49fb45ab97dbec04252fcb147f4928c8",
           "bytes": 15649,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س36 تُبقي موضع رمز الربع ۞ تعليميًا قبل أول كلمة، وهو في سطر هود 11:24 «﴿۞ مَثَلُ…﴾» مع مسافة بعده؛ حذف تفصيل «داخل القوس» من الشرح لا يغير بايتات الرمز أو موقعه في المتن. س64 أبقى شرح «فَعُمِّيَتْ» وحدود اختلاف القراءات وأقوال مرجع الضمير دون استبدال لفظ الآية. س68 حذف إنذارًا تحريريًا عن آية 11:29 مع بقاء خبر أنها تواصل جواب نوح وأنه لا يطلب مالًا.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10356,7 +10502,7 @@
       "pages": [
         224
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N224-064",
@@ -10414,7 +10560,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0224-style-revised-candidate-v1.md",
@@ -10422,6 +10568,14 @@
           "sha256": "b8a4ee976cf9456275ee209d89f6e86b49fb45ab97dbec04252fcb147f4928c8",
           "bytes": 15649,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س36 تُبقي موضع رمز الربع ۞ تعليميًا قبل أول كلمة، وهو في سطر هود 11:24 «﴿۞ مَثَلُ…﴾» مع مسافة بعده؛ حذف تفصيل «داخل القوس» من الشرح لا يغير بايتات الرمز أو موقعه في المتن. س64 أبقى شرح «فَعُمِّيَتْ» وحدود اختلاف القراءات وأقوال مرجع الضمير دون استبدال لفظ الآية. س68 حذف إنذارًا تحريريًا عن آية 11:29 مع بقاء خبر أنها تواصل جواب نوح وأنه لا يطلب مالًا.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10432,7 +10586,7 @@
       "pages": [
         226
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -10537,7 +10691,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0226-style-revised-candidate-v1.md",
@@ -10545,6 +10699,14 @@
           "sha256": "a26fa281a63c2a3a723656c01a05eb9137a45a266002028164df190e7b4215ec",
           "bytes": 12902,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س17 استبدل «نقله الأصل التاريخي» بإحالة عادية لتفسير ابن كثير؛ فتح نص ابن كثير هود 11:39 يثبت أن العذاب المخزي إهانة في الدنيا وأن المقيم دائم مستمر. س25 حذف عبارة زائدة بعد أن بقي وعد شرح الاستثناء في الصفحة التالية. س69 بدل التنبيه التحريري بتمهيد دقيق إلى جواب 11:46 عن عدم شمول الولد لوعد النجاة؛ بقي السؤال الأدبي من نوح وحفظ مقام النبي بلا نسبة اعتراض.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10555,7 +10717,7 @@
       "pages": [
         226
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N226-017",
@@ -10613,7 +10775,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0226-style-revised-candidate-v1.md",
@@ -10621,6 +10783,14 @@
           "sha256": "a26fa281a63c2a3a723656c01a05eb9137a45a266002028164df190e7b4215ec",
           "bytes": 12902,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س17 استبدل «نقله الأصل التاريخي» بإحالة عادية لتفسير ابن كثير؛ فتح نص ابن كثير هود 11:39 يثبت أن العذاب المخزي إهانة في الدنيا وأن المقيم دائم مستمر. س25 حذف عبارة زائدة بعد أن بقي وعد شرح الاستثناء في الصفحة التالية. س69 بدل التنبيه التحريري بتمهيد دقيق إلى جواب 11:46 عن عدم شمول الولد لوعد النجاة؛ بقي السؤال الأدبي من نوح وحفظ مقام النبي بلا نسبة اعتراض.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10693,7 +10863,7 @@
       "pages": [
         228
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -10784,7 +10954,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0228-style-revised-candidate-v1.md",
@@ -10792,6 +10962,14 @@
           "sha256": "10ceef33b48261ad77916997d1177435d9bb96de1296a3706da41198e540385a",
           "bytes": 14457,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "النسخة الحاكمة هي reviewed-v3 (وليست v2)، والتقرير النهائي final-check-v2 وسجل التحقق verification-v4. استبدل س69 توجيه «لا نستبق الآية 63» بتمهيد لما يقوله صالح في 11:63؛ يوضح أنه لا يترك الحق لإرضاء قومه. ثبت هذا من معنى «فمن ينصرني من الله إن عصيته» عند ابن كثير والطبري؛ وبقي الاعتراض في 11:62 ونفي صحة شكّهم واضحين.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -10937,7 +11115,7 @@
       "pages": [
         231
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11015,7 +11193,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0231-style-revised-candidate-v1.md",
@@ -11023,6 +11201,14 @@
           "sha256": "cf375dd92ffebed6cd3015288bc8b0a74184bee5f96cb1620e51b8bf9cccbef3",
           "bytes": 15639,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س66 أزال فقط عبارة تعليمية زائدة عن عدم نقل آية 89، مع بقاء وصلة «في الصفحة التالية يكمل نصحه، ويذكّرهم بمصير أقوام سبقتهم ثم يفتح لهم باب الاستغفار والتوبة»؛ وهي متفقة مع 11:89–90. بقي شعيب ثابتًا على الدعوة، وجمع التوكل والإنابة والإصلاح بلا بتر.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -11095,7 +11281,7 @@
       "pages": [
         232
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11173,7 +11359,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0232-style-revised-candidate-v1.md",
@@ -11181,6 +11367,14 @@
           "sha256": "3c34ab516da8b357d2f1a4fc4e18300f9a33b9c9b688c4d59525a5b520f88c16",
           "bytes": 15411,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س72 اختصر تنبيه «نصها يبدأ في ص233» إلى «وفي الآية التالية يبيّن القرآن عاقبة هذا الاتباع يوم القيامة». سياق الآيات السابقة عن اتباع أمر فرعون بلا رشد، والتالية 11:98 تذكر تقديمه قومه وإيرادهم النار؛ بقي سؤال الكاتب عن اتباع الحق لأجل الحق وحدود عدم تنزيله على أشخاص آخرين.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -41611,7 +41805,7 @@
       "pages": [
         224
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 36,
@@ -41674,7 +41868,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0224-style-revised-candidate-v1.md",
@@ -41682,6 +41876,14 @@
           "sha256": "b8a4ee976cf9456275ee209d89f6e86b49fb45ab97dbec04252fcb147f4928c8",
           "bytes": 15649,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03C",
+          "decision": "Pass",
+          "reason": "س36 تُبقي موضع رمز الربع ۞ تعليميًا قبل أول كلمة، وهو في سطر هود 11:24 «﴿۞ مَثَلُ…﴾» مع مسافة بعده؛ حذف تفصيل «داخل القوس» من الشرح لا يغير بايتات الرمز أو موقعه في المتن. س64 أبقى شرح «فَعُمِّيَتْ» وحدود اختلاف القراءات وأقوال مرجع الضمير دون استبدال لفظ الآية. س68 حذف إنذارًا تحريريًا عن آية 11:29 مع بقاء خبر أنها تواصل جواب نوح وأنه لا يطلب مالًا.",
+          "report": "style-audit/revisions/R03/R03C-final-check/mushaf-style-revision-R03C-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -57483,10 +57685,10 @@
       "J12"
     ],
     "revision_candidates": 149,
-    "verified_revision_pages": 27,
+    "verified_revision_pages": 43,
     "revision_candidates_written": 82,
     "held_patch_count": 1,
-    "pending_revision_pages": 2,
+    "pending_revision_pages": 1,
     "final_review_batches": [
       {
         "batch": "R01",
@@ -57511,6 +57713,27 @@
         "batch": "R03A",
         "pages": 8,
         "Pass": 8,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R03B",
+        "pages": 8,
+        "Pass": 8,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R03C",
+        "pages": 7,
+        "Pass": 7,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R01-P0058-v2",
+        "pages": 1,
+        "Pass": 1,
         "Revise": 0,
         "Keep_original": 0
       }
