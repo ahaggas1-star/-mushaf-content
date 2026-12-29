@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:49:20.445Z",
+  "updated_at": "2026-12-29T02:57:48.939Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11831,7 +11831,7 @@
       "display_items": 662,
       "decisions_completed": 275,
       "revision_pages_completed": 166,
-      "verified_revision_pages": 95,
+      "verified_revision_pages": 110,
       "batches_total": 19,
       "batches_complete": [
         "J01",
@@ -11987,7 +11987,7 @@
           "proof": "style-audit/revisions/R05/PATCH-PROOF.json",
           "patch_count": 31,
           "held_patch_count": 0,
-          "status": "19_pass_20_reviewed_20_total"
+          "status": "20_pass_21_reviewed_20_total"
         },
         {
           "batch": "R06",
@@ -12016,7 +12016,7 @@
           "proof": "style-audit/revisions/R06/PATCH-PROOF.json",
           "patch_count": 23,
           "held_patch_count": 0,
-          "status": "14_pass_14_reviewed_20_total"
+          "status": "20_pass_20_reviewed_20_total"
         },
         {
           "batch": "R07",
@@ -12041,7 +12041,7 @@
           "proof": "style-audit/revisions/R07/PATCH-PROOF.json",
           "patch_count": 18,
           "held_patch_count": 0,
-          "status": "pending_independent_final_check"
+          "status": "8_pass_8_reviewed_16_total"
         },
         {
           "batch": "R08",
@@ -12227,6 +12227,27 @@
           "batch": "R06B",
           "pages": 7,
           "Pass": 7,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R06C",
+          "pages": 6,
+          "Pass": 6,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R07A",
+          "pages": 8,
+          "Pass": 8,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R05-P0303-v2",
+          "pages": 1,
+          "Pass": 1,
           "Revise": 0,
           "Keep_original": 0
         }

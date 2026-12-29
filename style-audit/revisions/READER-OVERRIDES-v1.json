@@ -1304,6 +1304,25 @@
         "admin_verified": true
       }
     },
+    "303": {
+      "page": 303,
+      "baseline_path": "pages/p0303/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v2.md",
+      "candidate_commit": "ebd83a54cfcd3633061480adaa7a5836366fc6b0",
+      "git_blob": "c2ed19db419c99056ec3af83185cf66831c19849",
+      "sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0",
+      "bytes": 11570,
+      "library_file_id": "libfile_cbbba90504fc819198d2a3874b6df039",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05-P0303-v2",
+        "decision": "Pass",
+        "reason": "تصحيح التكرار بعد ذكر إحاطة علم الله في صدر الفقرة مرتين؛ الصيغة الجديدة تربط «كَذَٰلِكَ» بسياق خبر ذي القرنين وتُبقي سياق إحاطة الله كما هو، ولا تمس المقتطف ولا اللفظ القرآني ولا علامات الوقف في 18:91.",
+        "report": "style-audit/revisions/R05/R05-P0303-v2-final-check/mushaf-style-revision-R05-P0303-v2-final-check.md",
+        "candidate_commit": "ebd83a54cfcd3633061480adaa7a5836366fc6b0",
+        "admin_verified": true
+      }
+    },
     "304": {
       "page": 304,
       "baseline_path": "pages/p0304/reviewed-v2.md",
@@ -1721,32 +1740,273 @@
         "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
         "admin_verified": true
       }
-    }
-  },
-  "pending_corrections": [
-    {
-      "page": 303,
+    },
+    "383": {
+      "page": 383,
+      "baseline_path": "pages/p0383/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0383-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "45e55531d46b7d2e7488f7f05d541031ecb1f5f2",
+      "sha256": "e4d26fce7518d248259d3589e2438c7c2151e6cd77c39f735fb20ce0fabcb4e3",
+      "bytes": 13985,
+      "library_file_id": "libfile_034a53aeb1c08191ba527caba1b36745",
+      "library_copy_admin_verified": true,
       "final_review": {
-        "batch": "R05B",
-        "decision": "Revise",
-        "reason": "Revise تحريرية محددة في J10-R0303-02: المرشح بعد إعادة صياغة فقرة 18:91 يقول أولًا إن الله أحاط بما لدى ذي القرنين، ثم إنه يعلم ما لديه، ثم يعيد «علم الله محيط بما لديه»؛ تكرار ثالث قريب لا يزيد توضيحًا. يُقبل الجانب الحسابي والحماية وقيد عدم استيراد وقف من طبقة الكلمات، ويقترح اختصار الشطر الأخير وإبقاء ربط «كَذَٰلِكَ» بالسياق، دون تنفيذ.",
-        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
-        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "batch": "R06C",
+        "decision": "Pass",
+        "reason": "إبدال «اللفظ المتصل» بعبارة قريبة من القارئ دون المساس بتشديد «ٱدَّٰرَكَ» أو نسبة قراءة «أدرك» إلى الطبري أو تسوية أوجه التفسير المتعددة.",
+        "report": "style-audit/revisions/R06/R06C-final-check/mushaf-style-revision-R06C-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
         "admin_verified": true
-      },
-      "proposed": {
-        "patch_key": "J10-R0303-02-L037",
-        "old": " فيربط الكلام بما سبق من خبره، ثم تؤكد الآية أن علم الله محيط بما لديه.",
-        "new": " فيربط هذا المشهد بما قبله من خبر ذي القرنين.",
-        "reason": "يكفي شرح علم الله في صدر السطر 37؛ البديل يحتفظ بمرجع «كَذَٰلِكَ» دون تكرار الدعوى ثلاثًا.",
-        "not_applied": true
-      },
-      "candidate_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md",
-      "correction_candidate": {
-        "path": "style-audit/revisions/R05/p0303-style-revised-candidate-v2.md",
-        "proof": "style-audit/revisions/R05/P0303-CORRECTION-PROOF-v2.json",
-        "sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0"
+      }
+    },
+    "399": {
+      "page": 399,
+      "baseline_path": "pages/p0399/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0399-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "d7eefa83f6d4b297a1e2c97cbbc9e35a0b90cf58",
+      "sha256": "a674d0b7bcbe5708f90f8690a98ea20e798a03e797f255a4216b45ffc2f412f1",
+      "bytes": 12906,
+      "library_file_id": "libfile_c94b3c0d38088191ae7327ea18db9ec5",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06C",
+        "decision": "Pass",
+        "reason": "وصل دعاء لوط بمرور الملائكة على إبراهيم قبل توجههم إليه، دون اختراع تفاصيل وصولهم أو تغيير سياق الإدانة التاريخية؛ حذف تعبير «الصفحة تنتهي» فقط.",
+        "report": "style-audit/revisions/R06/R06C-final-check/mushaf-style-revision-R06C-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "400": {
+      "page": 400,
+      "baseline_path": "pages/p0400/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0400-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "70ac7889b28d66ad92cf7a1bf5e230233e82adb2",
+      "sha256": "baf9b35f08c85d1eded5a592d45fcc3cfc764fa7682c229aa6a7eb48a70b28ac",
+      "bytes": 11523,
+      "library_file_id": "libfile_4eda62d9d0088191a46158fe8adfa24d",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06C",
+        "decision": "Pass",
+        "reason": "إحلالان منفصلان في السطر 55 يتركان اسمي عاد وثمود حرفيًا وينقلان الخاتمة من حدود الملف إلى استمرار السرد؛ خلاف المفسرين في أصحاب الأيكة وأهل مدين وفي «مستبصرين» باقٍ.",
+        "report": "style-audit/revisions/R06/R06C-final-check/mushaf-style-revision-R06C-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "403": {
+      "page": 403,
+      "baseline_path": "pages/p0403/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0403-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "3c09875417c5ea6e8e4833d556f1eb4a29a495ac",
+      "sha256": "bd48251a4b29718fc1bd762497eef87cf8a20d8137b68dd09c7a95e2fdb4a398",
+      "bytes": 12894,
+      "library_file_id": "libfile_4e1a0c0c3ab0819188c87795fea31e6f",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06C",
+        "decision": "Pass",
+        "reason": "ربط الإقرار بإنزال المطر وإحياء الأرض في 29:63 بحقيقة الدنيا أمام الآخرة في 29:64 دون نقل الآية التالية، وبقاء التحفظ من تنزيل الوعيد على مصائب معاصرة.",
+        "report": "style-audit/revisions/R06/R06C-final-check/mushaf-style-revision-R06C-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "406": {
+      "page": 406,
+      "baseline_path": "pages/p0406/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0406-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "9efa6335cb34304da396100a9a85d268da48fa7c",
+      "sha256": "a34774701d220ab2d2763245fc9f2e77b47dbd3bbccedcedcd9a0ba0ffab4319",
+      "bytes": 11340,
+      "library_file_id": "libfile_d5d47c5fed4c81918db0ccbe113e10df",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06C",
+        "decision": "Pass",
+        "reason": "التحويل من «ما غيّرنا المتصل» إلى صياغة للقارئ يحفظ لفظ حفص ﴿لِّلْعَـٰلِمِينَ﴾ بكسر اللام والوجه الآخر بفتحها، دون تغيير رسم أو ضبط الآية؛ رواية ابن عباس حول الأوقات ونقل الترمذي عن خلق آدم محفوظان في موضعهما.",
+        "report": "style-audit/revisions/R06/R06C-final-check/mushaf-style-revision-R06C-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "416": {
+      "page": 416,
+      "baseline_path": "pages/p0416/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0416-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "2f11e24291735c904dbc80fcf3b254929d12db4c",
+      "sha256": "65c6b39cb9af4cef890d617dba9eaf5885f23eef8ac5c3883c4dc24884ba53b1",
+      "bytes": 12782,
+      "library_file_id": "libfile_f171fea476408191bfdd93380959dd1b",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06C",
+        "decision": "Pass",
+        "reason": "إزالة حديث الكاتب عن عملية التأليف مع إبقاء صورة جزاء المكذبين في 32:20 كما أخبر بها القرآن، وحفظ سجدة التلاوة في 32:15 والأخبار الصحيحة واحتراز عدم تسمية مصيبة معاصرة عقوبة مخصوصة.",
+        "report": "style-audit/revisions/R06/R06C-final-check/mushaf-style-revision-R06C-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "428": {
+      "page": 428,
+      "baseline_path": "pages/p0428/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0428-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "4492b66ca842afbc9012258c92543cde2e0074e3",
+      "sha256": "d5f5ae796916f63e83cefecb1e012e1b02031f51df61ab010f9691039e37ecb6",
+      "bytes": 12727,
+      "library_file_id": "libfile_8bc42029e4188191875db466673d5555",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "حُوّل ختم الصفحة التشغيلي إلى وصلة نحو سبأ 34:8، حيث ينتقل المكذّبون من استبعاد البعث إلى قولهم في الرسول ﷺ: «أفترى على الله كذبًا أم به جنة». لا ألفاظ مستوردة من الآية التالية ولا إطلاق للاتهام على النبي بوصفه حقيقة.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "433": {
+      "page": 433,
+      "baseline_path": "pages/p0433/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0433-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "9eaee01000ed52291c58287cd607c4cea8ebdc3c",
+      "sha256": "5b56e4cb4b02f0eb473d56dc976fe660e50fb7b23118307f0a4caec65a84f600",
+      "bytes": 14327,
+      "library_file_id": "libfile_c5a948285a4c8191a0c2a4c3fbafaf53",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "التبديل يجعل الانتقال إلى سبأ 34:49 («قل جاء الحق وما يبدئ الباطل وما يعيد») وصلة دلالية لا تعليمات تشغيلية. يحتفظ بضبط مسألة الربع D433-R01 مؤجلة للتحقق الطباعي، بلا لمس القرآن.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "435": {
+      "page": 435,
+      "baseline_path": "pages/p0435/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0435-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "1f741cedd7bd61a55d69b90f27dce938f5b67758",
+      "sha256": "c3f7760c9006714adc41ad22a53ce0c90953090eba7f1901094344894ff7e415",
+      "bytes": 16471,
+      "library_file_id": "libfile_d8d9d2cbdcd4819195bee0a0386469d6",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "صياغة القيد المتعلق بإسناد حديث النعمان بن بشير ابن ماجه 3809 صارت مفهومة للقارئ بدل الإحالة التشغيلية. نُقل الخلاف «عن أبيه أو عن أخيه» بأمانة. تصحيح الألباني للرواية مثبت مباشرة، مع عدم دمجه مع حكم دار السلام (حسن) أو ألفاظ طريق أحمد في التكبير. ولا يتغير متن حديث أو آية.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "442": {
+      "page": 442,
+      "baseline_path": "pages/p0442/reviewed-v3.md",
+      "candidate_path": "style-audit/revisions/R07/p0442-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "c35934f959d396151b84f5d177c610bf4c6a5735",
+      "sha256": "18dd8064d577ea4f1d864e56337aeac2228adec2a1d6de96aecd7ee5e08222a5",
+      "bytes": 14075,
+      "library_file_id": "libfile_9ef86baee77c8191a28e3d1f3872ebb0",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "توضّح الصياغة للقارئ موضع القراءة المحفوظة وفق حفص عند يس 36:32، وتفصلها عن اختلاف التشديد والتخفيف في «لَمَّا» دون تحويل الرسم أو الضبط. اعتمدت سلسلة v3 الحاكمة للمتن والمصادر والتحقق والتقرير v2، لا النسخ التاريخية.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "443": {
+      "page": 443,
+      "baseline_path": "pages/p0443/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0443-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "a410939facb4c9880da129688a7b4507d85772ae",
+      "sha256": "a9857e9066de314929fcb93f6674fa8663af89b5c40397faebcb56bf9580aa97",
+      "bytes": 15747,
+      "library_file_id": "libfile_7782d787553481918a5aa4c8c140e254",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "البديل يربط نهاية مشهد الحساب بعدل الله بدل التعليق على حد الصفحة؛ بقيت الآية 36:52 برسمها المتصل وفيها سكتة «ۜ U+06DC» ثم علامة «ۗ U+06D7» بعد «مَّرْقَدِنَا»، بنفس المسافات والمواضع حرفيًا. لا تغيير لنوع الوقف ولا تعويض بشاهد الكلمات.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "444": {
+      "page": 444,
+      "baseline_path": "pages/p0444/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0444-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "ee044a371b261e4df4646880386ead2b584e6cc0",
+      "sha256": "8b630c1c326e42a2c0d0f17618899021f1f0a79846b44cd2e6e2ea49139c805e",
+      "bytes": 17716,
+      "library_file_id": "libfile_ed986b8839ec81918b3af8462896895d",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "«فتأمّل ما بيّنته لك الآيات» أنسب من «فانظر إلى ما فعلته هذه الصفحة»، وتُبقي الحكم القرآني بخصوص الوحي، وعدم كونه شعرًا، ومنع دمج الأحاديث المختلفة. جميع النصوص والشواهد بقيت حرفيًا بلا إسقاط.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "445": {
+      "page": 445,
+      "baseline_path": "pages/p0445/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0445-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "53d33049c652fc82c5d516f1dcb04cf00ebf80fc",
+      "sha256": "40eb0e48f32396cc5a2d91e480ccd853101ee8ab068a99fa865bf8b6eace5f4a",
+      "bytes": 16164,
+      "library_file_id": "libfile_5f265c81ef28819188a13eea0fcd13bd",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "الختام يمهّد لافتتاح الصافات بما فيه من تعظيم خلق الله وتوحيده ثم البعث، دون نقل آية من السورة التالية. بقي وصف ختم يس: البعث والملكوت والرجوع إلى الله. ولا جزم بسبب نزول للحديث المروي عن بُسر بن جحاش.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
+      }
+    },
+    "447": {
+      "page": 447,
+      "baseline_path": "pages/p0447/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R07/p0447-style-revised-candidate-v1.md",
+      "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+      "git_blob": "d2295b5c2e14adc7a9e3c84034455291af718875",
+      "sha256": "85dee4d0feaa5f1016f771ef8a931974e43a972a4472cee79da27eede57953bc",
+      "bytes": 19129,
+      "library_file_id": "libfile_7f5708fa44e48191adf42478f98788de",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R07A",
+        "decision": "Pass",
+        "reason": "العبارة الجديدة تؤخر أقوال القرين إلى الآية 37:52 من غير ذكر اسم أو وصف تاريخي متخيل، وفي السياق 37:51 لا يُذكر سوى وجود قرين. لم تُحوّل أقوال المفسرين عن هوية القرين إلى نص مقطوع به.",
+        "report": "style-audit/revisions/R07/R07A-final-check/mushaf-style-revision-R07A-final-check.md",
+        "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+        "admin_verified": true
       }
     }
-  ]
+  },
+  "pending_corrections": []
 }

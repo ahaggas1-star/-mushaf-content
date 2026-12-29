@@ -1,0 +1,31 @@
+{
+  "batch": "R05-P0303-v2",
+  "source_report_files": [
+    {
+      "name": "mushaf-style-revision-R05-P0303-v2-final-check.md",
+      "library_id": "libfile_e51fbf92121081919c3e8ad9ee107065",
+      "bytes": 8092
+    },
+    {
+      "name": "mushaf-style-revision-R05-P0303-v2-final-check.json",
+      "library_id": "libfile_93cb31be6cc48191afa0938596b1b04c",
+      "bytes": 11972
+    }
+  ],
+  "checked": [
+    {
+      "batch": "R05-P0303-v2",
+      "page": 303,
+      "decision": "Pass",
+      "candidate_sha256": "c4ecf04a08d637eac793270415d9e8a9368c21143c035bb5b98a0c9dc9d8ecc0",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 28,
+      "patches": 3,
+      "library_file_id": "libfile_cbbba90504fc819198d2a3874b6df039",
+      "library_copy_admin_verified": true
+    }
+  ],
+  "baseline_and_candidate_verified": true,
+  "style_review_not_human_approval": true
+}
