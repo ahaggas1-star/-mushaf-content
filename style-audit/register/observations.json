@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+  "source_archive_commit": "6707fee70bb2a46eb160befe92c74480490bf8c0",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -1792,7 +1792,7 @@
       "pages": [
         83
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md",
       "details": {
         "report_lines": [
@@ -1807,6 +1807,54 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Keep",
+        "reason": "الخمسة أسئلة موزعة على النساء ٤:٢٩ و٣١ و٣٢، ولها وظائف مستقلة: تقييد رضا المتبايعين بالحلال، ثم كشف عيب سيارة، ثم معرفة الكبيرة، وباب التوبة، والفرق بين الغبطة والحسد. قرب س٥٤/٥٨ يقوي الانتقال من شرط الرضا إلى الرضا المبني على العلم لا تكرارًا زائدًا. لا يثبت عيب بلفظة «طيب» وحدها.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 83,
+            "line": 54,
+            "surah_number": 4,
+            "verse": "4:٢٩",
+            "old_exact": "طيب، يكفي إنكم راضيين؟"
+          },
+          {
+            "page": 83,
+            "line": 58,
+            "surah_number": 4,
+            "verse": "4:٢٩",
+            "old_exact": "طيب، لو كان يدري عن العطل مثلك، هل كان بيرضى بنفس السعر؟"
+          },
+          {
+            "page": 83,
+            "line": 90,
+            "surah_number": 4,
+            "verse": "4:٣١",
+            "old_exact": "طيب، كيف تعرف أن الذنب من الكبائر؟"
+          },
+          {
+            "page": 83,
+            "line": 104,
+            "surah_number": 4,
+            "verse": "4:٣١",
+            "old_exact": "طيب، واللي وقع في كبيرة؟"
+          },
+          {
+            "page": 83,
+            "line": 112,
+            "surah_number": 4,
+            "verse": "4:٣٢",
+            "old_exact": "طيب، إذا شفت عند غيرك خيرًا، هل معنى الآية إنك ما تتمنّى مثله؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -1816,7 +1864,7 @@
       "pages": [
         84
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B05/mushaf-style-audit-B05-coverage.json",
       "details": {
         "id": "B05-O084-01",
@@ -1833,6 +1881,26 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Optional",
+        "reason": "خبر عائشة عن خدمة النبي ﷺ أهله محفوظ، وقول «لما سألوها» صحيح في بيان السؤال إجمالًا؛ تسمية الأسود المعيّن في طرق الحديث مفيدة لمن يريد مزيد توثيق، لكنها ليست شرطًا لفهم القوامة والخدمة. لا حاجة لتعديل رواية أو فقرة مستقرّة.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 84,
+            "line": 9,
+            "surah_number": 4,
+            "verse": "4:٣٤",
+            "old_exact": "لما سألوها عن حال النبي ﷺ في بيته"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -1842,7 +1910,7 @@
       "pages": [
         87
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md",
       "details": {
         "report_lines": [
@@ -1857,6 +1925,40 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Keep",
+        "reason": "تكرار تركيب «لو كان لهم نصيب من الملك» في س١٥/١٧ مقصود لشرح النقير وربطه بالفتيل المذكور نصًا في ص٨٦ س٦١: النقير مثال شحّ أهل الوصف، والفتيل مثال عدم ظلم الله عباده. ونموذج مال الصديق وسرّه س٥٣ يشرح نوعين مختلفين من الأمانة، ولا يكرر الصورة الأولى. حذف التكرار يفقد المقابلة.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 87,
+            "line": 15,
+            "surah_number": 4,
+            "verse": "4:٥٣",
+            "old_exact": "لو كان لهم نصيب من المُلك ما أعطوا الناس حتى هالقدر اليسير."
+          },
+          {
+            "page": 87,
+            "line": 17,
+            "surah_number": 4,
+            "verse": "4:٥٣",
+            "old_exact": "لو كان لهم نصيب من المُلك ما أعطوا الناس مقدار نقير."
+          },
+          {
+            "page": 87,
+            "line": 53,
+            "surah_number": 4,
+            "verse": "4:٥٨",
+            "old_exact": "لو جلست مع صاحبك وترك عندك مبلغًا إلى أن يرجع ويأخذه"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -1866,7 +1968,7 @@
       "pages": [
         87
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -1885,6 +1987,77 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Revise",
+        "reason": "في سياق النساء ٤:٥٩ جاءت «طيب» في س٧١ وس٧٧ وس٨٣، وكل سؤال مشروع، لكن تكرار علامة الانتقال نفسها ثلاث مرات في نطاق قصير يحجب اختلاف الدلالة. أبقِ س٧١ للانتقال من أمانة ولي الأمر إلى طاعة المؤمنين، وبدّل افتتاحي السؤالين التاليين فقط بربط منطقي طبيعي. لا تُبدّل شرط الحديث أو معنى الرد إلى الكتاب والسنة، واعتمد تصحيح B01 لس٨٣ الذي يُبقي «يردّونه».",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 87,
+            "line": 71,
+            "surah_number": 4,
+            "verse": "4:٥٩",
+            "old_exact": "طيب، والمؤمنون وش عليهم من الطاعة؟"
+          },
+          {
+            "page": 87,
+            "line": 77,
+            "surah_number": 4,
+            "verse": "4:٥٩",
+            "old_exact": "طيب، هل مجرّد أنك تكرهه يُسقط عنك الطاعة؟"
+          },
+          {
+            "page": 87,
+            "line": 83,
+            "surah_number": 4,
+            "verse": "4:٥٩",
+            "old_exact": "طيب، إذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J03-R087-01",
+            "page": 87,
+            "line": 77,
+            "old_exact": "طيب، هل مجرّد أنك تكرهه يُسقط عنك الطاعة؟",
+            "new_exact": "لكن هل كرهك للأمر وحده يُسقط عنك الطاعة؟",
+            "old_byte_start": 13857,
+            "old_byte_end": 13932,
+            "reason": "استبدال رابط سؤال متكرر بربط استدراكي يلائم الحديث عن مشقة الامتثال؛ لا يمس نص الحديث.",
+            "preserved_meaning_and_evidence": "بقي السؤال عن كره الأمر والطاعة مع شرط حديث البخاري «ما لم يُؤمر بمعصية» بحروفه في السطر نفسه، وبقي الشرح القريب للسياق ٤:٥٩.",
+            "old_utf8_bytes": 75,
+            "new_utf8_bytes": 73,
+            "intended_occurrences": 1,
+            "byte_interval": "[13857,13932)",
+            "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+            "status": "proposed_not_applied",
+            "admin_patch_key": "J03-R087-01-L077"
+          },
+          {
+            "patch_id": "J03-R087-02",
+            "page": 87,
+            "line": 83,
+            "old_exact": "طيب، إذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟",
+            "new_exact": "وإذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟",
+            "old_byte_start": 15500,
+            "old_byte_end": 15599,
+            "reason": "تحويل التمهيد إلى وصلة شرطية سلسة، مع إبقاء لفظ «يردّونه» الذي عُدّل به اقتراح B00 القديم عند إعادة فحص B01.",
+            "preserved_meaning_and_evidence": "بقي نص ﴿فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ﴾ في ٤:٥٩ محفوظًا، وبقي تفسير الرد إلى القرآن والسنة وسؤال أهل العلم بعد الاستفهام، دون حذف.",
+            "old_utf8_bytes": 99,
+            "new_utf8_bytes": 92,
+            "intended_occurrences": 1,
+            "byte_interval": "[15500,15599)",
+            "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+            "status": "proposed_not_applied",
+            "admin_patch_key": "J03-R087-02-L083"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -1894,7 +2067,7 @@
       "pages": [
         88
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A04/mushaf-style-audit-A04-report.md",
       "details": {
         "report_lines": [
@@ -1909,6 +2082,33 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Keep",
+        "reason": "س١١٢ يسأل عن القبول العملي للحكم وأداء الحق لصاحبه، وس١١٤ عن زوال الحرج الباطن من حكم الرسول ﷺ رغم إمكان الحزن الدنيوي؛ هذان مستويان مقصودان من معنى النساء ٤:٦٥، ويؤكده تفصيل مراتب التحكيم والتسليم في س١١٦. كثافة «طيب» الإحصائية لا تنهض وحدها سببًا لتسوية هذا الحوار.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 88,
+            "line": 112,
+            "surah_number": 4,
+            "verse": "4:٦٥",
+            "old_exact": "طيب، إذا صدر الحكم، وش على اللي حُكم عليه؟"
+          },
+          {
+            "page": 88,
+            "line": 114,
+            "surah_number": 4,
+            "verse": "4:٦٥",
+            "old_exact": "طيب، وين الحرج اللي تنفيه الآية؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -2128,7 +2328,7 @@
       "pages": [
         98
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B05/mushaf-style-audit-B05-coverage.json",
       "details": {
         "id": "B05-O098-01",
@@ -2145,6 +2345,26 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Optional",
+        "reason": "السؤال الأول عن ماهية ما أعد الله لأهل الإيمان والعمل الصالح، والثاني عن دوام النعيم؛ كلاهما يخدم وصف الجنات والخلود في النساء ٤:١٢٢. اختصار السؤالين قد يلائم أداءً صوتيًا مخصوصًا، لكنه ليس خطأ لغويًا ولا تكرارًا معنويًا، فلا إحلال ملزم.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 98,
+            "line": 9,
+            "surah_number": 4,
+            "verse": "4:١٢٢",
+            "old_exact": "وش أعدّ الله لهم؟ وكم بيبقون في هذا النعيم؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -2185,7 +2405,7 @@
       "pages": [
         99
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B06/mushaf-style-audit-B06-coverage.json",
       "details": {
         "id": "B06-O099-051-01",
@@ -2203,6 +2423,26 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Optional",
+        "reason": "«ما» موصولية في سياق «في آخر الآية ما يفتح له باب الرجاء»، وتؤيدها الجمل التالية عن إصلاح الزوج للحقوق والتقوى ورجاء المغفرة في النساء ٤:١٢٩. يمكن عند اقتطاع الجملة وحدها أن تُسمع نفيًا، لكن السياق المتصل يزيل اللبس؛ البديل المختصر جائز اختياريًا، لا موجب تصحيح ملزم.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 99,
+            "line": 51,
+            "surah_number": 4,
+            "verse": "4:١٢٩",
+            "old_exact": "في آخر الآية ما يفتح له باب الرجاء."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -2557,7 +2797,7 @@
       "pages": [
         110
       ],
-      "status": "موثق — لا تعديل للمتن",
+      "status": "تحكيم: توثيق — لا تعديل",
       "source": "style-audit/B06/management-verification-addendum.json",
       "details": {
         "note": "الملحق يصحح رقم 011 في شاهد التقرير إلى ٠١١ كما هو في القارئ، دون تعديل المتن"
@@ -2568,6 +2808,26 @@
           5
         ],
         "reference_surahs": []
+      },
+      "initial_status": "موثق — لا تعديل للمتن",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Document",
+        "reason": "ملحق إدارة B06 صحح شاهدًا في تقرير التدقيق من رقم الدفعة ASCII «011» إلى الرقم الشرقي «٠١١» الموجود فعلًا في تذييل قارئ الإنتاج ص١١٠ س٥٥. هذه إحالة حيازة وعرض للتقرير التاريخي، لا عيب في نثر القارئ ولا إذن بتحرير التذييل المحمي.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 110,
+            "line": 55,
+            "surah_number": 5,
+            "verse": "5:14–17 (تذييل إداري بعد الآية الأخيرة)",
+            "old_exact": "الدفعة ٠١١"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -2763,7 +3023,7 @@
       "pages": [
         119
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A05/mushaf-style-audit-A05-report.md",
       "details": {
         "report_lines": [
@@ -2778,6 +3038,61 @@
           5
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Keep",
+        "reason": "انتقالات «طيب» الستة في المائدة ٥:٦٥–٦٩ تتوزع بين شروط الإيمان، معنى إقامة الكتاب، الاحتراز من الحكم على أصحاب الرزق، معنى العصمة، إيمان أهل الكتاب بالرسول، وأداء الحقوق. لم تتكرر جملة أو قاعدة بلا فائدة، ويخدم مثال ضيق الرزق احترازًا مهمًا من إسقاط الوعيد على الأفراد.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 119,
+            "line": 13,
+            "surah_number": 5,
+            "verse": "5:٦٥",
+            "old_exact": "طيب، وش معنى أنهم يؤمنون ويتقون؟"
+          },
+          {
+            "page": 119,
+            "line": 21,
+            "surah_number": 5,
+            "verse": "5:٦٦",
+            "old_exact": "طيب، لو واحد حفظ صفة الصلاة وعرف مواقيتها وعلّم أولاده كيف يصلّون، لكنه هو ما صلّى، هل يكون أقام الصلاة؟"
+          },
+          {
+            "page": 119,
+            "line": 33,
+            "surah_number": 5,
+            "verse": "5:٦٦",
+            "old_exact": "طيب، هل معنى هذا أنك تنظر في رزق إنسان، وإذا شفته ضاق عليه تقول إن السبب ضعف إيمانه؟"
+          },
+          {
+            "page": 119,
+            "line": 65,
+            "surah_number": 5,
+            "verse": "5:٦٧",
+            "old_exact": "طيب، هل العصمة هنا معناها أن ما يصيبه أي أذى؟"
+          },
+          {
+            "page": 119,
+            "line": 81,
+            "surah_number": 5,
+            "verse": "5:٦٩",
+            "old_exact": "طيب، وش يعني الإيمان بالله هنا؟"
+          },
+          {
+            "page": 119,
+            "line": 89,
+            "surah_number": 5,
+            "verse": "5:٦٩",
+            "old_exact": "طيب، لو له عليك حق ما يذكره إلا أنت، هل تحرص يوصله حقّه مثل حرصك يوصلك حقّك؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -2857,7 +3172,7 @@
       "pages": [
         121
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A05/mushaf-style-audit-A05-report.md",
       "details": {
         "report_lines": [
@@ -2872,6 +3187,47 @@
           5
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Keep",
+        "reason": "الأسئلة الأربعة تتنقل من مثال لقب مؤذٍ إلى ما يقدمه الإنسان لآخرته، ثم إلى سبب المودة للمؤمنين (٥:٨٢) وموقف النصارى من سماع القرآن في الآية التالية ص١٢٢. تقارب س٦١ وس٦٥ مقصود: الأول علّة المودة، والثاني فعل المستمعين اللاحق؛ ويؤكد استكمال ص١٢٢ هذا الانتقال، فلا تحذف السؤالين أو توحّدهما آليًا.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 121,
+            "line": 39,
+            "surah_number": 5,
+            "verse": "5:٧٩",
+            "old_exact": "طيب، تخيّل شعور الولد"
+          },
+          {
+            "page": 121,
+            "line": 47,
+            "surah_number": 5,
+            "verse": "5:٨١",
+            "old_exact": "طيب، وش أرسل هؤلاء أمامهم لآخرتهم؟"
+          },
+          {
+            "page": 121,
+            "line": 61,
+            "surah_number": 5,
+            "verse": "5:٨٢",
+            "old_exact": "طيب، وش اللي قرّب هؤلاء من المؤمنين؟"
+          },
+          {
+            "page": 121,
+            "line": 65,
+            "surah_number": 5,
+            "verse": "5:٨٢",
+            "old_exact": "طيب، وش كان موقف هؤلاء لما سمعوا القرآن؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -2986,7 +3342,7 @@
       "pages": [
         127
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B07/mushaf-style-audit-B07-coverage.json",
       "details": {
         "id": "B07-O127-057-01",
@@ -3004,6 +3360,26 @@
           5
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Keep",
+        "reason": "الجملة الموجودة تمنع اختراع تفاصيل غيبية عن قيام النبي ﷺ بالآية وتربط الأثر بحديث أبي ذر في أحمد وبخبر عبد الله بن عمرو في مسلم مع فصل السياقين. البديل الاختياري يختصر الاحتراز «لا يحتاج القارئ إلى تخيل مشهد جديد»، فينقص قيدًا علميًا نافعًا؛ لذا الأصل أولى بالبقاء في المائدة ٥:١١٨.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 127,
+            "line": 57,
+            "surah_number": 5,
+            "verse": "5:١١٨",
+            "old_exact": "وهنا لا يحتاج القارئ إلى تخيّل مشهد جديد من عنده حتى يفهم أثر الآية؛ يكفي أنه عرف كيف وقف عندها رسول الله ﷺ."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -35169,7 +35545,7 @@
       "pages": [
         141
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 88,
@@ -35198,6 +35574,45 @@
           6
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Revise",
+        "reason": "السطر ٨٨ يعلّق على رقم الصفحة وص١٤٢ وواجب الوقوف في ملف الإنتاج، وهذا خطاب تشغيل لا تفسير. يحتفظ البديل بتعاقب الحجة: سؤالهم عن الآيات لم تنتهِ الإجابة عليه، والآيات التالية تكملها، وبما قررته ٦:١١٠ من خطر الإعراض الأول. لا ينقل شيئًا من ٦:١١١ إلى نطاق الآيات المرقمة في ص١٤١.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 141,
+            "line": 88,
+            "surah_number": 6,
+            "verse": "6:١١٠",
+            "old_exact": "وهنا تنتهي الصفحة عند الآية 110."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J03-R141-01",
+            "page": 141,
+            "line": 88,
+            "old_exact": "وهنا تنتهي الصفحة عند الآية 110. والسؤال عن الآيات المقترحة ما انتهى، لكن تتمة الجواب تبدأ في أول ص142؛ لذلك نقف هنا ولا نستبق نصها.",
+            "new_exact": "وسؤالهم عن الآيات اللي طلبوها ما انتهى؛ الآيات اللي بعدها تكمل الجواب. وهنا تتأمّل خطر الإعراض عن الهدى بعدما يتبيّن.",
+            "old_byte_start": 18252,
+            "old_byte_end": 18484,
+            "reason": "إزالة ترويسات الصفحة وتعليمات العمل من نثر القارئ مع إبقاء جسر المعنى للآيات التالية، من غير اقتباس آية ٦:١١١ خارج حدود ص١٤١.",
+            "preserved_meaning_and_evidence": "النطاق هنا الأنعام ٦:١٠٢–١١٠ فقط. تحفظ فقرتا س٨٤ وس٨٦ معنى تقليب القلوب والعمه في ٦:١١٠ وقيد عدم تنزيل الحكم على معين، وتحفظ ص١٤٢ قراءة تتمة جوابهم في ٦:١١١.",
+            "old_utf8_bytes": 232,
+            "new_utf8_bytes": 213,
+            "intended_occurrences": 1,
+            "byte_interval": "[18252,18484)",
+            "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+            "status": "proposed_not_applied",
+            "admin_patch_key": "J03-R141-01-L088"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -35207,7 +35622,7 @@
       "pages": [
         150
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 78,
@@ -35236,6 +35651,45 @@
           6
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J03",
+        "decision": "Revise",
+        "reason": "الجملة العريضة «لا ندخل الآية التالية من سورة أخرى في هذه الصفحة» تعليمات تقسيم عمل تظهر للمطالع، وليست معنى آية. حذفها وحدها يحفظ ملخص مقاصد الأنعام كله، واحتراز أن الفقرة الجامعة ليست نقلًا عن مفسر، وبيان انتهاء السورة المذكور قبلها؛ ولا يُحذف مطلع الأعراف في ص١٥١ أو يضاف إلى متن ص١٥٠.",
+        "source": "style-audit/adjudication/J03/mushaf-style-adjudication-J03-decisions.json",
+        "witnesses": [
+          {
+            "page": 150,
+            "line": 78,
+            "surah_number": 6,
+            "verse": "6:١٦٥",
+            "old_exact": "**نقف هنا عند آخر آية من الأنعام، ولا ندخل الآية التالية من سورة أخرى في هذه الصفحة.**"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J03-R150-01",
+            "page": 150,
+            "line": 78,
+            "old_exact": " **نقف هنا عند آخر آية من الأنعام، ولا ندخل الآية التالية من سورة أخرى في هذه الصفحة.**",
+            "new_exact": "",
+            "old_byte_start": 19071,
+            "old_byte_end": 19223,
+            "reason": "حذف تعليق إنتاجي عريض يشرح حدود الصفحة في نهاية فقرة جامعة تامة؛ لا يؤدي وظيفة تفسيرية جديدة، والصلة بآخر السورة ظاهرة قبل الجملة.",
+            "preserved_meaning_and_evidence": "بقيت فقرة س٧٨ كاملةً من «وهنا تختم السورة» إلى «وليست نقلًا عن مفسر بلفظها»، وبقيت ٦:١٦٥ س٧٠ وجميع القيود بالشرح س٧٢–٧٦؛ نص الأعراف وأسماء السور وأرقام الآيات المرقمة والروابط والتذييل بلا مساس.",
+            "old_utf8_bytes": 152,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "byte_interval": "[19071,19223)",
+            "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+            "status": "proposed_not_applied",
+            "admin_patch_key": "J03-R150-01-L078"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -51060,21 +51514,22 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 42,
+    "decisions_completed": 55,
     "decision_counts": {
-      "Keep": 14,
-      "Revise": 21,
-      "Optional": 6,
-      "Document": 1,
+      "Keep": 20,
+      "Revise": 24,
+      "Optional": 9,
+      "Document": 2,
       "Blocked": 0
     },
     "total": 275,
     "batches_complete": [
       "J01",
       "J02",
+      "J03",
       "J04"
     ],
-    "revision_candidates": 22,
+    "revision_candidates": 26,
     "verified_revision_pages": 0,
     "revision_candidates_written": 6
   },

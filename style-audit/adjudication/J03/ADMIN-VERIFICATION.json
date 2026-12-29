@@ -1,0 +1,96 @@
+{
+  "source_register": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "verified_batch": {
+    "batch": "J03",
+    "ids": 13,
+    "exactIds": true,
+    "identities": 12,
+    "identityErrors": [],
+    "witnesses": 30,
+    "witnessErrors": [],
+    "patches": [
+      {
+        "id": "J03-R087-01",
+        "key": "J03-R087-01-L077",
+        "decision_id": "B00-F087-01",
+        "page": 87,
+        "line": 77,
+        "okay": true,
+        "expected": [
+          13857,
+          13932
+        ],
+        "actual": [
+          13857,
+          13932
+        ],
+        "old": "طيب، هل مجرّد أنك تكرهه يُسقط عنك الطاعة؟",
+        "new": "لكن هل كرهك للأمر وحده يُسقط عنك الطاعة؟"
+      },
+      {
+        "id": "J03-R087-02",
+        "key": "J03-R087-02-L083",
+        "decision_id": "B00-F087-01",
+        "page": 87,
+        "line": 83,
+        "okay": true,
+        "expected": [
+          15500,
+          15599
+        ],
+        "actual": [
+          15500,
+          15599
+        ],
+        "old": "طيب، إذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟",
+        "new": "وإذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟"
+      },
+      {
+        "id": "J03-R141-01",
+        "key": "J03-R141-01-L088",
+        "decision_id": "AM-P0141-L088-B18261",
+        "page": 141,
+        "line": 88,
+        "okay": true,
+        "expected": [
+          18252,
+          18484
+        ],
+        "actual": [
+          18252,
+          18484
+        ],
+        "old": "وهنا تنتهي الصفحة عند الآية 110. والسؤال عن الآيات المقترحة ما انتهى، لكن تتمة الجواب تبدأ في أول ص142؛ لذلك نقف هنا ولا نستبق نصها.",
+        "new": "وسؤالهم عن الآيات اللي طلبوها ما انتهى؛ الآيات اللي بعدها تكمل الجواب. وهنا تتأمّل خطر الإعراض عن الهدى بعدما يتبيّن."
+      },
+      {
+        "id": "J03-R150-01",
+        "key": "J03-R150-01-L078",
+        "decision_id": "AM-P0150-L078-B19138",
+        "page": 150,
+        "line": 78,
+        "okay": true,
+        "expected": [
+          19071,
+          19223
+        ],
+        "actual": [
+          19071,
+          19223
+        ],
+        "old": " **نقف هنا عند آخر آية من الأنعام، ولا ندخل الآية التالية من سورة أخرى في هذه الصفحة.**",
+        "new": ""
+      }
+    ]
+  },
+  "records": 13,
+  "counts": {
+    "Keep": 6,
+    "Revise": 3,
+    "Optional": 3,
+    "Document": 1,
+    "Blocked": 0
+  },
+  "patch_id_rule": "Retain original agent identifiers; unique administrative key patch_id+line. Distinct spans sharing ID are not merged; no source rewrite.",
+  "no_edits_applied": true
+}

@@ -1,0 +1,839 @@
+{
+  "batch_id": "J03",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "manifest_commit": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+  "queue_path": "style-audit/adjudication/QUEUE-v1.json",
+  "source_register_path": "style-audit/register/observations.json",
+  "manifest_path": "progress/CORPUS-STYLE-AUDIT-v1.json",
+  "source_git_blob_sha1": {
+    "queue": "1785bca27c1c2ab66aac362d1dccf97d3cb11af5",
+    "register": "b1f71fcfbb7b857ec7875fe6598b2362361b26f6",
+    "manifest": "76317a1e17822a722b404a98f95f7af24a85fba4"
+  },
+  "source_json_utf8_bytes": {
+    "queue": 196756,
+    "register": 2478104,
+    "manifest": 310501
+  },
+  "identities": [
+    {
+      "page": 83,
+      "reader_path": "pages/p0083/style-reviewed-v2.md",
+      "reader_git_blob": "baa62af80fda1552316c9978bc94cc8bae21a705",
+      "reader_bytes": 23140,
+      "final_report_path": "pages/p0083/style-final-check.md",
+      "final_report_git_blob": "d209507122f73f2765dec1aaf3afcd08d8ea929f",
+      "final_report_bytes": 48003,
+      "verification_path": "pages/p0083/style-verification-v2.md",
+      "verification_git_blob": "fa0964164976fda7e03be6bbf1c62a3a46f169a4",
+      "verification_bytes": 149173,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 84,
+      "reader_path": "pages/p0084/style-reviewed-v2.md",
+      "reader_git_blob": "8877f2cec97b7985d055c8f1d20b49b9e2f3260f",
+      "reader_bytes": 18262,
+      "final_report_path": "pages/p0084/style-final-check.md",
+      "final_report_git_blob": "3df08948e8a3bcd87fe469913235ad96ca692c73",
+      "final_report_bytes": 41383,
+      "verification_path": "pages/p0084/style-verification-v2.md",
+      "verification_git_blob": "9ad05e914be93ec8facfb22986e6b37d8640037b",
+      "verification_bytes": 118808,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 87,
+      "reader_path": "pages/p0087/style-reviewed-v2.md",
+      "reader_git_blob": "a907e79d255e4d12766441bff57278ffae7d21bc",
+      "reader_bytes": 16626,
+      "final_report_path": "pages/p0087/style-final-check.md",
+      "final_report_git_blob": "febdefb85176f8923cee63017e4256bf2fdcd13c",
+      "final_report_bytes": 36113,
+      "verification_path": "pages/p0087/style-verification-v2.md",
+      "verification_git_blob": "f9bda63a5aebb3646d3a722767e2b095d5923701",
+      "verification_bytes": 106636,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 88,
+      "reader_path": "pages/p0088/style-reviewed-v2.md",
+      "reader_git_blob": "54b2370a71cdf3048b6ab88b229355aa6908c711",
+      "reader_bytes": 17368,
+      "final_report_path": "pages/p0088/style-final-check.md",
+      "final_report_git_blob": "96b13259d62f1c8eef3264d29cdf582414d99ae3",
+      "final_report_bytes": 37773,
+      "verification_path": "pages/p0088/style-verification-v2.md",
+      "verification_git_blob": "71564e7f8aa761f36031fc27132c193daf6fe2c0",
+      "verification_bytes": 119251,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 98,
+      "reader_path": "pages/p0098/style-reviewed-v2.md",
+      "reader_git_blob": "0434f4378ebc7dafdb69e9bcf39dbcdaf1ee8b49",
+      "reader_bytes": 18327,
+      "final_report_path": "pages/p0098/style-final-check.md",
+      "final_report_git_blob": "57f79709b6d5f5e509fc1ec1e3611ffa9a1b1c4e",
+      "final_report_bytes": 118480,
+      "verification_path": "pages/p0098/style-verification-v2.md",
+      "verification_git_blob": "93cfe91e8828c6b6c9b92c25ab1e9cedd60bbabb",
+      "verification_bytes": 122911,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 99,
+      "reader_path": "pages/p0099/style-reviewed-v2.md",
+      "reader_git_blob": "8ee72545a78d54ada10977b7b133b2c928976e95",
+      "reader_bytes": 17782,
+      "final_report_path": "pages/p0099/style-final-check.md",
+      "final_report_git_blob": "2c6288ce1b03f407f5c8e8ef1b15d256abea0497",
+      "final_report_bytes": 56067,
+      "verification_path": "pages/p0099/style-verification-v2.md",
+      "verification_git_blob": "2a9e7440ce611eeac8c6fcd1d85d00c2804e72cc",
+      "verification_bytes": 134369,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 110,
+      "reader_path": "pages/p0110/style-reviewed-v2.md",
+      "reader_git_blob": "b287c7f55eb1e8d01e048a5fcbf5ab9b35478b40",
+      "reader_bytes": 12658,
+      "final_report_path": "pages/p0110/style-final-check.md",
+      "final_report_git_blob": "6f5efab850e55ab0c745214dac6bffc40ca6e143",
+      "final_report_bytes": 89882,
+      "verification_path": "pages/p0110/style-verification-v2.md",
+      "verification_git_blob": "56bfe87ea03446353afd8fff0fe565237c78143c",
+      "verification_bytes": 154554,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 119,
+      "reader_path": "pages/p0119/style-reviewed-v2.md",
+      "reader_git_blob": "342c7eda114129c7ae9e68aca60f2d93ac906a08",
+      "reader_bytes": 23469,
+      "final_report_path": "pages/p0119/style-final-check.md",
+      "final_report_git_blob": "22c1dce8be074d9bb63840d3836783a0381648b8",
+      "final_report_bytes": 34021,
+      "verification_path": "pages/p0119/style-verification-v2.md",
+      "verification_git_blob": "75563cbcce4df8cbbea6918a3d109d5ef6cd0ec3",
+      "verification_bytes": 240132,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 121,
+      "reader_path": "pages/p0121/style-reviewed-v2.md",
+      "reader_git_blob": "86c547d308b94264f844acd46121c4e4cff73d6f",
+      "reader_bytes": 18723,
+      "final_report_path": "pages/p0121/style-final-check.md",
+      "final_report_git_blob": "fbc63bd6d5fa6578db32323db805ed84c67b6f68",
+      "final_report_bytes": 81510,
+      "verification_path": "pages/p0121/style-verification-v2.md",
+      "verification_git_blob": "c40bf8a88b665f7d3f592788601b9d5b9b827b25",
+      "verification_bytes": 109178,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 127,
+      "reader_path": "pages/p0127/reviewed-v2.md",
+      "reader_git_blob": "0e01da3ac602716c87ee4070c0bef7d265f70516",
+      "reader_bytes": 18352,
+      "final_report_path": "pages/p0127/final-check.md",
+      "final_report_git_blob": "fdc3a5b652308579dea087b31919b0f7ba1ea1db",
+      "final_report_bytes": 37969,
+      "verification_path": "pages/p0127/verification-v2.md",
+      "verification_git_blob": "574ac159b3139ffcacff7a34fcc748bda093f4e4",
+      "verification_bytes": 43187,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 141,
+      "reader_path": "pages/p0141/reviewed-v2.md",
+      "reader_git_blob": "89b85d14d054dfb6333f15eb177b8ef44c7ca94e",
+      "reader_bytes": 18784,
+      "final_report_path": "pages/p0141/final-check.md",
+      "final_report_git_blob": "e15d9b1b612a6a5c8be835f4ee333fe973863f31",
+      "final_report_bytes": 34205,
+      "verification_path": "pages/p0141/verification-v2.md",
+      "verification_git_blob": "e0e81a6196e02ccd114b8540377554dfba4bfae4",
+      "verification_bytes": 48693,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    },
+    {
+      "page": 150,
+      "reader_path": "pages/p0150/reviewed-v2.md",
+      "reader_git_blob": "4d56fa6c7d800aa6991449ac1f162dad62804633",
+      "reader_bytes": 19489,
+      "final_report_path": "pages/p0150/final-check.md",
+      "final_report_git_blob": "ef3e16b6eb6252233cb01e608f1d9fad023274cd",
+      "final_report_bytes": 31434,
+      "verification_path": "pages/p0150/verification-v2.md",
+      "verification_git_blob": "fa934119b2b5f576e6309474efc848edaacd45b8",
+      "verification_bytes": 31770,
+      "github_sha1_and_size_verified_at_production_commit": true,
+      "final_report_and_verification_read_to_eof": true
+    }
+  ],
+  "linked_context_reader_pages": [
+    82,
+    85,
+    86,
+    89,
+    97,
+    100,
+    109,
+    111,
+    118,
+    120,
+    122,
+    126,
+    128,
+    140,
+    142,
+    149,
+    151
+  ],
+  "decisions": [
+    {
+      "id": "A00-P0083",
+      "page": 83,
+      "linked_pages": [
+        83
+      ],
+      "decision": "Keep",
+      "reason": "الخمسة أسئلة موزعة على النساء ٤:٢٩ و٣١ و٣٢، ولها وظائف مستقلة: تقييد رضا المتبايعين بالحلال، ثم كشف عيب سيارة، ثم معرفة الكبيرة، وباب التوبة، والفرق بين الغبطة والحسد. قرب س٥٤/٥٨ يقوي الانتقال من شرط الرضا إلى الرضا المبني على العلم لا تكرارًا زائدًا. لا يثبت عيب بلفظة «طيب» وحدها.",
+      "witnesses": [
+        {
+          "page": 83,
+          "line": 54,
+          "surah_number": 4,
+          "verse": "4:٢٩",
+          "old_exact": "طيب، يكفي إنكم راضيين؟"
+        },
+        {
+          "page": 83,
+          "line": 58,
+          "surah_number": 4,
+          "verse": "4:٢٩",
+          "old_exact": "طيب، لو كان يدري عن العطل مثلك، هل كان بيرضى بنفس السعر؟"
+        },
+        {
+          "page": 83,
+          "line": 90,
+          "surah_number": 4,
+          "verse": "4:٣١",
+          "old_exact": "طيب، كيف تعرف أن الذنب من الكبائر؟"
+        },
+        {
+          "page": 83,
+          "line": 104,
+          "surah_number": 4,
+          "verse": "4:٣١",
+          "old_exact": "طيب، واللي وقع في كبيرة؟"
+        },
+        {
+          "page": 83,
+          "line": 112,
+          "surah_number": 4,
+          "verse": "4:٣٢",
+          "old_exact": "طيب، إذا شفت عند غيرك خيرًا، هل معنى الآية إنك ما تتمنّى مثله؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "A00",
+      "source_category": "مراجعة إيقاع أو قرينة نافعة"
+    },
+    {
+      "id": "B05-O084-01",
+      "page": 84,
+      "linked_pages": [
+        84
+      ],
+      "decision": "Optional",
+      "reason": "خبر عائشة عن خدمة النبي ﷺ أهله محفوظ، وقول «لما سألوها» صحيح في بيان السؤال إجمالًا؛ تسمية الأسود المعيّن في طرق الحديث مفيدة لمن يريد مزيد توثيق، لكنها ليست شرطًا لفهم القوامة والخدمة. لا حاجة لتعديل رواية أو فقرة مستقرّة.",
+      "witnesses": [
+        {
+          "page": 84,
+          "line": 9,
+          "surah_number": 4,
+          "verse": "4:٣٤",
+          "old_exact": "لما سألوها عن حال النبي ﷺ في بيته"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "B05",
+      "source_category": "تحسين مشروط غير ملزم"
+    },
+    {
+      "id": "A00-P0087",
+      "page": 87,
+      "linked_pages": [
+        87
+      ],
+      "decision": "Keep",
+      "reason": "تكرار تركيب «لو كان لهم نصيب من الملك» في س١٥/١٧ مقصود لشرح النقير وربطه بالفتيل المذكور نصًا في ص٨٦ س٦١: النقير مثال شحّ أهل الوصف، والفتيل مثال عدم ظلم الله عباده. ونموذج مال الصديق وسرّه س٥٣ يشرح نوعين مختلفين من الأمانة، ولا يكرر الصورة الأولى. حذف التكرار يفقد المقابلة.",
+      "witnesses": [
+        {
+          "page": 87,
+          "line": 15,
+          "surah_number": 4,
+          "verse": "4:٥٣",
+          "old_exact": "لو كان لهم نصيب من المُلك ما أعطوا الناس حتى هالقدر اليسير."
+        },
+        {
+          "page": 87,
+          "line": 17,
+          "surah_number": 4,
+          "verse": "4:٥٣",
+          "old_exact": "لو كان لهم نصيب من المُلك ما أعطوا الناس مقدار نقير."
+        },
+        {
+          "page": 87,
+          "line": 53,
+          "surah_number": 4,
+          "verse": "4:٥٨",
+          "old_exact": "لو جلست مع صاحبك وترك عندك مبلغًا إلى أن يرجع ويأخذه"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "A00",
+      "source_category": "مراجعة إيقاع أو قرينة نافعة"
+    },
+    {
+      "id": "B00-F087-01",
+      "page": 87,
+      "linked_pages": [
+        87
+      ],
+      "decision": "Revise",
+      "reason": "في سياق النساء ٤:٥٩ جاءت «طيب» في س٧١ وس٧٧ وس٨٣، وكل سؤال مشروع، لكن تكرار علامة الانتقال نفسها ثلاث مرات في نطاق قصير يحجب اختلاف الدلالة. أبقِ س٧١ للانتقال من أمانة ولي الأمر إلى طاعة المؤمنين، وبدّل افتتاحي السؤالين التاليين فقط بربط منطقي طبيعي. لا تُبدّل شرط الحديث أو معنى الرد إلى الكتاب والسنة، واعتمد تصحيح B01 لس٨٣ الذي يُبقي «يردّونه».",
+      "witnesses": [
+        {
+          "page": 87,
+          "line": 71,
+          "surah_number": 4,
+          "verse": "4:٥٩",
+          "old_exact": "طيب، والمؤمنون وش عليهم من الطاعة؟"
+        },
+        {
+          "page": 87,
+          "line": 77,
+          "surah_number": 4,
+          "verse": "4:٥٩",
+          "old_exact": "طيب، هل مجرّد أنك تكرهه يُسقط عنك الطاعة؟"
+        },
+        {
+          "page": 87,
+          "line": 83,
+          "surah_number": 4,
+          "verse": "4:٥٩",
+          "old_exact": "طيب، إذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J03-R087-01",
+          "page": 87,
+          "line": 77,
+          "old_exact": "طيب، هل مجرّد أنك تكرهه يُسقط عنك الطاعة؟",
+          "new_exact": "لكن هل كرهك للأمر وحده يُسقط عنك الطاعة؟",
+          "old_byte_start": 13857,
+          "old_byte_end": 13932,
+          "reason": "استبدال رابط سؤال متكرر بربط استدراكي يلائم الحديث عن مشقة الامتثال؛ لا يمس نص الحديث.",
+          "preserved_meaning_and_evidence": "بقي السؤال عن كره الأمر والطاعة مع شرط حديث البخاري «ما لم يُؤمر بمعصية» بحروفه في السطر نفسه، وبقي الشرح القريب للسياق ٤:٥٩.",
+          "old_utf8_bytes": 75,
+          "new_utf8_bytes": 73,
+          "intended_occurrences": 1,
+          "byte_interval": "[13857,13932)",
+          "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+          "status": "proposed_not_applied"
+        },
+        {
+          "patch_id": "J03-R087-02",
+          "page": 87,
+          "line": 83,
+          "old_exact": "طيب، إذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟",
+          "new_exact": "وإذا اختلفوا في شيء، كيف يردّونه إلى الله والرسول؟",
+          "old_byte_start": 15500,
+          "old_byte_end": 15599,
+          "reason": "تحويل التمهيد إلى وصلة شرطية سلسة، مع إبقاء لفظ «يردّونه» الذي عُدّل به اقتراح B00 القديم عند إعادة فحص B01.",
+          "preserved_meaning_and_evidence": "بقي نص ﴿فَرُدُّوهُ إِلَى ٱللَّهِ وَٱلرَّسُولِ﴾ في ٤:٥٩ محفوظًا، وبقي تفسير الرد إلى القرآن والسنة وسؤال أهل العلم بعد الاستفهام، دون حذف.",
+          "old_utf8_bytes": 99,
+          "new_utf8_bytes": 92,
+          "intended_occurrences": 1,
+          "byte_interval": "[15500,15599)",
+          "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+          "status": "proposed_not_applied"
+        }
+      ],
+      "linked_ids": [],
+      "source": "B00",
+      "source_category": "نثر وتحسين ملزم"
+    },
+    {
+      "id": "A04-P0088",
+      "page": 88,
+      "linked_pages": [
+        88
+      ],
+      "decision": "Keep",
+      "reason": "س١١٢ يسأل عن القبول العملي للحكم وأداء الحق لصاحبه، وس١١٤ عن زوال الحرج الباطن من حكم الرسول ﷺ رغم إمكان الحزن الدنيوي؛ هذان مستويان مقصودان من معنى النساء ٤:٦٥، ويؤكده تفصيل مراتب التحكيم والتسليم في س١١٦. كثافة «طيب» الإحصائية لا تنهض وحدها سببًا لتسوية هذا الحوار.",
+      "witnesses": [
+        {
+          "page": 88,
+          "line": 112,
+          "surah_number": 4,
+          "verse": "4:٦٥",
+          "old_exact": "طيب، إذا صدر الحكم، وش على اللي حُكم عليه؟"
+        },
+        {
+          "page": 88,
+          "line": 114,
+          "surah_number": 4,
+          "verse": "4:٦٥",
+          "old_exact": "طيب، وين الحرج اللي تنفيه الآية؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "A04",
+      "source_category": "مراجعة إيقاع أو قرينة نافعة"
+    },
+    {
+      "id": "B05-O098-01",
+      "page": 98,
+      "linked_pages": [
+        98
+      ],
+      "decision": "Optional",
+      "reason": "السؤال الأول عن ماهية ما أعد الله لأهل الإيمان والعمل الصالح، والثاني عن دوام النعيم؛ كلاهما يخدم وصف الجنات والخلود في النساء ٤:١٢٢. اختصار السؤالين قد يلائم أداءً صوتيًا مخصوصًا، لكنه ليس خطأ لغويًا ولا تكرارًا معنويًا، فلا إحلال ملزم.",
+      "witnesses": [
+        {
+          "page": 98,
+          "line": 9,
+          "surah_number": 4,
+          "verse": "4:١٢٢",
+          "old_exact": "وش أعدّ الله لهم؟ وكم بيبقون في هذا النعيم؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "B05",
+      "source_category": "تحسين مشروط غير ملزم"
+    },
+    {
+      "id": "B06-O099-051-01",
+      "page": 99,
+      "linked_pages": [
+        99
+      ],
+      "decision": "Optional",
+      "reason": "«ما» موصولية في سياق «في آخر الآية ما يفتح له باب الرجاء»، وتؤيدها الجمل التالية عن إصلاح الزوج للحقوق والتقوى ورجاء المغفرة في النساء ٤:١٢٩. يمكن عند اقتطاع الجملة وحدها أن تُسمع نفيًا، لكن السياق المتصل يزيل اللبس؛ البديل المختصر جائز اختياريًا، لا موجب تصحيح ملزم.",
+      "witnesses": [
+        {
+          "page": 99,
+          "line": 51,
+          "surah_number": 4,
+          "verse": "4:١٢٩",
+          "old_exact": "في آخر الآية ما يفتح له باب الرجاء."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "B06",
+      "source_category": "تحسين مشروط غير ملزم"
+    },
+    {
+      "id": "B06-DOC-P0110-ANCHOR",
+      "page": 110,
+      "linked_pages": [
+        110
+      ],
+      "decision": "Document",
+      "reason": "ملحق إدارة B06 صحح شاهدًا في تقرير التدقيق من رقم الدفعة ASCII «011» إلى الرقم الشرقي «٠١١» الموجود فعلًا في تذييل قارئ الإنتاج ص١١٠ س٥٥. هذه إحالة حيازة وعرض للتقرير التاريخي، لا عيب في نثر القارئ ولا إذن بتحرير التذييل المحمي.",
+      "witnesses": [
+        {
+          "page": 110,
+          "line": 55,
+          "surah_number": 5,
+          "verse": "5:14–17 (تذييل إداري بعد الآية الأخيرة)",
+          "old_exact": "الدفعة ٠١١"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "B06",
+      "source_category": "حيازة وتوثيق فقط"
+    },
+    {
+      "id": "A05-P0119",
+      "page": 119,
+      "linked_pages": [
+        119
+      ],
+      "decision": "Keep",
+      "reason": "انتقالات «طيب» الستة في المائدة ٥:٦٥–٦٩ تتوزع بين شروط الإيمان، معنى إقامة الكتاب، الاحتراز من الحكم على أصحاب الرزق، معنى العصمة، إيمان أهل الكتاب بالرسول، وأداء الحقوق. لم تتكرر جملة أو قاعدة بلا فائدة، ويخدم مثال ضيق الرزق احترازًا مهمًا من إسقاط الوعيد على الأفراد.",
+      "witnesses": [
+        {
+          "page": 119,
+          "line": 13,
+          "surah_number": 5,
+          "verse": "5:٦٥",
+          "old_exact": "طيب، وش معنى أنهم يؤمنون ويتقون؟"
+        },
+        {
+          "page": 119,
+          "line": 21,
+          "surah_number": 5,
+          "verse": "5:٦٦",
+          "old_exact": "طيب، لو واحد حفظ صفة الصلاة وعرف مواقيتها وعلّم أولاده كيف يصلّون، لكنه هو ما صلّى، هل يكون أقام الصلاة؟"
+        },
+        {
+          "page": 119,
+          "line": 33,
+          "surah_number": 5,
+          "verse": "5:٦٦",
+          "old_exact": "طيب، هل معنى هذا أنك تنظر في رزق إنسان، وإذا شفته ضاق عليه تقول إن السبب ضعف إيمانه؟"
+        },
+        {
+          "page": 119,
+          "line": 65,
+          "surah_number": 5,
+          "verse": "5:٦٧",
+          "old_exact": "طيب، هل العصمة هنا معناها أن ما يصيبه أي أذى؟"
+        },
+        {
+          "page": 119,
+          "line": 81,
+          "surah_number": 5,
+          "verse": "5:٦٩",
+          "old_exact": "طيب، وش يعني الإيمان بالله هنا؟"
+        },
+        {
+          "page": 119,
+          "line": 89,
+          "surah_number": 5,
+          "verse": "5:٦٩",
+          "old_exact": "طيب، لو له عليك حق ما يذكره إلا أنت، هل تحرص يوصله حقّه مثل حرصك يوصلك حقّك؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "A05",
+      "source_category": "مراجعة إيقاع أو قرينة نافعة"
+    },
+    {
+      "id": "A05-P0121",
+      "page": 121,
+      "linked_pages": [
+        121
+      ],
+      "decision": "Keep",
+      "reason": "الأسئلة الأربعة تتنقل من مثال لقب مؤذٍ إلى ما يقدمه الإنسان لآخرته، ثم إلى سبب المودة للمؤمنين (٥:٨٢) وموقف النصارى من سماع القرآن في الآية التالية ص١٢٢. تقارب س٦١ وس٦٥ مقصود: الأول علّة المودة، والثاني فعل المستمعين اللاحق؛ ويؤكد استكمال ص١٢٢ هذا الانتقال، فلا تحذف السؤالين أو توحّدهما آليًا.",
+      "witnesses": [
+        {
+          "page": 121,
+          "line": 39,
+          "surah_number": 5,
+          "verse": "5:٧٩",
+          "old_exact": "طيب، تخيّل شعور الولد"
+        },
+        {
+          "page": 121,
+          "line": 47,
+          "surah_number": 5,
+          "verse": "5:٨١",
+          "old_exact": "طيب، وش أرسل هؤلاء أمامهم لآخرتهم؟"
+        },
+        {
+          "page": 121,
+          "line": 61,
+          "surah_number": 5,
+          "verse": "5:٨٢",
+          "old_exact": "طيب، وش اللي قرّب هؤلاء من المؤمنين؟"
+        },
+        {
+          "page": 121,
+          "line": 65,
+          "surah_number": 5,
+          "verse": "5:٨٢",
+          "old_exact": "طيب، وش كان موقف هؤلاء لما سمعوا القرآن؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "A05",
+      "source_category": "مراجعة إيقاع أو قرينة نافعة"
+    },
+    {
+      "id": "B07-O127-057-01",
+      "page": 127,
+      "linked_pages": [
+        127
+      ],
+      "decision": "Keep",
+      "reason": "الجملة الموجودة تمنع اختراع تفاصيل غيبية عن قيام النبي ﷺ بالآية وتربط الأثر بحديث أبي ذر في أحمد وبخبر عبد الله بن عمرو في مسلم مع فصل السياقين. البديل الاختياري يختصر الاحتراز «لا يحتاج القارئ إلى تخيل مشهد جديد»، فينقص قيدًا علميًا نافعًا؛ لذا الأصل أولى بالبقاء في المائدة ٥:١١٨.",
+      "witnesses": [
+        {
+          "page": 127,
+          "line": 57,
+          "surah_number": 5,
+          "verse": "5:١١٨",
+          "old_exact": "وهنا لا يحتاج القارئ إلى تخيّل مشهد جديد من عنده حتى يفهم أثر الآية؛ يكفي أنه عرف كيف وقف عندها رسول الله ﷺ."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [],
+      "source": "B07",
+      "source_category": "مراجعة إيقاع أو قرينة نافعة"
+    },
+    {
+      "id": "AM-P0141-L088-B18261",
+      "page": 141,
+      "linked_pages": [
+        141
+      ],
+      "decision": "Revise",
+      "reason": "السطر ٨٨ يعلّق على رقم الصفحة وص١٤٢ وواجب الوقوف في ملف الإنتاج، وهذا خطاب تشغيل لا تفسير. يحتفظ البديل بتعاقب الحجة: سؤالهم عن الآيات لم تنتهِ الإجابة عليه، والآيات التالية تكملها، وبما قررته ٦:١١٠ من خطر الإعراض الأول. لا ينقل شيئًا من ٦:١١١ إلى نطاق الآيات المرقمة في ص١٤١.",
+      "witnesses": [
+        {
+          "page": 141,
+          "line": 88,
+          "surah_number": 6,
+          "verse": "6:١١٠",
+          "old_exact": "وهنا تنتهي الصفحة عند الآية 110."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J03-R141-01",
+          "page": 141,
+          "line": 88,
+          "old_exact": "وهنا تنتهي الصفحة عند الآية 110. والسؤال عن الآيات المقترحة ما انتهى، لكن تتمة الجواب تبدأ في أول ص142؛ لذلك نقف هنا ولا نستبق نصها.",
+          "new_exact": "وسؤالهم عن الآيات اللي طلبوها ما انتهى؛ الآيات اللي بعدها تكمل الجواب. وهنا تتأمّل خطر الإعراض عن الهدى بعدما يتبيّن.",
+          "old_byte_start": 18252,
+          "old_byte_end": 18484,
+          "reason": "إزالة ترويسات الصفحة وتعليمات العمل من نثر القارئ مع إبقاء جسر المعنى للآيات التالية، من غير اقتباس آية ٦:١١١ خارج حدود ص١٤١.",
+          "preserved_meaning_and_evidence": "النطاق هنا الأنعام ٦:١٠٢–١١٠ فقط. تحفظ فقرتا س٨٤ وس٨٦ معنى تقليب القلوب والعمه في ٦:١١٠ وقيد عدم تنزيل الحكم على معين، وتحفظ ص١٤٢ قراءة تتمة جوابهم في ٦:١١١.",
+          "old_utf8_bytes": 232,
+          "new_utf8_bytes": 213,
+          "intended_occurrences": 1,
+          "byte_interval": "[18252,18484)",
+          "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+          "status": "proposed_not_applied"
+        }
+      ],
+      "linked_ids": [],
+      "source": "A-MERGE",
+      "source_category": "نثر وتحسين ملزم"
+    },
+    {
+      "id": "AM-P0150-L078-B19138",
+      "page": 150,
+      "linked_pages": [
+        150
+      ],
+      "decision": "Revise",
+      "reason": "الجملة العريضة «لا ندخل الآية التالية من سورة أخرى في هذه الصفحة» تعليمات تقسيم عمل تظهر للمطالع، وليست معنى آية. حذفها وحدها يحفظ ملخص مقاصد الأنعام كله، واحتراز أن الفقرة الجامعة ليست نقلًا عن مفسر، وبيان انتهاء السورة المذكور قبلها؛ ولا يُحذف مطلع الأعراف في ص١٥١ أو يضاف إلى متن ص١٥٠.",
+      "witnesses": [
+        {
+          "page": 150,
+          "line": 78,
+          "surah_number": 6,
+          "verse": "6:١٦٥",
+          "old_exact": "**نقف هنا عند آخر آية من الأنعام، ولا ندخل الآية التالية من سورة أخرى في هذه الصفحة.**"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J03-R150-01",
+          "page": 150,
+          "line": 78,
+          "old_exact": " **نقف هنا عند آخر آية من الأنعام، ولا ندخل الآية التالية من سورة أخرى في هذه الصفحة.**",
+          "new_exact": "",
+          "old_byte_start": 19071,
+          "old_byte_end": 19223,
+          "reason": "حذف تعليق إنتاجي عريض يشرح حدود الصفحة في نهاية فقرة جامعة تامة؛ لا يؤدي وظيفة تفسيرية جديدة، والصلة بآخر السورة ظاهرة قبل الجملة.",
+          "preserved_meaning_and_evidence": "بقيت فقرة س٧٨ كاملةً من «وهنا تختم السورة» إلى «وليست نقلًا عن مفسر بلفظها»، وبقيت ٦:١٦٥ س٧٠ وجميع القيود بالشرح س٧٢–٧٦؛ نص الأعراف وأسماء السور وأرقام الآيات المرقمة والروابط والتذييل بلا مساس.",
+          "old_utf8_bytes": 152,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "byte_interval": "[19071,19223)",
+          "scope": "author_prose_only; not numbered V, protected Q/H/B/W, named text in protected layers, or footer",
+          "status": "proposed_not_applied"
+        }
+      ],
+      "linked_ids": [],
+      "source": "A-MERGE",
+      "source_category": "نثر وتحسين ملزم"
+    }
+  ],
+  "counts": {
+    "queue_total_records": 937,
+    "queue_non_display_records": 275,
+    "queue_display_records": 662,
+    "batch_ids": 13,
+    "batch_main_pages": 12,
+    "judged_ids": 13,
+    "unjudged_in_batch": 0,
+    "Keep": 6,
+    "Revise": 3,
+    "Optional": 3,
+    "Document": 1,
+    "Blocked": 0,
+    "proposed_distinct_patches": 4,
+    "proposed_patches_applied": 0,
+    "matched_literal_witnesses": 30,
+    "main_files_git_blob_and_size_verified": 36,
+    "linked_context_pages_checked": 17
+  },
+  "protected_scope_checks": {
+    "baseline_files_modified": false,
+    "github_modified": false,
+    "app_modified": false,
+    "published_content_modified": false,
+    "source_register_read_to_eof": true,
+    "queue_read_to_eof": true,
+    "manifest_read_to_eof": true,
+    "source_blob_SHA1_checked": true,
+    "source_register_items_total": 937,
+    "batch_items_literally_present": 13,
+    "main_reader_git_blob_and_bytes_verified": 12,
+    "final_reports_git_blob_and_bytes_verified": 12,
+    "verification_records_git_blob_and_bytes_verified": 12,
+    "additional_linked_reader_pages_verified": [
+      82,
+      85,
+      86,
+      89,
+      97,
+      100,
+      109,
+      111,
+      118,
+      120,
+      122,
+      126,
+      128,
+      140,
+      142,
+      149,
+      151
+    ],
+    "matched_literal_witnesses": 30,
+    "witnesses_match_exact_production_line_once": true,
+    "source_line_number_one_based": true,
+    "patch_byte_offsets_zero_based_half_open": true,
+    "patches_each_occurs_exactly_once": true,
+    "A_MERGE_source_byte_spans_verified": true,
+    "no_scripture_replacement": true,
+    "no_verse_wrapper_replacement": true,
+    "no_quran_quote_replacement": true,
+    "no_hadith_quotation_replacement": true,
+    "no_basmalah_replacement": true,
+    "no_waqf_mark_or_rub_or_sajda_replacement": true,
+    "no_protected_name_spelling_change": true,
+    "no_footer_or_historical_metadata_edits": true,
+    "no_NFC_NFD_NFKC_or_tatweel_normalization": true,
+    "no_optional_edit_applied": true,
+    "proposed_patches_not_applied": true,
+    "proposed_patches": [
+      {
+        "patch_id": "J03-R087-01",
+        "page": 87,
+        "line": 77,
+        "old_byte_start": 13857,
+        "old_byte_end": 13932,
+        "old_utf8_bytes": 75,
+        "new_utf8_bytes": 73,
+        "intended_occurrences": 1,
+        "touches_protected_span": false
+      },
+      {
+        "patch_id": "J03-R087-02",
+        "page": 87,
+        "line": 83,
+        "old_byte_start": 15500,
+        "old_byte_end": 15599,
+        "old_utf8_bytes": 99,
+        "new_utf8_bytes": 92,
+        "intended_occurrences": 1,
+        "touches_protected_span": false
+      },
+      {
+        "patch_id": "J03-R141-01",
+        "page": 141,
+        "line": 88,
+        "old_byte_start": 18252,
+        "old_byte_end": 18484,
+        "old_utf8_bytes": 232,
+        "new_utf8_bytes": 213,
+        "intended_occurrences": 1,
+        "touches_protected_span": false
+      },
+      {
+        "patch_id": "J03-R150-01",
+        "page": 150,
+        "line": 78,
+        "old_byte_start": 19071,
+        "old_byte_end": 19223,
+        "old_utf8_bytes": 152,
+        "new_utf8_bytes": 0,
+        "intended_occurrences": 1,
+        "touches_protected_span": false
+      }
+    ],
+    "distinct_source_spans_no_overlaps": true,
+    "source_provenance_addenda": {
+      "page110_reported_ascii": "الدفعة 011",
+      "page110_governing_eastern": "الدفعة ٠١١",
+      "page110_governing_line": 55,
+      "page110_governing_footer_protected": true,
+      "A_MERGE_evidence": [
+        {
+          "id": "AM-P0141-L088-B18261",
+          "page": 141,
+          "line": 88,
+          "old_exact": "تنتهي الصفحة",
+          "old_byte_start": 18261,
+          "old_byte_end": 18284,
+          "source_byte_slice_verified": true
+        },
+        {
+          "id": "AM-P0150-L078-B19138",
+          "page": 150,
+          "line": 78,
+          "old_exact": "ندخل الآية التالية من سورة أخرى في هذه الصفحة",
+          "old_byte_start": 19138,
+          "old_byte_end": 19220,
+          "source_byte_slice_verified": true
+        }
+      ]
+    },
+    "physical_QCF_font_RTL_and_human_sharia_approval_pending": true
+  },
+  "unresolved": [],
+  "notes": [
+    "القرار فقط؛ كل إحلال مقترح غير مطبق على production ولا على أي نسخة محلية للقراء.",
+    "لم تحكم هذه الجولة في ٦٦٢ سجل عرض فقط، أو في المرشحات غير المدرجة في J03.",
+    "اعتمد المسار الحاكم لكل صفحة من الـmanifest لا main أو مسودة تاريخية.",
+    "قائمة الشواهد الثلاثين قوبلت بالأسطر الفعلية في مصادر GitHub المثبتة؛ كل شاهد مرة واحدة في سطره.",
+    "أصل نص الآية ووقفها، والمقتطفات القرآنية والنبوية، والبسملات والتذييل محمية؛ بقيت مقابلة المطبوع والخط ومراجعة شرعية بشرية قبل النشر."
+  ]
+}
