@@ -1,0 +1,6692 @@
+{
+  "schema": "mushaf-style-adjudication-v1",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "source_register_path": "style-audit/register/observations.json",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
+  "coverage": {
+    "auditor": 604,
+    "editor": 604,
+    "any": 604,
+    "dual": 604
+  },
+  "counts": {
+    "total_source_items": 937,
+    "non_display_records": 275,
+    "canonical_pages": 221,
+    "display_records": 662,
+    "batches": 19
+  },
+  "notes": [
+    "No decision has been made by routing.",
+    "Every non-display id must receive an explicit decision: Keep, Revise, Optional, Document, Blocked. Repeated candidate spans may share one decision only with explicit IDs and reasons. Cross-page links are counted once, not omitted.",
+    "Display findings separately grouped by pure historic metadata, mixed useful scope, and genuine headings; test actual UI before any change. No app modifications or publication.",
+    "Independent adjudication and final verification; only exact justified replacements to new copies, no modification of baseline or protected spans."
+  ],
+  "batches": [
+    {
+      "batch": "J01",
+      "pages": [
+        1,
+        3,
+        6,
+        9,
+        10,
+        20,
+        21,
+        25,
+        26,
+        28,
+        33,
+        35
+      ],
+      "ids": [
+        "B00-DOC-P0001-LF",
+        "B01-OPT-84",
+        "B01-OPT-85",
+        "B01-OPT-86",
+        "B01-OPT-87",
+        "A01-P0020",
+        "A01-P0021",
+        "B02-N021-01",
+        "B02-O025-01",
+        "B02-O026-01",
+        "B02-N028-01",
+        "B02-O017-033-01",
+        "B02-O035-01"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 1,
+          "items": [
+            {
+              "id": "B00-DOC-P0001-LF",
+              "category": "توثيق",
+              "linked_pages": [
+                1,
+                604
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            }
+          ],
+          "reader": "pages/p0001/style-reviewed-v2.md",
+          "reader_git_blob": "af39bc49a016f0ac0a70899b0148f5546e822a75",
+          "surahs": [
+            {
+              "number": 1,
+              "name": "الفاتحة"
+            }
+          ],
+          "final_report": "pages/p0001/style-final-check.md",
+          "verification": "pages/p0001/style-verification-v2.md"
+        },
+        {
+          "page": 3,
+          "items": [
+            {
+              "id": "B01-OPT-84",
+              "category": "اختياري",
+              "linked_pages": [
+                3
+              ],
+              "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md"
+            }
+          ],
+          "reader": "pages/p0003/style-reviewed-v2.md",
+          "reader_git_blob": "5098a580debd3fb43e642befc1ef945683680c13",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0003/style-final-check.md",
+          "verification": "pages/p0003/style-verification-v2.md"
+        },
+        {
+          "page": 6,
+          "items": [
+            {
+              "id": "B01-OPT-85",
+              "category": "اختياري",
+              "linked_pages": [
+                6
+              ],
+              "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md"
+            }
+          ],
+          "reader": "pages/p0006/style-reviewed-v2.md",
+          "reader_git_blob": "4f03e801b59c14590365cdc72b35db3726f5d255",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0006/style-final-check.md",
+          "verification": "pages/p0006/style-verification-v2.md"
+        },
+        {
+          "page": 9,
+          "items": [
+            {
+              "id": "B01-OPT-86",
+              "category": "اختياري",
+              "linked_pages": [
+                9
+              ],
+              "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md"
+            }
+          ],
+          "reader": "pages/p0009/style-reviewed-v2.md",
+          "reader_git_blob": "a813e96bb17c88686cfd81f44dd9119c361e769d",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0009/style-final-check.md",
+          "verification": "pages/p0009/style-verification-v2.md"
+        },
+        {
+          "page": 10,
+          "items": [
+            {
+              "id": "B01-OPT-87",
+              "category": "اختياري",
+              "linked_pages": [
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16
+              ],
+              "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md"
+            }
+          ],
+          "reader": "pages/p0010/style-reviewed-v2.md",
+          "reader_git_blob": "15a70f39d09578dcbf37ffca1c996bfb4028277f",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0010/style-final-check.md",
+          "verification": "pages/p0010/style-verification-v2.md"
+        },
+        {
+          "page": 20,
+          "items": [
+            {
+              "id": "A01-P0020",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                20
+              ],
+              "source": "style-audit/A01/mushaf-style-audit-A01-report.md"
+            }
+          ],
+          "reader": "pages/p0020/style-reviewed-v2.md",
+          "reader_git_blob": "b47e4f46e0b6030d1b8755cc4f042d6bf6f57ae8",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0020/style-final-check.md",
+          "verification": "pages/p0020/style-verification-v2.md"
+        },
+        {
+          "page": 21,
+          "items": [
+            {
+              "id": "A01-P0021",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                21
+              ],
+              "source": "style-audit/A01/mushaf-style-audit-A01-report.md"
+            },
+            {
+              "id": "B02-N021-01",
+              "category": "نثر",
+              "linked_pages": [
+                21
+              ],
+              "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json"
+            }
+          ],
+          "reader": "pages/p0021/style-reviewed-v2.md",
+          "reader_git_blob": "e70bebe0e08cb8ed5ca71f92431fb138e5a11c71",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0021/style-final-check.md",
+          "verification": "pages/p0021/style-verification-v2.md"
+        },
+        {
+          "page": 25,
+          "items": [
+            {
+              "id": "B02-O025-01",
+              "category": "اختياري",
+              "linked_pages": [
+                25
+              ],
+              "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json"
+            }
+          ],
+          "reader": "pages/p0025/style-reviewed-v2.md",
+          "reader_git_blob": "58f5f8aa9be60e3bfb887672fec33c3c3292a95b",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0025/style-final-check.md",
+          "verification": "pages/p0025/style-verification-v2.md"
+        },
+        {
+          "page": 26,
+          "items": [
+            {
+              "id": "B02-O026-01",
+              "category": "اختياري",
+              "linked_pages": [
+                26
+              ],
+              "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json"
+            }
+          ],
+          "reader": "pages/p0026/style-reviewed-v2.md",
+          "reader_git_blob": "22ba0122445d5339c760529e5b9a2e2d08a3061c",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0026/style-final-check.md",
+          "verification": "pages/p0026/style-verification-v2.md"
+        },
+        {
+          "page": 28,
+          "items": [
+            {
+              "id": "B02-N028-01",
+              "category": "نثر",
+              "linked_pages": [
+                28
+              ],
+              "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json"
+            }
+          ],
+          "reader": "pages/p0028/style-reviewed-v2.md",
+          "reader_git_blob": "e90d07fcd22d23da8470188bba6de60654d0d9e3",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0028/style-final-check.md",
+          "verification": "pages/p0028/style-verification-v2.md"
+        },
+        {
+          "page": 33,
+          "items": [
+            {
+              "id": "B02-O017-033-01",
+              "category": "اختياري",
+              "linked_pages": [
+                33
+              ],
+              "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json"
+            }
+          ],
+          "reader": "pages/p0033/style-reviewed-v2.md",
+          "reader_git_blob": "011907bc0ff6a3b9c6d89b3c4ce2ba9d2f833e47",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0033/style-final-check.md",
+          "verification": "pages/p0033/style-verification-v2.md"
+        },
+        {
+          "page": 35,
+          "items": [
+            {
+              "id": "B02-O035-01",
+              "category": "اختياري",
+              "linked_pages": [
+                35
+              ],
+              "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json"
+            }
+          ],
+          "reader": "pages/p0035/style-reviewed-v2.md",
+          "reader_git_blob": "b5ce5ff701186c92a11dae386e06cb336fd742b0",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0035/style-final-check.md",
+          "verification": "pages/p0035/style-verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J02",
+      "pages": [
+        40,
+        41,
+        46,
+        47,
+        52,
+        54,
+        58,
+        63,
+        66,
+        74,
+        77,
+        78
+      ],
+      "ids": [
+        "B03-O040-041-01",
+        "A02-P0041",
+        "A02-P0046",
+        "B03-N047-01",
+        "B03-N052-01",
+        "B03-O052-070-01",
+        "B03-O054-021-01",
+        "B04-N058-01",
+        "A03-P0063",
+        "B04-O063-150-01",
+        "A03-P0066",
+        "B04-O074-015-01",
+        "A04-P0077",
+        "A04-P0078"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 40,
+          "items": [
+            {
+              "id": "B03-O040-041-01",
+              "category": "اختياري",
+              "linked_pages": [
+                40,
+                41
+              ],
+              "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json"
+            }
+          ],
+          "reader": "pages/p0040/style-reviewed-v2.md",
+          "reader_git_blob": "fb20d7567aa8d75e03bfca607947d49b07f1f28a",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0040/style-final-check.md",
+          "verification": "pages/p0040/style-verification-v2.md"
+        },
+        {
+          "page": 41,
+          "items": [
+            {
+              "id": "A02-P0041",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                41
+              ],
+              "source": "style-audit/A02/mushaf-style-audit-A02-report.md"
+            }
+          ],
+          "reader": "pages/p0041/style-reviewed-v2.md",
+          "reader_git_blob": "a82a25ad02a3e32bf509f53026481cb94993047a",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0041/style-final-check.md",
+          "verification": "pages/p0041/style-verification-v2.md"
+        },
+        {
+          "page": 46,
+          "items": [
+            {
+              "id": "A02-P0046",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                46
+              ],
+              "source": "style-audit/A02/mushaf-style-audit-A02-report.md"
+            }
+          ],
+          "reader": "pages/p0046/style-reviewed-v2.md",
+          "reader_git_blob": "3a346f1a1f1c20b10395d51b105d47973378c269",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0046/style-final-check.md",
+          "verification": "pages/p0046/style-verification-v2.md"
+        },
+        {
+          "page": 47,
+          "items": [
+            {
+              "id": "B03-N047-01",
+              "category": "نثر",
+              "linked_pages": [
+                47
+              ],
+              "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json"
+            }
+          ],
+          "reader": "pages/p0047/style-reviewed-v2.md",
+          "reader_git_blob": "39c37c67b399bc857b6fcb2940bdba514527a9af",
+          "surahs": [
+            {
+              "number": 2,
+              "name": "البقرة"
+            }
+          ],
+          "final_report": "pages/p0047/style-final-check.md",
+          "verification": "pages/p0047/style-verification-v2.md"
+        },
+        {
+          "page": 52,
+          "items": [
+            {
+              "id": "B03-N052-01",
+              "category": "نثر",
+              "linked_pages": [
+                52
+              ],
+              "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json"
+            },
+            {
+              "id": "B03-O052-070-01",
+              "category": "اختياري",
+              "linked_pages": [
+                52
+              ],
+              "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json"
+            }
+          ],
+          "reader": "pages/p0052/style-reviewed-v2.md",
+          "reader_git_blob": "005887cfd2a9ad08e528a1b66d60c86a20df0dc5",
+          "surahs": [
+            {
+              "number": 3,
+              "name": "آل عمران"
+            }
+          ],
+          "final_report": "pages/p0052/style-final-check.md",
+          "verification": "pages/p0052/style-verification-v2.md"
+        },
+        {
+          "page": 54,
+          "items": [
+            {
+              "id": "B03-O054-021-01",
+              "category": "اختياري",
+              "linked_pages": [
+                54,
+                21
+              ],
+              "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json"
+            }
+          ],
+          "reader": "pages/p0054/style-reviewed-v2.md",
+          "reader_git_blob": "d42c1353bccfe23b594807c493d391f7ebdaf370",
+          "surahs": [
+            {
+              "number": 3,
+              "name": "آل عمران"
+            }
+          ],
+          "final_report": "pages/p0054/style-final-check.md",
+          "verification": "pages/p0054/style-verification-v2.md"
+        },
+        {
+          "page": 58,
+          "items": [
+            {
+              "id": "B04-N058-01",
+              "category": "نثر",
+              "linked_pages": [
+                58
+              ],
+              "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json"
+            }
+          ],
+          "reader": "pages/p0058/style-reviewed-v2.md",
+          "reader_git_blob": "94e89ad08a9c556db2eaba719b9fa0b1d6268727",
+          "surahs": [
+            {
+              "number": 3,
+              "name": "آل عمران"
+            }
+          ],
+          "final_report": "pages/p0058/style-final-check.md",
+          "verification": "pages/p0058/style-verification-v2.md"
+        },
+        {
+          "page": 63,
+          "items": [
+            {
+              "id": "A03-P0063",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                63
+              ],
+              "source": "style-audit/A03/mushaf-style-audit-A03-report.md"
+            },
+            {
+              "id": "B04-O063-150-01",
+              "category": "اختياري",
+              "linked_pages": [
+                63
+              ],
+              "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json"
+            }
+          ],
+          "reader": "pages/p0063/style-reviewed-v2.md",
+          "reader_git_blob": "5add98f23f974b72fff18dad94dd6b0249b25f4f",
+          "surahs": [
+            {
+              "number": 3,
+              "name": "آل عمران"
+            }
+          ],
+          "final_report": "pages/p0063/style-final-check.md",
+          "verification": "pages/p0063/style-verification-v2.md"
+        },
+        {
+          "page": 66,
+          "items": [
+            {
+              "id": "A03-P0066",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                66
+              ],
+              "source": "style-audit/A03/mushaf-style-audit-A03-report.md"
+            }
+          ],
+          "reader": "pages/p0066/style-reviewed-v2.md",
+          "reader_git_blob": "b6f6bcab2c7121517272afec2e5ca3cc621b4044",
+          "surahs": [
+            {
+              "number": 3,
+              "name": "آل عمران"
+            }
+          ],
+          "final_report": "pages/p0066/style-final-check.md",
+          "verification": "pages/p0066/style-verification-v2.md"
+        },
+        {
+          "page": 74,
+          "items": [
+            {
+              "id": "B04-O074-015-01",
+              "category": "اختياري",
+              "linked_pages": [
+                74
+              ],
+              "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json"
+            }
+          ],
+          "reader": "pages/p0074/style-reviewed-v2.md",
+          "reader_git_blob": "e312b7f15c9ffce099de11edf00d5a8b65954336",
+          "surahs": [
+            {
+              "number": 3,
+              "name": "آل عمران"
+            }
+          ],
+          "final_report": "pages/p0074/style-final-check.md",
+          "verification": "pages/p0074/style-verification-v2.md"
+        },
+        {
+          "page": 77,
+          "items": [
+            {
+              "id": "A04-P0077",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                77
+              ],
+              "source": "style-audit/A04/mushaf-style-audit-A04-report.md"
+            }
+          ],
+          "reader": "pages/p0077/style-reviewed-v2.md",
+          "reader_git_blob": "cdd62a1819f43d1ae66f5494a27a5fc0199cc8d0",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0077/style-final-check.md",
+          "verification": "pages/p0077/style-verification-v2.md"
+        },
+        {
+          "page": 78,
+          "items": [
+            {
+              "id": "A04-P0078",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                78
+              ],
+              "source": "style-audit/A04/mushaf-style-audit-A04-report.md"
+            }
+          ],
+          "reader": "pages/p0078/style-reviewed-v2.md",
+          "reader_git_blob": "6b6b2a402283aecea928af157974cee18a2a3770",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0078/style-final-check.md",
+          "verification": "pages/p0078/style-verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J03",
+      "pages": [
+        83,
+        84,
+        87,
+        88,
+        98,
+        99,
+        110,
+        119,
+        121,
+        127,
+        141,
+        150
+      ],
+      "ids": [
+        "A00-P0083",
+        "B05-O084-01",
+        "A00-P0087",
+        "B00-F087-01",
+        "A04-P0088",
+        "B05-O098-01",
+        "B06-O099-051-01",
+        "B06-DOC-P0110-ANCHOR",
+        "A05-P0119",
+        "A05-P0121",
+        "B07-O127-057-01",
+        "AM-P0141-L088-B18261",
+        "AM-P0150-L078-B19138"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 83,
+          "items": [
+            {
+              "id": "A00-P0083",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                83
+              ],
+              "source": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md"
+            }
+          ],
+          "reader": "pages/p0083/style-reviewed-v2.md",
+          "reader_git_blob": "baa62af80fda1552316c9978bc94cc8bae21a705",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0083/style-final-check.md",
+          "verification": "pages/p0083/style-verification-v2.md"
+        },
+        {
+          "page": 84,
+          "items": [
+            {
+              "id": "B05-O084-01",
+              "category": "اختياري",
+              "linked_pages": [
+                84
+              ],
+              "source": "style-audit/B05/mushaf-style-audit-B05-coverage.json"
+            }
+          ],
+          "reader": "pages/p0084/style-reviewed-v2.md",
+          "reader_git_blob": "8877f2cec97b7985d055c8f1d20b49b9e2f3260f",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0084/style-final-check.md",
+          "verification": "pages/p0084/style-verification-v2.md"
+        },
+        {
+          "page": 87,
+          "items": [
+            {
+              "id": "A00-P0087",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                87
+              ],
+              "source": "style-audit/A00/mushaf-style-audit-A00-preflight-v2.md"
+            },
+            {
+              "id": "B00-F087-01",
+              "category": "نثر",
+              "linked_pages": [
+                87
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            }
+          ],
+          "reader": "pages/p0087/style-reviewed-v2.md",
+          "reader_git_blob": "a907e79d255e4d12766441bff57278ffae7d21bc",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0087/style-final-check.md",
+          "verification": "pages/p0087/style-verification-v2.md"
+        },
+        {
+          "page": 88,
+          "items": [
+            {
+              "id": "A04-P0088",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                88
+              ],
+              "source": "style-audit/A04/mushaf-style-audit-A04-report.md"
+            }
+          ],
+          "reader": "pages/p0088/style-reviewed-v2.md",
+          "reader_git_blob": "54b2370a71cdf3048b6ab88b229355aa6908c711",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0088/style-final-check.md",
+          "verification": "pages/p0088/style-verification-v2.md"
+        },
+        {
+          "page": 98,
+          "items": [
+            {
+              "id": "B05-O098-01",
+              "category": "اختياري",
+              "linked_pages": [
+                98
+              ],
+              "source": "style-audit/B05/mushaf-style-audit-B05-coverage.json"
+            }
+          ],
+          "reader": "pages/p0098/style-reviewed-v2.md",
+          "reader_git_blob": "0434f4378ebc7dafdb69e9bcf39dbcdaf1ee8b49",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0098/style-final-check.md",
+          "verification": "pages/p0098/style-verification-v2.md"
+        },
+        {
+          "page": 99,
+          "items": [
+            {
+              "id": "B06-O099-051-01",
+              "category": "اختياري",
+              "linked_pages": [
+                99
+              ],
+              "source": "style-audit/B06/mushaf-style-audit-B06-coverage.json"
+            }
+          ],
+          "reader": "pages/p0099/style-reviewed-v2.md",
+          "reader_git_blob": "8ee72545a78d54ada10977b7b133b2c928976e95",
+          "surahs": [
+            {
+              "number": 4,
+              "name": "النساء"
+            }
+          ],
+          "final_report": "pages/p0099/style-final-check.md",
+          "verification": "pages/p0099/style-verification-v2.md"
+        },
+        {
+          "page": 110,
+          "items": [
+            {
+              "id": "B06-DOC-P0110-ANCHOR",
+              "category": "توثيق",
+              "linked_pages": [
+                110
+              ],
+              "source": "style-audit/B06/management-verification-addendum.json"
+            }
+          ],
+          "reader": "pages/p0110/style-reviewed-v2.md",
+          "reader_git_blob": "b287c7f55eb1e8d01e048a5fcbf5ab9b35478b40",
+          "surahs": [
+            {
+              "number": 5,
+              "name": "المائدة"
+            }
+          ],
+          "final_report": "pages/p0110/style-final-check.md",
+          "verification": "pages/p0110/style-verification-v2.md"
+        },
+        {
+          "page": 119,
+          "items": [
+            {
+              "id": "A05-P0119",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                119
+              ],
+              "source": "style-audit/A05/mushaf-style-audit-A05-report.md"
+            }
+          ],
+          "reader": "pages/p0119/style-reviewed-v2.md",
+          "reader_git_blob": "342c7eda114129c7ae9e68aca60f2d93ac906a08",
+          "surahs": [
+            {
+              "number": 5,
+              "name": "المائدة"
+            }
+          ],
+          "final_report": "pages/p0119/style-final-check.md",
+          "verification": "pages/p0119/style-verification-v2.md"
+        },
+        {
+          "page": 121,
+          "items": [
+            {
+              "id": "A05-P0121",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                121
+              ],
+              "source": "style-audit/A05/mushaf-style-audit-A05-report.md"
+            }
+          ],
+          "reader": "pages/p0121/style-reviewed-v2.md",
+          "reader_git_blob": "86c547d308b94264f844acd46121c4e4cff73d6f",
+          "surahs": [
+            {
+              "number": 5,
+              "name": "المائدة"
+            }
+          ],
+          "final_report": "pages/p0121/style-final-check.md",
+          "verification": "pages/p0121/style-verification-v2.md"
+        },
+        {
+          "page": 127,
+          "items": [
+            {
+              "id": "B07-O127-057-01",
+              "category": "اختياري",
+              "linked_pages": [
+                127
+              ],
+              "source": "style-audit/B07/mushaf-style-audit-B07-coverage.json"
+            }
+          ],
+          "reader": "pages/p0127/reviewed-v2.md",
+          "reader_git_blob": "0e01da3ac602716c87ee4070c0bef7d265f70516",
+          "surahs": [
+            {
+              "number": 5,
+              "name": "المائدة"
+            }
+          ],
+          "final_report": "pages/p0127/final-check.md",
+          "verification": "pages/p0127/verification-v2.md"
+        },
+        {
+          "page": 141,
+          "items": [
+            {
+              "id": "AM-P0141-L088-B18261",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                141
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0141/reviewed-v2.md",
+          "reader_git_blob": "89b85d14d054dfb6333f15eb177b8ef44c7ca94e",
+          "surahs": [
+            {
+              "number": 6,
+              "name": "الأنعام"
+            }
+          ],
+          "final_report": "pages/p0141/final-check.md",
+          "verification": "pages/p0141/verification-v2.md"
+        },
+        {
+          "page": 150,
+          "items": [
+            {
+              "id": "AM-P0150-L078-B19138",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                150
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0150/reviewed-v2.md",
+          "reader_git_blob": "4d56fa6c7d800aa6991449ac1f162dad62804633",
+          "surahs": [
+            {
+              "number": 6,
+              "name": "الأنعام"
+            }
+          ],
+          "final_report": "pages/p0150/final-check.md",
+          "verification": "pages/p0150/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J04",
+      "pages": [
+        152,
+        156,
+        158,
+        159,
+        162,
+        164,
+        167,
+        173,
+        176,
+        180,
+        182,
+        187
+      ],
+      "ids": [
+        "AM-P0152-L100-B19003",
+        "AM-P0156-L068-B16596",
+        "A07-P0158",
+        "B09-N159-022-01",
+        "A07-P0162",
+        "B09-N164-075-01",
+        "A07-P0167",
+        "B09-N167-017-01",
+        "A07-P0173",
+        "A07-P0176",
+        "B09-N176-070-01",
+        "AM-P0180-L071-B15358",
+        "A08-P0182",
+        "B10-N187-006",
+        "AM-P0187-L066-B16751"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 152,
+          "items": [
+            {
+              "id": "AM-P0152-L100-B19003",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                152
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0152/reviewed-v2.md",
+          "reader_git_blob": "bfa8aec1f946746d4d2cbe89d29c1e14a504196c",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0152/final-check.md",
+          "verification": "pages/p0152/verification-v2.md"
+        },
+        {
+          "page": 156,
+          "items": [
+            {
+              "id": "AM-P0156-L068-B16596",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                156
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0156/reviewed-v2.md",
+          "reader_git_blob": "9edb0ea6f3456b61989d137a7df133fd166c5388",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0156/final-check.md",
+          "verification": "pages/p0156/verification-v2.md"
+        },
+        {
+          "page": 158,
+          "items": [
+            {
+              "id": "A07-P0158",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                158
+              ],
+              "source": "style-audit/A07/mushaf-style-audit-A07-report.md"
+            }
+          ],
+          "reader": "pages/p0158/reviewed-v2.md",
+          "reader_git_blob": "913fbdbb528a765e16029394ea8cd5d0bf5847db",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0158/final-check.md",
+          "verification": "pages/p0158/verification-v2.md"
+        },
+        {
+          "page": 159,
+          "items": [
+            {
+              "id": "B09-N159-022-01",
+              "category": "نثر",
+              "linked_pages": [
+                159
+              ],
+              "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json"
+            }
+          ],
+          "reader": "pages/p0159/reviewed-v2.md",
+          "reader_git_blob": "f18f678329874f74af512cd27c457223197238eb",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0159/final-check.md",
+          "verification": "pages/p0159/verification-v2.md"
+        },
+        {
+          "page": 162,
+          "items": [
+            {
+              "id": "A07-P0162",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                162
+              ],
+              "source": "style-audit/A07/mushaf-style-audit-A07-report.md"
+            }
+          ],
+          "reader": "pages/p0162/reviewed-v2.md",
+          "reader_git_blob": "74a3f601e1e1f284b02ec54c06f0dae0963dacaa",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0162/final-check.md",
+          "verification": "pages/p0162/verification-v2.md"
+        },
+        {
+          "page": 164,
+          "items": [
+            {
+              "id": "B09-N164-075-01",
+              "category": "نثر",
+              "linked_pages": [
+                164
+              ],
+              "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json"
+            }
+          ],
+          "reader": "pages/p0164/reviewed-v2.md",
+          "reader_git_blob": "c8ed957ae5d1fde92cb2dc6199e8a606fdb9eb7b",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0164/final-check.md",
+          "verification": "pages/p0164/verification-v2.md"
+        },
+        {
+          "page": 167,
+          "items": [
+            {
+              "id": "A07-P0167",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                167
+              ],
+              "source": "style-audit/A07/mushaf-style-audit-A07-report.md"
+            },
+            {
+              "id": "B09-N167-017-01",
+              "category": "نثر",
+              "linked_pages": [
+                167
+              ],
+              "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json"
+            }
+          ],
+          "reader": "pages/p0167/reviewed-v2.md",
+          "reader_git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0167/final-check.md",
+          "verification": "pages/p0167/verification-v2.md"
+        },
+        {
+          "page": 173,
+          "items": [
+            {
+              "id": "A07-P0173",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                173
+              ],
+              "source": "style-audit/A07/mushaf-style-audit-A07-report.md"
+            }
+          ],
+          "reader": "pages/p0173/reviewed-v2.md",
+          "reader_git_blob": "c1dbe905cf5239bf4e224f2e3190c60ea2cb5563",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0173/final-check.md",
+          "verification": "pages/p0173/verification-v2.md"
+        },
+        {
+          "page": 176,
+          "items": [
+            {
+              "id": "A07-P0176",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                176
+              ],
+              "source": "style-audit/A07/mushaf-style-audit-A07-report.md"
+            },
+            {
+              "id": "B09-N176-070-01",
+              "category": "نثر",
+              "linked_pages": [
+                176
+              ],
+              "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json"
+            }
+          ],
+          "reader": "pages/p0176/reviewed-v2.md",
+          "reader_git_blob": "ea1509762f45f0742320d6b8888992e880967453",
+          "surahs": [
+            {
+              "number": 7,
+              "name": "الأعراف"
+            }
+          ],
+          "final_report": "pages/p0176/final-check.md",
+          "verification": "pages/p0176/verification-v2.md"
+        },
+        {
+          "page": 180,
+          "items": [
+            {
+              "id": "AM-P0180-L071-B15358",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                180
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0180/reviewed-v2.md",
+          "reader_git_blob": "9a4f2fd96bb9a4aecbc5399466be9d22b0b69122",
+          "surahs": [
+            {
+              "number": 8,
+              "name": "الأنفال",
+              "first_verse": 26,
+              "last_verse": 33
+            }
+          ],
+          "final_report": "pages/p0180/final-check.md",
+          "verification": "pages/p0180/verification-v2.md"
+        },
+        {
+          "page": 182,
+          "items": [
+            {
+              "id": "A08-P0182",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                182
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            }
+          ],
+          "reader": "pages/p0182/reviewed-v2.md",
+          "reader_git_blob": "3ccc77525ef47b62fea7cd995db1cd46e366b0cb",
+          "surahs": [
+            {
+              "number": 8,
+              "name": "الأنفال",
+              "first_verse": 41,
+              "last_verse": 45
+            }
+          ],
+          "final_report": "pages/p0182/final-check.md",
+          "verification": "pages/p0182/verification-v2.md"
+        },
+        {
+          "page": 187,
+          "items": [
+            {
+              "id": "B10-N187-006",
+              "category": "نثر",
+              "linked_pages": [
+                187
+              ],
+              "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json"
+            },
+            {
+              "id": "AM-P0187-L066-B16751",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                187
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0187/reviewed-v2.md",
+          "reader_git_blob": "27d5823be2f7bb2d87c24c937f1b651021080872",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 1,
+              "last_verse": 6
+            }
+          ],
+          "final_report": "pages/p0187/final-check.md",
+          "verification": "pages/p0187/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J05",
+      "pages": [
+        188,
+        190,
+        191,
+        192,
+        196,
+        198,
+        200,
+        202,
+        208,
+        211,
+        212,
+        214
+      ],
+      "ids": [
+        "A08-P0188",
+        "A08-P0190",
+        "A08-P0191",
+        "A08-P0192",
+        "B10-N196-048",
+        "B10-N196-066",
+        "A08-P0198",
+        "AM-P0200-L060-B13982",
+        "A08-P0202",
+        "AM-P0202-L070-B15769",
+        "A09-P0208",
+        "A09-P0211",
+        "B11-N211-038",
+        "A09-P0212",
+        "B11-N212-048",
+        "A09-P0214",
+        "B11-O214-068-01"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 188,
+          "items": [
+            {
+              "id": "A08-P0188",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                188
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            }
+          ],
+          "reader": "pages/p0188/reviewed-v2.md",
+          "reader_git_blob": "f79024bbb28643302a0b78c12f59f014ab25723d",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 7,
+              "last_verse": 13
+            }
+          ],
+          "final_report": "pages/p0188/final-check.md",
+          "verification": "pages/p0188/verification-v2.md"
+        },
+        {
+          "page": 190,
+          "items": [
+            {
+              "id": "A08-P0190",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                190
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            }
+          ],
+          "reader": "pages/p0190/reviewed-v2.md",
+          "reader_git_blob": "61df4f3eb47a4be596c65583cd54cf8c9b523447",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 21,
+              "last_verse": 26
+            }
+          ],
+          "final_report": "pages/p0190/final-check.md",
+          "verification": "pages/p0190/verification-v2.md"
+        },
+        {
+          "page": 191,
+          "items": [
+            {
+              "id": "A08-P0191",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                191
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            }
+          ],
+          "reader": "pages/p0191/reviewed-v2.md",
+          "reader_git_blob": "49fded1ff956ee109539f5cbafaff2cc79daacef",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 27,
+              "last_verse": 31
+            }
+          ],
+          "final_report": "pages/p0191/final-check.md",
+          "verification": "pages/p0191/verification-v2.md"
+        },
+        {
+          "page": 192,
+          "items": [
+            {
+              "id": "A08-P0192",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                192
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            }
+          ],
+          "reader": "pages/p0192/reviewed-v2.md",
+          "reader_git_blob": "78012abcb16081460f2a5dcfa94067dc379c5189",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 32,
+              "last_verse": 36
+            }
+          ],
+          "final_report": "pages/p0192/final-check.md",
+          "verification": "pages/p0192/verification-v2.md"
+        },
+        {
+          "page": 196,
+          "items": [
+            {
+              "id": "B10-N196-048",
+              "category": "نثر",
+              "linked_pages": [
+                196
+              ],
+              "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json"
+            },
+            {
+              "id": "B10-N196-066",
+              "category": "نثر",
+              "linked_pages": [
+                196
+              ],
+              "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json"
+            }
+          ],
+          "reader": "pages/p0196/reviewed-v2.md",
+          "reader_git_blob": "66e52e806a5293eee36223343644d41fe26f1ad7",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 55,
+              "last_verse": 61
+            }
+          ],
+          "final_report": "pages/p0196/final-check.md",
+          "verification": "pages/p0196/verification-v2.md"
+        },
+        {
+          "page": 198,
+          "items": [
+            {
+              "id": "A08-P0198",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                198
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            }
+          ],
+          "reader": "pages/p0198/reviewed-v2.md",
+          "reader_git_blob": "d87e3be4578f177bc60b6a4ca598941c707822df",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 69,
+              "last_verse": 72
+            }
+          ],
+          "final_report": "pages/p0198/final-check.md",
+          "verification": "pages/p0198/verification-v2.md"
+        },
+        {
+          "page": 200,
+          "items": [
+            {
+              "id": "AM-P0200-L060-B13982",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                200
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0200/reviewed-v2.md",
+          "reader_git_blob": "bd72b1b98a7c9d00dddbfa22c5d4b77b43ce1cf2",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 80,
+              "last_verse": 86
+            }
+          ],
+          "final_report": "pages/p0200/final-check.md",
+          "verification": "pages/p0200/verification-v2.md"
+        },
+        {
+          "page": 202,
+          "items": [
+            {
+              "id": "A08-P0202",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                202
+              ],
+              "source": "style-audit/A08/mushaf-style-audit-A08-report.md"
+            },
+            {
+              "id": "AM-P0202-L070-B15769",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                202
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0202/reviewed-v3.md",
+          "reader_git_blob": "46b63252e32a5a287f5db16d8f02c104bea75309",
+          "surahs": [
+            {
+              "number": 9,
+              "name": "التوبة",
+              "first_verse": 94,
+              "last_verse": 99
+            }
+          ],
+          "final_report": "pages/p0202/final-check-v2.md",
+          "verification": "pages/p0202/verification-v3.md"
+        },
+        {
+          "page": 208,
+          "items": [
+            {
+              "id": "A09-P0208",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                208
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            }
+          ],
+          "reader": "pages/p0208/reviewed-v2.md",
+          "reader_git_blob": "fbc2a6386f0a8272165ac5c7398f2c509373b434",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 1,
+              "last_verse": 6
+            }
+          ],
+          "final_report": "pages/p0208/final-check.md",
+          "verification": "pages/p0208/verification-v2.md"
+        },
+        {
+          "page": 211,
+          "items": [
+            {
+              "id": "A09-P0211",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                211
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B11-N211-038",
+              "category": "نثر",
+              "linked_pages": [
+                211
+              ],
+              "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json"
+            }
+          ],
+          "reader": "pages/p0211/reviewed-v2.md",
+          "reader_git_blob": "234e794f2821bd3be8a3e6abce2410b4137b70a4",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 21,
+              "last_verse": 25
+            }
+          ],
+          "final_report": "pages/p0211/final-check.md",
+          "verification": "pages/p0211/verification-v2.md"
+        },
+        {
+          "page": 212,
+          "items": [
+            {
+              "id": "A09-P0212",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                212
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B11-N212-048",
+              "category": "نثر",
+              "linked_pages": [
+                212
+              ],
+              "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json"
+            }
+          ],
+          "reader": "pages/p0212/reviewed-v2.md",
+          "reader_git_blob": "5285f69ba3af7c199f048773f8592151958df926",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 26,
+              "last_verse": 33
+            }
+          ],
+          "final_report": "pages/p0212/final-check.md",
+          "verification": "pages/p0212/verification-v2.md"
+        },
+        {
+          "page": 214,
+          "items": [
+            {
+              "id": "A09-P0214",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                214
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B11-O214-068-01",
+              "category": "اختياري",
+              "linked_pages": [
+                214
+              ],
+              "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json"
+            }
+          ],
+          "reader": "pages/p0214/reviewed-v2.md",
+          "reader_git_blob": "9c91e59c7ab9cc0b6d255e599e4762eb241242bb",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 43,
+              "last_verse": 53
+            }
+          ],
+          "final_report": "pages/p0214/final-check.md",
+          "verification": "pages/p0214/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J06",
+      "pages": [
+        216,
+        218,
+        220,
+        221,
+        222,
+        223,
+        224,
+        226,
+        228,
+        230,
+        231,
+        232
+      ],
+      "ids": [
+        "B11-N216-038",
+        "A09-P0218",
+        "B11-N218-075",
+        "A09-P0220",
+        "AM-P0220-L068-B14927",
+        "A09-P0221",
+        "B12-N221-036",
+        "B12-N221-077",
+        "A09-P0222",
+        "B12-N222-072",
+        "A09-P0223",
+        "A09-P0224",
+        "B12-N224-064",
+        "AM-P0224-L036-B6837",
+        "A09-P0226",
+        "B12-N226-017",
+        "A10-P0228",
+        "A10-P0230",
+        "A10-P0231",
+        "A10-P0232"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 216,
+          "items": [
+            {
+              "id": "B11-N216-038",
+              "category": "نثر",
+              "linked_pages": [
+                216
+              ],
+              "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json"
+            }
+          ],
+          "reader": "pages/p0216/reviewed-v2.md",
+          "reader_git_blob": "08913c2a0c63269430693fb873979fbdcc57e0a7",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 62,
+              "last_verse": 70
+            }
+          ],
+          "final_report": "pages/p0216/final-check.md",
+          "verification": "pages/p0216/verification-v2.md"
+        },
+        {
+          "page": 218,
+          "items": [
+            {
+              "id": "A09-P0218",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                218
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B11-N218-075",
+              "category": "نثر",
+              "linked_pages": [
+                218
+              ],
+              "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json"
+            }
+          ],
+          "reader": "pages/p0218/reviewed-v2.md",
+          "reader_git_blob": "4f0892de170e67def806a12672b576ab473232c4",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 79,
+              "last_verse": 88
+            }
+          ],
+          "final_report": "pages/p0218/final-check.md",
+          "verification": "pages/p0218/verification-v2.md"
+        },
+        {
+          "page": 220,
+          "items": [
+            {
+              "id": "A09-P0220",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                220
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "AM-P0220-L068-B14927",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                220
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0220/reviewed-v2.md",
+          "reader_git_blob": "2f3fcf50860a1f4c73b7ae0d6dd0a9e16a01c96c",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 98,
+              "last_verse": 106
+            }
+          ],
+          "final_report": "pages/p0220/final-check.md",
+          "verification": "pages/p0220/verification-v2.md"
+        },
+        {
+          "page": 221,
+          "items": [
+            {
+              "id": "A09-P0221",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                221
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B12-N221-036",
+              "category": "نثر",
+              "linked_pages": [
+                221
+              ],
+              "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json"
+            },
+            {
+              "id": "B12-N221-077",
+              "category": "نثر",
+              "linked_pages": [
+                221
+              ],
+              "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json"
+            }
+          ],
+          "reader": "pages/p0221/reviewed-v2.md",
+          "reader_git_blob": "73d08ad3504b7e7b9f9e8afb032952d8795da6da",
+          "surahs": [
+            {
+              "number": 10,
+              "name": "يونس",
+              "first_verse": 107,
+              "last_verse": 109
+            },
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 1,
+              "last_verse": 5
+            }
+          ],
+          "final_report": "pages/p0221/final-check.md",
+          "verification": "pages/p0221/verification-v2.md"
+        },
+        {
+          "page": 222,
+          "items": [
+            {
+              "id": "A09-P0222",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                222
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B12-N222-072",
+              "category": "نثر",
+              "linked_pages": [
+                222
+              ],
+              "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json"
+            }
+          ],
+          "reader": "pages/p0222/reviewed-v2.md",
+          "reader_git_blob": "95f002110f8cc7f7928e4ab3afb22bc214357b86",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 6,
+              "last_verse": 12
+            }
+          ],
+          "final_report": "pages/p0222/final-check.md",
+          "verification": "pages/p0222/verification-v2.md"
+        },
+        {
+          "page": 223,
+          "items": [
+            {
+              "id": "A09-P0223",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                223
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            }
+          ],
+          "reader": "pages/p0223/reviewed-v2.md",
+          "reader_git_blob": "d06d0a22f9ad074ef2790bcf56d6904afe5f0ad7",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 13,
+              "last_verse": 19
+            }
+          ],
+          "final_report": "pages/p0223/final-check.md",
+          "verification": "pages/p0223/verification-v2.md"
+        },
+        {
+          "page": 224,
+          "items": [
+            {
+              "id": "A09-P0224",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                224
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B12-N224-064",
+              "category": "نثر",
+              "linked_pages": [
+                224
+              ],
+              "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json"
+            },
+            {
+              "id": "AM-P0224-L036-B6837",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                224
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0224/reviewed-v2.md",
+          "reader_git_blob": "23f312d4876228b00874864ff51ac7458b40bac8",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 20,
+              "last_verse": 28
+            }
+          ],
+          "final_report": "pages/p0224/final-check.md",
+          "verification": "pages/p0224/verification-v2.md"
+        },
+        {
+          "page": 226,
+          "items": [
+            {
+              "id": "A09-P0226",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                226
+              ],
+              "source": "style-audit/A09/mushaf-style-audit-A09-report.md"
+            },
+            {
+              "id": "B12-N226-017",
+              "category": "نثر",
+              "linked_pages": [
+                226
+              ],
+              "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json"
+            }
+          ],
+          "reader": "pages/p0226/reviewed-v2.md",
+          "reader_git_blob": "b20299f48c6c5f6f74fa2104237f78e10df38e0a",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 38,
+              "last_verse": 45
+            }
+          ],
+          "final_report": "pages/p0226/final-check.md",
+          "verification": "pages/p0226/verification-v2.md"
+        },
+        {
+          "page": 228,
+          "items": [
+            {
+              "id": "A10-P0228",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                228
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0228/reviewed-v3.md",
+          "reader_git_blob": "f88d4059a7c1243b19c2eeae07476e7c8177d7c2",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 54,
+              "last_verse": 62
+            }
+          ],
+          "final_report": "pages/p0228/final-check-v2.md",
+          "verification": "pages/p0228/verification-v4.md"
+        },
+        {
+          "page": 230,
+          "items": [
+            {
+              "id": "A10-P0230",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                230
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0230/reviewed-v3.md",
+          "reader_git_blob": "7964e3c496883d0dc43cce06583d89600e610451",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 72,
+              "last_verse": 81
+            }
+          ],
+          "final_report": "pages/p0230/final-check-v2.md",
+          "verification": "pages/p0230/verification-v3.md"
+        },
+        {
+          "page": 231,
+          "items": [
+            {
+              "id": "A10-P0231",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                231
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0231/reviewed-v2.md",
+          "reader_git_blob": "0a588b93e88f7a1f26bcce434c6cab56a1d93b73",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 82,
+              "last_verse": 88
+            }
+          ],
+          "final_report": "pages/p0231/final-check.md",
+          "verification": "pages/p0231/verification-v2.md"
+        },
+        {
+          "page": 232,
+          "items": [
+            {
+              "id": "A10-P0232",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                232
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0232/reviewed-v2.md",
+          "reader_git_blob": "23685e74ac63a608c8d5ffff73d70ff3e6d632e3",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 89,
+              "last_verse": 97
+            }
+          ],
+          "final_report": "pages/p0232/final-check.md",
+          "verification": "pages/p0232/verification-v3.md"
+        }
+      ]
+    },
+    {
+      "batch": "J07",
+      "pages": [
+        233,
+        234,
+        236,
+        237,
+        241,
+        242,
+        243,
+        245,
+        246,
+        248,
+        249,
+        251
+      ],
+      "ids": [
+        "AM-P0233-L066-B12799",
+        "A10-P0234",
+        "A10-P0236",
+        "B12-N236-065",
+        "AM-P0236-L057-B12008",
+        "AM-P0236-L083-B16742",
+        "A10-P0237",
+        "AM-P0237-L052-B10835",
+        "AM-P0237-L072-B15528",
+        "A10-P0241",
+        "A10-P0242",
+        "A10-P0243",
+        "A10-P0245",
+        "AM-P0246-L069-B14276",
+        "A10-P0248",
+        "B13-N248-060",
+        "B13-N249-014",
+        "AM-P0249-L058-B11586",
+        "AM-P0249-L062-B13214",
+        "B13-N251-025"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 233,
+          "items": [
+            {
+              "id": "AM-P0233-L066-B12799",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                233
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0233/reviewed-v2.md",
+          "reader_git_blob": "e5fcf8e4006b6b87644a62c797946feb17f29da1",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 98,
+              "last_verse": 108
+            }
+          ],
+          "final_report": "pages/p0233/final-check.md",
+          "verification": "pages/p0233/verification-v2.md"
+        },
+        {
+          "page": 234,
+          "items": [
+            {
+              "id": "A10-P0234",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                234
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0234/reviewed-v2.md",
+          "reader_git_blob": "41e6fe64294a819c1f95e9d98241c4f5ea62aba1",
+          "surahs": [
+            {
+              "number": 11,
+              "name": "هود",
+              "first_verse": 109,
+              "last_verse": 117
+            }
+          ],
+          "final_report": "pages/p0234/final-check.md",
+          "verification": "pages/p0234/verification-v2.md"
+        },
+        {
+          "page": 236,
+          "items": [
+            {
+              "id": "A10-P0236",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                236
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            },
+            {
+              "id": "B12-N236-065",
+              "category": "نثر",
+              "linked_pages": [
+                236
+              ],
+              "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json"
+            },
+            {
+              "id": "AM-P0236-L057-B12008",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                236
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            },
+            {
+              "id": "AM-P0236-L083-B16742",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                236
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0236/reviewed-v2.md",
+          "reader_git_blob": "0419d369bb3ff965ffbe33ebcb9da73da289ac87",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 5,
+              "last_verse": 14
+            }
+          ],
+          "final_report": "pages/p0236/final-check.md",
+          "verification": "pages/p0236/verification-v2.md"
+        },
+        {
+          "page": 237,
+          "items": [
+            {
+              "id": "A10-P0237",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                237
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            },
+            {
+              "id": "AM-P0237-L052-B10835",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                237
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            },
+            {
+              "id": "AM-P0237-L072-B15528",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                237
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0237/reviewed-v2.md",
+          "reader_git_blob": "afc1155683e7e3cc5668d716537470d825bbe69e",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 15,
+              "last_verse": 22
+            }
+          ],
+          "final_report": "pages/p0237/final-check.md",
+          "verification": "pages/p0237/verification-v2.md"
+        },
+        {
+          "page": 241,
+          "items": [
+            {
+              "id": "A10-P0241",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                241
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0241/reviewed-v2.md",
+          "reader_git_blob": "81f6232c5a8b39a7258cc9cfc1f13b0edd605d32",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 44,
+              "last_verse": 52
+            }
+          ],
+          "final_report": "pages/p0241/final-check.md",
+          "verification": "pages/p0241/verification-v2.md"
+        },
+        {
+          "page": 242,
+          "items": [
+            {
+              "id": "A10-P0242",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                242
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0242/style-reviewed-v2.md",
+          "reader_git_blob": "3b2400ba10e6ff70b449505fb405797663afe031",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 53,
+              "last_verse": 63
+            }
+          ],
+          "final_report": "pages/p0242/style-final-check.md",
+          "verification": "pages/p0242/style-verification-v2.md"
+        },
+        {
+          "page": 243,
+          "items": [
+            {
+              "id": "A10-P0243",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                243
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0243/reviewed-v2.md",
+          "reader_git_blob": "1776a9bd07c962385ad89ce0749d23e8a9f86380",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 64,
+              "last_verse": 69
+            }
+          ],
+          "final_report": "pages/p0243/final-check.md",
+          "verification": "pages/p0243/verification-v2.md"
+        },
+        {
+          "page": 245,
+          "items": [
+            {
+              "id": "A10-P0245",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                245
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            }
+          ],
+          "reader": "pages/p0245/reviewed-v2.md",
+          "reader_git_blob": "06865b82a860981f86b8e229e5101d6881ee2b2b",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 79,
+              "last_verse": 86
+            }
+          ],
+          "final_report": "pages/p0245/final-check.md",
+          "verification": "pages/p0245/verification-v2.md"
+        },
+        {
+          "page": 246,
+          "items": [
+            {
+              "id": "AM-P0246-L069-B14276",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                246
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0246/reviewed-v2.md",
+          "reader_git_blob": "f0148fb2e828a23795415704c3154eacf43f211a",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 87,
+              "last_verse": 95
+            }
+          ],
+          "final_report": "pages/p0246/final-check.md",
+          "verification": "pages/p0246/verification-v2.md"
+        },
+        {
+          "page": 248,
+          "items": [
+            {
+              "id": "A10-P0248",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                248
+              ],
+              "source": "style-audit/A10/mushaf-style-audit-A10-report.md"
+            },
+            {
+              "id": "B13-N248-060",
+              "category": "نثر",
+              "linked_pages": [
+                248
+              ],
+              "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json"
+            }
+          ],
+          "reader": "pages/p0248/reviewed-v2.md",
+          "reader_git_blob": "82d36a31b6a708c7c9b6275213e1e2b4f1a81add",
+          "surahs": [
+            {
+              "number": 12,
+              "name": "يوسف",
+              "first_verse": 104,
+              "last_verse": 111
+            }
+          ],
+          "final_report": "pages/p0248/final-check.md",
+          "verification": "pages/p0248/verification-v2.md"
+        },
+        {
+          "page": 249,
+          "items": [
+            {
+              "id": "B13-N249-014",
+              "category": "نثر",
+              "linked_pages": [
+                249
+              ],
+              "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json"
+            },
+            {
+              "id": "AM-P0249-L058-B11586",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                249
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            },
+            {
+              "id": "AM-P0249-L062-B13214",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                249
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0249/reviewed-v2.md",
+          "reader_git_blob": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+          "surahs": [
+            {
+              "number": 13,
+              "name": "الرعد",
+              "first_verse": 1,
+              "last_verse": 5
+            }
+          ],
+          "final_report": "pages/p0249/final-check.md",
+          "verification": "pages/p0249/verification-v2.md"
+        },
+        {
+          "page": 251,
+          "items": [
+            {
+              "id": "B13-N251-025",
+              "category": "نثر",
+              "linked_pages": [
+                251
+              ],
+              "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json"
+            }
+          ],
+          "reader": "pages/p0251/reviewed-v2.md",
+          "reader_git_blob": "9bb94bcb97d6e88be2f9491534414b246e22285a",
+          "surahs": [
+            {
+              "number": 13,
+              "name": "الرعد",
+              "first_verse": 14,
+              "last_verse": 18
+            }
+          ],
+          "final_report": "pages/p0251/final-check.md",
+          "verification": "pages/p0251/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J08",
+      "pages": [
+        256,
+        257,
+        259,
+        261,
+        262,
+        264,
+        265,
+        269,
+        271,
+        272,
+        273,
+        279
+      ],
+      "ids": [
+        "B13-N256-032",
+        "A11-P0257",
+        "A11-P0259",
+        "AM-P0259-L084-B19651",
+        "A11-P0261",
+        "B14-N262-058-01",
+        "B14-N264-049-01",
+        "A11-P0265",
+        "A11-P0269",
+        "A11-P0271",
+        "A11-P0272",
+        "B14-N272-058-01",
+        "A11-P0273",
+        "A12-P0279"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 256,
+          "items": [
+            {
+              "id": "B13-N256-032",
+              "category": "نثر",
+              "linked_pages": [
+                256
+              ],
+              "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json"
+            }
+          ],
+          "reader": "pages/p0256/reviewed-v2.md",
+          "reader_git_blob": "81153ca10cb82e48c9ddab1bad8d173275e6a589",
+          "surahs": [
+            {
+              "number": 14,
+              "name": "إبراهيم",
+              "first_verse": 6,
+              "last_verse": 10
+            }
+          ],
+          "final_report": "pages/p0256/final-check.md",
+          "verification": "pages/p0256/verification-v2.md"
+        },
+        {
+          "page": 257,
+          "items": [
+            {
+              "id": "A11-P0257",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                257
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            }
+          ],
+          "reader": "pages/p0257/reviewed-v2.md",
+          "reader_git_blob": "b279d9f8a990d3b6cdab600d89c54904ccb1683c",
+          "surahs": [
+            {
+              "number": 14,
+              "name": "إبراهيم",
+              "first_verse": 11,
+              "last_verse": 18
+            }
+          ],
+          "final_report": "pages/p0257/final-check.md",
+          "verification": "pages/p0257/verification-v2.md"
+        },
+        {
+          "page": 259,
+          "items": [
+            {
+              "id": "A11-P0259",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                259
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            },
+            {
+              "id": "AM-P0259-L084-B19651",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                259
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0259/reviewed-v2.md",
+          "reader_git_blob": "fd457f72c0ba9e1db5aac01d7eaf7fc0a7b8e621",
+          "surahs": [
+            {
+              "number": 14,
+              "name": "إبراهيم",
+              "first_verse": 25,
+              "last_verse": 33
+            }
+          ],
+          "final_report": "pages/p0259/final-check.md",
+          "verification": "pages/p0259/verification-v2.md"
+        },
+        {
+          "page": 261,
+          "items": [
+            {
+              "id": "A11-P0261",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                261
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            }
+          ],
+          "reader": "pages/p0261/reviewed-v2.md",
+          "reader_git_blob": "143696030635cf065f100b52b0b9072d117d65a4",
+          "surahs": [
+            {
+              "number": 14,
+              "name": "إبراهيم",
+              "first_verse": 43,
+              "last_verse": 52
+            }
+          ],
+          "final_report": "pages/p0261/final-check.md",
+          "verification": "pages/p0261/verification-v2.md"
+        },
+        {
+          "page": 262,
+          "items": [
+            {
+              "id": "B14-N262-058-01",
+              "category": "نثر",
+              "linked_pages": [
+                262
+              ],
+              "source": "style-audit/B14/mushaf-style-audit-B14-coverage.json"
+            }
+          ],
+          "reader": "pages/p0262/reviewed-v2.md",
+          "reader_git_blob": "edc78489211e8df56a9abb8f35ba34ffa20f0d65",
+          "surahs": [
+            {
+              "number": 15,
+              "name": "الحجر",
+              "first_verse": 1,
+              "last_verse": 15
+            }
+          ],
+          "final_report": "pages/p0262/final-check.md",
+          "verification": "pages/p0262/verification-v2.md"
+        },
+        {
+          "page": 264,
+          "items": [
+            {
+              "id": "B14-N264-049-01",
+              "category": "نثر",
+              "linked_pages": [
+                264
+              ],
+              "source": "style-audit/B14/mushaf-style-audit-B14-coverage.json"
+            }
+          ],
+          "reader": "pages/p0264/reviewed-v2.md",
+          "reader_git_blob": "63801e0bb5aa31c976367c021b109081c460bf35",
+          "surahs": [
+            {
+              "number": 15,
+              "name": "الحجر",
+              "first_verse": 32,
+              "last_verse": 51
+            }
+          ],
+          "final_report": "pages/p0264/final-check.md",
+          "verification": "pages/p0264/verification-v2.md"
+        },
+        {
+          "page": 265,
+          "items": [
+            {
+              "id": "A11-P0265",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                265
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            }
+          ],
+          "reader": "pages/p0265/reviewed-v2.md",
+          "reader_git_blob": "5f6b4371de98015871c55dd2f4aa14a03fcad3d9",
+          "surahs": [
+            {
+              "number": 15,
+              "name": "الحجر",
+              "first_verse": 52,
+              "last_verse": 70
+            }
+          ],
+          "final_report": "pages/p0265/final-check.md",
+          "verification": "pages/p0265/verification-v2.md"
+        },
+        {
+          "page": 269,
+          "items": [
+            {
+              "id": "A11-P0269",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                269
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            }
+          ],
+          "reader": "pages/p0269/reviewed-v2.md",
+          "reader_git_blob": "99f61121fe33a2e8edf24bc5b610c93ef7f021ab",
+          "surahs": [
+            {
+              "number": 16,
+              "name": "النحل",
+              "first_verse": 15,
+              "last_verse": 26
+            }
+          ],
+          "final_report": "pages/p0269/final-check.md",
+          "verification": "pages/p0269/verification-v2.md"
+        },
+        {
+          "page": 271,
+          "items": [
+            {
+              "id": "A11-P0271",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                271
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            }
+          ],
+          "reader": "pages/p0271/reviewed-v2.md",
+          "reader_git_blob": "6be98b431ad81257b98da62e90a9c54e13f764d1",
+          "surahs": [
+            {
+              "number": 16,
+              "name": "النحل",
+              "first_verse": 35,
+              "last_verse": 42
+            }
+          ],
+          "final_report": "pages/p0271/final-check.md",
+          "verification": "pages/p0271/verification-v2.md"
+        },
+        {
+          "page": 272,
+          "items": [
+            {
+              "id": "A11-P0272",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                272
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            },
+            {
+              "id": "B14-N272-058-01",
+              "category": "نثر",
+              "linked_pages": [
+                272
+              ],
+              "source": "style-audit/B14/mushaf-style-audit-B14-coverage.json"
+            }
+          ],
+          "reader": "pages/p0272/reviewed-v2.md",
+          "reader_git_blob": "54f99589752ccc6827b2bd9d0888b9113f3d9b12",
+          "surahs": [
+            {
+              "number": 16,
+              "name": "النحل",
+              "first_verse": 43,
+              "last_verse": 54
+            }
+          ],
+          "final_report": "pages/p0272/final-check.md",
+          "verification": "pages/p0272/verification-v2.md"
+        },
+        {
+          "page": 273,
+          "items": [
+            {
+              "id": "A11-P0273",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                273
+              ],
+              "source": "style-audit/A11/mushaf-style-audit-A11-report.md"
+            }
+          ],
+          "reader": "pages/p0273/reviewed-v2.md",
+          "reader_git_blob": "60fe776c4e60d83e7a9dab364e667a234a698011",
+          "surahs": [
+            {
+              "number": 16,
+              "name": "النحل",
+              "first_verse": 55,
+              "last_verse": 64
+            }
+          ],
+          "final_report": "pages/p0273/final-check.md",
+          "verification": "pages/p0273/verification-v2.md"
+        },
+        {
+          "page": 279,
+          "items": [
+            {
+              "id": "A12-P0279",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                279
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0279/reviewed-v2.md",
+          "reader_git_blob": "7182a3c364a0bb43e96de167bca272b5f520d379",
+          "surahs": [
+            {
+              "number": 16,
+              "name": "النحل",
+              "first_verse": 103,
+              "last_verse": 110
+            }
+          ],
+          "final_report": "pages/p0279/final-check.md",
+          "verification": "pages/p0279/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J09",
+      "pages": [
+        281,
+        283,
+        285,
+        289,
+        291,
+        293,
+        294,
+        295,
+        298,
+        299,
+        301,
+        302
+      ],
+      "ids": [
+        "A12-P0281",
+        "A12-P0283",
+        "A12-P0285",
+        "B15-N285-060-01",
+        "A12-P0289",
+        "A12-P0291",
+        "A12-P0293",
+        "B15-N293-031-01",
+        "B15-N293-063-01",
+        "A12-P0294",
+        "A12-P0295",
+        "B15-N298-032-01",
+        "A12-P0299",
+        "B16-N299-060-01",
+        "AM-P0301-L072-B14120",
+        "B16-N302-045-01"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 281,
+          "items": [
+            {
+              "id": "A12-P0281",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                281
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0281/reviewed-v2.md",
+          "reader_git_blob": "85b974d4139309a4952e0bb6c812783b687246e8",
+          "surahs": [
+            {
+              "number": 16,
+              "name": "النحل",
+              "first_verse": 119,
+              "last_verse": 128
+            }
+          ],
+          "final_report": "pages/p0281/final-check.md",
+          "verification": "pages/p0281/verification-v2.md"
+        },
+        {
+          "page": 283,
+          "items": [
+            {
+              "id": "A12-P0283",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                283
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0283/reviewed-v2.md",
+          "reader_git_blob": "cfb3e919e0a1c4547c2a3684e06e8e37080c4425",
+          "surahs": [
+            {
+              "number": 17,
+              "name": "الإسراء",
+              "first_verse": 8,
+              "last_verse": 17
+            }
+          ],
+          "final_report": "pages/p0283/final-check.md",
+          "verification": "pages/p0283/verification-v2.md"
+        },
+        {
+          "page": 285,
+          "items": [
+            {
+              "id": "A12-P0285",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                285
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            },
+            {
+              "id": "B15-N285-060-01",
+              "category": "نثر",
+              "linked_pages": [
+                285
+              ],
+              "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json"
+            }
+          ],
+          "reader": "pages/p0285/reviewed-v2.md",
+          "reader_git_blob": "4cdda41cdae4cd7948b435c1c9e3fd964dccad3c",
+          "surahs": [
+            {
+              "number": 17,
+              "name": "الإسراء",
+              "first_verse": 28,
+              "last_verse": 38
+            }
+          ],
+          "final_report": "pages/p0285/final-check.md",
+          "verification": "pages/p0285/verification-v2.md"
+        },
+        {
+          "page": 289,
+          "items": [
+            {
+              "id": "A12-P0289",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                289
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0289/reviewed-v2.md",
+          "reader_git_blob": "e594302251fb031f363850dba07b8887d6295e3a",
+          "surahs": [
+            {
+              "number": 17,
+              "name": "الإسراء",
+              "first_verse": 67,
+              "last_verse": 75
+            }
+          ],
+          "final_report": "pages/p0289/final-check.md",
+          "verification": "pages/p0289/verification-v2.md"
+        },
+        {
+          "page": 291,
+          "items": [
+            {
+              "id": "A12-P0291",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                291
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0291/reviewed-v2.md",
+          "reader_git_blob": "1176d306567b6cecab12ecf25f8307638c96bcfd",
+          "surahs": [
+            {
+              "number": 17,
+              "name": "الإسراء",
+              "first_verse": 87,
+              "last_verse": 96
+            }
+          ],
+          "final_report": "pages/p0291/final-check.md",
+          "verification": "pages/p0291/verification-v2.md"
+        },
+        {
+          "page": 293,
+          "items": [
+            {
+              "id": "A12-P0293",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                293
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            },
+            {
+              "id": "B15-N293-031-01",
+              "category": "نثر",
+              "linked_pages": [
+                293
+              ],
+              "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json"
+            },
+            {
+              "id": "B15-N293-063-01",
+              "category": "نثر",
+              "linked_pages": [
+                293
+              ],
+              "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json"
+            }
+          ],
+          "reader": "pages/p0293/reviewed-v2.md",
+          "reader_git_blob": "6bddcc58b0d2edc0ca433eb6faeb865fa81ee3b7",
+          "surahs": [
+            {
+              "number": 17,
+              "name": "الإسراء",
+              "first_verse": 105,
+              "last_verse": 111
+            },
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 1,
+              "last_verse": 4
+            }
+          ],
+          "final_report": "pages/p0293/final-check.md",
+          "verification": "pages/p0293/verification-v2.md"
+        },
+        {
+          "page": 294,
+          "items": [
+            {
+              "id": "A12-P0294",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                294
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0294/reviewed-v2.md",
+          "reader_git_blob": "5a214bceff677faf0984b1271ee9b2fc36b9b88f",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 5,
+              "last_verse": 15
+            }
+          ],
+          "final_report": "pages/p0294/final-check.md",
+          "verification": "pages/p0294/verification-v2.md"
+        },
+        {
+          "page": 295,
+          "items": [
+            {
+              "id": "A12-P0295",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                295
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            }
+          ],
+          "reader": "pages/p0295/reviewed-v2.md",
+          "reader_git_blob": "d5b04c399c4de403752c7a4223e187822b95e8cc",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 16,
+              "last_verse": 20
+            }
+          ],
+          "final_report": "pages/p0295/final-check.md",
+          "verification": "pages/p0295/verification-v2.md"
+        },
+        {
+          "page": 298,
+          "items": [
+            {
+              "id": "B15-N298-032-01",
+              "category": "نثر",
+              "linked_pages": [
+                298
+              ],
+              "source": "style-audit/B15/mushaf-style-audit-B15-coverage.json"
+            }
+          ],
+          "reader": "pages/p0298/reviewed-v2.md",
+          "reader_git_blob": "8b1e2f7910a661887b52c405d8ec735c539ab964",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 35,
+              "last_verse": 45
+            }
+          ],
+          "final_report": "pages/p0298/final-check.md",
+          "verification": "pages/p0298/verification-v2.md"
+        },
+        {
+          "page": 299,
+          "items": [
+            {
+              "id": "A12-P0299",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                299
+              ],
+              "source": "style-audit/A12/mushaf-style-audit-A12-report.md"
+            },
+            {
+              "id": "B16-N299-060-01",
+              "category": "نثر",
+              "linked_pages": [
+                299
+              ],
+              "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json"
+            }
+          ],
+          "reader": "pages/p0299/reviewed-v2.md",
+          "reader_git_blob": "a3c348dfb4a1b0e530bec05d2de1c05637a92d06",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 46,
+              "last_verse": 53
+            }
+          ],
+          "final_report": "pages/p0299/final-check.md",
+          "verification": "pages/p0299/verification-v2.md"
+        },
+        {
+          "page": 301,
+          "items": [
+            {
+              "id": "AM-P0301-L072-B14120",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                301
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0301/reviewed-v2.md",
+          "reader_git_blob": "ff33ae127016be34f7035457f8738c25c1ac93a9",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 62,
+              "last_verse": 74
+            }
+          ],
+          "final_report": "pages/p0301/final-check.md",
+          "verification": "pages/p0301/verification-v2.md"
+        },
+        {
+          "page": 302,
+          "items": [
+            {
+              "id": "B16-N302-045-01",
+              "category": "نثر",
+              "linked_pages": [
+                302
+              ],
+              "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json"
+            }
+          ],
+          "reader": "pages/p0302/reviewed-v2.md",
+          "reader_git_blob": "6d024052bd515804abdaf0d3dfe0c11d310e18a3",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 75,
+              "last_verse": 83
+            }
+          ],
+          "final_report": "pages/p0302/final-check.md",
+          "verification": "pages/p0302/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J10",
+      "pages": [
+        303,
+        304,
+        305,
+        307,
+        308,
+        309,
+        312,
+        313,
+        314,
+        315,
+        317,
+        319
+      ],
+      "ids": [
+        "A13-P0303",
+        "B16-N303-037-01",
+        "A13-P0304",
+        "A13-P0305",
+        "B16-N305-057-01",
+        "AM-P0307-L077-B13574",
+        "A13-P0308",
+        "A13-P0309",
+        "A13-P0312",
+        "A13-P0313",
+        "A13-P0314",
+        "A13-P0315",
+        "B16-O315-060-01",
+        "AM-P0315-L064-B11190",
+        "AM-P0317-L074-B14271",
+        "A13-P0319"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 303,
+          "items": [
+            {
+              "id": "A13-P0303",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                303
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            },
+            {
+              "id": "B16-N303-037-01",
+              "category": "نثر",
+              "linked_pages": [
+                303
+              ],
+              "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json"
+            }
+          ],
+          "reader": "pages/p0303/reviewed-v2.md",
+          "reader_git_blob": "8f4ae319117772d360550516d53df021ab226f2d",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 84,
+              "last_verse": 97
+            }
+          ],
+          "final_report": "pages/p0303/final-check.md",
+          "verification": "pages/p0303/verification-v2.md"
+        },
+        {
+          "page": 304,
+          "items": [
+            {
+              "id": "A13-P0304",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                304
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0304/reviewed-v2.md",
+          "reader_git_blob": "d83eb1bd2d67070f9b7793776c761f7a397d666c",
+          "surahs": [
+            {
+              "number": 18,
+              "name": "الكهف",
+              "first_verse": 98,
+              "last_verse": 110
+            }
+          ],
+          "final_report": "pages/p0304/final-check.md",
+          "verification": "pages/p0304/verification-v2.md"
+        },
+        {
+          "page": 305,
+          "items": [
+            {
+              "id": "A13-P0305",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                305
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            },
+            {
+              "id": "B16-N305-057-01",
+              "category": "نثر",
+              "linked_pages": [
+                305
+              ],
+              "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json"
+            }
+          ],
+          "reader": "pages/p0305/reviewed-v2.md",
+          "reader_git_blob": "c927aa70d78cb2ee93138d66b48ef3528fdf66cd",
+          "surahs": [
+            {
+              "number": 19,
+              "name": "مريم",
+              "first_verse": 1,
+              "last_verse": 11
+            }
+          ],
+          "final_report": "pages/p0305/final-check.md",
+          "verification": "pages/p0305/verification-v2.md"
+        },
+        {
+          "page": 307,
+          "items": [
+            {
+              "id": "AM-P0307-L077-B13574",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                307
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0307/reviewed-v2.md",
+          "reader_git_blob": "bb1ff42779e2abbb9359add39880d09843a9c859",
+          "surahs": [
+            {
+              "number": 19,
+              "name": "مريم",
+              "first_verse": 26,
+              "last_verse": 38
+            }
+          ],
+          "final_report": "pages/p0307/final-check.md",
+          "verification": "pages/p0307/verification-v2.md"
+        },
+        {
+          "page": 308,
+          "items": [
+            {
+              "id": "A13-P0308",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                308
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0308/reviewed-v2.md",
+          "reader_git_blob": "7ac2ed8e877adbf97b9c29d2b3b9fd803be977da",
+          "surahs": [
+            {
+              "number": 19,
+              "name": "مريم",
+              "first_verse": 39,
+              "last_verse": 51
+            }
+          ],
+          "final_report": "pages/p0308/final-check.md",
+          "verification": "pages/p0308/verification-v2.md"
+        },
+        {
+          "page": 309,
+          "items": [
+            {
+              "id": "A13-P0309",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                309
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0309/reviewed-v2.md",
+          "reader_git_blob": "3d7fe0da592d26c0590831241b93d2dbb95b5ab6",
+          "surahs": [
+            {
+              "number": 19,
+              "name": "مريم",
+              "first_verse": 52,
+              "last_verse": 64
+            }
+          ],
+          "final_report": "pages/p0309/final-check.md",
+          "verification": "pages/p0309/verification-v2.md"
+        },
+        {
+          "page": 312,
+          "items": [
+            {
+              "id": "A13-P0312",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                312
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0312/reviewed-v2.md",
+          "reader_git_blob": "11294804f953ae80faf66d4ef934a3faf6fcce48",
+          "surahs": [
+            {
+              "number": 19,
+              "name": "مريم",
+              "first_verse": 96,
+              "last_verse": 98
+            },
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 1,
+              "last_verse": 12
+            }
+          ],
+          "final_report": "pages/p0312/final-check.md",
+          "verification": "pages/p0312/verification-v2.md"
+        },
+        {
+          "page": 313,
+          "items": [
+            {
+              "id": "A13-P0313",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                313
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0313/reviewed-v2.md",
+          "reader_git_blob": "f61b3c25adf48645e44d518472b7470098519f67",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 13,
+              "last_verse": 37
+            }
+          ],
+          "final_report": "pages/p0313/final-check.md",
+          "verification": "pages/p0313/verification-v2.md"
+        },
+        {
+          "page": 314,
+          "items": [
+            {
+              "id": "A13-P0314",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                314
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0314/reviewed-v2.md",
+          "reader_git_blob": "e8f4dfc155fadee6c2de2eb5ffae900812140aeb",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 38,
+              "last_verse": 51
+            }
+          ],
+          "final_report": "pages/p0314/final-check.md",
+          "verification": "pages/p0314/verification-v2.md"
+        },
+        {
+          "page": 315,
+          "items": [
+            {
+              "id": "A13-P0315",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                315
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            },
+            {
+              "id": "B16-O315-060-01",
+              "category": "اختياري",
+              "linked_pages": [
+                315
+              ],
+              "source": "style-audit/B16/mushaf-style-audit-B16-coverage.json"
+            },
+            {
+              "id": "AM-P0315-L064-B11190",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                315
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0315/reviewed-v2.md",
+          "reader_git_blob": "a863f9d0891c4ab51666be45e320fc9b0640137f",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 52,
+              "last_verse": 64
+            }
+          ],
+          "final_report": "pages/p0315/final-check.md",
+          "verification": "pages/p0315/verification-v2.md"
+        },
+        {
+          "page": 317,
+          "items": [
+            {
+              "id": "AM-P0317-L074-B14271",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                317
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0317/reviewed-v2.md",
+          "reader_git_blob": "53b04c916dff28e59830432285914d416a341633",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 77,
+              "last_verse": 87
+            }
+          ],
+          "final_report": "pages/p0317/final-check.md",
+          "verification": "pages/p0317/verification-v2.md"
+        },
+        {
+          "page": 319,
+          "items": [
+            {
+              "id": "A13-P0319",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                319
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0319/reviewed-v2.md",
+          "reader_git_blob": "b9d9a14cf800bd924b7003297aa2969855f94163",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 99,
+              "last_verse": 113
+            }
+          ],
+          "final_report": "pages/p0319/final-check.md",
+          "verification": "pages/p0319/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J11",
+      "pages": [
+        320,
+        321,
+        329,
+        331,
+        341,
+        347,
+        353,
+        357,
+        363,
+        367,
+        368,
+        369
+      ],
+      "ids": [
+        "B17-N320-018-01",
+        "A13-P0321",
+        "A14-P0329",
+        "B17-N329-050-01",
+        "A14-P0331",
+        "A14-P0341",
+        "B18-N347-058-01",
+        "A15-P0353",
+        "B18-N353-060-01",
+        "A15-P0357",
+        "A15-P0363",
+        "B19-N367-038-01",
+        "A15-P0368",
+        "A15-P0369"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 320,
+          "items": [
+            {
+              "id": "B17-N320-018-01",
+              "category": "نثر",
+              "linked_pages": [
+                320
+              ],
+              "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json"
+            }
+          ],
+          "reader": "pages/p0320/reviewed-v2.md",
+          "reader_git_blob": "569de807c47743c85a0ab6239a8d12d99817f209",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 114,
+              "last_verse": 125
+            }
+          ],
+          "final_report": "pages/p0320/final-check.md",
+          "verification": "pages/p0320/verification-v2.md"
+        },
+        {
+          "page": 321,
+          "items": [
+            {
+              "id": "A13-P0321",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                321
+              ],
+              "source": "style-audit/A13/mushaf-style-audit-A13-report.md"
+            }
+          ],
+          "reader": "pages/p0321/reviewed-v2.md",
+          "reader_git_blob": "c6b4504ca7906142f304194a580f3b4aff90e093",
+          "surahs": [
+            {
+              "number": 20,
+              "name": "طه",
+              "first_verse": 126,
+              "last_verse": 135
+            }
+          ],
+          "final_report": "pages/p0321/final-check.md",
+          "verification": "pages/p0321/verification-v2.md"
+        },
+        {
+          "page": 329,
+          "items": [
+            {
+              "id": "A14-P0329",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                329
+              ],
+              "source": "style-audit/A14/mushaf-style-audit-A14-report.md"
+            },
+            {
+              "id": "B17-N329-050-01",
+              "category": "نثر",
+              "linked_pages": [
+                329
+              ],
+              "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json"
+            }
+          ],
+          "reader": "pages/p0329/reviewed-v2.md",
+          "reader_git_blob": "8335756391df066697249566500420d5236a6242",
+          "surahs": [
+            {
+              "number": 21,
+              "name": "الأنبياء",
+              "first_verse": 82,
+              "last_verse": 90
+            }
+          ],
+          "final_report": "pages/p0329/final-check.md",
+          "verification": "pages/p0329/verification-v2.md"
+        },
+        {
+          "page": 331,
+          "items": [
+            {
+              "id": "A14-P0331",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                331
+              ],
+              "source": "style-audit/A14/mushaf-style-audit-A14-report.md"
+            }
+          ],
+          "reader": "pages/p0331/reviewed-v2.md",
+          "reader_git_blob": "149706c51289db7c268c3bdd87f057248d3deec0",
+          "surahs": [
+            {
+              "number": 21,
+              "name": "الأنبياء",
+              "first_verse": 102,
+              "last_verse": 112
+            }
+          ],
+          "final_report": "pages/p0331/final-check.md",
+          "verification": "pages/p0331/verification-v2.md"
+        },
+        {
+          "page": 341,
+          "items": [
+            {
+              "id": "A14-P0341",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                341
+              ],
+              "source": "style-audit/A14/mushaf-style-audit-A14-report.md"
+            }
+          ],
+          "reader": "pages/p0341/reviewed-v2.md",
+          "reader_git_blob": "d4ae055e6d7d21a664a0f8366e9b250e96a9a04c",
+          "surahs": [
+            {
+              "number": 22,
+              "name": "الحج",
+              "first_verse": 73,
+              "last_verse": 78
+            }
+          ],
+          "final_report": "pages/p0341/final-check.md",
+          "verification": "pages/p0341/verification-v2.md"
+        },
+        {
+          "page": 347,
+          "items": [
+            {
+              "id": "B18-N347-058-01",
+              "category": "نثر",
+              "linked_pages": [
+                347
+              ],
+              "source": "style-audit/B18/mushaf-style-audit-B18-coverage.json"
+            }
+          ],
+          "reader": "pages/p0347/reviewed-v2.md",
+          "reader_git_blob": "13b020c3dc81d2fb093feb2f43ad429dcca0ddc9",
+          "surahs": [
+            {
+              "number": 23,
+              "name": "المؤمنون",
+              "first_verse": 75,
+              "last_verse": 89
+            }
+          ],
+          "final_report": "pages/p0347/final-check.md",
+          "verification": "pages/p0347/verification-v2.md"
+        },
+        {
+          "page": 353,
+          "items": [
+            {
+              "id": "A15-P0353",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                353
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            },
+            {
+              "id": "B18-N353-060-01",
+              "category": "نثر",
+              "linked_pages": [
+                353
+              ],
+              "source": "style-audit/B18/mushaf-style-audit-B18-coverage.json"
+            }
+          ],
+          "reader": "pages/p0353/reviewed-v2.md",
+          "reader_git_blob": "6bed0e71d0292fc80bb70b85b0741988d618e69e",
+          "surahs": [
+            {
+              "number": 24,
+              "name": "النور",
+              "first_verse": 28,
+              "last_verse": 31
+            }
+          ],
+          "final_report": "pages/p0353/final-check.md",
+          "verification": "pages/p0353/verification-v2.md"
+        },
+        {
+          "page": 357,
+          "items": [
+            {
+              "id": "A15-P0357",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                357
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            }
+          ],
+          "reader": "pages/p0357/reviewed-v2.md",
+          "reader_git_blob": "6e2715d2503a1a3348a1ce36f466522c408c31b9",
+          "surahs": [
+            {
+              "number": 24,
+              "name": "النور",
+              "first_verse": 54,
+              "last_verse": 58
+            }
+          ],
+          "final_report": "pages/p0357/final-check.md",
+          "verification": "pages/p0357/verification-v2.md"
+        },
+        {
+          "page": 363,
+          "items": [
+            {
+              "id": "A15-P0363",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                363
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            }
+          ],
+          "reader": "pages/p0363/reviewed-v2.md",
+          "reader_git_blob": "532e486261352e78d4b29f86f84319e3cfae5aff",
+          "surahs": [
+            {
+              "number": 25,
+              "name": "الفرقان",
+              "first_verse": 33,
+              "last_verse": 43
+            }
+          ],
+          "final_report": "pages/p0363/final-check.md",
+          "verification": "pages/p0363/verification-v2.md"
+        },
+        {
+          "page": 367,
+          "items": [
+            {
+              "id": "B19-N367-038-01",
+              "category": "نثر",
+              "linked_pages": [
+                367
+              ],
+              "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json"
+            }
+          ],
+          "reader": "pages/p0367/reviewed-v2.md",
+          "reader_git_blob": "b43dcfe45bc3e2b8f63439e17be1843dd80e8f33",
+          "surahs": [
+            {
+              "number": 26,
+              "name": "الشعراء",
+              "first_verse": 1,
+              "last_verse": 19
+            }
+          ],
+          "final_report": "pages/p0367/final-check.md",
+          "verification": "pages/p0367/verification-v2.md"
+        },
+        {
+          "page": 368,
+          "items": [
+            {
+              "id": "A15-P0368",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                368
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            }
+          ],
+          "reader": "pages/p0368/reviewed-v2.md",
+          "reader_git_blob": "cafe2e9ba97b3c4be73ca8da2a4fbe2355998672",
+          "surahs": [
+            {
+              "number": 26,
+              "name": "الشعراء",
+              "first_verse": 20,
+              "last_verse": 39
+            }
+          ],
+          "final_report": "pages/p0368/final-check.md",
+          "verification": "pages/p0368/verification-v2.md"
+        },
+        {
+          "page": 369,
+          "items": [
+            {
+              "id": "A15-P0369",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                369
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            }
+          ],
+          "reader": "pages/p0369/reviewed-v2.md",
+          "reader_git_blob": "489900c47ac19737ac6ef7fab3df539e9bf22b2a",
+          "surahs": [
+            {
+              "number": 26,
+              "name": "الشعراء",
+              "first_verse": 40,
+              "last_verse": 60
+            }
+          ],
+          "final_report": "pages/p0369/final-check.md",
+          "verification": "pages/p0369/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J12",
+      "pages": [
+        372,
+        374,
+        377,
+        379,
+        383,
+        395,
+        399,
+        400,
+        403,
+        406,
+        407,
+        416
+      ],
+      "ids": [
+        "A15-P0372",
+        "A15-P0374",
+        "B19-N377-012-01",
+        "A16-P0379",
+        "B20-N383-025-01",
+        "AM-P0395-L056-B12217",
+        "A16-P0399",
+        "A16-P0400",
+        "A17-P0403",
+        "A17-P0406",
+        "B21-N406-043-01",
+        "A17-P0407",
+        "B21-N416-060-01"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 372,
+          "items": [
+            {
+              "id": "A15-P0372",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                372
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            }
+          ],
+          "reader": "pages/p0372/reviewed-v2.md",
+          "reader_git_blob": "c86ec0738fd1c784a95b5566c92659714d813200",
+          "surahs": [
+            {
+              "number": 26,
+              "name": "الشعراء",
+              "first_verse": 112,
+              "last_verse": 136
+            }
+          ],
+          "final_report": "pages/p0372/final-check.md",
+          "verification": "pages/p0372/verification-v2.md"
+        },
+        {
+          "page": 374,
+          "items": [
+            {
+              "id": "A15-P0374",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                374
+              ],
+              "source": "style-audit/A15/mushaf-style-audit-A15-report.md"
+            }
+          ],
+          "reader": "pages/p0374/reviewed-v2.md",
+          "reader_git_blob": "31bf3af36446ea92fc59a017a0a7b4ebe42fdfe6",
+          "surahs": [
+            {
+              "number": 26,
+              "name": "الشعراء",
+              "first_verse": 160,
+              "last_verse": 183
+            }
+          ],
+          "final_report": "pages/p0374/final-check.md",
+          "verification": "pages/p0374/verification-v2.md"
+        },
+        {
+          "page": 377,
+          "items": [
+            {
+              "id": "B19-N377-012-01",
+              "category": "نثر",
+              "linked_pages": [
+                377
+              ],
+              "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json"
+            }
+          ],
+          "reader": "pages/p0377/reviewed-v2.md",
+          "reader_git_blob": "0a4427c7d31e3b16519e9286f6986a11e529a230",
+          "surahs": [
+            {
+              "number": 27,
+              "name": "النمل",
+              "first_verse": 1,
+              "last_verse": 13
+            }
+          ],
+          "final_report": "pages/p0377/final-check.md",
+          "verification": "pages/p0377/verification-v2.md"
+        },
+        {
+          "page": 379,
+          "items": [
+            {
+              "id": "A16-P0379",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                379
+              ],
+              "source": "style-audit/A16/mushaf-style-audit-A16-report.md"
+            }
+          ],
+          "reader": "pages/p0379/reviewed-v2.md",
+          "reader_git_blob": "fa55adfde8d307bdfc34c6fc76620aaf7781977d",
+          "surahs": [
+            {
+              "number": 27,
+              "name": "النمل",
+              "first_verse": 23,
+              "last_verse": 35
+            }
+          ],
+          "final_report": "pages/p0379/final-check.md",
+          "verification": "pages/p0379/verification-v2.md"
+        },
+        {
+          "page": 383,
+          "items": [
+            {
+              "id": "B20-N383-025-01",
+              "category": "نثر",
+              "linked_pages": [
+                383
+              ],
+              "source": "style-audit/B20/mushaf-style-audit-B20-coverage.json"
+            }
+          ],
+          "reader": "pages/p0383/reviewed-v2.md",
+          "reader_git_blob": "f33880207c2b63be1c9167e592f4722911e3c5cf",
+          "surahs": [
+            {
+              "number": 27,
+              "name": "النمل",
+              "first_verse": 64,
+              "last_verse": 76
+            }
+          ],
+          "final_report": "pages/p0383/final-check.md",
+          "verification": "pages/p0383/verification-v2.md"
+        },
+        {
+          "page": 395,
+          "items": [
+            {
+              "id": "AM-P0395-L056-B12217",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                395
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0395/reviewed-v2.md",
+          "reader_git_blob": "48a28f0348c1ca3cc245bfdf70ea12b1df7caa61",
+          "surahs": [
+            {
+              "number": 28,
+              "name": "القصص",
+              "first_verse": 78,
+              "last_verse": 84
+            }
+          ],
+          "final_report": "pages/p0395/final-check.md",
+          "verification": "pages/p0395/verification-v2.md"
+        },
+        {
+          "page": 399,
+          "items": [
+            {
+              "id": "A16-P0399",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                399
+              ],
+              "source": "style-audit/A16/mushaf-style-audit-A16-report.md"
+            }
+          ],
+          "reader": "pages/p0399/reviewed-v2.md",
+          "reader_git_blob": "71314adf1dbe87d2291afee0b49eba287da0e6bd",
+          "surahs": [
+            {
+              "number": 29,
+              "name": "العنكبوت",
+              "first_verse": 24,
+              "last_verse": 30
+            }
+          ],
+          "final_report": "pages/p0399/final-check.md",
+          "verification": "pages/p0399/verification-v2.md"
+        },
+        {
+          "page": 400,
+          "items": [
+            {
+              "id": "A16-P0400",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                400
+              ],
+              "source": "style-audit/A16/mushaf-style-audit-A16-report.md"
+            }
+          ],
+          "reader": "pages/p0400/reviewed-v2.md",
+          "reader_git_blob": "39931be456120d3dbcc6ddd13ef0ef04761f789d",
+          "surahs": [
+            {
+              "number": 29,
+              "name": "العنكبوت",
+              "first_verse": 31,
+              "last_verse": 38
+            }
+          ],
+          "final_report": "pages/p0400/final-check.md",
+          "verification": "pages/p0400/verification-v2.md"
+        },
+        {
+          "page": 403,
+          "items": [
+            {
+              "id": "A17-P0403",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                403
+              ],
+              "source": "style-audit/A17/mushaf-style-audit-A17-report.md"
+            }
+          ],
+          "reader": "pages/p0403/reviewed-v2.md",
+          "reader_git_blob": "84378561dd9f61149f9ea17d493c766fe1d4de63",
+          "surahs": [
+            {
+              "number": 29,
+              "name": "العنكبوت",
+              "first_verse": 53,
+              "last_verse": 63
+            }
+          ],
+          "final_report": "pages/p0403/final-check.md",
+          "verification": "pages/p0403/verification-v2.md"
+        },
+        {
+          "page": 406,
+          "items": [
+            {
+              "id": "A17-P0406",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                406
+              ],
+              "source": "style-audit/A17/mushaf-style-audit-A17-report.md"
+            },
+            {
+              "id": "B21-N406-043-01",
+              "category": "نثر",
+              "linked_pages": [
+                406
+              ],
+              "source": "style-audit/B21/mushaf-style-audit-B21-coverage.json"
+            }
+          ],
+          "reader": "pages/p0406/reviewed-v2.md",
+          "reader_git_blob": "16a213067c586dfc902accc9ea1ad4bd7c321135",
+          "surahs": [
+            {
+              "number": 30,
+              "name": "الروم",
+              "first_verse": 16,
+              "last_verse": 24
+            }
+          ],
+          "final_report": "pages/p0406/final-check.md",
+          "verification": "pages/p0406/verification-v2.md"
+        },
+        {
+          "page": 407,
+          "items": [
+            {
+              "id": "A17-P0407",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                407
+              ],
+              "source": "style-audit/A17/mushaf-style-audit-A17-report.md"
+            }
+          ],
+          "reader": "pages/p0407/reviewed-v2.md",
+          "reader_git_blob": "08269a8ea2ca6a0ddf9708207763db0115af91cc",
+          "surahs": [
+            {
+              "number": 30,
+              "name": "الروم",
+              "first_verse": 25,
+              "last_verse": 32
+            }
+          ],
+          "final_report": "pages/p0407/final-check.md",
+          "verification": "pages/p0407/verification-v2.md"
+        },
+        {
+          "page": 416,
+          "items": [
+            {
+              "id": "B21-N416-060-01",
+              "category": "نثر",
+              "linked_pages": [
+                416
+              ],
+              "source": "style-audit/B21/mushaf-style-audit-B21-coverage.json"
+            }
+          ],
+          "reader": "pages/p0416/reviewed-v2.md",
+          "reader_git_blob": "cab11ea517a4db7f2622e6485289f0d04d13ef92",
+          "surahs": [
+            {
+              "number": 32,
+              "name": "السجدة",
+              "first_verse": 12,
+              "last_verse": 20
+            }
+          ],
+          "final_report": "pages/p0416/final-check.md",
+          "verification": "pages/p0416/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J13",
+      "pages": [
+        420,
+        428,
+        433,
+        435,
+        442,
+        443,
+        444,
+        445,
+        447,
+        448,
+        449,
+        450
+      ],
+      "ids": [
+        "AM-P0420-L059-B12428",
+        "A18-P0428",
+        "A18-P0433",
+        "B22-N435-054-01",
+        "A18-P0442",
+        "A18-P0443",
+        "A18-P0444",
+        "A18-P0445",
+        "A18-P0447",
+        "A18-P0448",
+        "A18-P0449",
+        "A18-P0450"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 420,
+          "items": [
+            {
+              "id": "AM-P0420-L059-B12428",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                420
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0420/reviewed-v2.md",
+          "reader_git_blob": "04ffc4e55bec28564dc26bded0884c8daa17d8fa",
+          "surahs": [
+            {
+              "number": 33,
+              "name": "الأحزاب",
+              "first_verse": 16,
+              "last_verse": 22
+            }
+          ],
+          "final_report": "pages/p0420/final-check.md",
+          "verification": "pages/p0420/verification-v2.md"
+        },
+        {
+          "page": 428,
+          "items": [
+            {
+              "id": "A18-P0428",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                428
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0428/reviewed-v2.md",
+          "reader_git_blob": "0068b65f59316088ad8c05d65008bbf07dab3413",
+          "surahs": [
+            {
+              "number": 34,
+              "name": "سبأ",
+              "first_verse": 1,
+              "last_verse": 7
+            }
+          ],
+          "final_report": "pages/p0428/final-check.md",
+          "verification": "pages/p0428/verification-v2.md"
+        },
+        {
+          "page": 433,
+          "items": [
+            {
+              "id": "A18-P0433",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                433
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0433/reviewed-v2.md",
+          "reader_git_blob": "efc420fdcc334d8aa716f9c9ea9e8baf50250f11",
+          "surahs": [
+            {
+              "number": 34,
+              "name": "سبأ",
+              "first_verse": 40,
+              "last_verse": 48
+            }
+          ],
+          "final_report": "pages/p0433/final-check.md",
+          "verification": "pages/p0433/verification-v2.md"
+        },
+        {
+          "page": 435,
+          "items": [
+            {
+              "id": "B22-N435-054-01",
+              "category": "نثر",
+              "linked_pages": [
+                435
+              ],
+              "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json"
+            }
+          ],
+          "reader": "pages/p0435/reviewed-v2.md",
+          "reader_git_blob": "be511cdfbd6f5664779664659dae4190518f877b",
+          "surahs": [
+            {
+              "number": 35,
+              "name": "فاطر",
+              "first_verse": 4,
+              "last_verse": 11
+            }
+          ],
+          "final_report": "pages/p0435/final-check.md",
+          "verification": "pages/p0435/verification-v2.md"
+        },
+        {
+          "page": 442,
+          "items": [
+            {
+              "id": "A18-P0442",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                442
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0442/reviewed-v3.md",
+          "reader_git_blob": "8fa3f520ebc28034e96bb27f1d2b0f191a0d889f",
+          "surahs": [
+            {
+              "number": 36,
+              "name": "يس",
+              "first_verse": 28,
+              "last_verse": 40
+            }
+          ],
+          "final_report": "pages/p0442/final-check-v2.md",
+          "verification": "pages/p0442/verification-v3.md"
+        },
+        {
+          "page": 443,
+          "items": [
+            {
+              "id": "A18-P0443",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                443
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0443/reviewed-v2.md",
+          "reader_git_blob": "110b56b075d167b13bb495feb97091afd5301b49",
+          "surahs": [
+            {
+              "number": 36,
+              "name": "يس",
+              "first_verse": 41,
+              "last_verse": 54
+            }
+          ],
+          "final_report": "pages/p0443/final-check.md",
+          "verification": "pages/p0443/verification-v2.md"
+        },
+        {
+          "page": 444,
+          "items": [
+            {
+              "id": "A18-P0444",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                444
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0444/reviewed-v2.md",
+          "reader_git_blob": "125f113af53aaa942402a003c6990cff4883e5f0",
+          "surahs": [
+            {
+              "number": 36,
+              "name": "يس",
+              "first_verse": 55,
+              "last_verse": 70
+            }
+          ],
+          "final_report": "pages/p0444/final-check.md",
+          "verification": "pages/p0444/verification-v2.md"
+        },
+        {
+          "page": 445,
+          "items": [
+            {
+              "id": "A18-P0445",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                445
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0445/reviewed-v2.md",
+          "reader_git_blob": "aa067fdabab4f71a360b10d8f68862c20c605ad5",
+          "surahs": [
+            {
+              "number": 36,
+              "name": "يس",
+              "first_verse": 71,
+              "last_verse": 83
+            }
+          ],
+          "final_report": "pages/p0445/final-check.md",
+          "verification": "pages/p0445/verification-v2.md"
+        },
+        {
+          "page": 447,
+          "items": [
+            {
+              "id": "A18-P0447",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                447
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0447/reviewed-v2.md",
+          "reader_git_blob": "8a97633a53c4af75a76b3db61fce926f68cddefc",
+          "surahs": [
+            {
+              "number": 37,
+              "name": "الصافات",
+              "first_verse": 25,
+              "last_verse": 51
+            }
+          ],
+          "final_report": "pages/p0447/final-check.md",
+          "verification": "pages/p0447/verification-v2.md"
+        },
+        {
+          "page": 448,
+          "items": [
+            {
+              "id": "A18-P0448",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                448
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0448/reviewed-v2.md",
+          "reader_git_blob": "fc3c71cb81c128395f446303693536adf836b536",
+          "surahs": [
+            {
+              "number": 37,
+              "name": "الصافات",
+              "first_verse": 52,
+              "last_verse": 76
+            }
+          ],
+          "final_report": "pages/p0448/final-check.md",
+          "verification": "pages/p0448/verification-v2.md"
+        },
+        {
+          "page": 449,
+          "items": [
+            {
+              "id": "A18-P0449",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                449
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0449/reviewed-v2.md",
+          "reader_git_blob": "9ee07040ca8879eb95c0547818623bf8d65e009c",
+          "surahs": [
+            {
+              "number": 37,
+              "name": "الصافات",
+              "first_verse": 77,
+              "last_verse": 102
+            }
+          ],
+          "final_report": "pages/p0449/final-check.md",
+          "verification": "pages/p0449/verification-v2.md"
+        },
+        {
+          "page": 450,
+          "items": [
+            {
+              "id": "A18-P0450",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                450
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0450/reviewed-v2.md",
+          "reader_git_blob": "9c7cfb3e45da4ae3be4c71434e771805090afd77",
+          "surahs": [
+            {
+              "number": 37,
+              "name": "الصافات",
+              "first_verse": 103,
+              "last_verse": 126
+            }
+          ],
+          "final_report": "pages/p0450/final-check.md",
+          "verification": "pages/p0450/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J14",
+      "pages": [
+        451,
+        453,
+        454,
+        457,
+        458,
+        459,
+        462,
+        466,
+        472,
+        478,
+        481,
+        483
+      ],
+      "ids": [
+        "A18-P0451",
+        "A19-P0453",
+        "B23-O454-01",
+        "A19-P0457",
+        "A19-P0458",
+        "A19-P0459",
+        "B24-N459-027-01",
+        "A19-P0462",
+        "A19-P0466",
+        "A19-P0472",
+        "A20-P0478",
+        "A20-P0481",
+        "A20-P0483"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 451,
+          "items": [
+            {
+              "id": "A18-P0451",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                451
+              ],
+              "source": "style-audit/A18/mushaf-style-audit-A18-report.md"
+            }
+          ],
+          "reader": "pages/p0451/reviewed-v2.md",
+          "reader_git_blob": "dd284360d3a0cbf180437e1f3e0fe9a40ec137ad",
+          "surahs": [
+            {
+              "number": 37,
+              "name": "الصافات",
+              "first_verse": 127,
+              "last_verse": 153
+            }
+          ],
+          "final_report": "pages/p0451/final-check.md",
+          "verification": "pages/p0451/verification-v2.md"
+        },
+        {
+          "page": 453,
+          "items": [
+            {
+              "id": "A19-P0453",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                453
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            }
+          ],
+          "reader": "pages/p0453/reviewed-v2.md",
+          "reader_git_blob": "5837399d80dd3725f28087e75de7585ae3603a69",
+          "surahs": [
+            {
+              "number": 38,
+              "name": "ص",
+              "first_verse": 1,
+              "last_verse": 16
+            }
+          ],
+          "final_report": "pages/p0453/final-check.md",
+          "verification": "pages/p0453/verification-v2.md"
+        },
+        {
+          "page": 454,
+          "items": [
+            {
+              "id": "B23-O454-01",
+              "category": "اختياري",
+              "linked_pages": [
+                454
+              ],
+              "source": "style-audit/B23/mushaf-style-audit-B23-coverage.json"
+            }
+          ],
+          "reader": "pages/p0454/reviewed-v2.md",
+          "reader_git_blob": "daf669455933d5c4735d8237c80f267faec4b7d3",
+          "surahs": [
+            {
+              "number": 38,
+              "name": "ص",
+              "first_verse": 17,
+              "last_verse": 26
+            }
+          ],
+          "final_report": "pages/p0454/final-check.md",
+          "verification": "pages/p0454/verification-v2.md"
+        },
+        {
+          "page": 457,
+          "items": [
+            {
+              "id": "A19-P0457",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                457
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            }
+          ],
+          "reader": "pages/p0457/reviewed-v2.md",
+          "reader_git_blob": "d202500daeafdf6f69582cc6c1164bf76acb3175",
+          "surahs": [
+            {
+              "number": 38,
+              "name": "ص",
+              "first_verse": 62,
+              "last_verse": 83
+            }
+          ],
+          "final_report": "pages/p0457/final-check.md",
+          "verification": "pages/p0457/verification-v2.md"
+        },
+        {
+          "page": 458,
+          "items": [
+            {
+              "id": "A19-P0458",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                458
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            }
+          ],
+          "reader": "pages/p0458/reviewed-v2.md",
+          "reader_git_blob": "34263bc71f0254f0bc8223ec93be3837dc6657b3",
+          "surahs": [
+            {
+              "number": 38,
+              "name": "ص",
+              "first_verse": 84,
+              "last_verse": 88
+            },
+            {
+              "number": 39,
+              "name": "الزمر",
+              "first_verse": 1,
+              "last_verse": 5
+            }
+          ],
+          "final_report": "pages/p0458/final-check.md",
+          "verification": "pages/p0458/verification-v2.md"
+        },
+        {
+          "page": 459,
+          "items": [
+            {
+              "id": "A19-P0459",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                459
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            },
+            {
+              "id": "B24-N459-027-01",
+              "category": "نثر",
+              "linked_pages": [
+                459
+              ],
+              "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json"
+            }
+          ],
+          "reader": "pages/p0459/reviewed-v2.md",
+          "reader_git_blob": "19a8e65b5840b4ac7c682591d9ac1854e8517bee",
+          "surahs": [
+            {
+              "number": 39,
+              "name": "الزمر",
+              "first_verse": 6,
+              "last_verse": 10
+            }
+          ],
+          "final_report": "pages/p0459/final-check.md",
+          "verification": "pages/p0459/verification-v2.md"
+        },
+        {
+          "page": 462,
+          "items": [
+            {
+              "id": "A19-P0462",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                462
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            }
+          ],
+          "reader": "pages/p0462/reviewed-v2.md",
+          "reader_git_blob": "f9d0f211f16db897ca0b934c4892c571a82d13f0",
+          "surahs": [
+            {
+              "number": 39,
+              "name": "الزمر",
+              "first_verse": 32,
+              "last_verse": 40
+            }
+          ],
+          "final_report": "pages/p0462/final-check-v2.md",
+          "verification": "pages/p0462/verification-v3.md"
+        },
+        {
+          "page": 466,
+          "items": [
+            {
+              "id": "A19-P0466",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                466
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            }
+          ],
+          "reader": "pages/p0466/reviewed-v2.md",
+          "reader_git_blob": "f53c4aa5516e1d39876baa4becbd1cafb892beeb",
+          "surahs": [
+            {
+              "number": 39,
+              "name": "الزمر",
+              "first_verse": 68,
+              "last_verse": 74
+            }
+          ],
+          "final_report": "pages/p0466/final-check.md",
+          "verification": "pages/p0466/verification-v2.md"
+        },
+        {
+          "page": 472,
+          "items": [
+            {
+              "id": "A19-P0472",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                472
+              ],
+              "source": "style-audit/A19/mushaf-style-audit-A19-report.md"
+            }
+          ],
+          "reader": "pages/p0472/reviewed-v2.md",
+          "reader_git_blob": "b4fa3d181a414e4b3a18d5ba0a07db4334f984a8",
+          "surahs": [
+            {
+              "number": 40,
+              "name": "غافر",
+              "first_verse": 41,
+              "last_verse": 49
+            }
+          ],
+          "final_report": "pages/p0472/final-check.md",
+          "verification": "pages/p0472/verification-v2.md"
+        },
+        {
+          "page": 478,
+          "items": [
+            {
+              "id": "A20-P0478",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                478
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0478/reviewed-v2.md",
+          "reader_git_blob": "e6eaa808ad8e81d2be9ea56663ed26480be1a1d2",
+          "surahs": [
+            {
+              "number": 41,
+              "name": "فصلت",
+              "first_verse": 12,
+              "last_verse": 20
+            }
+          ],
+          "final_report": "pages/p0478/final-check.md",
+          "verification": "pages/p0478/verification-v2.md"
+        },
+        {
+          "page": 481,
+          "items": [
+            {
+              "id": "A20-P0481",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                481
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0481/reviewed-v2.md",
+          "reader_git_blob": "d04099586f75b503e8ccdd1be3d9bf756df263e2",
+          "surahs": [
+            {
+              "number": 41,
+              "name": "فصلت",
+              "first_verse": 39,
+              "last_verse": 46
+            }
+          ],
+          "final_report": "pages/p0481/final-check.md",
+          "verification": "pages/p0481/verification-v2.md"
+        },
+        {
+          "page": 483,
+          "items": [
+            {
+              "id": "A20-P0483",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                483
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0483/reviewed-v2.md",
+          "reader_git_blob": "2c024a44b7e02d252f02a55e2a6d7f13c9db6ab8",
+          "surahs": [
+            {
+              "number": 42,
+              "name": "الشورى",
+              "first_verse": 1,
+              "last_verse": 10
+            }
+          ],
+          "final_report": "pages/p0483/final-check.md",
+          "verification": "pages/p0483/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J15",
+      "pages": [
+        484,
+        485,
+        486,
+        492,
+        501,
+        502,
+        503,
+        507,
+        509,
+        512,
+        514,
+        515
+      ],
+      "ids": [
+        "A20-P0484",
+        "B25-O484-028-01",
+        "B25-N485-054-01",
+        "A20-P0486",
+        "A20-P0492",
+        "A20-P0501",
+        "A20-P0502",
+        "A21-P0503",
+        "A21-P0507",
+        "A21-P0509",
+        "A21-P0512",
+        "A21-P0514",
+        "A21-P0515"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 484,
+          "items": [
+            {
+              "id": "A20-P0484",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                484
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            },
+            {
+              "id": "B25-O484-028-01",
+              "category": "اختياري",
+              "linked_pages": [
+                484
+              ],
+              "source": "style-audit/B25/mushaf-style-audit-B25-coverage.json"
+            }
+          ],
+          "reader": "pages/p0484/reviewed-v2.md",
+          "reader_git_blob": "da2a77ae2dfd08f06c33d1ae4b08bac8b8f5fe73",
+          "surahs": [
+            {
+              "number": 42,
+              "name": "الشورى",
+              "first_verse": 11,
+              "last_verse": 15
+            }
+          ],
+          "final_report": "pages/p0484/final-check.md",
+          "verification": "pages/p0484/verification-v2.md"
+        },
+        {
+          "page": 485,
+          "items": [
+            {
+              "id": "B25-N485-054-01",
+              "category": "نثر",
+              "linked_pages": [
+                485
+              ],
+              "source": "style-audit/B25/mushaf-style-audit-B25-coverage.json"
+            }
+          ],
+          "reader": "pages/p0485/reviewed-v2.md",
+          "reader_git_blob": "62ee7a6f6b23dcfd1929b47e8e6ae6aea0ca8a9a",
+          "surahs": [
+            {
+              "number": 42,
+              "name": "الشورى",
+              "first_verse": 16,
+              "last_verse": 22
+            }
+          ],
+          "final_report": "pages/p0485/final-check.md",
+          "verification": "pages/p0485/verification-v2.md"
+        },
+        {
+          "page": 486,
+          "items": [
+            {
+              "id": "A20-P0486",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                486
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0486/reviewed-v2.md",
+          "reader_git_blob": "1ff0d42a79b758537bd0b0f84d82173beda22250",
+          "surahs": [
+            {
+              "number": 42,
+              "name": "الشورى",
+              "first_verse": 23,
+              "last_verse": 31
+            }
+          ],
+          "final_report": "pages/p0486/final-check.md",
+          "verification": "pages/p0486/verification-v2.md"
+        },
+        {
+          "page": 492,
+          "items": [
+            {
+              "id": "A20-P0492",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                492
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0492/reviewed-v2.md",
+          "reader_git_blob": "426ccb0b9fe651ba156ce6477ee905d4c22f5515",
+          "surahs": [
+            {
+              "number": 43,
+              "name": "الزخرف",
+              "first_verse": 34,
+              "last_verse": 47
+            }
+          ],
+          "final_report": "pages/p0492/final-check.md",
+          "verification": "pages/p0492/verification-v2.md"
+        },
+        {
+          "page": 501,
+          "items": [
+            {
+              "id": "A20-P0501",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                501
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0501/reviewed-v2.md",
+          "reader_git_blob": "8612a660122cce1fb35283df42a07b93ebd6e8f0",
+          "surahs": [
+            {
+              "number": 45,
+              "name": "الجاثية",
+              "first_verse": 23,
+              "last_verse": 32
+            }
+          ],
+          "final_report": "pages/p0501/final-check.md",
+          "verification": "pages/p0501/verification-v2.md"
+        },
+        {
+          "page": 502,
+          "items": [
+            {
+              "id": "A20-P0502",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                502
+              ],
+              "source": "style-audit/A20/mushaf-style-audit-A20-report.md"
+            }
+          ],
+          "reader": "pages/p0502/reviewed-v2.md",
+          "reader_git_blob": "8e3da0dc08d68e2f01c7fbb2d2ea545110b8c6eb",
+          "surahs": [
+            {
+              "number": 45,
+              "name": "الجاثية",
+              "first_verse": 33,
+              "last_verse": 37
+            },
+            {
+              "number": 46,
+              "name": "الأحقاف",
+              "first_verse": 1,
+              "last_verse": 5
+            }
+          ],
+          "final_report": "pages/p0502/final-check.md",
+          "verification": "pages/p0502/verification-v2.md"
+        },
+        {
+          "page": 503,
+          "items": [
+            {
+              "id": "A21-P0503",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                503
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0503/reviewed-v2.md",
+          "reader_git_blob": "ba68b7a0f0dee1a5fdf378771bdc2fd7170f592e",
+          "surahs": [
+            {
+              "number": 46,
+              "name": "الأحقاف",
+              "first_verse": 6,
+              "last_verse": 14
+            }
+          ],
+          "final_report": "pages/p0503/final-check.md",
+          "verification": "pages/p0503/verification-v2.md"
+        },
+        {
+          "page": 507,
+          "items": [
+            {
+              "id": "A21-P0507",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                507
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0507/reviewed-v2.md",
+          "reader_git_blob": "6adacb2c1e2d15fbd3873f682745537b4def19e7",
+          "surahs": [
+            {
+              "number": 47,
+              "name": "محمد",
+              "first_verse": 1,
+              "last_verse": 11
+            }
+          ],
+          "final_report": "pages/p0507/final-check.md",
+          "verification": "pages/p0507/verification-v2.md"
+        },
+        {
+          "page": 509,
+          "items": [
+            {
+              "id": "A21-P0509",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                509
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0509/reviewed-v2.md",
+          "reader_git_blob": "065df2bb93481bd3cb5908722ef5ac076e256b1c",
+          "surahs": [
+            {
+              "number": 47,
+              "name": "محمد",
+              "first_verse": 20,
+              "last_verse": 29
+            }
+          ],
+          "final_report": "pages/p0509/final-check.md",
+          "verification": "pages/p0509/verification-v2.md"
+        },
+        {
+          "page": 512,
+          "items": [
+            {
+              "id": "A21-P0512",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                512
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0512/reviewed-v2.md",
+          "reader_git_blob": "d24d7d1e745a80ebe8fa64e845fea5f6e92fe14c",
+          "surahs": [
+            {
+              "number": 48,
+              "name": "الفتح",
+              "first_verse": 10,
+              "last_verse": 15
+            }
+          ],
+          "final_report": "pages/p0512/final-check.md",
+          "verification": "pages/p0512/verification-v2.md"
+        },
+        {
+          "page": 514,
+          "items": [
+            {
+              "id": "A21-P0514",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                514
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0514/reviewed-v2.md",
+          "reader_git_blob": "57bcae6a3bdba075377be2446be51b467cfd2c64",
+          "surahs": [
+            {
+              "number": 48,
+              "name": "الفتح",
+              "first_verse": 24,
+              "last_verse": 28
+            }
+          ],
+          "final_report": "pages/p0514/final-check.md",
+          "verification": "pages/p0514/verification-v2.md"
+        },
+        {
+          "page": 515,
+          "items": [
+            {
+              "id": "A21-P0515",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                515
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0515/reviewed-v2.md",
+          "reader_git_blob": "618ef4d22c7793b0e52af21d4e912fd190e798df",
+          "surahs": [
+            {
+              "number": 48,
+              "name": "الفتح",
+              "first_verse": 29,
+              "last_verse": 29
+            },
+            {
+              "number": 49,
+              "name": "الحجرات",
+              "first_verse": 1,
+              "last_verse": 4
+            }
+          ],
+          "final_report": "pages/p0515/final-check.md",
+          "verification": "pages/p0515/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J16",
+      "pages": [
+        516,
+        517,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        527,
+        528,
+        529,
+        530
+      ],
+      "ids": [
+        "A21-P0516",
+        "A21-P0517",
+        "A21-P0520",
+        "A21-P0521",
+        "B27-N521-01",
+        "A21-P0522",
+        "A21-P0523",
+        "B27-N523-01",
+        "AM-P0523-L125-B24374",
+        "A21-P0524",
+        "A21-P0525",
+        "A21-P0527",
+        "A22-P0528",
+        "A22-P0529",
+        "A22-P0530"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 516,
+          "items": [
+            {
+              "id": "A21-P0516",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                516
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0516/reviewed-v2.md",
+          "reader_git_blob": "d4adad9b873484cc8f7244e7d39802747f418954",
+          "surahs": [
+            {
+              "number": 49,
+              "name": "الحجرات",
+              "first_verse": 5,
+              "last_verse": 11
+            }
+          ],
+          "final_report": "pages/p0516/final-check.md",
+          "verification": "pages/p0516/verification-v2.md"
+        },
+        {
+          "page": 517,
+          "items": [
+            {
+              "id": "A21-P0517",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                517
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0517/reviewed-v2.md",
+          "reader_git_blob": "f59125d4540b81a98f3d71f1b633d55c22a2ddfe",
+          "surahs": [
+            {
+              "number": 49,
+              "name": "الحجرات",
+              "first_verse": 12,
+              "last_verse": 18
+            }
+          ],
+          "final_report": "pages/p0517/final-check.md",
+          "verification": "pages/p0517/verification-v2.md"
+        },
+        {
+          "page": 520,
+          "items": [
+            {
+              "id": "A21-P0520",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                520
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0520/reviewed-v2.md",
+          "reader_git_blob": "538180d160381ae33d259205f72c09117931b312",
+          "surahs": [
+            {
+              "number": 50,
+              "name": "ق",
+              "first_verse": 36,
+              "last_verse": 45
+            },
+            {
+              "number": 51,
+              "name": "الذاريات",
+              "first_verse": 1,
+              "last_verse": 6
+            }
+          ],
+          "final_report": "pages/p0520/final-check-v2.md",
+          "verification": "pages/p0520/verification-v3.md"
+        },
+        {
+          "page": 521,
+          "items": [
+            {
+              "id": "A21-P0521",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                521
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            },
+            {
+              "id": "B27-N521-01",
+              "category": "نثر",
+              "linked_pages": [
+                521
+              ],
+              "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json"
+            }
+          ],
+          "reader": "pages/p0521/reviewed-v2.md",
+          "reader_git_blob": "c4a8952e4a31d5e3ad99d2190c9b5965aa60fa09",
+          "surahs": [
+            {
+              "number": 51,
+              "name": "الذاريات",
+              "first_verse": 7,
+              "last_verse": 30
+            }
+          ],
+          "final_report": "pages/p0521/final-check.md",
+          "verification": "pages/p0521/verification-v2.md"
+        },
+        {
+          "page": 522,
+          "items": [
+            {
+              "id": "A21-P0522",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                522
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0522/reviewed-v2.md",
+          "reader_git_blob": "4ed34a95c27f72185cc6746c3bef032062c4de0f",
+          "surahs": [
+            {
+              "number": 51,
+              "name": "الذاريات",
+              "first_verse": 31,
+              "last_verse": 51
+            }
+          ],
+          "final_report": "pages/p0522/final-check.md",
+          "verification": "pages/p0522/verification-v2.md"
+        },
+        {
+          "page": 523,
+          "items": [
+            {
+              "id": "A21-P0523",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                523
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            },
+            {
+              "id": "B27-N523-01",
+              "category": "نثر",
+              "linked_pages": [
+                523
+              ],
+              "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json"
+            },
+            {
+              "id": "AM-P0523-L125-B24374",
+              "category": "مرشح دمج إحصائي",
+              "linked_pages": [
+                523
+              ],
+              "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+            }
+          ],
+          "reader": "pages/p0523/reviewed-v2.md",
+          "reader_git_blob": "a7137cecb870a6f773480afad362d456d4f00c2c",
+          "surahs": [
+            {
+              "number": 51,
+              "name": "الذاريات",
+              "first_verse": 52,
+              "last_verse": 60
+            },
+            {
+              "number": 52,
+              "name": "الطور",
+              "first_verse": 1,
+              "last_verse": 14
+            }
+          ],
+          "final_report": "pages/p0523/final-check.md",
+          "verification": "pages/p0523/verification-v2.md"
+        },
+        {
+          "page": 524,
+          "items": [
+            {
+              "id": "A21-P0524",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                524
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0524/reviewed-v2.md",
+          "reader_git_blob": "fddfe91b68e95f20ff372171375580639c57ed21",
+          "surahs": [
+            {
+              "number": 52,
+              "name": "الطور",
+              "first_verse": 15,
+              "last_verse": 31
+            }
+          ],
+          "final_report": "pages/p0524/final-check.md",
+          "verification": "pages/p0524/verification-v2.md"
+        },
+        {
+          "page": 525,
+          "items": [
+            {
+              "id": "A21-P0525",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                525
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0525/reviewed-v2.md",
+          "reader_git_blob": "72c4696708911947b8c6ffbb75ea42248a7f42dd",
+          "surahs": [
+            {
+              "number": 52,
+              "name": "الطور",
+              "first_verse": 32,
+              "last_verse": 49
+            }
+          ],
+          "final_report": "pages/p0525/final-check.md",
+          "verification": "pages/p0525/verification-v2.md"
+        },
+        {
+          "page": 527,
+          "items": [
+            {
+              "id": "A21-P0527",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                527
+              ],
+              "source": "style-audit/A21/mushaf-style-audit-A21-report.md"
+            }
+          ],
+          "reader": "pages/p0527/reviewed-v2.md",
+          "reader_git_blob": "67a3cefb5ad5ce104f53304380b1454850070946",
+          "surahs": [
+            {
+              "number": 53,
+              "name": "النجم",
+              "first_verse": 27,
+              "last_verse": 44
+            }
+          ],
+          "final_report": "pages/p0527/final-check.md",
+          "verification": "pages/p0527/verification-v2.md"
+        },
+        {
+          "page": 528,
+          "items": [
+            {
+              "id": "A22-P0528",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                528
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0528/reviewed-v2.md",
+          "reader_git_blob": "7d51a3a6c79e19822ee797d7021ce7703beb6de3",
+          "surahs": [
+            {
+              "number": 53,
+              "name": "النجم",
+              "first_verse": 45,
+              "last_verse": 62
+            },
+            {
+              "number": 54,
+              "name": "القمر",
+              "first_verse": 1,
+              "last_verse": 6
+            }
+          ],
+          "final_report": "pages/p0528/final-check.md",
+          "verification": "pages/p0528/verification-v2.md"
+        },
+        {
+          "page": 529,
+          "items": [
+            {
+              "id": "A22-P0529",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                529
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0529/reviewed-v2.md",
+          "reader_git_blob": "b7f67038e7481ba2b25b27db6ef02e2d865b4bda",
+          "surahs": [
+            {
+              "number": 54,
+              "name": "القمر",
+              "first_verse": 7,
+              "last_verse": 27
+            }
+          ],
+          "final_report": "pages/p0529/final-check.md",
+          "verification": "pages/p0529/verification-v2.md"
+        },
+        {
+          "page": 530,
+          "items": [
+            {
+              "id": "A22-P0530",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                530
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0530/reviewed-v2.md",
+          "reader_git_blob": "9fa5a38db0c00c158bab68cc61a7fdafb84a9c90",
+          "surahs": [
+            {
+              "number": 54,
+              "name": "القمر",
+              "first_verse": 28,
+              "last_verse": 49
+            }
+          ],
+          "final_report": "pages/p0530/final-check.md",
+          "verification": "pages/p0530/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J17",
+      "pages": [
+        531,
+        532,
+        533,
+        536,
+        537,
+        540,
+        541,
+        543,
+        544,
+        546,
+        547,
+        549
+      ],
+      "ids": [
+        "B00-F531-01",
+        "B00-F531-02",
+        "B00-F531-03",
+        "B00-F531-04",
+        "B00-F532-01",
+        "B00-F532-02",
+        "A22-P0533",
+        "A22-P0536",
+        "A22-P0537",
+        "B27-N537-01",
+        "A22-P0540",
+        "A22-P0541",
+        "A22-P0543",
+        "B28-N543-01",
+        "A22-P0544",
+        "A22-P0546",
+        "A22-P0547",
+        "A22-P0549"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 531,
+          "items": [
+            {
+              "id": "B00-F531-01",
+              "category": "نثر",
+              "linked_pages": [
+                531
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            },
+            {
+              "id": "B00-F531-02",
+              "category": "نثر",
+              "linked_pages": [
+                531
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            },
+            {
+              "id": "B00-F531-03",
+              "category": "نثر",
+              "linked_pages": [
+                531
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            },
+            {
+              "id": "B00-F531-04",
+              "category": "نثر",
+              "linked_pages": [
+                531
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            }
+          ],
+          "reader": "pages/p0531/reviewed-v2.md",
+          "reader_git_blob": "a0458059539a630767a29b888475734dfe572759",
+          "surahs": [
+            {
+              "number": 54,
+              "name": "القمر"
+            },
+            {
+              "number": 55,
+              "name": "الرحمن"
+            }
+          ],
+          "final_report": "pages/p0531/final-check.md",
+          "verification": "pages/p0531/verification-v2.md"
+        },
+        {
+          "page": 532,
+          "items": [
+            {
+              "id": "B00-F532-01",
+              "category": "نثر",
+              "linked_pages": [
+                532
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            },
+            {
+              "id": "B00-F532-02",
+              "category": "نثر",
+              "linked_pages": [
+                532
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            }
+          ],
+          "reader": "pages/p0532/reviewed-v2.md",
+          "reader_git_blob": "eca1bc49f927331ecf7e40d0a9a7f90dd591be49",
+          "surahs": [
+            {
+              "number": 55,
+              "name": "الرحمن"
+            }
+          ],
+          "final_report": "pages/p0532/final-check.md",
+          "verification": "pages/p0532/verification-v2.md"
+        },
+        {
+          "page": 533,
+          "items": [
+            {
+              "id": "A22-P0533",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                533
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0533/reviewed-v2.md",
+          "reader_git_blob": "562df5f5d443afc1c4dabff84aa9218ef8830149",
+          "surahs": [
+            {
+              "number": 55,
+              "name": "الرحمن",
+              "first_verse": 41,
+              "last_verse": 67
+            }
+          ],
+          "final_report": "pages/p0533/final-check.md",
+          "verification": "pages/p0533/verification-v2.md"
+        },
+        {
+          "page": 536,
+          "items": [
+            {
+              "id": "A22-P0536",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                536
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0536/reviewed-v2.md",
+          "reader_git_blob": "82ca9769d162c3d914c8246279de21a3ed038da3",
+          "surahs": [
+            {
+              "number": 56,
+              "name": "الواقعة",
+              "first_verse": 51,
+              "last_verse": 76
+            }
+          ],
+          "final_report": "pages/p0536/final-check.md",
+          "verification": "pages/p0536/verification-v2.md"
+        },
+        {
+          "page": 537,
+          "items": [
+            {
+              "id": "A22-P0537",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                537
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            },
+            {
+              "id": "B27-N537-01",
+              "category": "نثر",
+              "linked_pages": [
+                537
+              ],
+              "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json"
+            }
+          ],
+          "reader": "pages/p0537/reviewed-v2.md",
+          "reader_git_blob": "be209ec7b581786a9abd17154c71119fad389c23",
+          "surahs": [
+            {
+              "number": 56,
+              "name": "الواقعة",
+              "first_verse": 77,
+              "last_verse": 96
+            },
+            {
+              "number": 57,
+              "name": "الحديد",
+              "first_verse": 1,
+              "last_verse": 3
+            }
+          ],
+          "final_report": "pages/p0537/final-check.md",
+          "verification": "pages/p0537/verification-v2.md"
+        },
+        {
+          "page": 540,
+          "items": [
+            {
+              "id": "A22-P0540",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                540
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0540/reviewed-v2.md",
+          "reader_git_blob": "9606962ab4e14886a9607a0335edc4eaae33bbd9",
+          "surahs": [
+            {
+              "number": 57,
+              "name": "الحديد",
+              "first_verse": 19,
+              "last_verse": 24
+            }
+          ],
+          "final_report": "pages/p0540/final-check.md",
+          "verification": "pages/p0540/verification-v2.md"
+        },
+        {
+          "page": 541,
+          "items": [
+            {
+              "id": "A22-P0541",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                541
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0541/reviewed-v2.md",
+          "reader_git_blob": "c55767119c2baf1e90d156a5a60cf19ae53845bf",
+          "surahs": [
+            {
+              "number": 57,
+              "name": "الحديد",
+              "first_verse": 25,
+              "last_verse": 29
+            }
+          ],
+          "final_report": "pages/p0541/final-check.md",
+          "verification": "pages/p0541/verification-v2.md"
+        },
+        {
+          "page": 543,
+          "items": [
+            {
+              "id": "A22-P0543",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                543
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            },
+            {
+              "id": "B28-N543-01",
+              "category": "نثر",
+              "linked_pages": [
+                543
+              ],
+              "source": "style-audit/B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json"
+            }
+          ],
+          "reader": "pages/p0543/reviewed-v2.md",
+          "reader_git_blob": "62e12cf9b1d0591e13f464c79a09c5547e8dc7dd",
+          "surahs": [
+            {
+              "number": 58,
+              "name": "المجادلة",
+              "first_verse": 7,
+              "last_verse": 11
+            }
+          ],
+          "final_report": "pages/p0543/final-check.md",
+          "verification": "pages/p0543/verification-v2.md"
+        },
+        {
+          "page": 544,
+          "items": [
+            {
+              "id": "A22-P0544",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                544
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0544/reviewed-v2.md",
+          "reader_git_blob": "a0337b290839bfaaf90c903b45e4dae2ecdad1f6",
+          "surahs": [
+            {
+              "number": 58,
+              "name": "المجادلة",
+              "first_verse": 12,
+              "last_verse": 21
+            }
+          ],
+          "final_report": "pages/p0544/final-check.md",
+          "verification": "pages/p0544/verification-v2.md"
+        },
+        {
+          "page": 546,
+          "items": [
+            {
+              "id": "A22-P0546",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                546
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0546/reviewed-v2.md",
+          "reader_git_blob": "cb3fb4a87fecb9caa4e6346928228a344b7cc83a",
+          "surahs": [
+            {
+              "number": 59,
+              "name": "الحشر",
+              "first_verse": 4,
+              "last_verse": 9
+            }
+          ],
+          "final_report": "pages/p0546/final-check.md",
+          "verification": "pages/p0546/verification-v2.md"
+        },
+        {
+          "page": 547,
+          "items": [
+            {
+              "id": "A22-P0547",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                547
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0547/reviewed-v2.md",
+          "reader_git_blob": "a5bd5a3001654e731bf77a815d9f56913ed2918f",
+          "surahs": [
+            {
+              "number": 59,
+              "name": "الحشر",
+              "first_verse": 10,
+              "last_verse": 16
+            }
+          ],
+          "final_report": "pages/p0547/final-check.md",
+          "verification": "pages/p0547/verification-v2.md"
+        },
+        {
+          "page": 549,
+          "items": [
+            {
+              "id": "A22-P0549",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                549
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0549/reviewed-v2.md",
+          "reader_git_blob": "3bed461ac188461a40b35eb72159ea7db9dde688",
+          "surahs": [
+            {
+              "number": 60,
+              "name": "الممتحنة",
+              "first_verse": 1,
+              "last_verse": 5
+            }
+          ],
+          "final_report": "pages/p0549/final-check.md",
+          "verification": "pages/p0549/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J18",
+      "pages": [
+        551,
+        552,
+        553,
+        555,
+        561,
+        562,
+        564,
+        572,
+        574,
+        575,
+        576,
+        577
+      ],
+      "ids": [
+        "A22-P0551",
+        "A22-P0552",
+        "B28-N553-01",
+        "B28-N555-01",
+        "B29-N561-01",
+        "B29-N562-01",
+        "B29-N564-01",
+        "A23-P0572",
+        "A23-P0574",
+        "A23-P0575",
+        "B29-N575-01",
+        "A23-P0576",
+        "A23-P0577"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 551,
+          "items": [
+            {
+              "id": "A22-P0551",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                551
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0551/reviewed-v2.md",
+          "reader_git_blob": "220324ae880e6a643b09623545c6b89f57752f51",
+          "surahs": [
+            {
+              "number": 60,
+              "name": "الممتحنة",
+              "first_verse": 12,
+              "last_verse": 13
+            },
+            {
+              "number": 61,
+              "name": "الصف",
+              "first_verse": 1,
+              "last_verse": 5
+            }
+          ],
+          "final_report": "pages/p0551/final-check.md",
+          "verification": "pages/p0551/verification-v2.md"
+        },
+        {
+          "page": 552,
+          "items": [
+            {
+              "id": "A22-P0552",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                552
+              ],
+              "source": "style-audit/A22/mushaf-style-audit-A22-report.md"
+            }
+          ],
+          "reader": "pages/p0552/reviewed-v2.md",
+          "reader_git_blob": "550173cbbca161db808231e1bf03d064198fcd2a",
+          "surahs": [
+            {
+              "number": 61,
+              "name": "الصف",
+              "first_verse": 6,
+              "last_verse": 14
+            }
+          ],
+          "final_report": "pages/p0552/final-check.md",
+          "verification": "pages/p0552/verification-v2.md"
+        },
+        {
+          "page": 553,
+          "items": [
+            {
+              "id": "B28-N553-01",
+              "category": "نثر",
+              "linked_pages": [
+                553
+              ],
+              "source": "style-audit/B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json"
+            }
+          ],
+          "reader": "pages/p0553/reviewed-v2.md",
+          "reader_git_blob": "2fd9e297b52f49652d1abb42eda9c40f0db789f5",
+          "surahs": [
+            {
+              "number": 62,
+              "name": "الجمعة",
+              "first_verse": 1,
+              "last_verse": 8
+            }
+          ],
+          "final_report": "pages/p0553/final-check.md",
+          "verification": "pages/p0553/verification-v2.md"
+        },
+        {
+          "page": 555,
+          "items": [
+            {
+              "id": "B28-N555-01",
+              "category": "نثر",
+              "linked_pages": [
+                555
+              ],
+              "source": "style-audit/B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json"
+            }
+          ],
+          "reader": "pages/p0555/reviewed-v2.md",
+          "reader_git_blob": "ef291cc284b29fe52c3e7355eda979aefb0f73ca",
+          "surahs": [
+            {
+              "number": 63,
+              "name": "المنافقون",
+              "first_verse": 5,
+              "last_verse": 11
+            }
+          ],
+          "final_report": "pages/p0555/final-check.md",
+          "verification": "pages/p0555/verification-v2.md"
+        },
+        {
+          "page": 561,
+          "items": [
+            {
+              "id": "B29-N561-01",
+              "category": "نثر",
+              "linked_pages": [
+                561
+              ],
+              "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json"
+            }
+          ],
+          "reader": "pages/p0561/reviewed-v2.md",
+          "reader_git_blob": "a768efb1abe4adee8d5459772ab9a4b1a5540ed9",
+          "surahs": [
+            {
+              "number": 66,
+              "name": "التحريم",
+              "first_verse": 8,
+              "last_verse": 12
+            }
+          ],
+          "final_report": "pages/p0561/final-check.md",
+          "verification": "pages/p0561/verification-v2.md"
+        },
+        {
+          "page": 562,
+          "items": [
+            {
+              "id": "B29-N562-01",
+              "category": "نثر",
+              "linked_pages": [
+                562
+              ],
+              "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json"
+            }
+          ],
+          "reader": "pages/p0562/reviewed-v2.md",
+          "reader_git_blob": "8e60b6f6e2e56e00795e229e99622aa1fec19f3f",
+          "surahs": [
+            {
+              "number": 67,
+              "name": "الملك",
+              "first_verse": 1,
+              "last_verse": 12
+            }
+          ],
+          "final_report": "pages/p0562/final-check.md",
+          "verification": "pages/p0562/verification-v2.md"
+        },
+        {
+          "page": 564,
+          "items": [
+            {
+              "id": "B29-N564-01",
+              "category": "نثر",
+              "linked_pages": [
+                564
+              ],
+              "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json"
+            }
+          ],
+          "reader": "pages/p0564/reviewed-v2.md",
+          "reader_git_blob": "43dc86924b79a8f3563bcf1bb9a6c281a024316a",
+          "surahs": [
+            {
+              "number": 67,
+              "name": "الملك",
+              "first_verse": 27,
+              "last_verse": 30
+            },
+            {
+              "number": 68,
+              "name": "القلم",
+              "first_verse": 1,
+              "last_verse": 15
+            }
+          ],
+          "final_report": "pages/p0564/final-check.md",
+          "verification": "pages/p0564/verification-v2.md"
+        },
+        {
+          "page": 572,
+          "items": [
+            {
+              "id": "A23-P0572",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                572
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            }
+          ],
+          "reader": "pages/p0572/reviewed-v2.md",
+          "reader_git_blob": "27f98d838f08f3b6c32a78735798d42c446354e7",
+          "surahs": [
+            {
+              "number": 72,
+              "name": "الجن",
+              "first_verse": 1,
+              "last_verse": 13
+            }
+          ],
+          "final_report": "pages/p0572/final-check.md",
+          "verification": "pages/p0572/verification-v2.md"
+        },
+        {
+          "page": 574,
+          "items": [
+            {
+              "id": "A23-P0574",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                574
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            }
+          ],
+          "reader": "pages/p0574/reviewed-v2.md",
+          "reader_git_blob": "ebc573d8b7002e4a1283a5c9c71825d2f3cd1e46",
+          "surahs": [
+            {
+              "number": 73,
+              "name": "المزمل",
+              "first_verse": 1,
+              "last_verse": 19
+            }
+          ],
+          "final_report": "pages/p0574/final-check.md",
+          "verification": "pages/p0574/verification-v2.md"
+        },
+        {
+          "page": 575,
+          "items": [
+            {
+              "id": "A23-P0575",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                575
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            },
+            {
+              "id": "B29-N575-01",
+              "category": "نثر",
+              "linked_pages": [
+                575
+              ],
+              "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json"
+            }
+          ],
+          "reader": "pages/p0575/reviewed-v2.md",
+          "reader_git_blob": "73751adfff1ff86a5f840a180ad902553dce2968",
+          "surahs": [
+            {
+              "number": 73,
+              "name": "المزمل",
+              "first_verse": 20,
+              "last_verse": 20
+            },
+            {
+              "number": 74,
+              "name": "المدثر",
+              "first_verse": 1,
+              "last_verse": 17
+            }
+          ],
+          "final_report": "pages/p0575/final-check.md",
+          "verification": "pages/p0575/verification-v2.md"
+        },
+        {
+          "page": 576,
+          "items": [
+            {
+              "id": "A23-P0576",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                576
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            }
+          ],
+          "reader": "pages/p0576/reviewed-v2.md",
+          "reader_git_blob": "ea2e4da5833e8bb9848a6f913e2047f90397aa21",
+          "surahs": [
+            {
+              "number": 74,
+              "name": "المدثر",
+              "first_verse": 18,
+              "last_verse": 47
+            }
+          ],
+          "final_report": "pages/p0576/final-check.md",
+          "verification": "pages/p0576/verification-v2.md"
+        },
+        {
+          "page": 577,
+          "items": [
+            {
+              "id": "A23-P0577",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                577
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            }
+          ],
+          "reader": "pages/p0577/reviewed-v2.md",
+          "reader_git_blob": "29d4f057e3024a0c8bee06885976da1f7116b0fc",
+          "surahs": [
+            {
+              "number": 74,
+              "name": "المدثر",
+              "first_verse": 48,
+              "last_verse": 56
+            },
+            {
+              "number": 75,
+              "name": "القيامة",
+              "first_verse": 1,
+              "last_verse": 19
+            }
+          ],
+          "final_report": "pages/p0577/final-check.md",
+          "verification": "pages/p0577/verification-v2.md"
+        }
+      ]
+    },
+    {
+      "batch": "J19",
+      "pages": [
+        580,
+        582,
+        588,
+        595,
+        603
+      ],
+      "ids": [
+        "A23-P0580",
+        "A23-P0582",
+        "A24-P0588",
+        "A24-P0595",
+        "B00-F603-01",
+        "B00-F603-02"
+      ],
+      "status": "pending",
+      "units": [
+        {
+          "page": 580,
+          "items": [
+            {
+              "id": "A23-P0580",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                580
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            }
+          ],
+          "reader": "pages/p0580/reviewed-v2.md",
+          "reader_git_blob": "7d1990a7994ccf26385b14fcdc3571e196b3694b",
+          "surahs": [
+            {
+              "number": 76,
+              "name": "الإنسان",
+              "first_verse": 26,
+              "last_verse": 31
+            },
+            {
+              "number": 77,
+              "name": "المرسلات",
+              "first_verse": 1,
+              "last_verse": 19
+            }
+          ],
+          "final_report": "pages/p0580/final-check.md",
+          "verification": "pages/p0580/verification-v2.md"
+        },
+        {
+          "page": 582,
+          "items": [
+            {
+              "id": "A23-P0582",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                582
+              ],
+              "source": "style-audit/A23/mushaf-style-audit-A23-report.md"
+            }
+          ],
+          "reader": "pages/p0582/reviewed-v2.md",
+          "reader_git_blob": "b9cee13db5b125bfd3fea6a6502c9d785d561536",
+          "surahs": [
+            {
+              "number": 78,
+              "name": "النبأ",
+              "first_verse": 1,
+              "last_verse": 30
+            }
+          ],
+          "final_report": "pages/p0582/final-check.md",
+          "verification": "pages/p0582/verification-v2.md"
+        },
+        {
+          "page": 588,
+          "items": [
+            {
+              "id": "A24-P0588",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                588
+              ],
+              "source": "style-audit/A24/mushaf-style-audit-A24-report.md"
+            }
+          ],
+          "reader": "pages/p0588/reviewed-v2.md",
+          "reader_git_blob": "900975619bc4cca9b2abf5d49495632eeaf02d9b",
+          "surahs": [
+            {
+              "number": 83,
+              "name": "المطففين",
+              "first_verse": 7,
+              "last_verse": 34
+            }
+          ],
+          "final_report": "pages/p0588/final-check.md",
+          "verification": "pages/p0588/verification-v2.md"
+        },
+        {
+          "page": 595,
+          "items": [
+            {
+              "id": "A24-P0595",
+              "category": "تكرار وإيقاع",
+              "linked_pages": [
+                595
+              ],
+              "source": "style-audit/A24/mushaf-style-audit-A24-report.md"
+            }
+          ],
+          "reader": "pages/p0595/style-reviewed-v2.md",
+          "reader_git_blob": "10b6bc187a2fac2bd7ed341e34f2f6718725d80f",
+          "surahs": [
+            {
+              "number": 91,
+              "name": "الشمس",
+              "first_verse": 1,
+              "last_verse": 15
+            },
+            {
+              "number": 92,
+              "name": "الليل",
+              "first_verse": 1,
+              "last_verse": 14
+            }
+          ],
+          "final_report": "pages/p0595/style-final-check.md",
+          "verification": "pages/p0595/style-verification-v2.md"
+        },
+        {
+          "page": 603,
+          "items": [
+            {
+              "id": "B00-F603-01",
+              "category": "نثر",
+              "linked_pages": [
+                603
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            },
+            {
+              "id": "B00-F603-02",
+              "category": "نثر",
+              "linked_pages": [
+                603
+              ],
+              "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md"
+            }
+          ],
+          "reader": "pages/p0603/reviewed-v2.md",
+          "reader_git_blob": "2016ecea98ba8ab3c4583d29421eca6c5012d67b",
+          "surahs": [
+            {
+              "number": 109,
+              "name": "الكافرون"
+            },
+            {
+              "number": 110,
+              "name": "النصر"
+            },
+            {
+              "number": 111,
+              "name": "المسد"
+            }
+          ],
+          "final_report": "pages/p0603/final-check.md",
+          "verification": "pages/p0603/verification-v2.md"
+        }
+      ]
+    }
+  ]
+}

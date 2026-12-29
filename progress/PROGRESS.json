@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:00:36.339Z",
+  "updated_at": "2026-12-29T01:01:44.604Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10484,7 +10484,7 @@
   "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر.",
   "next_phase": "full_corpus_style_audit",
   "style_audit": {
-    "stage": "read_only_preflight",
+    "stage": "adjudication",
     "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
     "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
     "readers": 604,
@@ -11819,6 +11819,22 @@
       "merge_anchor_checks": 528
     },
     "dual_reviewed_pages": 604,
-    "any_reviewed_pages": 604
+    "any_reviewed_pages": 604,
+    "adjudication": {
+      "stage": "queue_ready",
+      "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+      "queue": "style-audit/adjudication/QUEUE-v1.json",
+      "display_routing": "style-audit/adjudication/DISPLAY-ROUTING-v1.json",
+      "non_display_total": 275,
+      "canonical_pages": 221,
+      "with_linked_pages": 228,
+      "display_items": 662,
+      "decisions_completed": 0,
+      "revision_pages_completed": 0,
+      "verified_revision_pages": 0,
+      "batches_total": 19,
+      "batches_complete": [],
+      "no_publication": true
+    }
   }
 }

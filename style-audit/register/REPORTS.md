@@ -123,3 +123,5 @@
 - B30 — الصفحات 581–600؛ 20 صفحة، 1 Keep و19 Flag. [التقرير](../B30/mushaf-style-audit-B30-editor-review.md) (45744 بايت) · [بيانات التدقيق](../B30/mushaf-style-audit-B30-coverage.json) (307270 بايت).
 
 - B31 — الصفحات 601–602؛ 2 صفحة، 0 Keep و2 Flag. [التقرير](../B31/mushaf-style-audit-B31-editor-review.md) (14372 بايت) · [بيانات التدقيق](../B31/mushaf-style-audit-B31-coverage.json) (72398 بايت).
+
+- بعد B31: تحقق الإدارة من الحصر الحرفي 1–604 لكل وكيل ومن علامة التدقيق لكل صفحة؛ 114 سورة. [طابور التحكيم المنفصل](../adjudication/QUEUE-v1.json) · [مسار العرض المشروط](../adjudication/DISPLAY-ROUTING-v1.json). لا تعديل للمتون في هذه المرحلة.
