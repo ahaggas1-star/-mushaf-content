@@ -125,3 +125,7 @@
 - B31 — الصفحات 601–602؛ 2 صفحة، 0 Keep و2 Flag. [التقرير](../B31/mushaf-style-audit-B31-editor-review.md) (14372 بايت) · [بيانات التدقيق](../B31/mushaf-style-audit-B31-coverage.json) (72398 بايت).
 
 - بعد B31: تحقق الإدارة من الحصر الحرفي 1–604 لكل وكيل ومن علامة التدقيق لكل صفحة؛ 114 سورة. [طابور التحكيم المنفصل](../adjudication/QUEUE-v1.json) · [مسار العرض المشروط](../adjudication/DISPLAY-ROUTING-v1.json). لا تعديل للمتون في هذه المرحلة.
+
+- J01 — 13 معرفًا؛ [تقرير التحكيم](../adjudication/J01/mushaf-style-adjudication-J01-report.md) · [القرارات](../adjudication/J01/mushaf-style-adjudication-J01-decisions.json). جميع الشواهد تحققت؛ لا تنفيذ.
+
+- J02 — 14 معرفًا؛ [تقرير التحكيم](../adjudication/J02/mushaf-style-adjudication-J02-report.md) · [القرارات](../adjudication/J02/mushaf-style-adjudication-J02-decisions.json). جميع الشواهد تحققت؛ لا تنفيذ.

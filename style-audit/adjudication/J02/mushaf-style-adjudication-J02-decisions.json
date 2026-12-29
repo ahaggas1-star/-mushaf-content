@@ -1,0 +1,661 @@
+{
+  "batch_id": "J02",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 40,
+      "reader_path": "pages/p0040/style-reviewed-v2.md",
+      "reader_git_blob": "fb20d7567aa8d75e03bfca607947d49b07f1f28a",
+      "reader_bytes": 7902,
+      "final_report_path": "pages/p0040/style-final-check.md",
+      "verification_path": "pages/p0040/style-verification-v2.md"
+    },
+    {
+      "page": 41,
+      "reader_path": "pages/p0041/style-reviewed-v2.md",
+      "reader_git_blob": "a82a25ad02a3e32bf509f53026481cb94993047a",
+      "reader_bytes": 10122,
+      "final_report_path": "pages/p0041/style-final-check.md",
+      "verification_path": "pages/p0041/style-verification-v2.md"
+    },
+    {
+      "page": 46,
+      "reader_path": "pages/p0046/style-reviewed-v2.md",
+      "reader_git_blob": "3a346f1a1f1c20b10395d51b105d47973378c269",
+      "reader_bytes": 12013,
+      "final_report_path": "pages/p0046/style-final-check.md",
+      "verification_path": "pages/p0046/style-verification-v2.md"
+    },
+    {
+      "page": 47,
+      "reader_path": "pages/p0047/style-reviewed-v2.md",
+      "reader_git_blob": "39c37c67b399bc857b6fcb2940bdba514527a9af",
+      "reader_bytes": 13672,
+      "final_report_path": "pages/p0047/style-final-check.md",
+      "verification_path": "pages/p0047/style-verification-v2.md"
+    },
+    {
+      "page": 52,
+      "reader_path": "pages/p0052/style-reviewed-v2.md",
+      "reader_git_blob": "005887cfd2a9ad08e528a1b66d60c86a20df0dc5",
+      "reader_bytes": 15542,
+      "final_report_path": "pages/p0052/style-final-check.md",
+      "verification_path": "pages/p0052/style-verification-v2.md"
+    },
+    {
+      "page": 54,
+      "reader_path": "pages/p0054/style-reviewed-v2.md",
+      "reader_git_blob": "d42c1353bccfe23b594807c493d391f7ebdaf370",
+      "reader_bytes": 14225,
+      "final_report_path": "pages/p0054/style-final-check.md",
+      "verification_path": "pages/p0054/style-verification-v2.md"
+    },
+    {
+      "page": 58,
+      "reader_path": "pages/p0058/style-reviewed-v2.md",
+      "reader_git_blob": "94e89ad08a9c556db2eaba719b9fa0b1d6268727",
+      "reader_bytes": 15607,
+      "final_report_path": "pages/p0058/style-final-check.md",
+      "verification_path": "pages/p0058/style-verification-v2.md"
+    },
+    {
+      "page": 63,
+      "reader_path": "pages/p0063/style-reviewed-v2.md",
+      "reader_git_blob": "5add98f23f974b72fff18dad94dd6b0249b25f4f",
+      "reader_bytes": 21462,
+      "final_report_path": "pages/p0063/style-final-check.md",
+      "verification_path": "pages/p0063/style-verification-v2.md"
+    },
+    {
+      "page": 66,
+      "reader_path": "pages/p0066/style-reviewed-v2.md",
+      "reader_git_blob": "b6f6bcab2c7121517272afec2e5ca3cc621b4044",
+      "reader_bytes": 19162,
+      "final_report_path": "pages/p0066/style-final-check.md",
+      "verification_path": "pages/p0066/style-verification-v2.md"
+    },
+    {
+      "page": 74,
+      "reader_path": "pages/p0074/style-reviewed-v2.md",
+      "reader_git_blob": "e312b7f15c9ffce099de11edf00d5a8b65954336",
+      "reader_bytes": 14161,
+      "final_report_path": "pages/p0074/style-final-check.md",
+      "verification_path": "pages/p0074/style-verification-v2.md"
+    },
+    {
+      "page": 77,
+      "reader_path": "pages/p0077/style-reviewed-v2.md",
+      "reader_git_blob": "cdd62a1819f43d1ae66f5494a27a5fc0199cc8d0",
+      "reader_bytes": 19787,
+      "final_report_path": "pages/p0077/style-final-check.md",
+      "verification_path": "pages/p0077/style-verification-v2.md"
+    },
+    {
+      "page": 78,
+      "reader_path": "pages/p0078/style-reviewed-v2.md",
+      "reader_git_blob": "6b6b2a402283aecea928af157974cee18a2a3770",
+      "reader_bytes": 23737,
+      "final_report_path": "pages/p0078/style-final-check.md",
+      "verification_path": "pages/p0078/style-verification-v2.md"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "B03-O040-041-01",
+      "page": 40,
+      "linked_pages": [
+        40,
+        41
+      ],
+      "decision": "Optional",
+      "reason": "العودة إلى العزم ثم صعوبة الوفاء تخدم مرحلتين مختلفتين من قصة طالوت: ص40 تشرح اختبار صدق الطلب قبل الفرض؛ وص41 تربط العزم بخبر النهر والصبر والتثبيت بعد نهاية القصة. التكرار ليس حشوًا يلزم حذفه. يمكن النظر في الإيقاع شفهيًا لاحقًا دون مسّ متن أو دعاء.",
+      "witnesses": [
+        {
+          "page": 40,
+          "line": 17,
+          "surah_number": 2,
+          "verse": "2:246",
+          "old_exact": "أحيانًا تتمنّى من قلبك إنك تقوم بعمل فيه خير، وتكون صادق في رغبتك."
+        },
+        {
+          "page": 41,
+          "line": 60,
+          "surah_number": 2,
+          "verse": "2:252",
+          "old_exact": "يمكن تعزم على عمل صالح وأنت صادق في عزمك، ثم يجي وقته ويشقّ عليك الوفاء به."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [
+        "A02-P0041"
+      ]
+    },
+    {
+      "id": "A02-P0041",
+      "page": 41,
+      "linked_pages": [
+        41
+      ],
+      "decision": "Keep",
+      "reason": "أربع إحالات إلى الخروج من الديار وفقد الأبناء تقع في وظائف متمايزة: سبب طلب الملك ص40، استئناف القصة ص41:6، بيان دفع الاعتداء ص41:46، والاحتراز عند شرح لا إكراه في الدين ص42. ورود العبارة مرتين داخل ص41 ليس إعادة شرح للحقيقة، بل إحالة تاريخية لازمة لتفسير 2:251، ولا يبرر تخفيف شهادة واقعة حقيقية.",
+      "witnesses": [
+        {
+          "page": 40,
+          "line": 13,
+          "surah_number": 2,
+          "verse": "2:246",
+          "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+        },
+        {
+          "page": 41,
+          "line": 6,
+          "surah_number": 2,
+          "verse": "2:249",
+          "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+        },
+        {
+          "page": 41,
+          "line": 46,
+          "surah_number": 2,
+          "verse": "2:251",
+          "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+        },
+        {
+          "page": 42,
+          "line": 92,
+          "surah_number": 2,
+          "verse": "2:256",
+          "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [
+        "B03-O040-041-01"
+      ]
+    },
+    {
+      "id": "A02-P0046",
+      "page": 46,
+      "linked_pages": [
+        46
+      ],
+      "decision": "Keep",
+      "reason": "ص44:76 تنبّه إلى أن ظهور الصدقة لا يثبت الرياء عند شرح خطر إبطال العمل (2:264)، ثم ص46:16 تسأل السؤال نفسه أمام نص يجيز الإظهار ويُفضّل الإخفاء في موضعه (2:271). المقصود تثبيت حدّ الاستدلال على النية أثناء انتقال الآيات، لا تكرار مثال بلا فائدة؛ حذف الثاني قد يجعل مدح إظهار الصدقة ملتبسًا.",
+      "witnesses": [
+        {
+          "page": 44,
+          "line": 76,
+          "surah_number": 2,
+          "verse": "2:264",
+          "old_exact": "ولو شفت شخص يتصدّق قدّام الناس، مجرّد إنه أظهر صدقته ما يكفي عشان تتّهمه بالرياء."
+        },
+        {
+          "page": 46,
+          "line": 16,
+          "surah_number": 2,
+          "verse": "2:271",
+          "old_exact": "لو شفت شخص يتصدّق قدّام الناس، هل يكفي هذا عشان تحكم إنه يبيهم يشوفونه ويمدحونه؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "B03-N047-01",
+      "page": 47,
+      "linked_pages": [
+        47
+      ],
+      "decision": "Revise",
+      "reason": "الإشارة «هذا المبلغ» في ختام ص47:34 ترجع ذهنيًا إلى مبلغ مالي لا إلى عِظَم الصدقة عند الله، بعد مثال التمرة التي تنمو كالجبل في س32؛ وهذا التباس دلالي حقيقي قد يوهم زيادة نقدية مقدرة. يكفي نقل العبارة إلى الأجر دون تكرار صورة التمرة التي وردت مباشرة قبلها. لا يُمس الحديث أو تفسير يمحق/يربي.",
+      "witnesses": [
+        {
+          "page": 47,
+          "line": 34,
+          "surah_number": 2,
+          "verse": "2:276",
+          "old_exact": "الصدقة اللي استصغرتها ممكن تبلغ هذا المبلغ عند الله."
+        },
+        {
+          "page": 47,
+          "line": 32,
+          "surah_number": 2,
+          "verse": "2:276",
+          "old_exact": "حتى تكون مثل الجبل."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J02-R047-01",
+          "page": 47,
+          "line": 34,
+          "old_exact": "الصدقة اللي استصغرتها ممكن تبلغ هذا المبلغ عند الله.",
+          "new_exact": "الصدقة اللي استصغرتها ممكن يعظّم الله أجرها، ولو كان مبلغها بسيطًا.",
+          "old_byte_start": 6021,
+          "old_byte_end": 6116,
+          "intended_occurrences": 1,
+          "old_utf8_bytes": 95,
+          "new_utf8_bytes": 123,
+          "reason": "رفع التباس المرجع المالي «هذا المبلغ» وحصر الحديث في الثواب لا قيمة نقدية.",
+          "preserved_meaning_and_evidence": "يبقى الحديث عن الصدقة الطيبة وتنميتها في س32 كما هو، وتبقى أحكام محق الربا ورباء الصدقات؛ لا وعد مالي دنيوي أو تحديد أجر لشخص بعينه."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B03-N052-01",
+      "page": 52,
+      "linked_pages": [
+        52
+      ],
+      "decision": "Revise",
+      "reason": "«تقدر تتصوّر» في ص52:100 تمهيد يصف فعل التخيل قبل أن تنقله ص52:102 فورًا إلى مثال فعلي يبدأ «عشان تتصوّر». حذف جملة التعليق الوسيطة وحدها يُبقي الوقائع والشرح والتهديد متصلين، ويتفادى التمهيد فوق التمهيد. ليس حذفًا لعبارة من آية أو حكم على معاصرين.",
+      "witnesses": [
+        {
+          "page": 52,
+          "line": 100,
+          "surah_number": 3,
+          "verse": "3:21",
+          "old_exact": "وهنا تقدر تتصوّر عِظَم جناية هالطائفة. "
+        },
+        {
+          "page": 52,
+          "line": 102,
+          "surah_number": 3,
+          "verse": "3:21",
+          "old_exact": "عشان تتصوّر إلى أيّ حد وصل ظلمهم، فكّر في شخص ظلم غيره."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J02-R052-01",
+          "page": 52,
+          "line": 100,
+          "old_exact": "وهنا تقدر تتصوّر عِظَم جناية هالطائفة. ",
+          "new_exact": "",
+          "old_byte_start": 13738,
+          "old_byte_end": 13809,
+          "intended_occurrences": 1,
+          "old_utf8_bytes": 71,
+          "new_utf8_bytes": 0,
+          "reason": "إزالة تعليق إجرائي مكرر قبل المثال الذي يقوم بالشرح فعلًا.",
+          "preserved_meaning_and_evidence": "تبقى رسالة الأنبياء وإنكار قتلهم وقتل الآمرين بالقسط في السطر نفسه، ويظل مثال س102 ووعيد س104 كامليْن؛ لا يطول الحذف النص القرآني 3:21."
+        }
+      ],
+      "linked_ids": [
+        "B03-O052-070-01"
+      ]
+    },
+    {
+      "id": "B03-O052-070-01",
+      "page": 52,
+      "linked_pages": [
+        52
+      ],
+      "decision": "Keep",
+      "reason": "س52:70 سؤال عن رد الحق مع العلم به، ثم يأتي س72 بمشهد صاحبَي خصومة يوضح البغي، ويختم س74 باختبار النفس. هنا «خلّنا نقرّب» مدخل حواري له وظيفة تمهيدية حقيقية، يختلف عن الزيادة المقترح حذفها في س100؛ لا منع عام للتراكيب المحادثية.",
+      "witnesses": [
+        {
+          "page": 52,
+          "line": 70,
+          "surah_number": 3,
+          "verse": "3:19",
+          "old_exact": "يمكن تستغرب، كيف يردّ الإنسان الحق وهو يعرفه؟ خلّنا نقرّب المعنى بموقف يصير أحيانًا بين الناس."
+        },
+        {
+          "page": 52,
+          "line": 72,
+          "surah_number": 3,
+          "verse": "3:19",
+          "old_exact": "تخيّل اثنين بينهم خلاف."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [
+        "B03-N052-01"
+      ]
+    },
+    {
+      "id": "B03-O054-021-01",
+      "page": 54,
+      "linked_pages": [
+        54,
+        21
+      ],
+      "decision": "Optional",
+      "reason": "مثال عيب السلعة يتكرر بعد فاصل 33 صفحة، لكنه ينتج فائدتين: ص21:37 يبين أثر صبغة الإيمان في السوق (2:138)، وص54:24–26 يبين أن محبة الله تظهر باتباع الرسول ﷺ ويعضده لفظ صحيح البخاري في صدق البيع. التشابه لا يسوغ محو الإسناد أو المثال؛ أي تنويع في قراءة تحريرية شاملة اختياري غير منفذ.",
+      "witnesses": [
+        {
+          "page": 21,
+          "line": 37,
+          "surah_number": 2,
+          "verse": "2:138",
+          "old_exact": "لو بتبيع شيئًا وأنت عارف إن فيه عيب، والمشتري ما انتبه له"
+        },
+        {
+          "page": 54,
+          "line": 24,
+          "surah_number": 3,
+          "verse": "3:31",
+          "old_exact": "عندك سلعة تبي تبيعها، وتعرف أن فيها عيب ما انتبه له المشتري."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "B04-N058-01",
+      "page": 58,
+      "linked_pages": [
+        58
+      ],
+      "decision": "Revise",
+      "reason": "ص57:132–138 تروي قصة حذيفة كاملة مع العاقب والسيّد والامتناع عن المباهلة وأبي عبيدة. ص58:8 تصلها بالآية 3:62 ثم تعيد س10 الحكاية كاملة؛ إعادة التذكير لازمة لكن شكلها المختصر أنسب للوصل قبل شرح التوحيد. الإحلال يحفظ أسماء الأشخاص وقرار الانصراف وخشية الذرية والعزو إلى الصحيح، ويصوغ تذكيرًا صريحًا بالسياق.",
+      "witnesses": [
+        {
+          "page": 58,
+          "line": 10,
+          "surah_number": 3,
+          "verse": "3:62",
+          "old_exact": "وقد جاء في صحيح البخاري أن رجلين من رؤساء نجران، العاقب والسيّد، جاءا إلى النبي ﷺ يريدان المباهلة، ثم أشار أحدهما على صاحبه أن يتركاها، وخشي إن كان محمد ﷺ نبيًّا أن يباهلاه فلا يفلحا هما ولا ذريتهما من بعدهما. فانصرفا عن المباهلة، وطلبا من النبي ﷺ أن يبعث معهما رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه."
+        },
+        {
+          "page": 57,
+          "line": 134,
+          "surah_number": 3,
+          "verse": "3:61",
+          "old_exact": "يخبرنا حذيفة رضي الله عنه أن العاقب والسيّد، وهما من رؤساء نجران، جاءا يريدان أن يلاعنا النبي ﷺ."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J02-R058-01",
+          "page": 58,
+          "line": 10,
+          "old_exact": "وقد جاء في صحيح البخاري أن رجلين من رؤساء نجران، العاقب والسيّد، جاءا إلى النبي ﷺ يريدان المباهلة، ثم أشار أحدهما على صاحبه أن يتركاها، وخشي إن كان محمد ﷺ نبيًّا أن يباهلاه فلا يفلحا هما ولا ذريتهما من بعدهما. فانصرفا عن المباهلة، وطلبا من النبي ﷺ أن يبعث معهما رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه.",
+          "new_exact": "وتذكّر خبر العاقب والسيّد من رؤساء نجران اللي مرّ معنا: جاءا يريدان المباهلة، فنصح أحدهما الآخر بتركها خشية ألّا يفلحا هما ولا ذريتهما إن كان محمد ﷺ نبيًّا. فتراجعا وطلبا من النبي ﷺ رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه. رواه البخاري.",
+          "old_byte_start": 982,
+          "old_byte_end": 1563,
+          "intended_occurrences": 1,
+          "old_utf8_bytes": 581,
+          "new_utf8_bytes": 461,
+          "reason": "اختصار إعادة الخبر في صفحتين متجاورتين دون إسقاط أي عنصر تاريخي مؤثر.",
+          "preserved_meaning_and_evidence": "يبقى خبر المباهلة وخشية عدم فلاحهما وذريتهما، توصية أحدهما للآخر، الاسمان العاقب والسيّد، بلد نجران، وصف الرئاسة، والبعث مع أبي عبيدة بن الجراح رضي الله عنه، والعزو الصحيح للبخاري؛ لا مس للنقل الحرفي في ص57."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A03-P0063",
+      "page": 63,
+      "linked_pages": [
+        63
+      ],
+      "decision": "Keep",
+      "reason": "وردت ثلاث صيغ مستقلة للعزو إلى صحيح مسلم في ص63:32 و58 و108، لكن مواضيعها متباعدة: الاستطاعة في الأمر والنهي، والاعتصام بحبل الله، وأجر الدعوة إلى الهدى. ليست لازمة صوتية متتابعة، والعبارات تعرّف القارئ بمصدر الخبر قبل نقله. تنويع الصيغة لمجرد العدّ قد يحجب عزوًا مطلوبًا.",
+      "witnesses": [
+        {
+          "page": 63,
+          "line": 32,
+          "surah_number": 3,
+          "verse": "3:102",
+          "old_exact": "وفي صحيح مسلم أن النبي ﷺ قال:"
+        },
+        {
+          "page": 63,
+          "line": 58,
+          "surah_number": 3,
+          "verse": "3:103",
+          "old_exact": "وفي صحيح مسلم أن النبي ﷺ ذكر"
+        },
+        {
+          "page": 63,
+          "line": 108,
+          "surah_number": 3,
+          "verse": "3:104",
+          "old_exact": "وفي صحيح مسلم أن النبي ﷺ قال:"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "B04-O063-150-01",
+      "page": 63,
+      "linked_pages": [
+        63
+      ],
+      "decision": "Optional",
+      "reason": "الجملة في س150 تصرح ببقاء نعيم أهل الجنة، مع أن الخلود موجود في س148 و154؛ لكنها حلقة وصل مقصودة بين تقرير الوعد ومثال الفرح الدنيوي الذي قد ينتهي س152، فلا ضعف ملزم فيها. يمكن ضبط طول الانتقال في مراجعة صوتية شاملة دون إحلال الآن.",
+      "witnesses": [
+        {
+          "page": 63,
+          "line": 148,
+          "surah_number": 3,
+          "verse": "3:107",
+          "old_exact": "ويبقون في الجنّة أبدًا."
+        },
+        {
+          "page": 63,
+          "line": 150,
+          "surah_number": 3,
+          "verse": "3:107",
+          "old_exact": "ومن أجمل ما في هالوعد أن الله يخبرهم أن النعمة اللي هم فيها باقية لهم."
+        },
+        {
+          "page": 63,
+          "line": 154,
+          "surah_number": 3,
+          "verse": "3:107",
+          "old_exact": "وأهل الجنّة نعيمهم باقٍ لهم، ما يخرجون منها أبدًا"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A03-P0066",
+      "page": 66,
+      "linked_pages": [
+        66
+      ],
+      "decision": "Keep",
+      "reason": "تكررت «طيب» في الصفحة سبع مرات، لكن في المثال الجاري تباينت وظيفة السؤالين: ص66:120 يسأل عن أصل الألف الذي حصل عليه المدين لفضح تراكم الفائدة، وس122 يحسم حكم الزيادة الصغيرة بعد مثال الأضعاف المضاعفة. سؤالان فقهيا المعنى مختلفان، وتغيير أداة السؤال لن يزيد وضوحهما. لا تعديل للحكم أو المثال.",
+      "witnesses": [
+        {
+          "page": 66,
+          "line": 120,
+          "surah_number": 3,
+          "verse": "3:130",
+          "old_exact": "طيب، كم استلم في يده من البداية؟"
+        },
+        {
+          "page": 66,
+          "line": 122,
+          "surah_number": 3,
+          "verse": "3:130",
+          "old_exact": "طيب، لو كانت الزيادة الربوية قليلة؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "B04-O074-015-01",
+      "page": 74,
+      "linked_pages": [
+        74
+      ],
+      "decision": "Optional",
+      "reason": "الاستفهام في ص74:15 يفكك قيد «بغير حق» في 3:181 ويدل على أن قتل الأنبياء لا يُتصور له وجه حق؛ وعبارة التعجب تخدم التشنيع بعد أن بيّن ص74:13 نسبة الفعل إلى الراضين به، مع الاحتراز من مؤاخذة الخلف بجريرة السلف. ليس مطلبًا للتغيير ولا ترخيصًا بمس الآية.",
+      "witnesses": [
+        {
+          "page": 74,
+          "line": 15,
+          "surah_number": 3,
+          "verse": "3:181",
+          "old_exact": "وهل يمكن أصلًا أن يكون قتل الأنبياء بحق؟ أبدًا. ولما تقرأ أنهم قتلوهم بغير حق، يتّضح لك أكثر قبح هذا الفعل اللي أقدموا عليه ظلمًا وعدوانًا."
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A04-P0077",
+      "page": 77,
+      "linked_pages": [
+        77
+      ],
+      "decision": "Revise",
+      "reason": "قورنت ص77 كاملة بص76 وص78 وص79: في ص76 لا وجود لـ«طيب،»، ثم تتجاور في ص77 الأسطر 29 و31 و33 بثلاثة أسئلة تبدأ بالأداة نفسها. لكل سؤال معناه المستقل (حفظ مال اليتيم، فرق قيمة بدل مغشوش، وحكم مخالطته للأسرة)؛ المشكلة في التتابع الصوتي المحلي لا في السؤال أو محتواه. يُنوّع مدخل سؤال س33 فقط بـ«وش لو»، وهو طبيعي باللهجة البيضاء، وتبقى بقية «طيب» حيث تخدم الانتقال.",
+      "witnesses": [
+        {
+          "page": 77,
+          "line": 29,
+          "surah_number": 4,
+          "verse": "4:2",
+          "old_exact": "طيب، كيف يقدر يعطيه ماله كاملًا إذا ما حفظه له طول المدّة اللي كان فيها مسؤولًا عنه؟"
+        },
+        {
+          "page": 77,
+          "line": 31,
+          "surah_number": 4,
+          "verse": "4:2",
+          "old_exact": "طيب، وين راح فرق القيمة؟"
+        },
+        {
+          "page": 77,
+          "line": 33,
+          "surah_number": 4,
+          "verse": "4:2",
+          "old_exact": "طيب، لو كان اليتيم ساكنًا مع أسرة وليّه، ويأكل معهم من نفس الطعام؟"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J02-R077-01",
+          "page": 77,
+          "line": 33,
+          "old_exact": "طيب، لو كان اليتيم ساكنًا مع أسرة وليّه، ويأكل معهم من نفس الطعام؟",
+          "new_exact": "وش لو كان اليتيم ساكنًا مع أسرة وليّه، ويأكل معهم من نفس الطعام؟",
+          "old_byte_start": 6102,
+          "old_byte_end": 6222,
+          "intended_occurrences": 1,
+          "old_utf8_bytes": 120,
+          "new_utf8_bytes": 116,
+          "reason": "فكّ تتابع «طيب» الثلاثي في خمسة أسطر دون اجتثاث أداة محادثية من الصفحة.",
+          "preserved_meaning_and_evidence": "السؤال عن مشاركة اليتيم طعام أسرة الولي، والرخصة بشرط الإصلاح والاحتراز من استغلال ماله تبقى كاملة في باقي س33؛ لا فتوى فردية أو تغيير آية 4:2."
+        }
+      ],
+      "linked_ids": [
+        "A04-P0078"
+      ]
+    },
+    {
+      "id": "A04-P0078",
+      "page": 78,
+      "linked_pages": [
+        78
+      ],
+      "decision": "Keep",
+      "reason": "ص78 تعرض مسائل ميراث متعددة في 193+ سطرًا، ورغم خمسة عشر انتقالًا بـ«طيب» فإن الأسئلة تنقل القارئ بين فرض البنت الواحدة والبنتين والثلاث، والباقي للعاصب، ثم انتقال النسب للأب والأم والإخوة، فكل فرض يحتاج علامة انتقال مسموعة. ص77 أكثر ازدحامًا محليًا ولذلك عولج س33 فيها فقط. استبدال أدوات الاستفهام في ص78 لمجرد كثرتها يضر بالتدرج التعليمي، وتُحفظ مسائل المواريث والنصوص دون تدخل.",
+      "witnesses": [
+        {
+          "page": 78,
+          "line": 148,
+          "surah_number": 4,
+          "verse": "4:11",
+          "old_exact": "طيب، والبنتان كم لهما؟"
+        },
+        {
+          "page": 78,
+          "line": 156,
+          "surah_number": 4,
+          "verse": "4:11",
+          "old_exact": "طيب، لو زاد عدد البنات على اثنتين، وما معهنّ ابن، هل يزيد فرضهنّ؟"
+        },
+        {
+          "page": 78,
+          "line": 158,
+          "surah_number": 4,
+          "verse": "4:11",
+          "old_exact": "طيب، والثلاثمئة ألف الباقية؟"
+        },
+        {
+          "page": 78,
+          "line": 168,
+          "surah_number": 4,
+          "verse": "4:11",
+          "old_exact": "طيب، خلّ المبلغ نفسه، وخلّ الأب والأم في المثال."
+        },
+        {
+          "page": 78,
+          "line": 176,
+          "surah_number": 4,
+          "verse": "4:11",
+          "old_exact": "طيب، لو ما ترك الميت ولدًا، وانحصر الميراث في أبيه وأمّه؟"
+        },
+        {
+          "page": 78,
+          "line": 182,
+          "surah_number": 4,
+          "verse": "4:11",
+          "old_exact": "طيب، كم أخذ الأخوان؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": [
+        "A04-P0077"
+      ]
+    }
+  ],
+  "counts": {
+    "total": 14,
+    "by_decision": {
+      "Keep": 6,
+      "Revise": 4,
+      "Optional": 4,
+      "Document": 0,
+      "Blocked": 0
+    },
+    "primary_pages": 12,
+    "reader_identities_verified": 12,
+    "report_and_verification_files_verified": 24,
+    "context_reader_identities_verified": 6,
+    "proposed_distinct_patches": 4,
+    "implemented_patches": 0,
+    "out_of_scope_display_records": 662
+  },
+  "protected_scope_checks": {
+    "read_only": true,
+    "production_ref_verified": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+    "manifest_ref_verified": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+    "reader_git_blob_recomputed_from_full_utf8_content": "12/12 primary readers passed Git blob SHA-1 and byte-count comparisons",
+    "final_reports_and_verification_from_production": "24/24 files matched manifest Git blob SHA-1 and UTF-8 byte count; all were read to EOF",
+    "context_reader_git_sha_size": "6/6 pages 21,42,44,57,76,79 matched; pages 40 and 41 jointly matched",
+    "original_observation_sources": {
+      "A02": "cf959df929d9a354ef164367a89f92269330aa74",
+      "A03": "6ffcaab91c8f2f74773ef0449705efad31647111",
+      "A04": "803eca1a0fbbed24d6081dcb09077c83e814cee3",
+      "B03": "8b0d0383c42aac49d888ee303179b348fcc038d4",
+      "B04": "5aa62c676df25403b4ab1c591bc9a1c91205d175"
+    },
+    "a_merge_in_batch": 0,
+    "all_14_ids_unique_and_in_queue_order": true,
+    "protected_verses_unchanged": true,
+    "protected_quran_excerpts_unchanged": true,
+    "protected_hadith_quotes_unchanged": true,
+    "protected_basmala_and_stop_marks_unchanged": true,
+    "protected_names_preserved_exactly_in_full_paragraph_revision": true,
+    "footer_and_page_metadata_unchanged": true,
+    "replacement_occurrences_each_once_in_its_pinned_reader": true,
+    "only_author_prose_targeted": true,
+    "zero_patches_applied": true,
+    "scope_excluded_display_records": 662,
+    "source_register_total_items": 937,
+    "pending": "مقابلة المطبوع والخط وRTL والمراجعة الشرعية البشرية وموافقة صاحب المشروع؛ كل ذلك خارج J02."
+  },
+  "unresolved": []
+}

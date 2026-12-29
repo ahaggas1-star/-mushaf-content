@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "41a4ccb12a0d2d65f9129842dbda568a8f5a1be4",
+  "source_archive_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -27,7 +27,7 @@
         1,
         604
       ],
-      "status": "موثق — لا تعديل للمتن",
+      "status": "تحكيم: توثيق — لا تعديل",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "verbatim_report": "**فرق موثق في سلسلة ص١، لا في نثرها:** تقرير الفحص الختامي التاريخي لص١ وتقرير ص٦٠٤ يذكران نسخة ص١ بحجم **٦٥٤٠ بايت** وبصمة SHA-256 `98492ea3b7d4faec047237bc941b78e15bd2614f0ca60558d21079bc36e0a335`. لكن **قارئ production المثبت في manifest** حجمه **٦٥٣٩ بايت** بلا LF ختامي، وبصمته SHA-256 الفعلية `72e8d4b0c2e2e6ccbef8af5ad8ddb617b59cb1967a6ae0b18b2394f8ef111f8f`. حسبت SHA-256 للمحتوى المثبت بعد إضافة **LF واحد افتراضيًا في الذاكرة فقط**؛ فأعطى **بالتطابق التام** البصمة التاريخية `98492e...`. إذن اختلاف التقرير عن production هو **LF الختامي وحده**؛ لا تغيير في جملة القارئ ولا في الآيات. التوثيق النهائي ينبغي أن يشرح هذه النسخة التاريخية عند المزامنة، **ولا يجوز تعديل ملف production لتسوية الفرق**. هو تنبيه حيازة منفصل، لا Flag لغوي مصطنع.",
@@ -44,6 +44,33 @@
           114
         ],
         "note": "فرق LF تاريخي في ص1؛ ص604 إحالة توثيقية فقط."
+      },
+      "initial_status": "موثق — لا تعديل للمتن",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Document",
+        "reason": "فرق حيازة ختامي فقط: قارئ production لص١ حجمه ٦٥٣٩ بايتًا بلا LF، ونسخة ص١ التاريخية ٦٥٤٠ بايتًا مع LF واحد. إزالة LF من التاريخية تطابق Git blob الإنتاج وبصمة SHA-256، والإضافة الافتراضية تعيد التاريخية. اقتباسا الفاتحة في ص٦٠٤ محفوظان ولا يلزم تحديث قارئ.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 1,
+            "line": 40,
+            "surah_number": 1,
+            "verse": "1:1–7",
+            "old_exact": "شفت كيف جمعت الفاتحة بين الثناء على الله ودعائه؟"
+          },
+          {
+            "page": 604,
+            "line": 103,
+            "surah_number": 1,
+            "verse": "1:2 (اقتباس خارج نطاق V604)",
+            "old_exact": "«ٱلْحَمْدُ لِلَّهِ رَبِّ ٱلْعَـٰلَمِينَ»"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -81,7 +108,7 @@
       "pages": [
         3
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md",
       "details": {
         "report_lines": [
@@ -96,6 +123,26 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "ازدحام «إنهم» في أول س٥٥ ملحوظ سمعيًا، لكنه يفرّق داخل الجملة التالية بين قولهم للمؤمنين وشرحهم لرؤسائهم أنهم ما زالوا على الكفر؛ لا التباس مرجعي باقٍ يستدعي استبدالًا قسريًا، وإعادة الصياغة قد تضعف الاستفهام التمهيدي.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 3,
+            "line": 55,
+            "surah_number": 2,
+            "verse": "2:14–16",
+            "old_exact": "لو وصل لرؤسائهم إنهم قالوا للمؤمنين إنهم آمنوا"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -133,7 +180,7 @@
       "pages": [
         6
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md",
       "details": {
         "report_lines": [
@@ -148,6 +195,33 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "«طيب» الأولى تنقل من الهبوط إلى خبر التوبة، والثانية تستكمل معنى دعاء آدم وزوجه والخسران؛ وبينهما آية وشرح وحقيقة الدعاء. تكرار أداتي انتقال في موضعين مختلفي الوظيفة طبيعي، لا علة للنص.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 6,
+            "line": 54,
+            "surah_number": 2,
+            "verse": "2:36→37",
+            "old_exact": "طيب، وش صار لآدم بعد ما زلّ؟"
+          },
+          {
+            "page": 6,
+            "line": 58,
+            "surah_number": 2,
+            "verse": "2:37",
+            "old_exact": "طيب، لو ما غفر الله لهما ورحمهما، وش بيكون حالهما؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -157,7 +231,7 @@
       "pages": [
         9
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md",
       "details": {
         "report_lines": [
@@ -172,6 +246,33 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "س٢٦ يفسّر عبارة «طعام واحد» بتكرار الأصناف، وس٣٠ ينتقل إلى الفارق بين اشتهاء الطعام في ذاته وبين ازدراء النعمة التي خصّهم الله بها. حذف أحد الوجهين يضيع احترازًا معنويًا سبق تأكيده في فحص الصفحة.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 9,
+            "line": 26,
+            "surah_number": 2,
+            "verse": "2:61",
+            "old_exact": "لو قلت لك إني ملّيت من نفس الأكل"
+          },
+          {
+            "page": 9,
+            "line": 30,
+            "surah_number": 2,
+            "verse": "2:61",
+            "old_exact": "ممكن تشتهي أكلة تعوّدت عليها وأنت تحمد الله على الأكل اللي قدامك."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -187,7 +288,7 @@
         15,
         16
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B01/mushaf-style-audit-B01-editor-review.md",
       "details": {
         "report_lines": [
@@ -202,6 +303,68 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "فُتحت الصفحات ١٠–١٦ من قارئ الإنتاج إلى EOF: لكل سؤال موضوعه ودليل قرآني تالٍ أو سابق؛ منها الرسالة بعد البعثة، أوصاف البقرة، كتابة الباطل، فداء الأسير، حجة التوراة، تسمية الملكين، الإذن الكوني. هذا تدرج حجاجي، لا إعادة قالب موحد ولا تعميم على أهل زماننا؛ التنويع اللفظي لمجرد الكثافة يضعف صوت الراوي.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 10,
+            "line": 10,
+            "surah_number": 2,
+            "verse": "2:62",
+            "old_exact": "طيب، وبعد بعثة محمد ﷺ؟"
+          },
+          {
+            "page": 11,
+            "line": 7,
+            "surah_number": 2,
+            "verse": "2:70",
+            "old_exact": "طيب، ليش رجعوا يسألونه عنها؟"
+          },
+          {
+            "page": 12,
+            "line": 17,
+            "surah_number": 2,
+            "verse": "2:79",
+            "old_exact": "طيب، كيف ممكن يوصل الباطل لشخص ما يعرف وش في الكتاب؟"
+          },
+          {
+            "page": 13,
+            "line": 24,
+            "surah_number": 2,
+            "verse": "2:85",
+            "old_exact": "طيب، هل أخطؤوا يوم فدوا الأسير؟"
+          },
+          {
+            "page": 14,
+            "line": 34,
+            "surah_number": 2,
+            "verse": "2:91",
+            "old_exact": "طيب، إذا كان القرآن يصدّق التوراة، كيف يجعلون إيمانهم بالتوراة عذرًا لهم في ردّ القرآن؟"
+          },
+          {
+            "page": 15,
+            "line": 43,
+            "surah_number": 2,
+            "verse": "2:98",
+            "old_exact": "طيب، ليش جاء ذكر جبريل وميكال بالاسم بعدها؟"
+          },
+          {
+            "page": 16,
+            "line": 25,
+            "surah_number": 2,
+            "verse": "2:102",
+            "old_exact": "طيب، وش معنى الإذن هنا؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -211,7 +374,7 @@
       "pages": [
         20
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A01/mushaf-style-audit-A01-report.md",
       "details": {
         "report_lines": [
@@ -226,6 +389,47 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "أربع مرات «طيب،» في ص٢٠ عند أسئلة مختلفة بعد الآيات ١٢٨ و١٢٩ و١٣٢ و١٣٤: طلب التثبيت، والبعثة، والوصية للموت، ونفع الانتساب. يربط كل سؤال معنى الآية بما قبلها ولا يتكرر جواب أو تعليل. فحصت ص١٩ وص٢١ معًا؛ لا يوجب اختلاف الكثافة عن ص٥ حذف أداة طبيعية.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 20,
+            "line": 14,
+            "surah_number": 2,
+            "verse": "2:128",
+            "old_exact": "طيب، كيف يسألان الله أن يجعلهما مسلمين له؟"
+          },
+          {
+            "page": 20,
+            "line": 24,
+            "surah_number": 2,
+            "verse": "2:129",
+            "old_exact": "طيب، والناس اللي بيجون بعد إبراهيم وإسماعيل، كيف يعرفون وش أمرهم الله به؟"
+          },
+          {
+            "page": 20,
+            "line": 42,
+            "surah_number": 2,
+            "verse": "2:132",
+            "old_exact": "طيب، مَن منّا يقدر يختار ساعة موته؟"
+          },
+          {
+            "page": 20,
+            "line": 56,
+            "surah_number": 2,
+            "verse": "2:134",
+            "old_exact": "طيب، واللي ينتسب لهم اليوم؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -235,7 +439,7 @@
       "pages": [
         21
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A01/mushaf-style-audit-A01-report.md",
       "details": {
         "report_lines": [
@@ -250,6 +454,47 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "الأربع «طيب،» في ص٢١ جاءت مع الرسل غير المسمّين، وشروط هداية الداعين، والتفاضل بالإخلاص، ومن أعلم بدين إبراهيم؛ ثمانية انتقالات في ص٢٠–٢١ مقصودة حجاجيًا ولا تعيد معلومة واحدة. س٣٥ الملاحظة B02-N021-01 موضوع مستقل لا يتقاطع موضعه مع أيّ من هذه الأسئلة.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 21,
+            "line": 17,
+            "surah_number": 2,
+            "verse": "2:136",
+            "old_exact": "طيب، والرسل اللي ما نعرف أسماءهم؟"
+          },
+          {
+            "page": 21,
+            "line": 23,
+            "surah_number": 2,
+            "verse": "2:137",
+            "old_exact": "طيب، واللي كانوا يدعون المسلمين، كيف يهتدون هم؟"
+          },
+          {
+            "page": 21,
+            "line": 45,
+            "surah_number": 2,
+            "verse": "2:139",
+            "old_exact": "طيب، وش اللي يتفاضل به الناس عند ربهم؟"
+          },
+          {
+            "page": 21,
+            "line": 53,
+            "surah_number": 2,
+            "verse": "2:140",
+            "old_exact": "طيب، من أعلم بدين إبراهيم ومن ذُكر معه؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -259,7 +504,7 @@
       "pages": [
         21
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-N021-01",
@@ -279,6 +524,44 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Revise",
+        "reason": "بعد تعريف الصبغة دينًا ملازمًا للظاهر والباطن في س٣١ وسؤالها في س٣٣، تأتي س٣٥ مستقلة لتعلن أن الكاتب سيقرب المعنى بمثال؛ ثم يبدأ المثال بنفسه في س٣٧. الجملة لا تضيف تعريفًا أو احترازًا أو دليلًا، وقطعها يزيل وصفًا لعملية الشرح قبل مثال جاهز. لا يجري حذف الفقرة التالية ولا التنويع القسري لـ«خلّنا»؛ نظير ص٢٥ مختلف في وظيفته.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 21,
+            "line": 35,
+            "surah_number": 2,
+            "verse": "2:138",
+            "old_exact": "خلّنا نقرّب معنى الصبغة بموقف بسيط من حياتنا اليومية، ونشوف كيف يبان فيه أثر الإيمان."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J01-R021-01",
+            "page": 21,
+            "line": 35,
+            "old_exact": "خلّنا نقرّب معنى الصبغة بموقف بسيط من حياتنا اليومية، ونشوف كيف يبان فيه أثر الإيمان.\n\n",
+            "new_exact": "",
+            "reason": "حذف سطر تمهيدي مستقل يصف فعل الشرح ولا يقدم معنى؛ إزالة السطر مع السطر الفارغ الذي يليه فقط، مع بقاء الفاصل بين التعريف والمثال.",
+            "preserved_meaning_and_evidence": "يبقى تعريف صبغة الله س٣١، والاستفهام س٣٣، وآية البقرة ٢:١٣٨ س٢٩، ومثال الصدق في البيع س٣٧، والتطبيق س٣٩. لا يسقط دليل أو قيد.",
+            "byte_start": 4782,
+            "byte_end": 4939,
+            "byte_interval": "[4782,4939)",
+            "old_utf8_bytes": 157,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "scope": "author_prose_line_and_following_blank_line_only",
+            "status": "proposed_not_applied"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -289,7 +572,7 @@
         54,
         21
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-O054-021-01",
@@ -317,6 +600,33 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Optional",
+        "reason": "مثال عيب السلعة يتكرر بعد فاصل 33 صفحة، لكنه ينتج فائدتين: ص21:37 يبين أثر صبغة الإيمان في السوق (2:138)، وص54:24–26 يبين أن محبة الله تظهر باتباع الرسول ﷺ ويعضده لفظ صحيح البخاري في صدق البيع. التشابه لا يسوغ محو الإسناد أو المثال؛ أي تنويع في قراءة تحريرية شاملة اختياري غير منفذ.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 21,
+            "line": 37,
+            "surah_number": 2,
+            "verse": "2:138",
+            "old_exact": "لو بتبيع شيئًا وأنت عارف إن فيه عيب، والمشتري ما انتبه له"
+          },
+          {
+            "page": 54,
+            "line": 24,
+            "surah_number": 3,
+            "verse": "3:31",
+            "old_exact": "عندك سلعة تبي تبيعها، وتعرف أن فيها عيب ما انتبه له المشتري."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -326,7 +636,7 @@
       "pages": [
         25
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-O025-01",
@@ -341,6 +651,26 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Optional",
+        "reason": "التمهيد س٧٤ يشير إلى انتقال مقصود من النهي عن القول على الله بغير علم إلى مثال يفرّق بين عرف البيت والحرام الشرعي؛ بعده بناء حواري متدرج حتى س٨٠. قد يُقرأ وقفة صوتية في الإلقاء، ولا يضر المعنى. ليس واجب الإزالة ولا يُنفّذ أي بديل في J01.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 25,
+            "line": 74,
+            "surah_number": 2,
+            "verse": "2:169",
+            "old_exact": "خلّنا نقرّب المعنى بمثال من بيوتنا."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -350,7 +680,7 @@
       "pages": [
         26
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-O026-01",
@@ -365,6 +695,26 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Optional",
+        "reason": "ضمير «يتركونه» يحتمل عند اجتزاء آخر العبارة أن يجاور «الوحي»، لكن في القراءة المتصلة س٢٠ يسبقه «فردّوه» عن أمر الله و«تعلّقوا بما ورثوه عن آبائهم»، فتعيينه للموروث واضح وقد وثقه التقرير الختامي للص٢٦ صراحة. توضيحه مفيد فقط لو نُشر مقتطف مبتور منفصل؛ لا عيب موضوعيًا في النص الكامل ولا ترخيص لتغييره الآن.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 26,
+            "line": 20,
+            "surah_number": 2,
+            "verse": "2:170",
+            "old_exact": "شوف إلى أيّ حدّ تعلّقوا بما ورثوه عن آبائهم، حتى لمّا دُعوا إلى اتّباع الوحي ما رضوا يتركونه."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -374,7 +724,7 @@
       "pages": [
         28
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-N028-01",
@@ -394,6 +744,44 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Revise",
+        "reason": "تحوّل الخطاب في س٤٣ فجأة من القارئ المفرد الذي يخاطبه النص قبله «وأنت تقرأ» و«شوف» وبعده «واسمع» إلى جمع وعظي متصل («تأمّلوا»، «عليكم»، «هداكم»، «يسّره لكم»...). ليس اقتباسًا من الآية ولا من الحديث. ردّ الضمائر للمفرد يحفظ الشكر والتكبير والتيسير من البقرة ٢:١٨٥ ويحافظ على السعودية البيضاء.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 28,
+            "line": 43,
+            "surah_number": 2,
+            "verse": "2:185",
+            "old_exact": "وتأمّلوا نعمة الله عليكم. هداكم للصيام، ومن تمام نعمته إنه يسّره لكم. فكبّروه على ما هداكم إليه، واشكروه على نعمته."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J01-R028-01",
+            "page": 28,
+            "line": 43,
+            "old_exact": "وتأمّلوا نعمة الله عليكم. هداكم للصيام، ومن تمام نعمته إنه يسّره لكم. فكبّروه على ما هداكم إليه، واشكروه على نعمته.",
+            "new_exact": "وتأمّل نعمة الله عليك. هداك للصيام، ومن تمام نعمته إنه يسّره لك. فكبّره على ما هداك إليه، واشكره على نعمته.",
+            "reason": "إعادة الخطاب إلى المفرد المحادثي المتصل قبلها وبعدها؛ لا إخلال بدلالة الآية ولا قيد الصوم.",
+            "preserved_meaning_and_evidence": "الهداية للصيام، وتيسير الرخصة، والتكبير والشكر مستفادة من ٢:١٨٥ كما هي؛ نص الآية في س٣٣ وحديث البخاري في س٤٥ محفوظان حرفيًا.",
+            "byte_start": 8135,
+            "byte_end": 8343,
+            "byte_interval": "[8135,8343)",
+            "old_utf8_bytes": 208,
+            "new_utf8_bytes": 192,
+            "intended_occurrences": 1,
+            "scope": "author_prose_line_only",
+            "status": "proposed_not_applied"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -403,7 +791,7 @@
       "pages": [
         33
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-O017-033-01",
@@ -420,6 +808,40 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "ص١٧ س٤٥ تحذر من الحسد الذي يجعل قبول الحق من منافس شاقًا، وص٣٣ س٣٠–٣٤ تفصل بغي من ظهرت لهم البيّنات ووجوب طلب الهداية ولو جاء الحق من منافس؛ بينهما ١٦ صفحة. المثالان متشابهان من حيث النفس البشرية لكن سياقهما والاستدلال بهما مختلفان، ولا يلزم استبدال أحدهما أو وصل ما لم يُفهرس كصلة آية.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 17,
+            "line": 45,
+            "surah_number": 2,
+            "verse": "2:109",
+            "old_exact": "لو جاءك الحق من شخص تنافسه، وكان قبولك لكلامه يعني إنك تعترف له بفضله عليك"
+          },
+          {
+            "page": 33,
+            "line": 30,
+            "surah_number": 2,
+            "verse": "2:213",
+            "old_exact": "تسمع كلام من شخص بينك وبينه منافسة، فتردّه."
+          },
+          {
+            "page": 33,
+            "line": 34,
+            "surah_number": 2,
+            "verse": "2:213",
+            "old_exact": "تحتاج تسأل الله الهداية، وتكون مستعد تقبل الحق من أي شخص، حتى لو كان هو نفسه اللي تنافسه."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -429,7 +851,7 @@
       "pages": [
         35
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-O035-01",
@@ -444,6 +866,26 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J01",
+        "decision": "Keep",
+        "reason": "الجمع في س١٣ ليس التفاتًا اعتباطيًا، بل خطاب افتراضي لجماعة من القائمين على أموال اليتامى: «أموالكم وأموال اليتامى». يتصل بمشقة الفصل بين المالين ويفهم على ضوء صيغة الجمع في البقرة ٢:٢٢٠؛ نقلُه إلى المفرد يفقد هذا التوسيع ويُفقر المثال، خلاف ص٢٨.",
+        "source": "style-audit/adjudication/J01/mushaf-style-adjudication-J01-decisions.json",
+        "witnesses": [
+          {
+            "page": 35,
+            "line": 13,
+            "surah_number": 2,
+            "verse": "2:220",
+            "old_exact": "تخيّلوا لو كان لازم تفصلون بين أموالكم وأموال اليتامى فصلًا يشقّ عليكم."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -454,7 +896,7 @@
         40,
         41
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-O040-041-01",
@@ -481,6 +923,35 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Optional",
+        "reason": "العودة إلى العزم ثم صعوبة الوفاء تخدم مرحلتين مختلفتين من قصة طالوت: ص40 تشرح اختبار صدق الطلب قبل الفرض؛ وص41 تربط العزم بخبر النهر والصبر والتثبيت بعد نهاية القصة. التكرار ليس حشوًا يلزم حذفه. يمكن النظر في الإيقاع شفهيًا لاحقًا دون مسّ متن أو دعاء.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 40,
+            "line": 17,
+            "surah_number": 2,
+            "verse": "2:246",
+            "old_exact": "أحيانًا تتمنّى من قلبك إنك تقوم بعمل فيه خير، وتكون صادق في رغبتك."
+          },
+          {
+            "page": 41,
+            "line": 60,
+            "surah_number": 2,
+            "verse": "2:252",
+            "old_exact": "يمكن تعزم على عمل صالح وأنت صادق في عزمك، ثم يجي وقته ويشقّ عليك الوفاء به."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "A02-P0041"
+        ],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -490,7 +961,7 @@
       "pages": [
         41
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A02/mushaf-style-audit-A02-report.md",
       "details": {
         "report_lines": [
@@ -505,6 +976,49 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Keep",
+        "reason": "أربع إحالات إلى الخروج من الديار وفقد الأبناء تقع في وظائف متمايزة: سبب طلب الملك ص40، استئناف القصة ص41:6، بيان دفع الاعتداء ص41:46، والاحتراز عند شرح لا إكراه في الدين ص42. ورود العبارة مرتين داخل ص41 ليس إعادة شرح للحقيقة، بل إحالة تاريخية لازمة لتفسير 2:251، ولا يبرر تخفيف شهادة واقعة حقيقية.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 40,
+            "line": 13,
+            "surah_number": 2,
+            "verse": "2:246",
+            "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+          },
+          {
+            "page": 41,
+            "line": 6,
+            "surah_number": 2,
+            "verse": "2:249",
+            "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+          },
+          {
+            "page": 41,
+            "line": 46,
+            "surah_number": 2,
+            "verse": "2:251",
+            "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+          },
+          {
+            "page": 42,
+            "line": 92,
+            "surah_number": 2,
+            "verse": "2:256",
+            "old_exact": "أُخرجوا من ديارهم وأُبعدوا عن أبنائهم"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "B03-O040-041-01"
+        ],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -514,7 +1028,7 @@
       "pages": [
         46
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A02/mushaf-style-audit-A02-report.md",
       "details": {
         "report_lines": [
@@ -529,6 +1043,33 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Keep",
+        "reason": "ص44:76 تنبّه إلى أن ظهور الصدقة لا يثبت الرياء عند شرح خطر إبطال العمل (2:264)، ثم ص46:16 تسأل السؤال نفسه أمام نص يجيز الإظهار ويُفضّل الإخفاء في موضعه (2:271). المقصود تثبيت حدّ الاستدلال على النية أثناء انتقال الآيات، لا تكرار مثال بلا فائدة؛ حذف الثاني قد يجعل مدح إظهار الصدقة ملتبسًا.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 44,
+            "line": 76,
+            "surah_number": 2,
+            "verse": "2:264",
+            "old_exact": "ولو شفت شخص يتصدّق قدّام الناس، مجرّد إنه أظهر صدقته ما يكفي عشان تتّهمه بالرياء."
+          },
+          {
+            "page": 46,
+            "line": 16,
+            "surah_number": 2,
+            "verse": "2:271",
+            "old_exact": "لو شفت شخص يتصدّق قدّام الناس، هل يكفي هذا عشان تحكم إنه يبيهم يشوفونه ويمدحونه؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -538,7 +1079,7 @@
       "pages": [
         47
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-N047-01",
@@ -560,6 +1101,48 @@
           2
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Revise",
+        "reason": "الإشارة «هذا المبلغ» في ختام ص47:34 ترجع ذهنيًا إلى مبلغ مالي لا إلى عِظَم الصدقة عند الله، بعد مثال التمرة التي تنمو كالجبل في س32؛ وهذا التباس دلالي حقيقي قد يوهم زيادة نقدية مقدرة. يكفي نقل العبارة إلى الأجر دون تكرار صورة التمرة التي وردت مباشرة قبلها. لا يُمس الحديث أو تفسير يمحق/يربي.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 47,
+            "line": 34,
+            "surah_number": 2,
+            "verse": "2:276",
+            "old_exact": "الصدقة اللي استصغرتها ممكن تبلغ هذا المبلغ عند الله."
+          },
+          {
+            "page": 47,
+            "line": 32,
+            "surah_number": 2,
+            "verse": "2:276",
+            "old_exact": "حتى تكون مثل الجبل."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J02-R047-01",
+            "page": 47,
+            "line": 34,
+            "old_exact": "الصدقة اللي استصغرتها ممكن تبلغ هذا المبلغ عند الله.",
+            "new_exact": "الصدقة اللي استصغرتها ممكن يعظّم الله أجرها، ولو كان مبلغها بسيطًا.",
+            "old_byte_start": 6021,
+            "old_byte_end": 6116,
+            "intended_occurrences": 1,
+            "old_utf8_bytes": 95,
+            "new_utf8_bytes": 123,
+            "reason": "رفع التباس المرجع المالي «هذا المبلغ» وحصر الحديث في الثواب لا قيمة نقدية.",
+            "preserved_meaning_and_evidence": "يبقى الحديث عن الصدقة الطيبة وتنميتها في س32 كما هو، وتبقى أحكام محق الربا ورباء الصدقات؛ لا وعد مالي دنيوي أو تحديد أجر لشخص بعينه."
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -569,7 +1152,7 @@
       "pages": [
         52
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-N052-01",
@@ -591,6 +1174,50 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Revise",
+        "reason": "«تقدر تتصوّر» في ص52:100 تمهيد يصف فعل التخيل قبل أن تنقله ص52:102 فورًا إلى مثال فعلي يبدأ «عشان تتصوّر». حذف جملة التعليق الوسيطة وحدها يُبقي الوقائع والشرح والتهديد متصلين، ويتفادى التمهيد فوق التمهيد. ليس حذفًا لعبارة من آية أو حكم على معاصرين.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 52,
+            "line": 100,
+            "surah_number": 3,
+            "verse": "3:21",
+            "old_exact": "وهنا تقدر تتصوّر عِظَم جناية هالطائفة. "
+          },
+          {
+            "page": 52,
+            "line": 102,
+            "surah_number": 3,
+            "verse": "3:21",
+            "old_exact": "عشان تتصوّر إلى أيّ حد وصل ظلمهم، فكّر في شخص ظلم غيره."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J02-R052-01",
+            "page": 52,
+            "line": 100,
+            "old_exact": "وهنا تقدر تتصوّر عِظَم جناية هالطائفة. ",
+            "new_exact": "",
+            "old_byte_start": 13738,
+            "old_byte_end": 13809,
+            "intended_occurrences": 1,
+            "old_utf8_bytes": 71,
+            "new_utf8_bytes": 0,
+            "reason": "إزالة تعليق إجرائي مكرر قبل المثال الذي يقوم بالشرح فعلًا.",
+            "preserved_meaning_and_evidence": "تبقى رسالة الأنبياء وإنكار قتلهم وقتل الآمرين بالقسط في السطر نفسه، ويظل مثال س102 ووعيد س104 كامليْن؛ لا يطول الحذف النص القرآني 3:21."
+          }
+        ],
+        "linked_ids": [
+          "B03-O052-070-01"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -600,7 +1227,7 @@
       "pages": [
         52
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-O052-070-01",
@@ -622,6 +1249,35 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Keep",
+        "reason": "س52:70 سؤال عن رد الحق مع العلم به، ثم يأتي س72 بمشهد صاحبَي خصومة يوضح البغي، ويختم س74 باختبار النفس. هنا «خلّنا نقرّب» مدخل حواري له وظيفة تمهيدية حقيقية، يختلف عن الزيادة المقترح حذفها في س100؛ لا منع عام للتراكيب المحادثية.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 52,
+            "line": 70,
+            "surah_number": 3,
+            "verse": "3:19",
+            "old_exact": "يمكن تستغرب، كيف يردّ الإنسان الحق وهو يعرفه؟ خلّنا نقرّب المعنى بموقف يصير أحيانًا بين الناس."
+          },
+          {
+            "page": 52,
+            "line": 72,
+            "surah_number": 3,
+            "verse": "3:19",
+            "old_exact": "تخيّل اثنين بينهم خلاف."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "B03-N052-01"
+        ],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -631,7 +1287,7 @@
       "pages": [
         58
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json",
       "details": {
         "id": "B04-N058-01",
@@ -672,6 +1328,48 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Revise",
+        "reason": "ص57:132–138 تروي قصة حذيفة كاملة مع العاقب والسيّد والامتناع عن المباهلة وأبي عبيدة. ص58:8 تصلها بالآية 3:62 ثم تعيد س10 الحكاية كاملة؛ إعادة التذكير لازمة لكن شكلها المختصر أنسب للوصل قبل شرح التوحيد. الإحلال يحفظ أسماء الأشخاص وقرار الانصراف وخشية الذرية والعزو إلى الصحيح، ويصوغ تذكيرًا صريحًا بالسياق.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 58,
+            "line": 10,
+            "surah_number": 3,
+            "verse": "3:62",
+            "old_exact": "وقد جاء في صحيح البخاري أن رجلين من رؤساء نجران، العاقب والسيّد، جاءا إلى النبي ﷺ يريدان المباهلة، ثم أشار أحدهما على صاحبه أن يتركاها، وخشي إن كان محمد ﷺ نبيًّا أن يباهلاه فلا يفلحا هما ولا ذريتهما من بعدهما. فانصرفا عن المباهلة، وطلبا من النبي ﷺ أن يبعث معهما رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه."
+          },
+          {
+            "page": 57,
+            "line": 134,
+            "surah_number": 3,
+            "verse": "3:61",
+            "old_exact": "يخبرنا حذيفة رضي الله عنه أن العاقب والسيّد، وهما من رؤساء نجران، جاءا يريدان أن يلاعنا النبي ﷺ."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J02-R058-01",
+            "page": 58,
+            "line": 10,
+            "old_exact": "وقد جاء في صحيح البخاري أن رجلين من رؤساء نجران، العاقب والسيّد، جاءا إلى النبي ﷺ يريدان المباهلة، ثم أشار أحدهما على صاحبه أن يتركاها، وخشي إن كان محمد ﷺ نبيًّا أن يباهلاه فلا يفلحا هما ولا ذريتهما من بعدهما. فانصرفا عن المباهلة، وطلبا من النبي ﷺ أن يبعث معهما رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه.",
+            "new_exact": "وتذكّر خبر العاقب والسيّد من رؤساء نجران اللي مرّ معنا: جاءا يريدان المباهلة، فنصح أحدهما الآخر بتركها خشية ألّا يفلحا هما ولا ذريتهما إن كان محمد ﷺ نبيًّا. فتراجعا وطلبا من النبي ﷺ رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه. رواه البخاري.",
+            "old_byte_start": 982,
+            "old_byte_end": 1563,
+            "intended_occurrences": 1,
+            "old_utf8_bytes": 581,
+            "new_utf8_bytes": 461,
+            "reason": "اختصار إعادة الخبر في صفحتين متجاورتين دون إسقاط أي عنصر تاريخي مؤثر.",
+            "preserved_meaning_and_evidence": "يبقى خبر المباهلة وخشية عدم فلاحهما وذريتهما، توصية أحدهما للآخر، الاسمان العاقب والسيّد، بلد نجران، وصف الرئاسة، والبعث مع أبي عبيدة بن الجراح رضي الله عنه، والعزو الصحيح للبخاري؛ لا مس للنقل الحرفي في ص57."
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -681,7 +1379,7 @@
       "pages": [
         63
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A03/mushaf-style-audit-A03-report.md",
       "details": {
         "report_lines": [
@@ -696,6 +1394,40 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Keep",
+        "reason": "وردت ثلاث صيغ مستقلة للعزو إلى صحيح مسلم في ص63:32 و58 و108، لكن مواضيعها متباعدة: الاستطاعة في الأمر والنهي، والاعتصام بحبل الله، وأجر الدعوة إلى الهدى. ليست لازمة صوتية متتابعة، والعبارات تعرّف القارئ بمصدر الخبر قبل نقله. تنويع الصيغة لمجرد العدّ قد يحجب عزوًا مطلوبًا.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 63,
+            "line": 32,
+            "surah_number": 3,
+            "verse": "3:102",
+            "old_exact": "وفي صحيح مسلم أن النبي ﷺ قال:"
+          },
+          {
+            "page": 63,
+            "line": 58,
+            "surah_number": 3,
+            "verse": "3:103",
+            "old_exact": "وفي صحيح مسلم أن النبي ﷺ ذكر"
+          },
+          {
+            "page": 63,
+            "line": 108,
+            "surah_number": 3,
+            "verse": "3:104",
+            "old_exact": "وفي صحيح مسلم أن النبي ﷺ قال:"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -705,7 +1437,7 @@
       "pages": [
         63
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json",
       "details": {
         "id": "B04-O063-150-01",
@@ -722,6 +1454,40 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Optional",
+        "reason": "الجملة في س150 تصرح ببقاء نعيم أهل الجنة، مع أن الخلود موجود في س148 و154؛ لكنها حلقة وصل مقصودة بين تقرير الوعد ومثال الفرح الدنيوي الذي قد ينتهي س152، فلا ضعف ملزم فيها. يمكن ضبط طول الانتقال في مراجعة صوتية شاملة دون إحلال الآن.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 63,
+            "line": 148,
+            "surah_number": 3,
+            "verse": "3:107",
+            "old_exact": "ويبقون في الجنّة أبدًا."
+          },
+          {
+            "page": 63,
+            "line": 150,
+            "surah_number": 3,
+            "verse": "3:107",
+            "old_exact": "ومن أجمل ما في هالوعد أن الله يخبرهم أن النعمة اللي هم فيها باقية لهم."
+          },
+          {
+            "page": 63,
+            "line": 154,
+            "surah_number": 3,
+            "verse": "3:107",
+            "old_exact": "وأهل الجنّة نعيمهم باقٍ لهم، ما يخرجون منها أبدًا"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -731,7 +1497,7 @@
       "pages": [
         66
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A03/mushaf-style-audit-A03-report.md",
       "details": {
         "report_lines": [
@@ -746,6 +1512,33 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Keep",
+        "reason": "تكررت «طيب» في الصفحة سبع مرات، لكن في المثال الجاري تباينت وظيفة السؤالين: ص66:120 يسأل عن أصل الألف الذي حصل عليه المدين لفضح تراكم الفائدة، وس122 يحسم حكم الزيادة الصغيرة بعد مثال الأضعاف المضاعفة. سؤالان فقهيا المعنى مختلفان، وتغيير أداة السؤال لن يزيد وضوحهما. لا تعديل للحكم أو المثال.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 66,
+            "line": 120,
+            "surah_number": 3,
+            "verse": "3:130",
+            "old_exact": "طيب، كم استلم في يده من البداية؟"
+          },
+          {
+            "page": 66,
+            "line": 122,
+            "surah_number": 3,
+            "verse": "3:130",
+            "old_exact": "طيب، لو كانت الزيادة الربوية قليلة؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -755,7 +1548,7 @@
       "pages": [
         74
       ],
-      "status": "اختياري — غير ملزم",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json",
       "details": {
         "id": "B04-O074-015-01",
@@ -772,6 +1565,26 @@
           3
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير ملزم",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Optional",
+        "reason": "الاستفهام في ص74:15 يفكك قيد «بغير حق» في 3:181 ويدل على أن قتل الأنبياء لا يُتصور له وجه حق؛ وعبارة التعجب تخدم التشنيع بعد أن بيّن ص74:13 نسبة الفعل إلى الراضين به، مع الاحتراز من مؤاخذة الخلف بجريرة السلف. ليس مطلبًا للتغيير ولا ترخيصًا بمس الآية.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 74,
+            "line": 15,
+            "surah_number": 3,
+            "verse": "3:181",
+            "old_exact": "وهل يمكن أصلًا أن يكون قتل الأنبياء بحق؟ أبدًا. ولما تقرأ أنهم قتلوهم بغير حق، يتّضح لك أكثر قبح هذا الفعل اللي أقدموا عليه ظلمًا وعدوانًا."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -781,7 +1594,7 @@
       "pages": [
         77
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A04/mushaf-style-audit-A04-report.md",
       "details": {
         "report_lines": [
@@ -796,6 +1609,57 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Revise",
+        "reason": "قورنت ص77 كاملة بص76 وص78 وص79: في ص76 لا وجود لـ«طيب،»، ثم تتجاور في ص77 الأسطر 29 و31 و33 بثلاثة أسئلة تبدأ بالأداة نفسها. لكل سؤال معناه المستقل (حفظ مال اليتيم، فرق قيمة بدل مغشوش، وحكم مخالطته للأسرة)؛ المشكلة في التتابع الصوتي المحلي لا في السؤال أو محتواه. يُنوّع مدخل سؤال س33 فقط بـ«وش لو»، وهو طبيعي باللهجة البيضاء، وتبقى بقية «طيب» حيث تخدم الانتقال.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 77,
+            "line": 29,
+            "surah_number": 4,
+            "verse": "4:2",
+            "old_exact": "طيب، كيف يقدر يعطيه ماله كاملًا إذا ما حفظه له طول المدّة اللي كان فيها مسؤولًا عنه؟"
+          },
+          {
+            "page": 77,
+            "line": 31,
+            "surah_number": 4,
+            "verse": "4:2",
+            "old_exact": "طيب، وين راح فرق القيمة؟"
+          },
+          {
+            "page": 77,
+            "line": 33,
+            "surah_number": 4,
+            "verse": "4:2",
+            "old_exact": "طيب، لو كان اليتيم ساكنًا مع أسرة وليّه، ويأكل معهم من نفس الطعام؟"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J02-R077-01",
+            "page": 77,
+            "line": 33,
+            "old_exact": "طيب، لو كان اليتيم ساكنًا مع أسرة وليّه، ويأكل معهم من نفس الطعام؟",
+            "new_exact": "وش لو كان اليتيم ساكنًا مع أسرة وليّه، ويأكل معهم من نفس الطعام؟",
+            "old_byte_start": 6102,
+            "old_byte_end": 6222,
+            "intended_occurrences": 1,
+            "old_utf8_bytes": 120,
+            "new_utf8_bytes": 116,
+            "reason": "فكّ تتابع «طيب» الثلاثي في خمسة أسطر دون اجتثاث أداة محادثية من الصفحة.",
+            "preserved_meaning_and_evidence": "السؤال عن مشاركة اليتيم طعام أسرة الولي، والرخصة بشرط الإصلاح والاحتراز من استغلال ماله تبقى كاملة في باقي س33؛ لا فتوى فردية أو تغيير آية 4:2."
+          }
+        ],
+        "linked_ids": [
+          "A04-P0078"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -805,7 +1669,7 @@
       "pages": [
         78
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A04/mushaf-style-audit-A04-report.md",
       "details": {
         "report_lines": [
@@ -820,6 +1684,63 @@
           4
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J02",
+        "decision": "Keep",
+        "reason": "ص78 تعرض مسائل ميراث متعددة في 193+ سطرًا، ورغم خمسة عشر انتقالًا بـ«طيب» فإن الأسئلة تنقل القارئ بين فرض البنت الواحدة والبنتين والثلاث، والباقي للعاصب، ثم انتقال النسب للأب والأم والإخوة، فكل فرض يحتاج علامة انتقال مسموعة. ص77 أكثر ازدحامًا محليًا ولذلك عولج س33 فيها فقط. استبدال أدوات الاستفهام في ص78 لمجرد كثرتها يضر بالتدرج التعليمي، وتُحفظ مسائل المواريث والنصوص دون تدخل.",
+        "source": "style-audit/adjudication/J02/mushaf-style-adjudication-J02-decisions.json",
+        "witnesses": [
+          {
+            "page": 78,
+            "line": 148,
+            "surah_number": 4,
+            "verse": "4:11",
+            "old_exact": "طيب، والبنتان كم لهما؟"
+          },
+          {
+            "page": 78,
+            "line": 156,
+            "surah_number": 4,
+            "verse": "4:11",
+            "old_exact": "طيب، لو زاد عدد البنات على اثنتين، وما معهنّ ابن، هل يزيد فرضهنّ؟"
+          },
+          {
+            "page": 78,
+            "line": 158,
+            "surah_number": 4,
+            "verse": "4:11",
+            "old_exact": "طيب، والثلاثمئة ألف الباقية؟"
+          },
+          {
+            "page": 78,
+            "line": 168,
+            "surah_number": 4,
+            "verse": "4:11",
+            "old_exact": "طيب، خلّ المبلغ نفسه، وخلّ الأب والأم في المثال."
+          },
+          {
+            "page": 78,
+            "line": 176,
+            "surah_number": 4,
+            "verse": "4:11",
+            "old_exact": "طيب، لو ما ترك الميت ولدًا، وانحصر الميراث في أبيه وأمّه؟"
+          },
+          {
+            "page": 78,
+            "line": 182,
+            "surah_number": 4,
+            "verse": "4:11",
+            "old_exact": "طيب، كم أخذ الأخوان؟"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "A04-P0077"
+        ],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -36847,7 +37768,9 @@
       "surahs": [
         {
           "number": 1,
-          "name": "الفاتحة"
+          "name": "الفاتحة",
+          "first_verse": 1,
+          "last_verse": 7
         }
       ],
       "reader": "pages/p0001/style-reviewed-v2.md",
@@ -36865,7 +37788,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 1,
+          "last_verse": 5
         }
       ],
       "reader": "pages/p0002/style-reviewed-v2.md",
@@ -36881,7 +37806,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 6,
+          "last_verse": 16
         }
       ],
       "reader": "pages/p0003/style-reviewed-v2.md",
@@ -36900,7 +37827,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 17,
+          "last_verse": 24
         }
       ],
       "reader": "pages/p0004/style-reviewed-v2.md",
@@ -36918,7 +37847,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 25,
+          "last_verse": 29
         }
       ],
       "reader": "pages/p0005/style-reviewed-v2.md",
@@ -36934,7 +37865,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 30,
+          "last_verse": 37
         }
       ],
       "reader": "pages/p0006/style-reviewed-v2.md",
@@ -36952,7 +37885,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 38,
+          "last_verse": 48
         }
       ],
       "reader": "pages/p0007/style-reviewed-v2.md",
@@ -36968,7 +37903,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 49,
+          "last_verse": 57
         }
       ],
       "reader": "pages/p0008/style-reviewed-v2.md",
@@ -36984,7 +37921,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 58,
+          "last_verse": 61
         }
       ],
       "reader": "pages/p0009/style-reviewed-v2.md",
@@ -37002,7 +37941,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 62,
+          "last_verse": 69
         }
       ],
       "reader": "pages/p0010/style-reviewed-v2.md",
@@ -37020,7 +37961,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 70,
+          "last_verse": 76
         }
       ],
       "reader": "pages/p0011/style-reviewed-v2.md",
@@ -37038,7 +37981,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 77,
+          "last_verse": 83
         }
       ],
       "reader": "pages/p0012/style-reviewed-v2.md",
@@ -37056,7 +38001,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 84,
+          "last_verse": 88
         }
       ],
       "reader": "pages/p0013/style-reviewed-v2.md",
@@ -37074,7 +38021,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 89,
+          "last_verse": 93
         }
       ],
       "reader": "pages/p0014/style-reviewed-v2.md",
@@ -37092,7 +38041,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 94,
+          "last_verse": 101
         }
       ],
       "reader": "pages/p0015/style-reviewed-v2.md",
@@ -37110,7 +38061,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 102,
+          "last_verse": 105
         }
       ],
       "reader": "pages/p0016/style-reviewed-v2.md",
@@ -37128,7 +38081,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 106,
+          "last_verse": 112
         }
       ],
       "reader": "pages/p0017/style-reviewed-v2.md",
@@ -37144,7 +38099,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 113,
+          "last_verse": 119
         }
       ],
       "reader": "pages/p0018/style-reviewed-v2.md",
@@ -37160,7 +38117,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 120,
+          "last_verse": 126
         }
       ],
       "reader": "pages/p0019/style-reviewed-v2.md",
@@ -37176,7 +38135,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 127,
+          "last_verse": 134
         }
       ],
       "reader": "pages/p0020/style-reviewed-v2.md",
@@ -37194,7 +38155,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 135,
+          "last_verse": 141
         }
       ],
       "reader": "pages/p0021/style-reviewed-v2.md",
@@ -37214,7 +38177,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 142,
+          "last_verse": 145
         }
       ],
       "reader": "pages/p0022/style-reviewed-v2.md",
@@ -37230,7 +38195,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 146,
+          "last_verse": 153
         }
       ],
       "reader": "pages/p0023/style-reviewed-v2.md",
@@ -37246,7 +38213,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 154,
+          "last_verse": 163
         }
       ],
       "reader": "pages/p0024/style-reviewed-v2.md",
@@ -37262,7 +38231,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 164,
+          "last_verse": 169
         }
       ],
       "reader": "pages/p0025/style-reviewed-v2.md",
@@ -37280,7 +38251,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 170,
+          "last_verse": 176
         }
       ],
       "reader": "pages/p0026/style-reviewed-v2.md",
@@ -37298,7 +38271,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 177,
+          "last_verse": 181
         }
       ],
       "reader": "pages/p0027/style-reviewed-v2.md",
@@ -37314,7 +38289,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 182,
+          "last_verse": 186
         }
       ],
       "reader": "pages/p0028/style-reviewed-v2.md",
@@ -37332,7 +38309,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 187,
+          "last_verse": 190
         }
       ],
       "reader": "pages/p0029/style-reviewed-v2.md",
@@ -37348,7 +38327,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 191,
+          "last_verse": 196
         }
       ],
       "reader": "pages/p0030/style-reviewed-v2.md",
@@ -37364,7 +38345,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 197,
+          "last_verse": 202
         }
       ],
       "reader": "pages/p0031/style-reviewed-v2.md",
@@ -37380,7 +38363,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 203,
+          "last_verse": 210
         }
       ],
       "reader": "pages/p0032/style-reviewed-v2.md",
@@ -37396,7 +38381,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 211,
+          "last_verse": 215
         }
       ],
       "reader": "pages/p0033/style-reviewed-v2.md",
@@ -37414,7 +38401,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 216,
+          "last_verse": 219
         }
       ],
       "reader": "pages/p0034/style-reviewed-v2.md",
@@ -37430,7 +38419,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 220,
+          "last_verse": 224
         }
       ],
       "reader": "pages/p0035/style-reviewed-v2.md",
@@ -37448,7 +38439,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 225,
+          "last_verse": 230
         }
       ],
       "reader": "pages/p0036/style-reviewed-v2.md",
@@ -37464,7 +38457,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 231,
+          "last_verse": 233
         }
       ],
       "reader": "pages/p0037/style-reviewed-v2.md",
@@ -37480,7 +38475,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 234,
+          "last_verse": 237
         }
       ],
       "reader": "pages/p0038/style-reviewed-v2.md",
@@ -37496,7 +38493,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 238,
+          "last_verse": 245
         }
       ],
       "reader": "pages/p0039/style-reviewed-v2.md",
@@ -37512,7 +38511,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 246,
+          "last_verse": 248
         }
       ],
       "reader": "pages/p0040/style-reviewed-v2.md",
@@ -37530,7 +38531,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 249,
+          "last_verse": 252
         }
       ],
       "reader": "pages/p0041/style-reviewed-v2.md",
@@ -37549,7 +38552,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 253,
+          "last_verse": 256
         }
       ],
       "reader": "pages/p0042/style-reviewed-v2.md",
@@ -37565,7 +38570,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 257,
+          "last_verse": 259
         }
       ],
       "reader": "pages/p0043/style-reviewed-v2.md",
@@ -37581,7 +38588,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 260,
+          "last_verse": 264
         }
       ],
       "reader": "pages/p0044/style-reviewed-v2.md",
@@ -37597,7 +38606,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 265,
+          "last_verse": 269
         }
       ],
       "reader": "pages/p0045/style-reviewed-v2.md",
@@ -37613,7 +38624,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 270,
+          "last_verse": 274
         }
       ],
       "reader": "pages/p0046/style-reviewed-v2.md",
@@ -37631,7 +38644,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 275,
+          "last_verse": 281
         }
       ],
       "reader": "pages/p0047/style-reviewed-v2.md",
@@ -37649,7 +38664,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 282,
+          "last_verse": 282
         }
       ],
       "reader": "pages/p0048/style-reviewed-v2.md",
@@ -37665,7 +38682,9 @@
       "surahs": [
         {
           "number": 2,
-          "name": "البقرة"
+          "name": "البقرة",
+          "first_verse": 283,
+          "last_verse": 286
         }
       ],
       "reader": "pages/p0049/style-reviewed-v2.md",
@@ -37681,7 +38700,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 1,
+          "last_verse": 9
         }
       ],
       "reader": "pages/p0050/style-reviewed-v2.md",
@@ -37697,7 +38718,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 10,
+          "last_verse": 15
         }
       ],
       "reader": "pages/p0051/style-reviewed-v2.md",
@@ -37713,7 +38736,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 16,
+          "last_verse": 22
         }
       ],
       "reader": "pages/p0052/style-reviewed-v2.md",
@@ -37732,7 +38757,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 23,
+          "last_verse": 29
         }
       ],
       "reader": "pages/p0053/style-reviewed-v2.md",
@@ -37748,7 +38775,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 30,
+          "last_verse": 37
         }
       ],
       "reader": "pages/p0054/style-reviewed-v2.md",
@@ -37766,7 +38795,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 38,
+          "last_verse": 45
         }
       ],
       "reader": "pages/p0055/style-reviewed-v2.md",
@@ -37782,7 +38813,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 46,
+          "last_verse": 52
         }
       ],
       "reader": "pages/p0056/style-reviewed-v2.md",
@@ -37798,7 +38831,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 53,
+          "last_verse": 61
         }
       ],
       "reader": "pages/p0057/style-reviewed-v2.md",
@@ -37814,7 +38849,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 62,
+          "last_verse": 70
         }
       ],
       "reader": "pages/p0058/style-reviewed-v2.md",
@@ -37832,7 +38869,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 71,
+          "last_verse": 77
         }
       ],
       "reader": "pages/p0059/style-reviewed-v2.md",
@@ -37848,7 +38887,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 78,
+          "last_verse": 83
         }
       ],
       "reader": "pages/p0060/style-reviewed-v2.md",
@@ -37864,7 +38905,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 84,
+          "last_verse": 91
         }
       ],
       "reader": "pages/p0061/style-reviewed-v2.md",
@@ -37880,7 +38923,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 92,
+          "last_verse": 100
         }
       ],
       "reader": "pages/p0062/style-reviewed-v2.md",
@@ -37896,7 +38941,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 101,
+          "last_verse": 108
         }
       ],
       "reader": "pages/p0063/style-reviewed-v2.md",
@@ -37915,7 +38962,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 109,
+          "last_verse": 115
         }
       ],
       "reader": "pages/p0064/style-reviewed-v2.md",
@@ -37931,7 +38980,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 116,
+          "last_verse": 121
         }
       ],
       "reader": "pages/p0065/style-reviewed-v2.md",
@@ -37947,7 +38998,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 122,
+          "last_verse": 132
         }
       ],
       "reader": "pages/p0066/style-reviewed-v2.md",
@@ -37965,7 +39018,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 133,
+          "last_verse": 140
         }
       ],
       "reader": "pages/p0067/style-reviewed-v2.md",
@@ -37981,7 +39036,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 141,
+          "last_verse": 148
         }
       ],
       "reader": "pages/p0068/style-reviewed-v2.md",
@@ -37997,7 +39054,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 149,
+          "last_verse": 153
         }
       ],
       "reader": "pages/p0069/style-reviewed-v2.md",
@@ -38013,7 +39072,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 154,
+          "last_verse": 157
         }
       ],
       "reader": "pages/p0070/style-reviewed-v2.md",
@@ -38029,7 +39090,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 158,
+          "last_verse": 165
         }
       ],
       "reader": "pages/p0071/style-reviewed-v2.md",
@@ -38045,7 +39108,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 166,
+          "last_verse": 173
         }
       ],
       "reader": "pages/p0072/style-reviewed-v2.md",
@@ -38061,7 +39126,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 174,
+          "last_verse": 180
         }
       ],
       "reader": "pages/p0073/style-reviewed-v2.md",
@@ -38077,7 +39144,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 181,
+          "last_verse": 186
         }
       ],
       "reader": "pages/p0074/style-reviewed-v2.md",
@@ -38095,7 +39164,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
+          "name": "آل عمران",
+          "first_verse": 187,
+          "last_verse": 194
         }
       ],
       "reader": "pages/p0075/style-reviewed-v2.md",
@@ -38111,11 +39182,9 @@
       "surahs": [
         {
           "number": 3,
-          "name": "آل عمران"
-        },
-        {
-          "number": 4,
-          "name": "النساء"
+          "name": "آل عمران",
+          "first_verse": 195,
+          "last_verse": 200
         }
       ],
       "reader": "pages/p0076/style-reviewed-v2.md",
@@ -38131,7 +39200,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 1,
+          "last_verse": 6
         }
       ],
       "reader": "pages/p0077/style-reviewed-v2.md",
@@ -38149,7 +39220,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 7,
+          "last_verse": 11
         }
       ],
       "reader": "pages/p0078/style-reviewed-v2.md",
@@ -38167,7 +39240,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 12,
+          "last_verse": 14
         }
       ],
       "reader": "pages/p0079/style-reviewed-v2.md",
@@ -38183,7 +39258,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 15,
+          "last_verse": 19
         }
       ],
       "reader": "pages/p0080/style-reviewed-v2.md",
@@ -38199,7 +39276,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 20,
+          "last_verse": 23
         }
       ],
       "reader": "pages/p0081/style-reviewed-v2.md",
@@ -38215,7 +39294,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 24,
+          "last_verse": 26
         }
       ],
       "reader": "pages/p0082/style-reviewed-v2.md",
@@ -38231,7 +39312,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 27,
+          "last_verse": 33
         }
       ],
       "reader": "pages/p0083/style-reviewed-v2.md",
@@ -38249,7 +39332,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 34,
+          "last_verse": 37
         }
       ],
       "reader": "pages/p0084/style-reviewed-v2.md",
@@ -38267,7 +39352,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 38,
+          "last_verse": 44
         }
       ],
       "reader": "pages/p0085/style-reviewed-v2.md",
@@ -38283,7 +39370,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 45,
+          "last_verse": 51
         }
       ],
       "reader": "pages/p0086/style-reviewed-v2.md",
@@ -38299,7 +39388,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 52,
+          "last_verse": 59
         }
       ],
       "reader": "pages/p0087/style-reviewed-v2.md",
@@ -38318,7 +39409,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 60,
+          "last_verse": 65
         }
       ],
       "reader": "pages/p0088/style-reviewed-v2.md",
@@ -38336,7 +39429,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 66,
+          "last_verse": 74
         }
       ],
       "reader": "pages/p0089/style-reviewed-v2.md",
@@ -38352,7 +39447,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 75,
+          "last_verse": 79
         }
       ],
       "reader": "pages/p0090/style-reviewed-v2.md",
@@ -38368,7 +39465,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 80,
+          "last_verse": 86
         }
       ],
       "reader": "pages/p0091/style-reviewed-v2.md",
@@ -38384,7 +39483,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 87,
+          "last_verse": 91
         }
       ],
       "reader": "pages/p0092/style-reviewed-v2.md",
@@ -38400,7 +39501,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 92,
+          "last_verse": 94
         }
       ],
       "reader": "pages/p0093/style-reviewed-v2.md",
@@ -38416,7 +39519,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 95,
+          "last_verse": 101
         }
       ],
       "reader": "pages/p0094/style-reviewed-v2.md",
@@ -38434,7 +39539,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 102,
+          "last_verse": 105
         }
       ],
       "reader": "pages/p0095/style-reviewed-v2.md",
@@ -38452,7 +39559,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 106,
+          "last_verse": 113
         }
       ],
       "reader": "pages/p0096/style-reviewed-v2.md",
@@ -38471,7 +39580,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 114,
+          "last_verse": 121
         }
       ],
       "reader": "pages/p0097/style-reviewed-v2.md",
@@ -38490,7 +39601,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 122,
+          "last_verse": 127
         }
       ],
       "reader": "pages/p0098/style-reviewed-v2.md",
@@ -38509,7 +39622,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 128,
+          "last_verse": 134
         }
       ],
       "reader": "pages/p0099/style-reviewed-v2.md",
@@ -38528,7 +39643,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 135,
+          "last_verse": 140
         }
       ],
       "reader": "pages/p0100/style-reviewed-v2.md",
@@ -38546,7 +39663,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 141,
+          "last_verse": 147
         }
       ],
       "reader": "pages/p0101/style-reviewed-v2.md",
@@ -38564,7 +39683,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 148,
+          "last_verse": 154
         }
       ],
       "reader": "pages/p0102/style-reviewed-v2.md",
@@ -38580,7 +39701,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 155,
+          "last_verse": 162
         }
       ],
       "reader": "pages/p0103/style-reviewed-v2.md",
@@ -38596,7 +39719,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 163,
+          "last_verse": 170
         }
       ],
       "reader": "pages/p0104/style-reviewed-v2.md",
@@ -38614,7 +39739,9 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 171,
+          "last_verse": 175
         }
       ],
       "reader": "pages/p0105/style-reviewed-v2.md",
@@ -38632,11 +39759,15 @@
       "surahs": [
         {
           "number": 4,
-          "name": "النساء"
+          "name": "النساء",
+          "first_verse": 176,
+          "last_verse": 176
         },
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 1,
+          "last_verse": 2
         }
       ],
       "reader": "pages/p0106/style-reviewed-v2.md",
@@ -38655,7 +39786,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 3,
+          "last_verse": 5
         }
       ],
       "reader": "pages/p0107/style-reviewed-v2.md",
@@ -38674,7 +39807,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 6,
+          "last_verse": 9
         }
       ],
       "reader": "pages/p0108/style-reviewed-v2.md",
@@ -38692,7 +39827,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 10,
+          "last_verse": 13
         }
       ],
       "reader": "pages/p0109/style-reviewed-v2.md",
@@ -38710,7 +39847,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 14,
+          "last_verse": 17
         }
       ],
       "reader": "pages/p0110/style-reviewed-v2.md",
@@ -38729,7 +39868,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 18,
+          "last_verse": 23
         }
       ],
       "reader": "pages/p0111/style-reviewed-v2.md",
@@ -38747,7 +39888,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 24,
+          "last_verse": 31
         }
       ],
       "reader": "pages/p0112/style-reviewed-v2.md",
@@ -38763,7 +39906,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 32,
+          "last_verse": 36
         }
       ],
       "reader": "pages/p0113/style-reviewed-v2.md",
@@ -38779,7 +39924,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 37,
+          "last_verse": 41
         }
       ],
       "reader": "pages/p0114/style-reviewed-v2.md",
@@ -38797,7 +39944,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 42,
+          "last_verse": 45
         }
       ],
       "reader": "pages/p0115/style-reviewed-v2.md",
@@ -38815,7 +39964,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 46,
+          "last_verse": 50
         }
       ],
       "reader": "pages/p0116/style-reviewed-v2.md",
@@ -38833,7 +39984,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 51,
+          "last_verse": 57
         }
       ],
       "reader": "pages/p0117/style-reviewed-v2.md",
@@ -38851,7 +40004,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 58,
+          "last_verse": 64
         }
       ],
       "reader": "pages/p0118/style-reviewed-v2.md",
@@ -38869,7 +40024,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 65,
+          "last_verse": 70
         }
       ],
       "reader": "pages/p0119/style-reviewed-v2.md",
@@ -38888,7 +40045,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 71,
+          "last_verse": 76
         }
       ],
       "reader": "pages/p0120/style-reviewed-v2.md",
@@ -38906,7 +40065,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 77,
+          "last_verse": 82
         }
       ],
       "reader": "pages/p0121/style-reviewed-v2.md",
@@ -38925,7 +40086,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 83,
+          "last_verse": 89
         }
       ],
       "reader": "pages/p0122/reviewed-v2.md",
@@ -38941,7 +40104,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 90,
+          "last_verse": 95
         }
       ],
       "reader": "pages/p0123/reviewed-v2.md",
@@ -38957,7 +40122,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 96,
+          "last_verse": 103
         }
       ],
       "reader": "pages/p0124/reviewed-v2.md",
@@ -38973,7 +40140,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 104,
+          "last_verse": 108
         }
       ],
       "reader": "pages/p0125/reviewed-v2.md",
@@ -38989,7 +40158,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 109,
+          "last_verse": 113
         }
       ],
       "reader": "pages/p0126/reviewed-v2.md",
@@ -39007,7 +40178,9 @@
       "surahs": [
         {
           "number": 5,
-          "name": "المائدة"
+          "name": "المائدة",
+          "first_verse": 114,
+          "last_verse": 120
         }
       ],
       "reader": "pages/p0127/reviewed-v2.md",
@@ -39026,7 +40199,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 1,
+          "last_verse": 8
         }
       ],
       "reader": "pages/p0128/reviewed-v2.md",
@@ -39045,7 +40220,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 9,
+          "last_verse": 18
         }
       ],
       "reader": "pages/p0129/reviewed-v2.md",
@@ -39064,7 +40241,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 19,
+          "last_verse": 27
         }
       ],
       "reader": "pages/p0130/reviewed-v2.md",
@@ -39082,7 +40261,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 28,
+          "last_verse": 35
         }
       ],
       "reader": "pages/p0131/reviewed-v2.md",
@@ -39100,7 +40281,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 36,
+          "last_verse": 44
         }
       ],
       "reader": "pages/p0132/reviewed-v2.md",
@@ -39119,7 +40302,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 45,
+          "last_verse": 52
         }
       ],
       "reader": "pages/p0133/reviewed-v2.md",
@@ -39138,7 +40323,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 53,
+          "last_verse": 59
         }
       ],
       "reader": "pages/p0134/reviewed-v2.md",
@@ -39154,7 +40341,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 60,
+          "last_verse": 68
         }
       ],
       "reader": "pages/p0135/reviewed-v2.md",
@@ -39170,7 +40359,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 69,
+          "last_verse": 73
         }
       ],
       "reader": "pages/p0136/reviewed-v2.md",
@@ -39188,7 +40379,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 74,
+          "last_verse": 81
         }
       ],
       "reader": "pages/p0137/reviewed-v2.md",
@@ -39206,7 +40399,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 82,
+          "last_verse": 90
         }
       ],
       "reader": "pages/p0138/reviewed-v2.md",
@@ -39225,7 +40420,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 91,
+          "last_verse": 94
         }
       ],
       "reader": "pages/p0139/reviewed-v2.md",
@@ -39244,7 +40441,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 95,
+          "last_verse": 101
         }
       ],
       "reader": "pages/p0140/reviewed-v2.md",
@@ -39262,7 +40461,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 102,
+          "last_verse": 110
         }
       ],
       "reader": "pages/p0141/reviewed-v2.md",
@@ -39281,7 +40482,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 111,
+          "last_verse": 118
         }
       ],
       "reader": "pages/p0142/reviewed-v2.md",
@@ -39299,7 +40502,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 119,
+          "last_verse": 124
         }
       ],
       "reader": "pages/p0143/reviewed-v2.md",
@@ -39317,7 +40522,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 125,
+          "last_verse": 131
         }
       ],
       "reader": "pages/p0144/reviewed-v2.md",
@@ -39333,7 +40540,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 132,
+          "last_verse": 137
         }
       ],
       "reader": "pages/p0145/reviewed-v2.md",
@@ -39349,7 +40558,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 138,
+          "last_verse": 142
         }
       ],
       "reader": "pages/p0146/reviewed-v2.md",
@@ -39367,7 +40578,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 143,
+          "last_verse": 146
         }
       ],
       "reader": "pages/p0147/reviewed-v2.md",
@@ -39385,7 +40598,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 147,
+          "last_verse": 151
         }
       ],
       "reader": "pages/p0148/style-reviewed-v2.md",
@@ -39401,7 +40616,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 152,
+          "last_verse": 157
         }
       ],
       "reader": "pages/p0149/reviewed-v2.md",
@@ -39419,7 +40636,9 @@
       "surahs": [
         {
           "number": 6,
-          "name": "الأنعام"
+          "name": "الأنعام",
+          "first_verse": 158,
+          "last_verse": 165
         }
       ],
       "reader": "pages/p0150/reviewed-v2.md",
@@ -39438,7 +40657,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 1,
+          "last_verse": 11
         }
       ],
       "reader": "pages/p0151/reviewed-v2.md",
@@ -39456,7 +40677,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 12,
+          "last_verse": 22
         }
       ],
       "reader": "pages/p0152/reviewed-v2.md",
@@ -39475,7 +40698,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 23,
+          "last_verse": 30
         }
       ],
       "reader": "pages/p0153/reviewed-v2.md",
@@ -39493,7 +40718,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 31,
+          "last_verse": 37
         }
       ],
       "reader": "pages/p0154/reviewed-v2.md",
@@ -39511,7 +40738,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 38,
+          "last_verse": 43
         }
       ],
       "reader": "pages/p0155/reviewed-v2.md",
@@ -39527,7 +40756,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 44,
+          "last_verse": 51
         }
       ],
       "reader": "pages/p0156/reviewed-v2.md",
@@ -39545,7 +40776,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 52,
+          "last_verse": 57
         }
       ],
       "reader": "pages/p0157/reviewed-v2.md",
@@ -39563,7 +40796,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 58,
+          "last_verse": 67
         }
       ],
       "reader": "pages/p0158/reviewed-v2.md",
@@ -39582,7 +40817,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 68,
+          "last_verse": 73
         }
       ],
       "reader": "pages/p0159/reviewed-v2.md",
@@ -39602,7 +40839,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 74,
+          "last_verse": 81
         }
       ],
       "reader": "pages/p0160/reviewed-v2.md",
@@ -39621,7 +40860,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 82,
+          "last_verse": 87
         }
       ],
       "reader": "pages/p0161/reviewed-v2.md",
@@ -39639,7 +40880,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 88,
+          "last_verse": 95
         }
       ],
       "reader": "pages/p0162/reviewed-v2.md",
@@ -39658,7 +40901,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 96,
+          "last_verse": 104
         }
       ],
       "reader": "pages/p0163/reviewed-v2.md",
@@ -39676,7 +40921,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 105,
+          "last_verse": 120
         }
       ],
       "reader": "pages/p0164/reviewed-v2.md",
@@ -39695,7 +40942,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 121,
+          "last_verse": 130
         }
       ],
       "reader": "pages/p0165/reviewed-v2.md",
@@ -39711,7 +40960,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 131,
+          "last_verse": 137
         }
       ],
       "reader": "pages/p0166/reviewed-v2.md",
@@ -39727,7 +40978,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 138,
+          "last_verse": 143
         }
       ],
       "reader": "pages/p0167/reviewed-v2.md",
@@ -39747,7 +41000,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 144,
+          "last_verse": 149
         }
       ],
       "reader": "pages/p0168/reviewed-v2.md",
@@ -39765,7 +41020,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 150,
+          "last_verse": 155
         }
       ],
       "reader": "pages/p0169/reviewed-v2.md",
@@ -39784,7 +41041,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 156,
+          "last_verse": 159
         }
       ],
       "reader": "pages/p0170/reviewed-v2.md",
@@ -39803,7 +41062,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 160,
+          "last_verse": 163
         }
       ],
       "reader": "pages/p0171/reviewed-v2.md",
@@ -39821,7 +41082,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 164,
+          "last_verse": 170
         }
       ],
       "reader": "pages/p0172/reviewed-v2.md",
@@ -39839,7 +41102,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 171,
+          "last_verse": 178
         }
       ],
       "reader": "pages/p0173/reviewed-v2.md",
@@ -39858,7 +41123,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 179,
+          "last_verse": 187
         }
       ],
       "reader": "pages/p0174/reviewed-v2.md",
@@ -39876,7 +41143,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 188,
+          "last_verse": 195
         }
       ],
       "reader": "pages/p0175/reviewed-v2.md",
@@ -39892,7 +41161,9 @@
       "surahs": [
         {
           "number": 7,
-          "name": "الأعراف"
+          "name": "الأعراف",
+          "first_verse": 196,
+          "last_verse": 206
         }
       ],
       "reader": "pages/p0176/reviewed-v2.md",
@@ -39911,7 +41182,9 @@
       "surahs": [
         {
           "number": 8,
-          "name": "الأنفال"
+          "name": "الأنفال",
+          "first_verse": 1,
+          "last_verse": 8
         }
       ],
       "reader": "pages/p0177/reviewed-v2.md",
@@ -47409,11 +48682,15 @@
       "surahs": [
         {
           "number": 54,
-          "name": "القمر"
+          "name": "القمر",
+          "first_verse": 50,
+          "last_verse": 55
         },
         {
           "number": 55,
-          "name": "الرحمن"
+          "name": "الرحمن",
+          "first_verse": 1,
+          "last_verse": 16
         }
       ],
       "reader": "pages/p0531/reviewed-v2.md",
@@ -47434,7 +48711,9 @@
       "surahs": [
         {
           "number": 55,
-          "name": "الرحمن"
+          "name": "الرحمن",
+          "first_verse": 17,
+          "last_verse": 40
         }
       ],
       "reader": "pages/p0532/reviewed-v2.md",
@@ -49099,15 +50378,21 @@
       "surahs": [
         {
           "number": 109,
-          "name": "الكافرون"
+          "name": "الكافرون",
+          "first_verse": 1,
+          "last_verse": 6
         },
         {
           "number": 110,
-          "name": "النصر"
+          "name": "النصر",
+          "first_verse": 1,
+          "last_verse": 3
         },
         {
           "number": 111,
-          "name": "المسد"
+          "name": "المسد",
+          "first_verse": 1,
+          "last_verse": 5
         }
       ],
       "reader": "pages/p0603/reviewed-v2.md",
@@ -49126,15 +50411,21 @@
       "surahs": [
         {
           "number": 112,
-          "name": "الإخلاص"
+          "name": "الإخلاص",
+          "first_verse": 1,
+          "last_verse": 4
         },
         {
           "number": 113,
-          "name": "الفلق"
+          "name": "الفلق",
+          "first_verse": 1,
+          "last_verse": 5
         },
         {
           "number": 114,
-          "name": "الناس"
+          "name": "الناس",
+          "first_verse": 1,
+          "last_verse": 6
         }
       ],
       "reader": "pages/p0604/reviewed-v2.md",
@@ -49163,5 +50454,28 @@
     "distinct_new_candidates": 26,
     "linked_existing_evidence": 38,
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
+  },
+  "adjudication": {
+    "decisions_completed": 27,
+    "decision_counts": {
+      "Keep": 14,
+      "Revise": 6,
+      "Optional": 6,
+      "Document": 1,
+      "Blocked": 0
+    },
+    "total": 275,
+    "batches_complete": [
+      "J01",
+      "J02"
+    ],
+    "revision_candidates": 6,
+    "verified_revision_pages": 0
+  },
+  "scope_enrichment": {
+    "count": 181,
+    "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+    "verification": "style-audit/adjudication/REGISTER-SCOPE-ENRICHMENT-v1.json",
+    "note": "إكمال نطاقات ناقصة وتصحيح إحالة ص76؛ لا تغيير نصي أو قرار."
   }
 }
