@@ -16988,7 +16988,7 @@
       "pages": [
         603
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -17041,7 +17041,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R10/p0603-style-revised-candidate-v1.md",
@@ -17049,6 +17049,14 @@
           "sha256": "eb37a27ee3dcc6b1e6277aa8419422d732c9cbaf299d04d16f7a66bdfc30f746",
           "bytes": 22047,
           "verification": "style-audit/revisions/R10/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R10",
+          "decision": "Pass",
+          "reason": "استبدل التفسير الإداري لتكرار النفي بجملة طبيعية تحفظ تعدد أقوال المفسرين، مع بقاء الآيتين 109:3 و109:5 في موضعيهما مستقلة كلٌّ برقمها رغم تطابق المتن. وحذف إشارة توثيقية عن الاعتماد على البخاري ومسلم من فقرة سبب نزول المسد بينما الإسناد الصحيح ونسبة القصة إلى ابن عباس في الصحيحين باقيان صراحةً. لم تُعتمد قصة المساومة المروية بصيغة «قيل» سبب نزول مقطوعًا به.",
+          "report": "style-audit/revisions/R10/R10-final-check/mushaf-style-revision-R10-final-check.md",
+          "candidate_commit": "91a40e28e45b6de01e4d3a638e14c35f07360468",
+          "admin_verified": true
         }
       }
     },
@@ -17059,7 +17067,7 @@
       "pages": [
         603
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -17112,7 +17120,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R10/p0603-style-revised-candidate-v1.md",
@@ -17120,6 +17128,14 @@
           "sha256": "eb37a27ee3dcc6b1e6277aa8419422d732c9cbaf299d04d16f7a66bdfc30f746",
           "bytes": 22047,
           "verification": "style-audit/revisions/R10/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R10",
+          "decision": "Pass",
+          "reason": "استبدل التفسير الإداري لتكرار النفي بجملة طبيعية تحفظ تعدد أقوال المفسرين، مع بقاء الآيتين 109:3 و109:5 في موضعيهما مستقلة كلٌّ برقمها رغم تطابق المتن. وحذف إشارة توثيقية عن الاعتماد على البخاري ومسلم من فقرة سبب نزول المسد بينما الإسناد الصحيح ونسبة القصة إلى ابن عباس في الصحيحين باقيان صراحةً. لم تُعتمد قصة المساومة المروية بصيغة «قيل» سبب نزول مقطوعًا به.",
+          "report": "style-audit/revisions/R10/R10-final-check/mushaf-style-revision-R10-final-check.md",
+          "candidate_commit": "91a40e28e45b6de01e4d3a638e14c35f07360468",
+          "admin_verified": true
         }
       }
     },
@@ -39826,7 +39842,7 @@
       "pages": [
         572
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -39943,7 +39959,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0572-style-revised-candidate-v1.md",
@@ -39951,6 +39967,14 @@
           "sha256": "fd548e687162bbf3d497055034502fb1df337c4a5428531c065a3f080e9317e4",
           "bytes": 20954,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "استبدال جملة تتحدث عن حد الصفحة بوصل طبيعي لكلام الجن المستمر، مع بقاء المقابلة بين «رهقًا» في سياقين مختلفين والتمييز بين المسلمين والقاسطين في الآيات التالية.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -39961,7 +39985,7 @@
       "pages": [
         574
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -40078,7 +40102,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0574-style-revised-candidate-v1.md",
@@ -40086,6 +40110,14 @@
           "sha256": "a5ae35b99ea5fb39b50c3707a9223042981a4e952d5a69cc1dd2f73345176894",
           "bytes": 17211,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "المرشح يصل الآية 73:19 بخاتمة المزمل 73:20 ليظهر التخفيف في قيام الليل في موضعه، دون نقل نص الآية التالية أو تثبيت توقيت نزول غير مقطوع به.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -40269,7 +40301,7 @@
       "pages": [
         577
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -40355,7 +40387,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0577-style-revised-candidate-v1.md",
@@ -40363,6 +40395,14 @@
           "sha256": "ce71ce6516cd065d6acc07b9b9f4cec69aad1847e1635ec7e96782e7e8e4a3a4",
           "bytes": 21732,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "الانتقال الجديد يصف الوعد الإلهي بجمع القرآن وتلاوته وبيانه بدل وصف توقف الصفحة، ويحفظ التوجيه الخاص بتلقي النبي ﷺ الوحي مع الاستفادة التربوية غير الملزمة بالإنصات.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -40373,7 +40413,7 @@
       "pages": [
         580
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -40459,7 +40499,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R10/p0580-style-revised-candidate-v1.md",
@@ -40467,6 +40507,14 @@
           "sha256": "b809a7a31224bef30e8b2a06a8d5bfb55656c33ee4a07f38ae55a46d3a98569f",
           "bytes": 22160,
           "verification": "style-audit/revisions/R10/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R10",
+          "decision": "Pass",
+          "reason": "أزال إشارة شكلية لانتهاء الصفحة وربط وعيد المرسلات 77:19 بانتقال السورة إلى خلق الإنسان في 77:20 دون اقتباس آية من الصفحة التالية أو اختلاق تفصيل عن الخلق. أبقى اختلاف المفسرين في المرسلات والرياح والملائكة وعزو أخبار نزول السورة منفصلًا عن أسباب نزول الآيات.",
+          "report": "style-audit/revisions/R10/R10-final-check/mushaf-style-revision-R10-final-check.md",
+          "candidate_commit": "91a40e28e45b6de01e4d3a638e14c35f07360468",
+          "admin_verified": true
         }
       }
     },
@@ -40477,7 +40525,7 @@
       "pages": [
         582
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -40561,7 +40609,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R10/p0582-style-revised-candidate-v1.md",
@@ -40569,6 +40617,14 @@
           "sha256": "e99e4a82239ba86dde98717bf6d357ee9791aa3960949205c38beb33dc2760b7",
           "bytes": 25225,
           "verification": "style-audit/revisions/R10/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R10",
+          "decision": "Pass",
+          "reason": "حوّل إعلان نهاية الصفحة إلى وصف طبيعي لوصول آيات النبأ إلى وعيد 78:30، وأبقى وعد المتقين في الآيات التالية مستقبلًا لم يُدخل نصه. لم يختلط حديث الأربعين الصحيح بتعيين عدد الأيام أو السنوات، ولم يُرفع أثر عبد الله بن عمرو في 78:30 إلى النبي ﷺ.",
+          "report": "style-audit/revisions/R10/R10-final-check/mushaf-style-revision-R10-final-check.md",
+          "candidate_commit": "91a40e28e45b6de01e4d3a638e14c35f07360468",
+          "admin_verified": true
         }
       }
     },
@@ -42569,7 +42625,7 @@
       "pages": [
         588
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A24/mushaf-style-audit-A24-report.md",
       "details": {
         "report_lines": [
@@ -42666,7 +42722,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R10/p0588-style-revised-candidate-v1.md",
@@ -42674,6 +42730,14 @@
           "sha256": "9ae3eeb27b93507551ed916844f686328f054906e6c11ca821cc4e6142a7e9fc",
           "bytes": 22921,
           "verification": "style-audit/revisions/R10/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R10",
+          "decision": "Pass",
+          "reason": "أزال الإحالة الإدارية إلى سجل المصادر من متن شرح الرَّان، مع بقاء الدرجتين ظاهرتين في شرح القارئ: «حسن صحيح» حكم الترمذي على الحديث 3334، و«حسن» في تحقيقات أخرى ودار السلام. لم تمس سكت حفص U+06DC بعد «بل» في 83:14 ولا وقف «كلا»، ولا استُخرج من الحديث ادعاء تجريبي أو حكم على قلب شخص بعينه.",
+          "report": "style-audit/revisions/R10/R10-final-check/mushaf-style-revision-R10-final-check.md",
+          "candidate_commit": "91a40e28e45b6de01e4d3a638e14c35f07360468",
+          "admin_verified": true
         }
       }
     },
@@ -42684,7 +42748,7 @@
       "pages": [
         595
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A24/mushaf-style-audit-A24-report.md",
       "details": {
         "report_lines": [
@@ -42770,7 +42834,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R10/p0595-style-revised-candidate-v1.md",
@@ -42778,6 +42842,14 @@
           "sha256": "bb05138ca58c3e2848e7423c565c8e4e613c3ea35b554d9015fa5ec559b10299",
           "bytes": 14151,
           "verification": "style-audit/revisions/R10/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R10",
+          "decision": "Pass",
+          "reason": "حذف جملة زائدة في نهاية شرح الليل 92:14 تكرّر حقيقة الاتصال بالآيات التالية، مع بقاء عبارة واضحة عن استمرار الإنذار وذكر من يصلاها ومن يُجنّبها. لم يمس 29 سطر آية من الشمس والليل أو بسملتيهما أو قيد أن الكتابة والقدر لا يلغيان العمل في حديث علي عند البخاري 4949. استخدمنا style-reviewed-v2 الحاكم ولم نستبدله بالنسخة القديمة غير المحررة.",
+          "report": "style-audit/revisions/R10/R10-final-check/mushaf-style-revision-R10-final-check.md",
+          "candidate_commit": "91a40e28e45b6de01e4d3a638e14c35f07360468",
+          "admin_verified": true
         }
       }
     },
@@ -47873,7 +47945,7 @@
       "pages": [
         561
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N561-01",
@@ -47935,7 +48007,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0561-style-revised-candidate-v1.md",
@@ -47943,6 +48015,14 @@
           "sha256": "c2d5c457ff89eda09789f8660347c83e965d87dbb142f1ca0141046d33da4099",
           "bytes": 20814,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "إصلاح رسم كلمة «بمألوف» في شرح مثال الثريد، مع إبقاء الحديث النبوي عن كمال مريم وآسية وفضل عائشة حرفيًا بما فيه خاتمته، دون تغيير أثر ديني أو منزلة بشرية.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -48025,7 +48105,7 @@
       "pages": [
         562
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N562-01",
@@ -48087,7 +48167,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0562-style-revised-candidate-v1.md",
@@ -48095,6 +48175,14 @@
           "sha256": "a8b4f89e992c4558eb1cbd0f47dc4e7a1b5a857fb4e451642ad6c9ee6a1d513b",
           "bytes": 18675,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "إحلال سليم يعيد نسبة أمر العبد إلى الله: «بيده أمرك» بدل التركيب المختل، ويظل فضل سورة الملك منقولًا بدرجته المحددة بلا وعد غفران قطعي لشخص بعينه.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -48182,7 +48270,7 @@
       "pages": [
         564
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N564-01",
@@ -48246,7 +48334,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0564-style-revised-candidate-v1.md",
@@ -48254,6 +48342,14 @@
           "sha256": "f02f63b86086a6cdb8bd6b053197fdc7d3bd3a16f0796ffdcdb316df9a66ab27",
           "bytes": 22149,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "تصحيح المطابقة النحوية مع «اللسان» المذكر من «تنطق» إلى «ينطق» دون مساس بوصف الإيمان والتوكل أو الانتقال من الملك إلى القلم.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -48832,7 +48928,7 @@
       "pages": [
         575
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N575-01",
@@ -48896,7 +48992,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R09/p0575-style-revised-candidate-v1.md",
@@ -48904,6 +49000,14 @@
           "sha256": "5d165661f241abd5c24c05095cc378a4234b952eefe7f7572e78737567fa0aa5",
           "bytes": 21373,
           "verification": "style-audit/revisions/R09/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R09C",
+          "decision": "Pass",
+          "reason": "تصحيح الجهة المقصودة في الإخلاص: العبد هو الذي يقصد وجه الله بصبره، لا أن الله يطلب وجه نفسه. بقي مثال انتظار المديح وسياق ﴿وَلِرَبِّكَ فَٱصْبِرْ﴾ من غير ادعاء معرفة نيات الأفراد.",
+          "report": "style-audit/revisions/R09/R09C-final-check/mushaf-style-revision-R09C-final-check.md",
+          "candidate_commit": "1825c40a4e9db835eaa710a1749ba3d56c6fa9df",
+          "admin_verified": true
         }
       }
     },
@@ -62761,7 +62865,7 @@
       "J19"
     ],
     "revision_candidates": 234,
-    "verified_revision_pages": 154,
+    "verified_revision_pages": 166,
     "revision_candidates_written": 166,
     "held_patch_count": 1,
     "pending_revision_pages": 0,
@@ -62936,6 +63040,20 @@
         "batch": "R09B",
         "pages": 8,
         "Pass": 8,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R09C",
+        "pages": 7,
+        "Pass": 7,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R10",
+        "pages": 5,
+        "Pass": 5,
         "Revise": 0,
         "Keep_original": 0
       }
