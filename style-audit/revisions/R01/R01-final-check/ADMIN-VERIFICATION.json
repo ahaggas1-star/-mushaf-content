@@ -1,0 +1,79 @@
+{
+  "batch": "R01",
+  "source_report_files": [
+    {
+      "name": "mushaf-style-revision-R01-final-check.md",
+      "library_id": "libfile_a4bce50e9f748191b214316fa5d2aafc",
+      "bytes": 15271
+    },
+    {
+      "name": "mushaf-style-revision-R01-final-check.json",
+      "library_id": "libfile_a15d53dc64008191824998829f5be236",
+      "bytes": 18865
+    }
+  ],
+  "checked": [
+    {
+      "batch": "R01",
+      "page": 21,
+      "decision": "Pass",
+      "candidate_sha256": "559a7a075fad04194d82d4ab234362953e9b42096782e132658b301c16e93d5a",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 11,
+      "patches": 1
+    },
+    {
+      "batch": "R01",
+      "page": 28,
+      "decision": "Pass",
+      "candidate_sha256": "5b371ca9a3ce77284173402b095d680b82e516c430722a2d28eb7700db8447e7",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 7,
+      "patches": 1
+    },
+    {
+      "batch": "R01",
+      "page": 47,
+      "decision": "Pass",
+      "candidate_sha256": "b39a0825569a47d2578ac1a1a8c466b5ae2115b8243c830efd121f724bef48f6",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 9,
+      "patches": 1
+    },
+    {
+      "batch": "R01",
+      "page": 52,
+      "decision": "Pass",
+      "candidate_sha256": "74abdaa93783e4d28a13f939bdf7b460f32729283af780588b0a751eb1204331",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 12,
+      "patches": 1
+    },
+    {
+      "batch": "R01",
+      "page": 58,
+      "decision": "Revise",
+      "candidate_sha256": "2adcd424756fe9f2e951d493ff923eda7c3ca229222bd753739dbfda4956d694",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 13,
+      "patches": 1
+    },
+    {
+      "batch": "R01",
+      "page": 77,
+      "decision": "Pass",
+      "candidate_sha256": "f3fc5cc3bfc7a2361a212c08b96d79b42ee10b23e5241bc76920994291d537b8",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 13,
+      "patches": 1
+    }
+  ],
+  "baseline_and_candidate_verified": true,
+  "style_review_not_human_approval": true
+}

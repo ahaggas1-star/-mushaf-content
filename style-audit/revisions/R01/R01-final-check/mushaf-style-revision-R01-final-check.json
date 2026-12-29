@@ -1,0 +1,309 @@
+{
+  "batch_id": "R01",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+  "source_patch_proof_path": "style-audit/revisions/R01/PATCH-PROOF.json",
+  "manifest_path": "progress/CORPUS-STYLE-AUDIT-v1.json",
+  "evaluation": "independent_digital_and_semantic_final_check_candidate_only",
+  "pages": [
+    {
+      "page": 21,
+      "patch_id": "J01-R021-01",
+      "baseline_path": "pages/p0021/style-reviewed-v2.md",
+      "baseline_git_blob": "e70bebe0e08cb8ed5ca71f92431fb138e5a11c71",
+      "baseline_bytes": 9437,
+      "candidate_path": "style-audit/revisions/R01/p0021-style-revised-candidate-v1.md",
+      "candidate_git_blob": "3b92bbe6298657c0555e2e376e5a259a9e8086a3",
+      "candidate_bytes": 9280,
+      "candidate_sha256": "559a7a075fad04194d82d4ab234362953e9b42096782e132658b301c16e93d5a",
+      "decision": "Pass",
+      "reason": "حذف جملة توجيهية تصف المثال قبل عرضه؛ تعريف الصبغة ومثال البائع وعلمه بعيب السلعة والاختيار ابتغاء رضا الله ظلّت كاملة ومتصلة بلا فجوة.",
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "meaning_and_evidence": {
+        "status": "complete",
+        "assessment": "بقي دين الله صبغةً تشمل الاعتقاد والعمل والظاهر والباطن، وبقي المثال المستقل الذي يربط أثر الإيمان بالصدق في البيع. لا فقد لمستند الحديث المحفوظ في التوثيق."
+      },
+      "style": {
+        "assessment": "حذف تمهيد إجرائي مكرر؛ الانتقال من التعريف إلى المثال طبيعي، مع بقاء الخطاب المفرد."
+      },
+      "library_file_id": null,
+      "proposed_correction_if_any": null,
+      "verification": {
+        "baseline_sha256": "1130fc6bc3f25adf92f94ecdfbba877d79f89da34e346094413d2c620438b962",
+        "baseline_lf": 64,
+        "candidate_lf": 62,
+        "terminal_lf_both": false,
+        "old_exact_at_proven_byte_offset": true,
+        "git_sha1_recomputed": true,
+        "sha256_recomputed": true,
+        "patch_and_inverse_byte_exact": true,
+        "verse_blocks_byte_identical": true,
+        "quoted_spans_byte_identical": true,
+        "waqf_markers_in_verse_blocks_byte_identical": true,
+        "protected_spans_per_governing_proof": 11,
+        "scripture_block_lines_including_basmala": 7,
+        "guillemet_spans": 0
+      },
+      "candidate_git_url": "https://github.com/ahaggas1-star/-mushaf-content/blob/5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a/style-audit/revisions/R01/p0021-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 28,
+      "patch_id": "J01-R028-01",
+      "baseline_path": "pages/p0028/style-reviewed-v2.md",
+      "baseline_git_blob": "e90d07fcd22d23da8470188bba6de60654d0d9e3",
+      "baseline_bytes": 10456,
+      "candidate_path": "style-audit/revisions/R01/p0028-style-revised-candidate-v1.md",
+      "candidate_git_blob": "997328abbbdd0945fc6b8ca0300a78c6211da5e4",
+      "candidate_bytes": 10440,
+      "candidate_sha256": "5b371ca9a3ce77284173402b095d680b82e516c430722a2d28eb7700db8447e7",
+      "decision": "Pass",
+      "reason": "توحيد المخاطب من الجمع إلى المفرد في شرح آية رمضان، دون تغيير اللفظ القرآني أو فحوى الهداية والتيسير والتكبير والشكر.",
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "meaning_and_evidence": {
+        "status": "complete",
+        "assessment": "بقي وجوب الصوم ورخصة المريض والمسافر والقضاء وإكمال العدة وفضل الصيام في الحديث التالي بلا تغيير. لا يُفهم الخطاب الشارح المفرد على أنه تعديل للخطاب القرآني الجمعي."
+      },
+      "style": {
+        "assessment": "خطاب شخصي متسق مع بقية الصفحة؛ الإيقاع أنسب للقارئ الواحد."
+      },
+      "library_file_id": null,
+      "proposed_correction_if_any": null,
+      "verification": {
+        "baseline_sha256": "4cd07110fd429adc8e47142b8ff2e936a4c9b974dfc31dc5b6b97f155f3b451c",
+        "baseline_lf": 54,
+        "candidate_lf": 54,
+        "terminal_lf_both": false,
+        "old_exact_at_proven_byte_offset": true,
+        "git_sha1_recomputed": true,
+        "sha256_recomputed": true,
+        "patch_and_inverse_byte_exact": true,
+        "verse_blocks_byte_identical": true,
+        "quoted_spans_byte_identical": true,
+        "waqf_markers_in_verse_blocks_byte_identical": true,
+        "protected_spans_per_governing_proof": 7,
+        "scripture_block_lines_including_basmala": 5,
+        "guillemet_spans": 1
+      },
+      "candidate_git_url": "https://github.com/ahaggas1-star/-mushaf-content/blob/5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a/style-audit/revisions/R01/p0028-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 47,
+      "patch_id": "J02-R047-01",
+      "baseline_path": "pages/p0047/style-reviewed-v2.md",
+      "baseline_git_blob": "39c37c67b399bc857b6fcb2940bdba514527a9af",
+      "baseline_bytes": 13672,
+      "candidate_path": "style-audit/revisions/R01/p0047-style-revised-candidate-v1.md",
+      "candidate_git_blob": "1e42f9e247b80359f02de0328f60548336184f5f",
+      "candidate_bytes": 13700,
+      "candidate_sha256": "b39a0825569a47d2578ac1a1a8c466b5ae2115b8243c830efd121f724bef48f6",
+      "decision": "Pass",
+      "reason": "استبدل التعبير الموهم بوصول المبلغ النقدي إلى قدر الجبل ببيان تعظيم أجر الصدقة، مع إبقاء الخبر السابق كاملًا: التمرة من كسب طيب، وقبولها، وتربيتها حتى تكون مثل الجبل.",
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "meaning_and_evidence": {
+        "status": "complete",
+        "assessment": "الحديث الصحيح في البخاري 1410 ثابت في الفقرة السابقة وبقي مثل الجبل صريحًا. الصياغة لا تعد بزيادة دنيوية مالية ولا تجعل الثواب مالًا محسوسًا."
+      },
+      "style": {
+        "assessment": "أدق وأقرب للقارئ؛ لم تختصر الدليل ولم تفصل التطبيق عن المثل."
+      },
+      "library_file_id": null,
+      "proposed_correction_if_any": null,
+      "verification": {
+        "baseline_sha256": "b7dd6aa76b1ebb41f0107cd4d359c3a499c0ce26ffb0fdbda50c86add5ea451d",
+        "baseline_lf": 85,
+        "candidate_lf": 85,
+        "terminal_lf_both": false,
+        "old_exact_at_proven_byte_offset": true,
+        "git_sha1_recomputed": true,
+        "sha256_recomputed": true,
+        "patch_and_inverse_byte_exact": true,
+        "verse_blocks_byte_identical": true,
+        "quoted_spans_byte_identical": true,
+        "waqf_markers_in_verse_blocks_byte_identical": true,
+        "protected_spans_per_governing_proof": 9,
+        "scripture_block_lines_including_basmala": 7,
+        "guillemet_spans": 0
+      },
+      "candidate_git_url": "https://github.com/ahaggas1-star/-mushaf-content/blob/5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a/style-audit/revisions/R01/p0047-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 52,
+      "patch_id": "J02-R052-01",
+      "baseline_path": "pages/p0052/style-reviewed-v2.md",
+      "baseline_git_blob": "005887cfd2a9ad08e528a1b66d60c86a20df0dc5",
+      "baseline_bytes": 15542,
+      "candidate_path": "style-audit/revisions/R01/p0052-style-revised-candidate-v1.md",
+      "candidate_git_blob": "eda1decc766f4dae08a50c72fe91c6197356318f",
+      "candidate_bytes": 15471,
+      "candidate_sha256": "74abdaa93783e4d28a13f939bdf7b460f32729283af780588b0a751eb1204331",
+      "decision": "Pass",
+      "reason": "حذف عبارة إنشائية مكررة تصف عِظم الجناية، بينما بقيت الأفعال التي تُبيّن الجناية: قتل الأنبياء وقتل الداعين إلى القسط، ثم مثال تذكير الظالم بحق المظلوم.",
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "meaning_and_evidence": {
+        "status": "complete",
+        "assessment": "بقي التقييد بطائفة من بني إسرائيل، ومعنى القسط والوعيد وسياق آل عمران 3:21 ومثال رد المظلمة. لا تحوّل إلى حكم على المعاصرين."
+      },
+      "style": {
+        "assessment": "مباشر أقل تكلّفًا، يمضي من بيان مقصد الأنبياء إلى حقيقة الجريمة ثم المثال."
+      },
+      "library_file_id": null,
+      "proposed_correction_if_any": null,
+      "verification": {
+        "baseline_sha256": "397f28cb01a5e219016a24323b27ae4023658928d167b34e4e2f7e0d179e01cd",
+        "baseline_lf": 113,
+        "candidate_lf": 113,
+        "terminal_lf_both": false,
+        "old_exact_at_proven_byte_offset": true,
+        "git_sha1_recomputed": true,
+        "sha256_recomputed": true,
+        "patch_and_inverse_byte_exact": true,
+        "verse_blocks_byte_identical": true,
+        "quoted_spans_byte_identical": true,
+        "waqf_markers_in_verse_blocks_byte_identical": true,
+        "protected_spans_per_governing_proof": 12,
+        "scripture_block_lines_including_basmala": 7,
+        "guillemet_spans": 2
+      },
+      "candidate_git_url": "https://github.com/ahaggas1-star/-mushaf-content/blob/5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a/style-audit/revisions/R01/p0052-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 58,
+      "patch_id": "J02-R058-01",
+      "baseline_path": "pages/p0058/style-reviewed-v2.md",
+      "baseline_git_blob": "94e89ad08a9c556db2eaba719b9fa0b1d6268727",
+      "baseline_bytes": 15607,
+      "candidate_path": "style-audit/revisions/R01/p0058-style-revised-candidate-v1.md",
+      "candidate_git_blob": "be1c1af8e44aec9c065c1e4860ac03723f9c7914",
+      "candidate_bytes": 15487,
+      "candidate_sha256": "2adcd424756fe9f2e951d493ff923eda7c3ca229222bd753739dbfda4956d694",
+      "decision": "Revise",
+      "reason": "النسخة صادقة في أصل الخبر وعزوه، لكنها تحذف التصريح بأن العاقب والسيّد جاءا إلى النبي ﷺ، فتقول فقط «جاءا يريدان المباهلة». الصلة ثابتة في ص57، لكن استقلال ص58 وفاءً بشرط الحفظ الدلالي يقتضي إعادة الجهة الصريحة، والأدق أيضًا إبقاء طلبهما إرساله معهما.",
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "meaning_and_evidence": {
+        "status": "needs_one_explicit_restatement",
+        "assessment": "بقي اسما الرجلين ورئاستهما لنجران، وشرط النبوّة وخوف عدم الفلاح لهما ولذريتهما، وتراجعهما، وطلب الأمين، وإرسال أبي عبيدة، والعزو للبخاري 4380. النقل بالمعنى، لا على أنه سبب نزول جازم. صفحة 57 تؤكد صراحة المجيء إلى النبي ﷺ. محذوف من ص58 فقط بيان جهة المجيء، ويحتاج إضافة قصيرة حفاظًا على تمام الخبر."
+      },
+      "style": {
+        "assessment": "أكثر حوارية ويخفف التكرار مع ص57، لكن الاختصار في واقعة مسندة ينبغي ألا يمحو جهة الفعل الصريحة داخل الصفحة."
+      },
+      "library_file_id": null,
+      "proposed_correction_if_any": "وتذكّر خبر العاقب والسيّد من رؤساء نجران اللي مرّ معنا: جاءا إلى النبي ﷺ يريدان المباهلة، فنصح أحدهما الآخر بتركها خشية ألّا يفلحا هما ولا ذريتهما إن كان محمد ﷺ نبيًّا. فتراجعا وطلبا من النبي ﷺ أن يبعث معهما رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه. رواه البخاري.",
+      "verification": {
+        "baseline_sha256": "77f4e962b4bde5059bd69b3c1bb944bc08f8b1aac67e712d255c7677c852a3b9",
+        "baseline_lf": 117,
+        "candidate_lf": 117,
+        "terminal_lf_both": false,
+        "old_exact_at_proven_byte_offset": true,
+        "git_sha1_recomputed": true,
+        "sha256_recomputed": true,
+        "patch_and_inverse_byte_exact": true,
+        "verse_blocks_byte_identical": true,
+        "quoted_spans_byte_identical": true,
+        "waqf_markers_in_verse_blocks_byte_identical": true,
+        "protected_spans_per_governing_proof": 13,
+        "scripture_block_lines_including_basmala": 9,
+        "guillemet_spans": 2
+      },
+      "candidate_git_url": "https://github.com/ahaggas1-star/-mushaf-content/blob/5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a/style-audit/revisions/R01/p0058-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 77,
+      "patch_id": "J02-R077-01",
+      "baseline_path": "pages/p0077/style-reviewed-v2.md",
+      "baseline_git_blob": "cdd62a1819f43d1ae66f5494a27a5fc0199cc8d0",
+      "baseline_bytes": 19787,
+      "candidate_path": "style-audit/revisions/R01/p0077-style-revised-candidate-v1.md",
+      "candidate_git_blob": "d7e9f326798428969e080453c8312172cb529b4b",
+      "candidate_bytes": 19783,
+      "candidate_sha256": "f3fc5cc3bfc7a2361a212c08b96d79b42ee10b23e5241bc76920994291d537b8",
+      "decision": "Pass",
+      "reason": "تحويل «طيب، لو» إلى «وش لو» أزال تكرار أداة الخطاب مع إبقاء السؤال عن مخالطة اليتيم لأسرة وليه، والتمييز بين الطعام المشترك المشروع واستغلال مال اليتيم.",
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "meaning_and_evidence": {
+        "status": "complete",
+        "assessment": "بقي تحريم تبديل النفيس بالخسيس، وحرمة أكل مال اليتيم، وجواز المخالطة إن كان المقصود الإصلاح، والتنبيه إلى تحميله نفقات الغير، والعزو لحديث السبع الموبقات في البخاري 2766."
+      },
+      "style": {
+        "assessment": "سؤال شفهي مألوف في السعودي الأبيض ويتّصل طبيعيًا بما قبله؛ لا تغيير في الحكم أو المثال."
+      },
+      "library_file_id": null,
+      "proposed_correction_if_any": null,
+      "verification": {
+        "baseline_sha256": "8a49beb942992d8da291af308b329cc2943453acacacd6560296961ad6e9d6c7",
+        "baseline_lf": 104,
+        "candidate_lf": 104,
+        "terminal_lf_both": false,
+        "old_exact_at_proven_byte_offset": true,
+        "git_sha1_recomputed": true,
+        "sha256_recomputed": true,
+        "patch_and_inverse_byte_exact": true,
+        "verse_blocks_byte_identical": true,
+        "quoted_spans_byte_identical": true,
+        "waqf_markers_in_verse_blocks_byte_identical": true,
+        "protected_spans_per_governing_proof": 13,
+        "scripture_block_lines_including_basmala": 7,
+        "guillemet_spans": 5
+      },
+      "candidate_git_url": "https://github.com/ahaggas1-star/-mushaf-content/blob/5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a/style-audit/revisions/R01/p0077-style-revised-candidate-v1.md"
+    }
+  ],
+  "counts": {
+    "pages": 6,
+    "Pass": 5,
+    "Revise": 1,
+    "Keep original": 0,
+    "baseline_bytes_total": 84501,
+    "candidate_bytes_total": 84161,
+    "byte_delta": -340,
+    "protected_spans_checked_by_nonintersection_and_byte_inverse": 65,
+    "numbered_verses_unchanged": 41,
+    "basmalas_unchanged": 1,
+    "scripture_lines_unchanged": 42,
+    "guillemet_spans_unchanged": 10,
+    "exact_reverse_true": 6,
+    "reader_git_sha1_matches": 12,
+    "reader_sha256_matches": 12,
+    "prior_final_reports_read_to_eof_git_identity_size_matches": 6,
+    "prior_verification_records_read_to_eof_git_identity_size_matches": 6,
+    "candidate_copies_in_project_library": 0
+  },
+  "unresolved": [
+    {
+      "page": 58,
+      "kind": "editorial_correction_required",
+      "description": "إعادة التصريح في خبر نجران بأن الرجلين جاءا إلى النبي ﷺ، ويفضل استكمال «أن يبعث معهما»؛ اقتراح فقط، لا تعديل للمرشح."
+    },
+    {
+      "kind": "project_library_candidate_copies",
+      "description": "لم تتوافر آلية نقل خام مضمونة من استرجاع GitHub إلى مكتبة المشروع. تبقى المرشحات محفوظة حرفيًا في commit المرشح، وهويات Git SHA1 وSHA256 مثبتة. library_file_id=null لحين استيراد خام مطابق وإعادة فحصه."
+    },
+    {
+      "kind": "human_sharia_review",
+      "description": "لم يُنجز الاعتماد الشرعي البشري، ولا تصريح بالنشر."
+    },
+    {
+      "kind": "canonical_print_and_font",
+      "description": "سلامة الآيات والوقف والنقول ثابتة بالمقارنة البايتية مع أصل الإنتاج المعتمد في manifest؛ لا يُستبدل بها فحص صورة المصحف المطبوعة والخط النهائي، ولا تُدعى مقابلة مستقلة ناجزة بـ text_uthmani حين تعذرت سابقًا."
+    }
+  ],
+  "actions": {
+    "changed_candidate_bytes": false,
+    "modified_production": false,
+    "pushed_to_github": false,
+    "published": false,
+    "human_sharia_approved": false
+  },
+  "evidence": {
+    "bukhari_4380": "https://sunnah.com/bukhari:4380",
+    "bukhari_1410": "https://sunnah.com/bukhari:1410",
+    "bukhari_2766": "https://sunnah.com/bukhari:2766",
+    "nijran_previous_page_reader": "https://github.com/ahaggas1-star/-mushaf-content/blob/8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372/pages/p0057/style-reviewed-v2.md"
+  },
+  "method": "Re-fetched full PATCH-PROOF and 12 reader files from pinned commits, independently computed Git SHA1(blob length NUL+bytes), SHA256, bytes, LF; applied single exact replacement at asserted old byte offsets, compared whole candidate, reversed replacement, and compared 42 full Scripture block lines, 10 guillemet spans, basmala, and waqf sequence. Re-fetched six governing final-check reports and six verification records to EOF and checked Git blob and bytes vs manifest. Read p57 for cross-page Najran context; independently compared relevant Bukhari references. Prior automated Pass was not used as decision."
+}

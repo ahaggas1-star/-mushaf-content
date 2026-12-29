@@ -504,7 +504,7 @@
       "pages": [
         21
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-N021-01",
@@ -560,7 +560,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0021-style-revised-candidate-v1.md",
@@ -568,6 +568,14 @@
           "sha256": "559a7a075fad04194d82d4ab234362953e9b42096782e132658b301c16e93d5a",
           "bytes": 9280,
           "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R01",
+          "decision": "Pass",
+          "reason": "حذف جملة توجيهية تصف المثال قبل عرضه؛ تعريف الصبغة ومثال البائع وعلمه بعيب السلعة والاختيار ابتغاء رضا الله ظلّت كاملة ومتصلة بلا فجوة.",
+          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "admin_verified": true
         }
       }
     },
@@ -731,7 +739,7 @@
       "pages": [
         28
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B02/mushaf-style-audit-B02-coverage.json",
       "details": {
         "id": "B02-N028-01",
@@ -787,7 +795,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0028-style-revised-candidate-v1.md",
@@ -795,6 +803,14 @@
           "sha256": "5b371ca9a3ce77284173402b095d680b82e516c430722a2d28eb7700db8447e7",
           "bytes": 10440,
           "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R01",
+          "decision": "Pass",
+          "reason": "توحيد المخاطب من الجمع إلى المفرد في شرح آية رمضان، دون تغيير اللفظ القرآني أو فحوى الهداية والتيسير والتكبير والشكر.",
+          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "admin_verified": true
         }
       }
     },
@@ -1093,7 +1109,7 @@
       "pages": [
         47
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-N047-01",
@@ -1155,7 +1171,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0047-style-revised-candidate-v1.md",
@@ -1163,6 +1179,14 @@
           "sha256": "b39a0825569a47d2578ac1a1a8c466b5ae2115b8243c830efd121f724bef48f6",
           "bytes": 13700,
           "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R01",
+          "decision": "Pass",
+          "reason": "استبدل التعبير الموهم بوصول المبلغ النقدي إلى قدر الجبل ببيان تعظيم أجر الصدقة، مع إبقاء الخبر السابق كاملًا: التمرة من كسب طيب، وقبولها، وتربيتها حتى تكون مثل الجبل.",
+          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "admin_verified": true
         }
       }
     },
@@ -1173,7 +1197,7 @@
       "pages": [
         52
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B03/mushaf-style-audit-B03-coverage.json",
       "details": {
         "id": "B03-N052-01",
@@ -1237,7 +1261,7 @@
         "linked_ids": [
           "B03-O052-070-01"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0052-style-revised-candidate-v1.md",
@@ -1245,6 +1269,14 @@
           "sha256": "74abdaa93783e4d28a13f939bdf7b460f32729283af780588b0a751eb1204331",
           "bytes": 15471,
           "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R01",
+          "decision": "Pass",
+          "reason": "حذف عبارة إنشائية مكررة تصف عِظم الجناية، بينما بقيت الأفعال التي تُبيّن الجناية: قتل الأنبياء وقتل الداعين إلى القسط، ثم مثال تذكير الظالم بحق المظلوم.",
+          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "admin_verified": true
         }
       }
     },
@@ -1315,7 +1347,7 @@
       "pages": [
         58
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
       "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json",
       "details": {
         "id": "B04-N058-01",
@@ -1396,7 +1428,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "correction_required_after_independent_check",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0058-style-revised-candidate-v1.md",
@@ -1404,6 +1436,14 @@
           "sha256": "2adcd424756fe9f2e951d493ff923eda7c3ca229222bd753739dbfda4956d694",
           "bytes": 15487,
           "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R01",
+          "decision": "Revise",
+          "reason": "النسخة صادقة في أصل الخبر وعزوه، لكنها تحذف التصريح بأن العاقب والسيّد جاءا إلى النبي ﷺ، فتقول فقط «جاءا يريدان المباهلة». الصلة ثابتة في ص57، لكن استقلال ص58 وفاءً بشرط الحفظ الدلالي يقتضي إعادة الجهة الصريحة، والأدق أيضًا إبقاء طلبهما إرساله معهما.",
+          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "admin_verified": true
         }
       }
     },
@@ -1629,7 +1669,7 @@
       "pages": [
         77
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A04/mushaf-style-audit-A04-report.md",
       "details": {
         "report_lines": [
@@ -1693,7 +1733,7 @@
         "linked_ids": [
           "A04-P0078"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R01/p0077-style-revised-candidate-v1.md",
@@ -1701,6 +1741,14 @@
           "sha256": "f3fc5cc3bfc7a2361a212c08b96d79b42ee10b23e5241bc76920994291d537b8",
           "bytes": 19783,
           "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R01",
+          "decision": "Pass",
+          "reason": "تحويل «طيب، لو» إلى «وش لو» أزال تكرار أداة الخطاب مع إبقاء السؤال عن مخالطة اليتيم لأسرة وليه، والتمييز بين الطعام المشترك المشروع واستغلال مال اليتيم.",
+          "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
+          "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+          "admin_verified": true
         }
       }
     },
@@ -1968,7 +2016,7 @@
       "pages": [
         87
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -2056,7 +2104,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0087-style-revised-candidate-v1.md",
@@ -2064,6 +2112,14 @@
           "sha256": "1f1e8af4d9accf469bd38f70cda6a9f40f7f3d6dcd01b57ee9648489da0a45cc",
           "bytes": 16617,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "الإحلالان يزيلان تكرار أداة السؤال «طيب» في س77 وس83 مع إبقاء سؤالين مختلفين: مشقة الطاعة، ثم الرد عند التنازع. يبقى السؤال الثالث مفهوماً ومتدرجاً ولا يُحذف السؤال الأول في س71.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -4332,7 +4388,7 @@
       "pages": [
         158
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -4411,7 +4467,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0158-style-revised-candidate-v1.md",
@@ -4419,6 +4475,14 @@
           "sha256": "cd680aec74d92eea202fb4f16770e8c732908e7a3f95f542a2781e9a4821e13e",
           "bytes": 18758,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "إحلال مستقل في س70 يشرح الربع للقارئ بلا مصطلح «طبقة المصحف»، وإحلال ثانٍ في س88 يربط هوداً بنصحه وأمانته في الآية الموالية دون «المسودة» أو توجيه العمل.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -4516,7 +4580,7 @@
       "pages": [
         159
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 159,
@@ -4574,7 +4638,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0159-style-revised-candidate-v1.md",
@@ -4582,6 +4646,14 @@
           "sha256": "f49afcf8b6c96bde081090c6018c2d8275a0c10d76a1283d8e9e1721a54e80bb",
           "bytes": 13968,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "استبدال تقرير إجراء النسخ «أبقينا الرسم والضبط» بجملة تفسيرية عن علامة ضبط المصحف في كلمة البسطة.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -4679,7 +4751,7 @@
       "pages": [
         162
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -4737,7 +4809,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0162-style-revised-candidate-v1.md",
@@ -4745,6 +4817,14 @@
           "sha256": "3a023d1ba48afc0b9b4df7d2b0fcf46a62e0bc03b50771510b5063cc3df170fc",
           "bytes": 17625,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "استبدال حواشي الحدود الإنتاجية بوصل موضوعي إلى شرط البركة لأهل القرى في 7:96، مع إبقاء النتيجة المتصلة بالابتلاء.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -38157,7 +38237,7 @@
       "pages": [
         141
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 88,
@@ -38223,7 +38303,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0141-style-revised-candidate-v1.md",
@@ -38231,6 +38311,14 @@
           "sha256": "dc84532a6e2597e747eb00534c4cdf42de220d143c10b5e40c2c2b4a483f7b74",
           "bytes": 18765,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "حُذف خطاب تشغيل «هنا تنتهي الصفحة» ورقم ص142 واستُبدل بانتقال معنوي يربط طلبهم الآيات بخطر الإعراض بعد البيان.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -38241,7 +38329,7 @@
       "pages": [
         150
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 78,
@@ -38307,7 +38395,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0150-style-revised-candidate-v1.md",
@@ -38315,6 +38403,14 @@
           "sha256": "a4d8011c70fcee9655932480450020ba6fe03db9048c352d45af1e4db9decc62",
           "bytes": 19337,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "حذف الجملة العريضة التشغيلية عن الوقوف عند آخر آية وعدم إدخال سورة أخرى، من دون حذف خلاصة سورة الأنعام وبيان كونها قراءة الكاتب.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -38325,7 +38421,7 @@
       "pages": [
         152
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 100,
@@ -38388,7 +38484,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0152-style-revised-candidate-v1.md",
@@ -38396,6 +38492,14 @@
           "sha256": "f6d01ce070249156426d09d036df220e66e7fecc37b4cfa1b484d526068f6ebb",
           "bytes": 19555,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "تبديل عبارة حدود ص152/153 التشغيلية بانتقال من عتاب 7:22 إلى دعاء آدم وزوجه الذي يبدأ في 7:23.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -38406,7 +38510,7 @@
       "pages": [
         156
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 68,
@@ -38469,7 +38573,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0156-style-revised-candidate-v1.md",
@@ -38477,6 +38581,14 @@
           "sha256": "0f77e1fa5fad34ce6025aa5bfa9749eb813e487c56a5bd33f8bccf6d64d9051b",
           "bytes": 16826,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02A",
+          "decision": "Pass",
+          "reason": "اختصار عبارة إدارة النطاق إلى جملة تصل تفسير الجحود في 7:51 بالكتاب المفصل على علم في 7:52.",
+          "report": "style-audit/revisions/R02/R02A-final-check/mushaf-style-revision-R02A-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -54577,9 +54689,24 @@
       "J08"
     ],
     "revision_candidates": 91,
-    "verified_revision_pages": 0,
+    "verified_revision_pages": 13,
     "revision_candidates_written": 44,
-    "held_patch_count": 1
+    "held_patch_count": 1,
+    "pending_revision_pages": 1,
+    "final_review_batches": [
+      {
+        "batch": "R01",
+        "pages": 6,
+        "Pass": 5,
+        "Revise": 1
+      },
+      {
+        "batch": "R02A",
+        "pages": 8,
+        "Pass": 8,
+        "Revise": 0
+      }
+    ]
   },
   "scope_enrichment": {
     "count": 181,
