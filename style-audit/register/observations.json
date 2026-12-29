@@ -2,17 +2,17 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "94f6b39ea70e9c4ea1cdd81a01c08afda100271e",
+  "source_archive_commit": "bda0c693d8cf2973f650658bf406d048d0899749",
   "coverage": {
     "auditor": 604,
-    "editor": 582,
-    "both": 582,
+    "editor": 602,
+    "both": 602,
     "any": 604,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 637,
+    "عرض فقط": 660,
     "اختياري": 21,
     "تكرار وإيقاع": 158,
     "نثر": 68,
@@ -35905,6 +35905,856 @@
         "reference_surahs": [],
         "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
       }
+    },
+    {
+      "id": "B30-D581-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        581
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D581-01",
+        "page": 581,
+        "line": 141,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          77
+        ],
+        "old_exact": "[سجل مصادر الصفحة 581](p0581-sources-v2.md) · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 581](p0581-sources-v2.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          77
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-H582-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        582
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-H582-01",
+        "page": 582,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_header",
+        "surah_numbers": [
+          78
+        ],
+        "old_exact": "الدفعة ٠٥٨ · الجزء الثلاثون (عمّ) · سورة النبأ ٧٨:١–٣٠",
+        "old_exact_utf8_bytes": 97,
+        "hidden_span_old_exact": "الدفعة ٠٥٨ · ",
+        "proposed_visible": "الجزء الثلاثون (عمّ) · سورة النبأ ٧٨:١–٣٠",
+        "reason": "رأس مختلط: أزل إشارة الدفعة/حالة المسودة من طبقة العرض فقط إذا ظهر للقارئ، واترك اسم السورة الحقيقي ونطاق الآيات، ولا تحذف Markdown أو تُعدّل القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; preserve accurate surah/verse range and real heading.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          78
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D582-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        582
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D582-01",
+        "page": 582,
+        "line": 160,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          78
+        ],
+        "old_exact": "[سجل مصادر الصفحة 582](p0582-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 582](p0582-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          78
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D583-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        583
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D583-01",
+        "page": 583,
+        "line": 135,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          78,
+          79
+        ],
+        "old_exact": "[سجل مصادر الصفحة 583](p0583-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 583](p0583-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          78,
+          79
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D584-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        584
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D584-01",
+        "page": 584,
+        "line": 144,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          79
+        ],
+        "old_exact": "[سجل مصادر الصفحة 584](p0584-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٨، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 584](p0584-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          79
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D585-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        585
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D585-01",
+        "page": 585,
+        "line": 190,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          80
+        ],
+        "old_exact": "[سجل مصادر الصفحة 585](p0585-sources-v2.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 585](p0585-sources-v2.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          80
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D586-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        586
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D586-01",
+        "page": 586,
+        "line": 145,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          81
+        ],
+        "old_exact": "[سجل مصادر الصفحة 586](p0586-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 586](p0586-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          81
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-H587-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        587
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-H587-01",
+        "page": 587,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "shared_page_header",
+        "surah_numbers": [
+          82,
+          83
+        ],
+        "old_exact": "الدفعة ٠٥٩ · الانفطار ٨٢:١–١٩ كاملة · المطففين ٨٣:١–٦",
+        "old_exact_utf8_bytes": 98,
+        "hidden_span_old_exact": "الدفعة ٠٥٩ · ",
+        "proposed_visible": "الانفطار ٨٢:١–١٩ كاملة · المطففين ٨٣:١–٦",
+        "reason": "رأس مختلط: أزل إشارة الدفعة/حالة المسودة من طبقة العرض فقط إذا ظهر للقارئ، واترك اسم السورة الحقيقي ونطاق الآيات، ولا تحذف Markdown أو تُعدّل القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; preserve accurate surah/verse range and real heading.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          82,
+          83
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D587-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        587
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D587-01",
+        "page": 587,
+        "line": 108,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          82,
+          83
+        ],
+        "old_exact": "[سجل مصادر الصفحة 587](p0587-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 587](p0587-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          82,
+          83
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D588-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        588
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D588-01",
+        "page": 588,
+        "line": 115,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          83
+        ],
+        "old_exact": "[سجل مصادر الصفحة 588](p0588-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 588](p0588-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          83
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D589-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        589
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D589-01",
+        "page": 589,
+        "line": 147,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          83,
+          84
+        ],
+        "old_exact": "[سجل مصادر الصفحة 589](p0589-sources-v2.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 589](p0589-sources-v2.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          83,
+          84
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D590-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        590
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D590-01",
+        "page": 590,
+        "line": 122,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          85
+        ],
+        "old_exact": "[سجل مصادر الصفحة 590](p0590-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 590](p0590-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          85
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D591-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        591
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D591-01",
+        "page": 591,
+        "line": 165,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          86,
+          87
+        ],
+        "old_exact": "[سجل مصادر الصفحة 591](p0591-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 591](p0591-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          86,
+          87
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D592-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        592
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D592-01",
+        "page": 592,
+        "line": 135,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          87,
+          88
+        ],
+        "old_exact": "[سجل مصادر الصفحة 592](p0592-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 592](p0592-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          87,
+          88
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-H593-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        593
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-H593-01",
+        "page": 593,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_header",
+        "surah_numbers": [
+          89
+        ],
+        "old_exact": "## سورة الفجر (٨٩:١–٢٣) — الدفعة ٠٥٩، مسودة الكاتب",
+        "old_exact_utf8_bytes": 89,
+        "hidden_span_old_exact": " — الدفعة ٠٥٩، مسودة الكاتب",
+        "proposed_visible": "## سورة الفجر (٨٩:١–٢٣)",
+        "reason": "رأس مختلط: أزل إشارة الدفعة/حالة المسودة من طبقة العرض فقط إذا ظهر للقارئ، واترك اسم السورة الحقيقي ونطاق الآيات، ولا تحذف Markdown أو تُعدّل القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; preserve accurate surah/verse range and real heading.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          89
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D593-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        593
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D593-01",
+        "page": 593,
+        "line": 123,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "page_footer",
+        "surah_numbers": [
+          89
+        ],
+        "old_exact": "[سجل مصادر الصفحة 593](p0593-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 593](p0593-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          89
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B30-D594-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        594
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D594-01",
+        "page": 594,
+        "line": 117,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          89,
+          90
+        ],
+        "old_exact": "[سجل مصادر الصفحة 594](p0594-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٥٩، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 594](p0594-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          89,
+          90
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D596-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        596
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D596-01",
+        "page": 596,
+        "line": 138,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          92,
+          93,
+          94
+        ],
+        "old_exact": "[سجل مصادر الصفحة 596](p0596-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 596](p0596-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          92,
+          93,
+          94
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-H597-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        597
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-H597-01",
+        "page": 597,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "shared_page_header",
+        "surah_numbers": [
+          95,
+          96
+        ],
+        "old_exact": "## سورة التين ٩٥:١–٨، وسورة العلق ٩٦:١–١٩ — الدفعة ٠٦٠",
+        "old_exact_utf8_bytes": 98,
+        "hidden_span_old_exact": " — الدفعة ٠٦٠",
+        "proposed_visible": "## سورة التين ٩٥:١–٨، وسورة العلق ٩٦:١–١٩",
+        "reason": "رأس مختلط: أزل إشارة الدفعة/حالة المسودة من طبقة العرض فقط إذا ظهر للقارئ، واترك اسم السورة الحقيقي ونطاق الآيات، ولا تحذف Markdown أو تُعدّل القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; preserve accurate surah/verse range and real heading.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          95,
+          96
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D597-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        597
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D597-01",
+        "page": 597,
+        "line": 148,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          95,
+          96
+        ],
+        "old_exact": "[سجل مصادر الصفحة 597](p0597-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 597](p0597-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          95,
+          96
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D598-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        598
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D598-01",
+        "page": 598,
+        "line": 103,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          97,
+          98
+        ],
+        "old_exact": "[سجل مصادر الصفحة 598](p0598-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 598](p0598-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          97,
+          98
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D599-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        599
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D599-01",
+        "page": 599,
+        "line": 105,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          98,
+          99,
+          100
+        ],
+        "old_exact": "[سجل مصادر الصفحة 599](p0599-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 599](p0599-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          98,
+          99,
+          100
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B30-D600-01",
+      "batch": "B30",
+      "category": "عرض فقط",
+      "pages": [
+        600
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B30/mushaf-style-audit-B30-coverage.json",
+      "details": {
+        "id": "B30-D600-01",
+        "page": 600,
+        "line": 104,
+        "kind": "DISPLAY_ONLY_FOOTER_METADATA",
+        "surah_attribution": "shared_page_footer",
+        "surah_numbers": [
+          100,
+          101,
+          102
+        ],
+        "old_exact": "[سجل مصادر الصفحة 600](p0600-sources-v1.md) · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "hidden_span_old_exact": " · مسودة الكاتب — الدفعة ٠٦٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "proposed_visible": "[سجل مصادر الصفحة 600](p0600-sources-v1.md)",
+        "reason": "رابط سجل المصادر مفيد للقارئ والتحقيق؛ المرشح الوحيد للإخفاء المشروط هو العبارة التاريخية عن مسودة الكاتب والدفعة وعدم اعتماد النشر، إذا ثبت ظهورها في واجهة القارئ. لا يُمس الرابط ولا نص القارئ.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "display_only_proposal": "Conditional presentation layer only; keep original source link.",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          100,
+          101,
+          102
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
     }
   ],
   "pages": {
@@ -47605,7 +48455,9 @@
       "surahs": [
         {
           "number": 77,
-          "name": "المرسلات"
+          "name": "المرسلات",
+          "first_verse": 20,
+          "last_verse": 50
         }
       ],
       "reader": "pages/p0581/reviewed-v2.md",
@@ -47613,8 +48465,10 @@
       "final_report": "pages/p0581/final-check.md",
       "verification": "pages/p0581/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D581-01"
+      ]
     },
     "582": {
       "page": 582,
@@ -47631,9 +48485,11 @@
       "final_report": "pages/p0582/final-check.md",
       "verification": "pages/p0582/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A23-P0582"
+        "A23-P0582",
+        "B30-H582-01",
+        "B30-D582-01"
       ]
     },
     "583": {
@@ -47657,8 +48513,10 @@
       "final_report": "pages/p0583/final-check.md",
       "verification": "pages/p0583/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D583-01"
+      ]
     },
     "584": {
       "page": 584,
@@ -47675,15 +48533,19 @@
       "final_report": "pages/p0584/final-check.md",
       "verification": "pages/p0584/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D584-01"
+      ]
     },
     "585": {
       "page": 585,
       "surahs": [
         {
           "number": 80,
-          "name": "عبس"
+          "name": "عبس",
+          "first_verse": 1,
+          "last_verse": 42
         }
       ],
       "reader": "pages/p0585/reviewed-v2.md",
@@ -47691,8 +48553,10 @@
       "final_report": "pages/p0585/final-check.md",
       "verification": "pages/p0585/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D585-01"
+      ]
     },
     "586": {
       "page": 586,
@@ -47709,8 +48573,10 @@
       "final_report": "pages/p0586/final-check.md",
       "verification": "pages/p0586/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D586-01"
+      ]
     },
     "587": {
       "page": 587,
@@ -47733,8 +48599,11 @@
       "final_report": "pages/p0587/final-check.md",
       "verification": "pages/p0587/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-H587-01",
+        "B30-D587-01"
+      ]
     },
     "588": {
       "page": 588,
@@ -47751,9 +48620,10 @@
       "final_report": "pages/p0588/final-check.md",
       "verification": "pages/p0588/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A24-P0588"
+        "A24-P0588",
+        "B30-D588-01"
       ]
     },
     "589": {
@@ -47777,8 +48647,10 @@
       "final_report": "pages/p0589/final-check.md",
       "verification": "pages/p0589/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D589-01"
+      ]
     },
     "590": {
       "page": 590,
@@ -47795,8 +48667,10 @@
       "final_report": "pages/p0590/final-check.md",
       "verification": "pages/p0590/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D590-01"
+      ]
     },
     "591": {
       "page": 591,
@@ -47819,8 +48693,10 @@
       "final_report": "pages/p0591/final-check.md",
       "verification": "pages/p0591/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D591-01"
+      ]
     },
     "592": {
       "page": 592,
@@ -47843,8 +48719,10 @@
       "final_report": "pages/p0592/final-check.md",
       "verification": "pages/p0592/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D592-01"
+      ]
     },
     "593": {
       "page": 593,
@@ -47861,8 +48739,11 @@
       "final_report": "pages/p0593/final-check.md",
       "verification": "pages/p0593/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-H593-01",
+        "B30-D593-01"
+      ]
     },
     "594": {
       "page": 594,
@@ -47885,8 +48766,10 @@
       "final_report": "pages/p0594/final-check.md",
       "verification": "pages/p0594/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D594-01"
+      ]
     },
     "595": {
       "page": 595,
@@ -47909,7 +48792,7 @@
       "final_report": "pages/p0595/style-final-check.md",
       "verification": "pages/p0595/style-verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
         "A24-P0595"
       ]
@@ -47941,8 +48824,10 @@
       "final_report": "pages/p0596/final-check.md",
       "verification": "pages/p0596/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D596-01"
+      ]
     },
     "597": {
       "page": 597,
@@ -47965,8 +48850,11 @@
       "final_report": "pages/p0597/final-check-v2.md",
       "verification": "pages/p0597/verification-v3.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-H597-01",
+        "B30-D597-01"
+      ]
     },
     "598": {
       "page": 598,
@@ -47989,8 +48877,10 @@
       "final_report": "pages/p0598/final-check.md",
       "verification": "pages/p0598/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D598-01"
+      ]
     },
     "599": {
       "page": 599,
@@ -48019,8 +48909,10 @@
       "final_report": "pages/p0599/final-check.md",
       "verification": "pages/p0599/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D599-01"
+      ]
     },
     "600": {
       "page": 600,
@@ -48049,8 +48941,10 @@
       "final_report": "pages/p0600/final-check.md",
       "verification": "pages/p0600/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B30-D600-01"
+      ]
     },
     "601": {
       "page": 601,
@@ -48167,7 +49061,7 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A24 / B29",
+  "latest_batch": "A24 / B30",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة.",
   "corpus_statistics": {
     "stage": "complete",

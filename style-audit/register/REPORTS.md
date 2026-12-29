@@ -119,3 +119,5 @@
 - A-MERGE — الدمج الإحصائي المستقل 604/604، المقام الموحد 754,089 كلمة، 528 شاهدًا تحقق حرفيًا و604 هوية مطابقة للبيان. [التقرير](../A-MERGE/mushaf-style-audit-A-MERGE-report.md) (40755 بايت) · [البيانات](../A-MERGE/mushaf-style-audit-A-MERGE-data.json) (2307193 بايت). لا تغيير في المتون.
 
 - B29 — الصفحات 561–580؛ 20 صفحة، 0 Keep و20 Flag. [التقرير](../B29/mushaf-style-audit-B29-editor-review.md) (50442 بايت) · [بيانات التدقيق](../B29/mushaf-style-audit-B29-coverage.json) (328262 بايت).
+
+- B30 — الصفحات 581–600؛ 20 صفحة، 1 Keep و19 Flag. [التقرير](../B30/mushaf-style-audit-B30-editor-review.md) (45744 بايت) · [بيانات التدقيق](../B30/mushaf-style-audit-B30-coverage.json) (307270 بايت).
