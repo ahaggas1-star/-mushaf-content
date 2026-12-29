@@ -112,3 +112,6 @@
 - A24 — الصفحات 583–602؛ 19 صفحة، 17 Keep و2 Flag. [التقرير](../A24/mushaf-style-audit-A24-report.md) (28281 بايت) · [بيانات التدقيق](../A24/mushaf-style-audit-A24-data.json) (2240817 بايت).
 
 - B27 — الصفحات 519–540؛ 20 صفحة، 0 Keep و20 Flag. [التقرير](../B27/mushaf-style-audit-B27-editor-review.md) (77876 بايت) · [بيانات التدقيق](../B27/mushaf-style-audit-B27-coverage.json) (162385 بايت).
+
+- B28 — الصفحات 541–560؛ 20 صفحة، 1 Keep و19 Flag. [التقرير](../B28/mushaf-style-audit-B28-editor-review-path-corrected-v2.md) (66284 بايت) · [بيانات التدقيق](../B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json) (136981 بايت).
+  - **B28 توثيق المسارات فقط:** [الأصل MD](../B28/mushaf-style-audit-B28-editor-review.md) و[الأصل JSON](../B28/mushaf-style-audit-B28-coverage.json) محفوظان دون تعديل؛ النسختان v2 صححتا 40 مسارًا حصريًا بمطابقة وإعادة حساب بصمة Git للملفات الأربعين. [سجل التصحيح والعكس](../B28/PATH-CORRECTION-v2.json). لا تغيير للملاحظات أو القرارات أو القارئ.

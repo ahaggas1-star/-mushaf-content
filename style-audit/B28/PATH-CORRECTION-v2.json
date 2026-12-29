@@ -1,0 +1,366 @@
+{
+  "type": "audit_metadata_only",
+  "original_library": [
+    {
+      "name": "mushaf-style-audit-B28-editor-review.md",
+      "id": "libfile_70138addf3608191b6d5acab4698ea34",
+      "bytes": 66524
+    },
+    {
+      "name": "mushaf-style-audit-B28-coverage.json",
+      "id": "libfile_32817401b74481918432a8a383594940",
+      "bytes": 137221
+    }
+  ],
+  "corrected": [
+    {
+      "name": "mushaf-style-audit-B28-editor-review-path-corrected-v2.md",
+      "bytes": 66284
+    },
+    {
+      "name": "mushaf-style-audit-B28-coverage-path-corrected-v2.json",
+      "bytes": 136981
+    }
+  ],
+  "path_mappings": [
+    {
+      "old": "pages/p0541/p0541-reviewed-v2.md",
+      "correct": "pages/p0541/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0541/p0541-final-check.md",
+      "correct": "pages/p0541/final-check.md"
+    },
+    {
+      "old": "pages/p0542/p0542-reviewed-v2.md",
+      "correct": "pages/p0542/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0542/p0542-final-check.md",
+      "correct": "pages/p0542/final-check.md"
+    },
+    {
+      "old": "pages/p0543/p0543-reviewed-v2.md",
+      "correct": "pages/p0543/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0543/p0543-final-check.md",
+      "correct": "pages/p0543/final-check.md"
+    },
+    {
+      "old": "pages/p0544/p0544-reviewed-v2.md",
+      "correct": "pages/p0544/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0544/p0544-final-check.md",
+      "correct": "pages/p0544/final-check.md"
+    },
+    {
+      "old": "pages/p0545/p0545-reviewed-v2.md",
+      "correct": "pages/p0545/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0545/p0545-final-check.md",
+      "correct": "pages/p0545/final-check.md"
+    },
+    {
+      "old": "pages/p0546/p0546-reviewed-v2.md",
+      "correct": "pages/p0546/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0546/p0546-final-check.md",
+      "correct": "pages/p0546/final-check.md"
+    },
+    {
+      "old": "pages/p0547/p0547-reviewed-v2.md",
+      "correct": "pages/p0547/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0547/p0547-final-check.md",
+      "correct": "pages/p0547/final-check.md"
+    },
+    {
+      "old": "pages/p0548/p0548-reviewed-v2.md",
+      "correct": "pages/p0548/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0548/p0548-final-check.md",
+      "correct": "pages/p0548/final-check.md"
+    },
+    {
+      "old": "pages/p0549/p0549-reviewed-v2.md",
+      "correct": "pages/p0549/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0549/p0549-final-check.md",
+      "correct": "pages/p0549/final-check.md"
+    },
+    {
+      "old": "pages/p0550/p0550-reviewed-v2.md",
+      "correct": "pages/p0550/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0550/p0550-final-check-v2.md",
+      "correct": "pages/p0550/final-check-v2.md"
+    },
+    {
+      "old": "pages/p0551/p0551-reviewed-v2.md",
+      "correct": "pages/p0551/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0551/p0551-final-check.md",
+      "correct": "pages/p0551/final-check.md"
+    },
+    {
+      "old": "pages/p0552/p0552-reviewed-v2.md",
+      "correct": "pages/p0552/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0552/p0552-final-check.md",
+      "correct": "pages/p0552/final-check.md"
+    },
+    {
+      "old": "pages/p0553/p0553-reviewed-v2.md",
+      "correct": "pages/p0553/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0553/p0553-final-check.md",
+      "correct": "pages/p0553/final-check.md"
+    },
+    {
+      "old": "pages/p0554/p0554-reviewed-v2.md",
+      "correct": "pages/p0554/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0554/p0554-final-check.md",
+      "correct": "pages/p0554/final-check.md"
+    },
+    {
+      "old": "pages/p0555/p0555-reviewed-v2.md",
+      "correct": "pages/p0555/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0555/p0555-final-check.md",
+      "correct": "pages/p0555/final-check.md"
+    },
+    {
+      "old": "pages/p0556/p0556-reviewed-v2.md",
+      "correct": "pages/p0556/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0556/p0556-final-check.md",
+      "correct": "pages/p0556/final-check.md"
+    },
+    {
+      "old": "pages/p0557/p0557-style-reviewed-v2.md",
+      "correct": "pages/p0557/style-reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0557/p0557-style-final-check.md",
+      "correct": "pages/p0557/style-final-check.md"
+    },
+    {
+      "old": "pages/p0558/p0558-reviewed-v2.md",
+      "correct": "pages/p0558/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0558/p0558-final-check.md",
+      "correct": "pages/p0558/final-check.md"
+    },
+    {
+      "old": "pages/p0559/p0559-reviewed-v2.md",
+      "correct": "pages/p0559/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0559/p0559-final-check.md",
+      "correct": "pages/p0559/final-check.md"
+    },
+    {
+      "old": "pages/p0560/p0560-reviewed-v2.md",
+      "correct": "pages/p0560/reviewed-v2.md"
+    },
+    {
+      "old": "pages/p0560/p0560-final-check.md",
+      "correct": "pages/p0560/final-check.md"
+    }
+  ],
+  "reversible_exact": true,
+  "raw_blob_checks": [
+    {
+      "path": "pages/p0543/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0542/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0541/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0542/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0544/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0543/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0544/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0541/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0547/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0547/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0548/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0545/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0546/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0545/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0548/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0546/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0552/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0552/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0550/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0551/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0549/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0550/final-check-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0549/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0551/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0556/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0555/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0555/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0553/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0553/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0554/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0554/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0556/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0557/style-reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0557/style-final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0558/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0559/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0560/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0559/reviewed-v2.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0558/final-check.md",
+      "pass": true
+    },
+    {
+      "path": "pages/p0560/reviewed-v2.md",
+      "pass": true
+    }
+  ],
+  "verse_scope_enrichment": [
+    {
+      "page": 558,
+      "surah": 65,
+      "first_verse": 1,
+      "last_verse": 5
+    },
+    {
+      "page": 559,
+      "surah": 65,
+      "first_verse": 6,
+      "last_verse": 12
+    }
+  ],
+  "reader_content_changed": false,
+  "review_decisions_changed": false
+}
