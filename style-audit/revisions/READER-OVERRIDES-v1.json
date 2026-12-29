@@ -1455,6 +1455,272 @@
         "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
         "admin_verified": true
       }
+    },
+    "320": {
+      "page": 320,
+      "baseline_path": "pages/p0320/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0320-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "88ae83a91b6c60aae94b7e53f056942d09485238",
+      "sha256": "08b03f85bd478ef5efacb59aec8db3f3caf377852d16f0ce200a2a4d4a8a725f",
+      "bytes": 13516,
+      "library_file_id": "libfile_d93ec101eb648191b8a8ed1f1213405c",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "إزالة التعثر النحوي «عما ما فهمته» إلى «عما لم تفهمه» تحفظ معنى الإنصات ثم السؤال عما لم يتضح. لا تُبدّل دعاء ﴿رَّبِّ زِدْنِى عِلْمًۭا﴾ أو نسبة فائدة السعدي، ولا يُفهم الإنصات منعًا للسؤال الصادق.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "321": {
+      "page": 321,
+      "baseline_path": "pages/p0321/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0321-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "1dc5cd10d56016d1a9971d6922def625c0a56fff",
+      "sha256": "815c9b2502c8a1459027cf6eac7a906abc53367021763194c83bf6f66e73cc25",
+      "bytes": 15290,
+      "library_file_id": "libfile_267e519ec8148191bc1b54a82a9046e4",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "حُذف شرح عنوان سورة الأنبياء في ملف تاريخي، وبقي ختام طه عند 20:135 وانتقال السورة التالية مستقلًا، دون استيراد آية 21:1 أو بسملتها. ظل التحذير من تحديد موعد لعقوبة دنيوية محفوظًا.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "329": {
+      "page": 329,
+      "baseline_path": "pages/p0329/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0329-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "fe7f54cc9f0587127445ab131ede78cadc144584",
+      "sha256": "c0313b42e8d12a76031c7e8b71588402c815e2298574679300048adafde7ffff",
+      "bytes": 14818,
+      "library_file_id": "libfile_6dcb3e2a73788191bd17257bad032fb9",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "اختُصر وصف الضبط فوق الكشيدة إلى «علامة ضبط دقيقة»، وبقي رسم «نُـۨجِى» وعلامة U+06E8 والكشيدة U+0640 على حالهما في آية 21:88 وفي المقتطف. لم تُمس البشارة أو قيد تعلق الاستجابة بمشيئة الله، ولا جُعل دعاء يونس ضمانًا بموعد أو نتيجة مادية. انتقال الأدعية إلى خبر مريم طبيعي.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "331": {
+      "page": 331,
+      "baseline_path": "pages/p0331/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0331-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "372d279f5a90636b393c66d662f56aa3e1e129fe",
+      "sha256": "f61b291503dd7ece1d19e12e59b398264b19e4ba42d7cf87e1fb8d8a07070fc5",
+      "bytes": 12059,
+      "library_file_id": "libfile_a078b14b13cc8191bd7331fb93fe1519",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "بقيت خاتمة الأنبياء ودعاء طلب الحكم بالحق والاستعانة بالرحمن، مع الإشارة إلى بدء الحج بوصف سورة مستقلة، دون حديث عن عنوان تاريخي أو نقل 22:1 إلى 331.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "347": {
+      "page": 347,
+      "baseline_path": "pages/p0347/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0347-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "eb0946d2cfe75cabf3ff900b797f31d7016d140d",
+      "sha256": "eff3cdd0a717d051b1ba5c89767b27f3d113cf6c6303f04461e5703fae40f6ff",
+      "bytes": 14019,
+      "library_file_id": "libfile_335cc5b6f61c81918b8b35e16b2f5286",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "«مو حوارًا متخيّلًا» يزيل إحالة القارئ إلى المؤلف، ويحفظ أن سؤال الأرض والجواب «لله» حجاج قرآني ثابت لا مشهد مخترع، كما يحفظ ربط توحيد الربوبية بوجوب توحيد العبادة في تفسير السعدي.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "353": {
+      "page": 353,
+      "baseline_path": "pages/p0353/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0353-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "7053d159032182c479f9ee786c4ab66dc23bf698",
+      "sha256": "30c82bb387aed82a8c1b1978ea007c5d4e6de66482eb7e5727596c340d45d988",
+      "bytes": 13203,
+      "library_file_id": "libfile_b04b142b87d481919d1c8338b50a1d06",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "استُبدلت ملاحظة «استيراد نص الآية التالية» بوصلة إلى الزواج وتيسيره في النور 24:32، بلا إدراج آية خارج 24:28–31. بقيت قيود غض البصر، والخمار والجيب، والخلاف في بعض مسائل الزينة والمحارم، والتوبة لجميع المؤمنين.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "357": {
+      "page": 357,
+      "baseline_path": "pages/p0357/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0357-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "64f3711314df68b0e91ac3b1dc1b904f90da449f",
+      "sha256": "0f079dcfd364978fbc868c602fa924e23da188060f498cb50a62df362ac16169",
+      "bytes": 14102,
+      "library_file_id": "libfile_a5a49f30274481918b9c42e8bed00a4d",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06A",
+        "decision": "Pass",
+        "reason": "الإحلال يشرح الفرق بين استئذان الصغار قبل البلوغ وما يأتي في 24:59 بعد البلوغ، ويزيل عبارة حجز نص الصفحة. السياق السابق يثبت أن 24:58 يتناول الأطفال ومَن ملكت الأيمان في زمن الرق، ويحدد الأوقات الثلاثة وحفظ الخصوصية، من غير تطبيق مفترض على العمال المعاصرين.",
+        "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "363": {
+      "page": 363,
+      "baseline_path": "pages/p0363/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0363-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "8aabb152a8a71431cfe2e22ed9006afa79c5b6f4",
+      "sha256": "1de15d9e63b6d4c5693ba01566d5b13003694d13a8d0dddd8aab21ff7382df76",
+      "bytes": 12436,
+      "library_file_id": "libfile_df7854229c20819182af3aa21ebc5a66",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "تبديل حدّ الصفحة التقني بربط دلالي إلى السؤال التالي عن السمع والعقل في الفرقان 25:44. لم يتبدل معنى النذارة أو قيد أن الهداية والحساب لله، ولم يُسقط الاحتراز من وصف شخص بعينه بأنه اتخذ هواه إلهًا.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "367": {
+      "page": 367,
+      "baseline_path": "pages/p0367/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0367-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "57156d11ed842bc2c2ddd5d760e6c6e15287520a",
+      "sha256": "1898af3dd721503983587f2c1fd580b91ce16b1438f8138e21b84da7d8b3c4ee",
+      "bytes": 13781,
+      "library_file_id": "libfile_066974c846fc81918ab632dad59c2c31",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "تصحيح خطأ تصريفي «ويتكذّبون» إلى «ويكذّبون» في سياق الإعراض والتكذيب. يحافظ على وصف الذكر المتجدد في زمن التنزيل من غير استنباط جازم في مسألة خلق كلام الله، ويحمي التفرقة بين تهمة فرعون لموسى والقول القرآني الثابت.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "368": {
+      "page": 368,
+      "baseline_path": "pages/p0368/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0368-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "71f450d3ae1f35a9d3bf1c60b033e5ec5096c3db",
+      "sha256": "b38a1825c52694109d445aade43f2381babe3ee674dc76580546896a18d65310",
+      "bytes": 12179,
+      "library_file_id": "libfile_c167c127a3e88191b33f25a11f1fb269",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "أزيلت إحالة إدارة الصفحة، وحُفظ سؤال الناس عن الاجتماع في 26:39 ووصل قصصي إلى مقصد اجتماعهم ونتيجة التحدي في الآيات اللاحقة 40–49. لا تفاصيل جديدة منسوبة لموسى أو السحرة، ولا استيراد لآيات خارج النطاق.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "369": {
+      "page": 369,
+      "baseline_path": "pages/p0369/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0369-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "1de94c5663158e3c6bb913eacfcf14a6e439bd28",
+      "sha256": "facfa1184f1ea18fe64964e3d5668895c5b75a467d9bd34012bfa338c60008ca",
+      "bytes": 13260,
+      "library_file_id": "libfile_836e4b7f34b881918880ac208fba3bc0",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "جاءت عبارة «وبعد هذا المشهد...» بدل «هنا ينتهي كلام هذه الصفحة...». تبقى نهاية 26:60 في المطاردة وقت الإشراق، والآيات 61–66 تحكي رؤية الجمعين وضرب البحر والنجاة؛ لا يسبق المرشح بنص هذه الآيات أو يضيف حادثة غير ثابتة.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "372": {
+      "page": 372,
+      "baseline_path": "pages/p0372/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0372-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "32de6ea7f442785cc53fa8dc79ec3421113557aa",
+      "sha256": "af3cff806c86519f90d6e0ed56ca7dbd466395e51fe62b9dab42f26f447f654d",
+      "bytes": 13030,
+      "library_file_id": "libfile_02d49b95b0988191a092a59949f391fc",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "تحولت الجملة الإدارية عن نهاية نطاق الصفحة إلى جملة تبيّن اكتمال جواب عاد على إنذار هود وامتداد القصة بعد 26:136. بقي أصل قولهم والوعيد في سياقه واحتراز عدم تنزيله على قلوب أفراد اليوم.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "377": {
+      "page": 377,
+      "baseline_path": "pages/p0377/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0377-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "7aafceb8bd440a0c207cc15584a04fdd56788b90",
+      "sha256": "8f05193d4c4416d52829c1c5691e448ed2404d30e1863c650b15274a6780913c",
+      "bytes": 13448,
+      "library_file_id": "libfile_139a6c1271e88191abaf3decb5ec3a92",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "إحلالان صرفيان متكاملان في الجملة الافتتاحية: «أول ما نقرأ حرفين مقطّعين» بنصب المفعول، و«ونتلوهما» صياغة طبيعية بدل «يُتليان». الافتتاح «طس» حرفان لا «طسم»، ولم يتغير نص الآية أو الأقوال المنقولة عن حقيقة النداء لموسى.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
+    },
+    "379": {
+      "page": 379,
+      "baseline_path": "pages/p0379/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R06/p0379-style-revised-candidate-v1.md",
+      "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+      "git_blob": "84f3ddf5f07fa2a4eab7077b050e3307020fd57c",
+      "sha256": "182ddbae48c4aeb0a77fdb1eb998d3f2116639096247cf69d3d3e7aebe66df95",
+      "bytes": 12212,
+      "library_file_id": "libfile_2f46f5c2f7ac8191a024c4bd296b58e5",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R06B",
+        "decision": "Pass",
+        "reason": "استبدلت ملاحظة خروج الهدية من الصفحة بسؤال طبيعي عما يرجع به رسل ملكة سبأ ثم توقع جواب سليمان في 27:36؛ لم تضف اسم الملكة أو قيمة الهدية أو تفاصيل تخييلية. بقيت البسملة في كتاب سليمان جزءًا من الآية لا افتتاح سورة.",
+        "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+        "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+        "admin_verified": true
+      }
     }
   },
   "pending_corrections": [

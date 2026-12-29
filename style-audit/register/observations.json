@@ -21190,7 +21190,7 @@
       "pages": [
         321
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A13/mushaf-style-audit-A13-report.md",
       "details": {
         "report_lines": [
@@ -21274,7 +21274,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0321-style-revised-candidate-v1.md",
@@ -21282,6 +21282,14 @@
           "sha256": "815c9b2502c8a1459027cf6eac7a906abc53367021763194c83bf6f66e73cc25",
           "bytes": 15290,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "حُذف شرح عنوان سورة الأنبياء في ملف تاريخي، وبقي ختام طه عند 20:135 وانتقال السورة التالية مستقلًا، دون استيراد آية 21:1 أو بسملتها. ظل التحذير من تحديد موعد لعقوبة دنيوية محفوظًا.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -23093,7 +23101,7 @@
       "pages": [
         329
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
       "details": {
         "report_lines": [
@@ -23177,7 +23185,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0329-style-revised-candidate-v1.md",
@@ -23185,6 +23193,14 @@
           "sha256": "c0313b42e8d12a76031c7e8b71588402c815e2298574679300048adafde7ffff",
           "bytes": 14818,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "اختُصر وصف الضبط فوق الكشيدة إلى «علامة ضبط دقيقة»، وبقي رسم «نُـۨجِى» وعلامة U+06E8 والكشيدة U+0640 على حالهما في آية 21:88 وفي المقتطف. لم تُمس البشارة أو قيد تعلق الاستجابة بمشيئة الله، ولا جُعل دعاء يونس ضمانًا بموعد أو نتيجة مادية. انتقال الأدعية إلى خبر مريم طبيعي.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -23195,7 +23211,7 @@
       "pages": [
         331
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A14/mushaf-style-audit-A14-report.md",
       "details": {
         "report_lines": [
@@ -23279,7 +23295,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0331-style-revised-candidate-v1.md",
@@ -23287,6 +23303,14 @@
           "sha256": "f61b291503dd7ece1d19e12e59b398264b19e4ba42d7cf87e1fb8d8a07070fc5",
           "bytes": 12059,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "بقيت خاتمة الأنبياء ودعاء طلب الحكم بالحق والاستعانة بالرحمن، مع الإشارة إلى بدء الحج بوصف سورة مستقلة، دون حديث عن عنوان تاريخي أو نقل 22:1 إلى 331.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -23574,7 +23598,7 @@
       "pages": [
         320
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
       "details": {
         "page": 320,
@@ -23637,7 +23661,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0320-style-revised-candidate-v1.md",
@@ -23645,6 +23669,14 @@
           "sha256": "08b03f85bd478ef5efacb59aec8db3f3caf377852d16f0ce200a2a4d4a8a725f",
           "bytes": 13516,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "إزالة التعثر النحوي «عما ما فهمته» إلى «عما لم تفهمه» تحفظ معنى الإنصات ثم السؤال عما لم يتضح. لا تُبدّل دعاء ﴿رَّبِّ زِدْنِى عِلْمًۭا﴾ أو نسبة فائدة السعدي، ولا يُفهم الإنصات منعًا للسؤال الصادق.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -24263,7 +24295,7 @@
       "pages": [
         329
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B17/mushaf-style-audit-B17-coverage.json",
       "details": {
         "page": 329,
@@ -24326,7 +24358,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0329-style-revised-candidate-v1.md",
@@ -24334,6 +24366,14 @@
           "sha256": "c0313b42e8d12a76031c7e8b71588402c815e2298574679300048adafde7ffff",
           "bytes": 14818,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "اختُصر وصف الضبط فوق الكشيدة إلى «علامة ضبط دقيقة»، وبقي رسم «نُـۨجِى» وعلامة U+06E8 والكشيدة U+0640 على حالهما في آية 21:88 وفي المقتطف. لم تُمس البشارة أو قيد تعلق الاستجابة بمشيئة الله، ولا جُعل دعاء يونس ضمانًا بموعد أو نتيجة مادية. انتقال الأدعية إلى خبر مريم طبيعي.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -24952,7 +24992,7 @@
       "pages": [
         353
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -25071,7 +25111,7 @@
         "linked_ids": [
           "B18-N353-060-01"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0353-style-revised-candidate-v1.md",
@@ -25079,6 +25119,14 @@
           "sha256": "30c82bb387aed82a8c1b1978ea007c5d4e6de66482eb7e5727596c340d45d988",
           "bytes": 13203,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "استُبدلت ملاحظة «استيراد نص الآية التالية» بوصلة إلى الزواج وتيسيره في النور 24:32، بلا إدراج آية خارج 24:28–31. بقيت قيود غض البصر، والخمار والجيب، والخلاف في بعض مسائل الزينة والمحارم، والتوبة لجميع المؤمنين.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -25089,7 +25137,7 @@
       "pages": [
         357
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -25173,7 +25221,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0357-style-revised-candidate-v1.md",
@@ -25181,6 +25229,14 @@
           "sha256": "0f079dcfd364978fbc868c602fa924e23da188060f498cb50a62df362ac16169",
           "bytes": 14102,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "الإحلال يشرح الفرق بين استئذان الصغار قبل البلوغ وما يأتي في 24:59 بعد البلوغ، ويزيل عبارة حجز نص الصفحة. السياق السابق يثبت أن 24:58 يتناول الأطفال ومَن ملكت الأيمان في زمن الرق، ويحدد الأوقات الثلاثة وحفظ الخصوصية، من غير تطبيق مفترض على العمال المعاصرين.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -25191,7 +25247,7 @@
       "pages": [
         363
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -25288,7 +25344,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0363-style-revised-candidate-v1.md",
@@ -25296,6 +25352,14 @@
           "sha256": "1de15d9e63b6d4c5693ba01566d5b13003694d13a8d0dddd8aab21ff7382df76",
           "bytes": 12436,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "تبديل حدّ الصفحة التقني بربط دلالي إلى السؤال التالي عن السمع والعقل في الفرقان 25:44. لم يتبدل معنى النذارة أو قيد أن الهداية والحساب لله، ولم يُسقط الاحتراز من وصف شخص بعينه بأنه اتخذ هواه إلهًا.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -25306,7 +25370,7 @@
       "pages": [
         368
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -25423,7 +25487,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0368-style-revised-candidate-v1.md",
@@ -25431,6 +25495,14 @@
           "sha256": "b38a1825c52694109d445aade43f2381babe3ee674dc76580546896a18d65310",
           "bytes": 12179,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "أزيلت إحالة إدارة الصفحة، وحُفظ سؤال الناس عن الاجتماع في 26:39 ووصل قصصي إلى مقصد اجتماعهم ونتيجة التحدي في الآيات اللاحقة 40–49. لا تفاصيل جديدة منسوبة لموسى أو السحرة، ولا استيراد لآيات خارج النطاق.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -25441,7 +25513,7 @@
       "pages": [
         369
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -25525,7 +25597,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0369-style-revised-candidate-v1.md",
@@ -25533,6 +25605,14 @@
           "sha256": "facfa1184f1ea18fe64964e3d5668895c5b75a467d9bd34012bfa338c60008ca",
           "bytes": 13260,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "جاءت عبارة «وبعد هذا المشهد...» بدل «هنا ينتهي كلام هذه الصفحة...». تبقى نهاية 26:60 في المطاردة وقت الإشراق، والآيات 61–66 تحكي رؤية الجمعين وضرب البحر والنجاة؛ لا يسبق المرشح بنص هذه الآيات أو يضيف حادثة غير ثابتة.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -25543,7 +25623,7 @@
       "pages": [
         372
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A15/mushaf-style-audit-A15-report.md",
       "details": {
         "report_lines": [
@@ -25640,7 +25720,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0372-style-revised-candidate-v1.md",
@@ -25648,6 +25728,14 @@
           "sha256": "af3cff806c86519f90d6e0ed56ca7dbd466395e51fe62b9dab42f26f447f654d",
           "bytes": 13030,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "تحولت الجملة الإدارية عن نهاية نطاق الصفحة إلى جملة تبيّن اكتمال جواب عاد على إنذار هود وامتداد القصة بعد 26:136. بقي أصل قولهم والوعيد في سياقه واحتراز عدم تنزيله على قلوب أفراد اليوم.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -26421,7 +26509,7 @@
       "pages": [
         347
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B18/mushaf-style-audit-B18-coverage.json",
       "details": {
         "page": 347,
@@ -26484,7 +26572,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0347-style-revised-candidate-v1.md",
@@ -26492,6 +26580,14 @@
           "sha256": "eff3cdd0a717d051b1ba5c89767b27f3d113cf6c6303f04461e5703fae40f6ff",
           "bytes": 14019,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "«مو حوارًا متخيّلًا» يزيل إحالة القارئ إلى المؤلف، ويحفظ أن سؤال الأرض والجواب «لله» حجاج قرآني ثابت لا مشهد مخترع، كما يحفظ ربط توحيد الربوبية بوجوب توحيد العبادة في تفسير السعدي.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -26882,7 +26978,7 @@
       "pages": [
         353
       ],
-      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B18/mushaf-style-audit-B18-coverage.json",
       "details": {
         "page": 353,
@@ -26947,7 +27043,7 @@
         "linked_ids": [
           "A15-P0353"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0353-style-revised-candidate-v1.md",
@@ -26956,7 +27052,15 @@
           "bytes": 13203,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
         },
-        "shared_patch_key": "J11-P0353-01-L060"
+        "shared_patch_key": "J11-P0353-01-L060",
+        "final_review": {
+          "batch": "R06A",
+          "decision": "Pass",
+          "reason": "استُبدلت ملاحظة «استيراد نص الآية التالية» بوصلة إلى الزواج وتيسيره في النور 24:32، بلا إدراج آية خارج 24:28–31. بقيت قيود غض البصر، والخمار والجيب، والخلاف في بعض مسائل الزينة والمحارم، والتوبة لجميع المؤمنين.",
+          "report": "style-audit/revisions/R06/R06A-final-check/mushaf-style-revision-R06A-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
+        }
       }
     },
     {
@@ -27346,7 +27450,7 @@
       "pages": [
         379
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A16/mushaf-style-audit-A16-report.md",
       "details": {
         "report_lines": [
@@ -27430,7 +27534,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0379-style-revised-candidate-v1.md",
@@ -27438,6 +27542,14 @@
           "sha256": "182ddbae48c4aeb0a77fdb1eb998d3f2116639096247cf69d3d3e7aebe66df95",
           "bytes": 12212,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "استبدلت ملاحظة خروج الهدية من الصفحة بسؤال طبيعي عما يرجع به رسل ملكة سبأ ثم توقع جواب سليمان في 27:36؛ لم تضف اسم الملكة أو قيمة الهدية أو تفاصيل تخييلية. بقيت البسملة في كتاب سليمان جزءًا من الآية لا افتتاح سورة.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -28347,7 +28459,7 @@
       "pages": [
         367
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
       "details": {
         "page": 367,
@@ -28409,7 +28521,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0367-style-revised-candidate-v1.md",
@@ -28417,6 +28529,14 @@
           "sha256": "1898af3dd721503983587f2c1fd580b91ce16b1438f8138e21b84da7d8b3c4ee",
           "bytes": 13781,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "تصحيح خطأ تصريفي «ويتكذّبون» إلى «ويكذّبون» في سياق الإعراض والتكذيب. يحافظ على وصف الذكر المتجدد في زمن التنزيل من غير استنباط جازم في مسألة خلق كلام الله، ويحمي التفرقة بين تهمة فرعون لموسى والقول القرآني الثابت.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -28895,7 +29015,7 @@
       "pages": [
         377
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B19/mushaf-style-audit-B19-coverage.json",
       "details": {
         "page": 377,
@@ -28979,7 +29099,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R06/p0377-style-revised-candidate-v1.md",
@@ -28987,6 +29107,14 @@
           "sha256": "8f05193d4c4416d52829c1c5691e448ed2404d30e1863c650b15274a6780913c",
           "bytes": 13448,
           "verification": "style-audit/revisions/R06/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R06B",
+          "decision": "Pass",
+          "reason": "إحلالان صرفيان متكاملان في الجملة الافتتاحية: «أول ما نقرأ حرفين مقطّعين» بنصب المفعول، و«ونتلوهما» صياغة طبيعية بدل «يُتليان». الافتتاح «طس» حرفان لا «طسم»، ولم يتغير نص الآية أو الأقوال المنقولة عن حقيقة النداء لموسى.",
+          "report": "style-audit/revisions/R06/R06B-final-check/mushaf-style-revision-R06B-final-check.md",
+          "candidate_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+          "admin_verified": true
         }
       }
     },
@@ -62077,7 +62205,7 @@
       "J19"
     ],
     "revision_candidates": 234,
-    "verified_revision_pages": 81,
+    "verified_revision_pages": 95,
     "revision_candidates_written": 166,
     "held_patch_count": 1,
     "pending_revision_pages": 1,
@@ -62175,6 +62303,20 @@
         "batch": "R05C",
         "pages": 6,
         "Pass": 6,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R06A",
+        "pages": 7,
+        "Pass": 7,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R06B",
+        "pages": 7,
+        "Pass": 7,
         "Revise": 0,
         "Keep_original": 0
       }
