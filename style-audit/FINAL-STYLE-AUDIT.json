@@ -1,0 +1,1110 @@
+{
+  "schema": "mushaf-final-style-audit-v1",
+  "complete_at": "2026-12-29T03:38:39.357Z",
+  "status": "automated_style_audit_complete_not_human_approved_not_published",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "verified_pre_final_commit": "9f8fabb687aed63b275439a6998ba389c901e476",
+  "counts": {
+    "pages": 604,
+    "unique_pages": 604,
+    "surahs": 114,
+    "items": 937,
+    "unique_ids": 937,
+    "decision_counts": {
+      "Document": 2,
+      "display_only": 662,
+      "Keep": 54,
+      "Revise": 206,
+      "Optional": 13
+    },
+    "execution_counts": {
+      "no_edit": 69,
+      "display_only": 662,
+      "independent_style_check_pass": 205,
+      "deferred_display_title_review_protected_unchanged": 1
+    },
+    "proof_pages": 166,
+    "proof_pages_unique": 166,
+    "patches": 227,
+    "protected_roots": 5879,
+    "holds": [
+      "B09-N176-070-01"
+    ],
+    "override_pages": 166,
+    "library_reopened": 116,
+    "pending": 0,
+    "review_operations": 169,
+    "pass_operations": 166,
+    "revise_operations": 3,
+    "baseline_unchanged_pages": 438
+  },
+  "counts_note": "937 distinct observations, 275 unique adjudicated records; 227 initial applied substitution spans distinct from 205 closed Revise IDs; three v2 follow-up corrections separate. 5879 original proof protected roots, not 5879 unique verses. 116 copies independently reopened in Library; all 166 verified on GitHub.",
+  "gates": {
+    "human_scholarly_review": "pending",
+    "printed_mushaf_and_orthography": "pending",
+    "display_and_rtl": "662 display-only records plus one held protected title; conditional; no changes authorized",
+    "publication": "not authorized/no publication",
+    "optional": "13 Optional not applied",
+    "editorial_coverage": 604,
+    "statistical_coverage": 604
+  },
+  "reconciliation": {
+    "manifest_complete": true,
+    "unique_observations": 937,
+    "all_114_surah_files_checked": true,
+    "local_placements": 1010,
+    "surah_missing_or_status_mismatches": 0,
+    "original_root_checks": [
+      {
+        "path": "pages",
+        "sha": "81363097ff2d3be1c29389037d0f444fd487303f",
+        "unchanged": true
+      },
+      {
+        "path": "reference",
+        "sha": "bff8cabe2c3d8ceaf90f608802305b807dcf7b18",
+        "unchanged": true
+      },
+      {
+        "path": "README.md",
+        "sha": "afb496ca50fdf150514e6a7fafdcc2c02255f7f3",
+        "unchanged": true
+      }
+    ],
+    "candidate_git_blob_size_mismatches": 0,
+    "proof_candidate_git_blob_mismatches": 0,
+    "held_title_id": "B09-N176-070-01",
+    "v2_recheck_pages": [
+      58,
+      167,
+      303
+    ]
+  },
+  "links": {
+    "reader_manifest": "style-audit/READER-MANIFEST-FINAL-STYLE-v1.json",
+    "register": "style-audit/register/README.md",
+    "observations": "style-audit/register/observations.json",
+    "overrides": "style-audit/revisions/READER-OVERRIDES-v1.json",
+    "original_review_index": "style-audit/register/REPORTS.md",
+    "statistical_merge": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-report.md",
+    "adjudication": "style-audit/adjudication/QUEUE-v1.json",
+    "display": "style-audit/adjudication/DISPLAY-ROUTING-v1.json"
+  },
+  "final_review_batches": [
+    {
+      "batch": "R01",
+      "pages": 6,
+      "Pass": 5,
+      "Revise": 1
+    },
+    {
+      "batch": "R02A",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0
+    },
+    {
+      "batch": "R02B",
+      "pages": 7,
+      "Pass": 6,
+      "Revise": 1,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R03A",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R03B",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R03C",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R01-P0058-v2",
+      "pages": 1,
+      "Pass": 1,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R04A",
+      "pages": 6,
+      "Pass": 6,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R04B",
+      "pages": 6,
+      "Pass": 6,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R02-P0167-v2",
+      "pages": 1,
+      "Pass": 1,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R04C",
+      "pages": 6,
+      "Pass": 6,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R05A",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R05B",
+      "pages": 7,
+      "Pass": 6,
+      "Revise": 1,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R05C",
+      "pages": 6,
+      "Pass": 6,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R06A",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R06B",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R06C",
+      "pages": 6,
+      "Pass": 6,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R07A",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R05-P0303-v2",
+      "pages": 1,
+      "Pass": 1,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R07B",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R08A",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R08B",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R08C",
+      "pages": 6,
+      "Pass": 6,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R09A",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R09B",
+      "pages": 8,
+      "Pass": 8,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R09C",
+      "pages": 7,
+      "Pass": 7,
+      "Revise": 0,
+      "Keep_original": 0
+    },
+    {
+      "batch": "R10",
+      "pages": 5,
+      "Pass": 5,
+      "Revise": 0,
+      "Keep_original": 0
+    }
+  ],
+  "proofs": [
+    {
+      "batch": "R01",
+      "pages": [
+        21,
+        28,
+        47,
+        52,
+        58,
+        77
+      ],
+      "proof": "style-audit/revisions/R01/PATCH-PROOF.json",
+      "status": "6_pass_7_review_operations_6_total"
+    },
+    {
+      "batch": "R02",
+      "pages": [
+        87,
+        141,
+        150,
+        152,
+        156,
+        158,
+        159,
+        162,
+        164,
+        167,
+        173,
+        176,
+        180,
+        182,
+        187
+      ],
+      "proof": "style-audit/revisions/R02/PATCH-PROOF.json",
+      "patch_count": 19,
+      "held_patch_count": 1,
+      "status": "15_pass_16_review_operations_15_total"
+    },
+    {
+      "batch": "R03",
+      "pages": [
+        188,
+        190,
+        191,
+        192,
+        196,
+        198,
+        200,
+        202,
+        208,
+        211,
+        212,
+        214,
+        216,
+        218,
+        220,
+        221,
+        222,
+        223,
+        224,
+        226,
+        228,
+        231,
+        232
+      ],
+      "proof": "style-audit/revisions/R03/PATCH-PROOF.json",
+      "patch_count": 33,
+      "held_patch_count": 0,
+      "status": "23_pass_23_review_operations_23_total"
+    },
+    {
+      "batch": "R04",
+      "pages": [
+        234,
+        236,
+        237,
+        241,
+        243,
+        245,
+        248,
+        249,
+        251,
+        256,
+        257,
+        259,
+        261,
+        262,
+        264,
+        265,
+        269,
+        272
+      ],
+      "proof": "style-audit/revisions/R04/PATCH-PROOF.json",
+      "patch_count": 30,
+      "held_patch_count": 0,
+      "status": "18_pass_18_review_operations_18_total"
+    },
+    {
+      "batch": "R05",
+      "pages": [
+        281,
+        283,
+        285,
+        289,
+        291,
+        293,
+        294,
+        295,
+        298,
+        299,
+        302,
+        303,
+        304,
+        305,
+        308,
+        309,
+        312,
+        314,
+        315,
+        319
+      ],
+      "proof": "style-audit/revisions/R05/PATCH-PROOF.json",
+      "patch_count": 31,
+      "held_patch_count": 0,
+      "status": "20_pass_21_review_operations_20_total"
+    },
+    {
+      "batch": "R06",
+      "pages": [
+        320,
+        321,
+        329,
+        331,
+        347,
+        353,
+        357,
+        363,
+        367,
+        368,
+        369,
+        372,
+        377,
+        379,
+        383,
+        399,
+        400,
+        403,
+        406,
+        416
+      ],
+      "proof": "style-audit/revisions/R06/PATCH-PROOF.json",
+      "patch_count": 23,
+      "held_patch_count": 0,
+      "status": "20_pass_20_review_operations_20_total"
+    },
+    {
+      "batch": "R07",
+      "pages": [
+        428,
+        433,
+        435,
+        442,
+        443,
+        444,
+        445,
+        447,
+        450,
+        451,
+        458,
+        459,
+        472,
+        478,
+        481,
+        483
+      ],
+      "proof": "style-audit/revisions/R07/PATCH-PROOF.json",
+      "patch_count": 18,
+      "held_patch_count": 0,
+      "status": "16_pass_16_review_operations_16_total"
+    },
+    {
+      "batch": "R08",
+      "pages": [
+        484,
+        485,
+        486,
+        492,
+        502,
+        503,
+        509,
+        514,
+        515,
+        516,
+        517,
+        520,
+        521,
+        522,
+        523,
+        524,
+        525,
+        527,
+        528,
+        529
+      ],
+      "proof": "style-audit/revisions/R08/PATCH-PROOF.json",
+      "patch_count": 28,
+      "held_patch_count": 0,
+      "status": "20_pass_20_review_operations_20_total"
+    },
+    {
+      "batch": "R09",
+      "pages": [
+        531,
+        532,
+        533,
+        536,
+        537,
+        540,
+        541,
+        543,
+        544,
+        546,
+        547,
+        549,
+        551,
+        552,
+        553,
+        555,
+        561,
+        562,
+        564,
+        572,
+        574,
+        575,
+        577
+      ],
+      "proof": "style-audit/revisions/R09/PATCH-PROOF.json",
+      "patch_count": 33,
+      "held_patch_count": 0,
+      "status": "23_pass_23_review_operations_23_total"
+    },
+    {
+      "batch": "R10",
+      "pages": [
+        580,
+        582,
+        588,
+        595,
+        603
+      ],
+      "proof": "style-audit/revisions/R10/PATCH-PROOF.json",
+      "patch_count": 6,
+      "held_patch_count": 0,
+      "status": "5_pass_5_review_operations_5_total"
+    }
+  ],
+  "verified_surah_files": [
+    {
+      "surah": 1,
+      "local_count": 1,
+      "bytes": 2284
+    },
+    {
+      "surah": 2,
+      "local_count": 19,
+      "bytes": 52424
+    },
+    {
+      "surah": 3,
+      "local_count": 8,
+      "bytes": 25961
+    },
+    {
+      "surah": 4,
+      "local_count": 23,
+      "bytes": 34734
+    },
+    {
+      "surah": 5,
+      "local_count": 22,
+      "bytes": 24131
+    },
+    {
+      "surah": 6,
+      "local_count": 26,
+      "bytes": 31913
+    },
+    {
+      "surah": 7,
+      "local_count": 35,
+      "bytes": 50570
+    },
+    {
+      "surah": 8,
+      "local_count": 14,
+      "bytes": 16662
+    },
+    {
+      "surah": 9,
+      "local_count": 44,
+      "bytes": 62605
+    },
+    {
+      "surah": 10,
+      "local_count": 28,
+      "bytes": 47007
+    },
+    {
+      "surah": 11,
+      "local_count": 37,
+      "bytes": 65646
+    },
+    {
+      "surah": 12,
+      "local_count": 34,
+      "bytes": 55370
+    },
+    {
+      "surah": 13,
+      "local_count": 14,
+      "bytes": 20066
+    },
+    {
+      "surah": 14,
+      "local_count": 17,
+      "bytes": 25788
+    },
+    {
+      "surah": 15,
+      "local_count": 7,
+      "bytes": 14260
+    },
+    {
+      "surah": 16,
+      "local_count": 31,
+      "bytes": 46205
+    },
+    {
+      "surah": 17,
+      "local_count": 27,
+      "bytes": 41222
+    },
+    {
+      "surah": 18,
+      "local_count": 34,
+      "bytes": 57423
+    },
+    {
+      "surah": 19,
+      "local_count": 19,
+      "bytes": 30041
+    },
+    {
+      "surah": 20,
+      "local_count": 28,
+      "bytes": 38781
+    },
+    {
+      "surah": 21,
+      "local_count": 21,
+      "bytes": 24012
+    },
+    {
+      "surah": 22,
+      "local_count": 19,
+      "bytes": 19473
+    },
+    {
+      "surah": 23,
+      "local_count": 15,
+      "bytes": 16542
+    },
+    {
+      "surah": 24,
+      "local_count": 23,
+      "bytes": 25710
+    },
+    {
+      "surah": 25,
+      "local_count": 9,
+      "bytes": 12218
+    },
+    {
+      "surah": 26,
+      "local_count": 17,
+      "bytes": 23730
+    },
+    {
+      "surah": 27,
+      "local_count": 14,
+      "bytes": 17974
+    },
+    {
+      "surah": 28,
+      "local_count": 15,
+      "bytes": 15052
+    },
+    {
+      "surah": 29,
+      "local_count": 12,
+      "bytes": 16624
+    },
+    {
+      "surah": 30,
+      "local_count": 10,
+      "bytes": 14073
+    },
+    {
+      "surah": 31,
+      "local_count": 4,
+      "bytes": 4708
+    },
+    {
+      "surah": 32,
+      "local_count": 4,
+      "bytes": 5569
+    },
+    {
+      "surah": 33,
+      "local_count": 11,
+      "bytes": 12237
+    },
+    {
+      "surah": 34,
+      "local_count": 9,
+      "bytes": 12171
+    },
+    {
+      "surah": 35,
+      "local_count": 8,
+      "bytes": 10696
+    },
+    {
+      "surah": 36,
+      "local_count": 10,
+      "bytes": 14806
+    },
+    {
+      "surah": 37,
+      "local_count": 12,
+      "bytes": 17296
+    },
+    {
+      "surah": 38,
+      "local_count": 10,
+      "bytes": 13485
+    },
+    {
+      "surah": 39,
+      "local_count": 14,
+      "bytes": 18745
+    },
+    {
+      "surah": 40,
+      "local_count": 11,
+      "bytes": 13708
+    },
+    {
+      "surah": 41,
+      "local_count": 8,
+      "bytes": 11535
+    },
+    {
+      "surah": 42,
+      "local_count": 12,
+      "bytes": 18862
+    },
+    {
+      "surah": 43,
+      "local_count": 8,
+      "bytes": 10576
+    },
+    {
+      "surah": 44,
+      "local_count": 3,
+      "bytes": 3705
+    },
+    {
+      "surah": 45,
+      "local_count": 7,
+      "bytes": 7430
+    },
+    {
+      "surah": 46,
+      "local_count": 11,
+      "bytes": 13860
+    },
+    {
+      "surah": 47,
+      "local_count": 8,
+      "bytes": 9552
+    },
+    {
+      "surah": 48,
+      "local_count": 11,
+      "bytes": 11670
+    },
+    {
+      "surah": 49,
+      "local_count": 8,
+      "bytes": 10979
+    },
+    {
+      "surah": 50,
+      "local_count": 5,
+      "bytes": 4793
+    },
+    {
+      "surah": 51,
+      "local_count": 13,
+      "bytes": 16071
+    },
+    {
+      "surah": 52,
+      "local_count": 10,
+      "bytes": 12522
+    },
+    {
+      "surah": 53,
+      "local_count": 8,
+      "bytes": 9389
+    },
+    {
+      "surah": 54,
+      "local_count": 10,
+      "bytes": 15344
+    },
+    {
+      "surah": 55,
+      "local_count": 9,
+      "bytes": 17500
+    },
+    {
+      "surah": 56,
+      "local_count": 9,
+      "bytes": 9021
+    },
+    {
+      "surah": 57,
+      "local_count": 14,
+      "bytes": 17229
+    },
+    {
+      "surah": 58,
+      "local_count": 10,
+      "bytes": 11957
+    },
+    {
+      "surah": 59,
+      "local_count": 9,
+      "bytes": 10528
+    },
+    {
+      "surah": 60,
+      "local_count": 6,
+      "bytes": 6742
+    },
+    {
+      "surah": 61,
+      "local_count": 6,
+      "bytes": 7792
+    },
+    {
+      "surah": 62,
+      "local_count": 3,
+      "bytes": 4128
+    },
+    {
+      "surah": 63,
+      "local_count": 3,
+      "bytes": 3869
+    },
+    {
+      "surah": 64,
+      "local_count": 2,
+      "bytes": 2570
+    },
+    {
+      "surah": 65,
+      "local_count": 3,
+      "bytes": 3012
+    },
+    {
+      "surah": 66,
+      "local_count": 4,
+      "bytes": 4124
+    },
+    {
+      "surah": 67,
+      "local_count": 6,
+      "bytes": 6478
+    },
+    {
+      "surah": 68,
+      "local_count": 4,
+      "bytes": 4271
+    },
+    {
+      "surah": 69,
+      "local_count": 5,
+      "bytes": 4752
+    },
+    {
+      "surah": 70,
+      "local_count": 5,
+      "bytes": 4760
+    },
+    {
+      "surah": 71,
+      "local_count": 3,
+      "bytes": 3055
+    },
+    {
+      "surah": 72,
+      "local_count": 3,
+      "bytes": 4858
+    },
+    {
+      "surah": 73,
+      "local_count": 4,
+      "bytes": 5589
+    },
+    {
+      "surah": 74,
+      "local_count": 6,
+      "bytes": 7927
+    },
+    {
+      "surah": 75,
+      "local_count": 3,
+      "bytes": 4685
+    },
+    {
+      "surah": 76,
+      "local_count": 3,
+      "bytes": 3745
+    },
+    {
+      "surah": 77,
+      "local_count": 3,
+      "bytes": 4692
+    },
+    {
+      "surah": 78,
+      "local_count": 4,
+      "bytes": 5211
+    },
+    {
+      "surah": 79,
+      "local_count": 2,
+      "bytes": 2634
+    },
+    {
+      "surah": 80,
+      "local_count": 1,
+      "bytes": 1409
+    },
+    {
+      "surah": 81,
+      "local_count": 1,
+      "bytes": 1413
+    },
+    {
+      "surah": 82,
+      "local_count": 2,
+      "bytes": 2081
+    },
+    {
+      "surah": 83,
+      "local_count": 5,
+      "bytes": 6801
+    },
+    {
+      "surah": 84,
+      "local_count": 1,
+      "bytes": 1534
+    },
+    {
+      "surah": 85,
+      "local_count": 1,
+      "bytes": 1412
+    },
+    {
+      "surah": 86,
+      "local_count": 1,
+      "bytes": 1527
+    },
+    {
+      "surah": 87,
+      "local_count": 2,
+      "bytes": 2747
+    },
+    {
+      "surah": 88,
+      "local_count": 1,
+      "bytes": 1530
+    },
+    {
+      "surah": 89,
+      "local_count": 3,
+      "bytes": 3100
+    },
+    {
+      "surah": 90,
+      "local_count": 1,
+      "bytes": 1525
+    },
+    {
+      "surah": 91,
+      "local_count": 0,
+      "bytes": 1038
+    },
+    {
+      "surah": 92,
+      "local_count": 2,
+      "bytes": 4085
+    },
+    {
+      "surah": 93,
+      "local_count": 1,
+      "bytes": 1536
+    },
+    {
+      "surah": 94,
+      "local_count": 1,
+      "bytes": 1535
+    },
+    {
+      "surah": 95,
+      "local_count": 2,
+      "bytes": 2075
+    },
+    {
+      "surah": 96,
+      "local_count": 2,
+      "bytes": 2076
+    },
+    {
+      "surah": 97,
+      "local_count": 1,
+      "bytes": 1522
+    },
+    {
+      "surah": 98,
+      "local_count": 2,
+      "bytes": 2752
+    },
+    {
+      "surah": 99,
+      "local_count": 1,
+      "bytes": 1540
+    },
+    {
+      "surah": 100,
+      "local_count": 2,
+      "bytes": 2777
+    },
+    {
+      "surah": 101,
+      "local_count": 1,
+      "bytes": 1546
+    },
+    {
+      "surah": 102,
+      "local_count": 1,
+      "bytes": 1545
+    },
+    {
+      "surah": 103,
+      "local_count": 1,
+      "bytes": 1537
+    },
+    {
+      "surah": 104,
+      "local_count": 1,
+      "bytes": 1538
+    },
+    {
+      "surah": 105,
+      "local_count": 1,
+      "bytes": 1537
+    },
+    {
+      "surah": 106,
+      "local_count": 1,
+      "bytes": 1537
+    },
+    {
+      "surah": 107,
+      "local_count": 1,
+      "bytes": 1540
+    },
+    {
+      "surah": 108,
+      "local_count": 1,
+      "bytes": 1539
+    },
+    {
+      "surah": 109,
+      "local_count": 1,
+      "bytes": 3308
+    },
+    {
+      "surah": 110,
+      "local_count": 0,
+      "bytes": 1090
+    },
+    {
+      "surah": 111,
+      "local_count": 1,
+      "bytes": 3174
+    },
+    {
+      "surah": 112,
+      "local_count": 0,
+      "bytes": 1040
+    },
+    {
+      "surah": 113,
+      "local_count": 0,
+      "bytes": 1038
+    },
+    {
+      "surah": 114,
+      "local_count": 0,
+      "bytes": 1038
+    }
+  ]
+}

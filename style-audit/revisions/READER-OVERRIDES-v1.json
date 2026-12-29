@@ -1,7 +1,7 @@
 {
   "schema": "mushaf-style-reader-overrides-v1",
   "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
-  "status": "independent_style_check_pass_only_not_human_approved_not_published",
+  "status": "automated_style_audit_complete_not_human_approved_not_published",
   "pages": {
     "21": {
       "page": 21,
@@ -3072,5 +3072,7 @@
       }
     }
   },
-  "pending_corrections": []
+  "pending_corrections": [],
+  "final_manifest": "style-audit/READER-MANIFEST-FINAL-STYLE-v1.json",
+  "final_report": "style-audit/FINAL-STYLE-AUDIT.md"
 }

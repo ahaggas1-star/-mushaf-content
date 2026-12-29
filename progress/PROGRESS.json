@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T03:36:38.280Z",
+  "updated_at": "2026-12-29T03:38:39.357Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -10484,7 +10484,7 @@
   "prepublication_note": "المقابلة المطبوعة وفحص خط التطبيق والمراجعة الشرعية البشرية باقية؛ لا نشر.",
   "next_phase": "full_corpus_style_audit",
   "style_audit": {
-    "stage": "adjudication",
+    "stage": "automated_style_audit_complete",
     "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
     "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
     "readers": 604,
@@ -11821,7 +11821,7 @@
     "dual_reviewed_pages": 604,
     "any_reviewed_pages": 604,
     "adjudication": {
-      "stage": "adjudication_and_revision_pending",
+      "stage": "complete_with_display_hold",
       "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
       "queue": "style-audit/adjudication/QUEUE-v1.json",
       "display_routing": "style-audit/adjudication/DISPLAY-ROUTING-v1.json",
@@ -11862,7 +11862,7 @@
         "Document": 2,
         "Blocked": 0
       },
-      "revision_stage": "independent_review_in_progress",
+      "revision_stage": "independent_review_complete",
       "revision_batches": [
         {
           "batch": "R01",
@@ -12307,7 +12307,11 @@
           "Revise": 0,
           "Keep_original": 0
         }
-      ]
+      ],
+      "final_report": "style-audit/FINAL-STYLE-AUDIT.md",
+      "final_manifest": "style-audit/READER-MANIFEST-FINAL-STYLE-v1.json",
+      "held_display_title": "B09-N176-070-01",
+      "closed_revise_ids": 205
     }
   }
 }
