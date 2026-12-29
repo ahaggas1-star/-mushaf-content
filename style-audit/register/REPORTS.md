@@ -151,3 +151,5 @@
 - J12 — 13 معرفًا؛ [تقرير التحكيم](../adjudication/J12/mushaf-style-adjudication-J12-report.md) · [القرارات](../adjudication/J12/mushaf-style-adjudication-J12-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
 
 - J13 — 12 معرفًا؛ [تقرير التحكيم](../adjudication/J13/mushaf-style-adjudication-J13-report.md) · [القرارات](../adjudication/J13/mushaf-style-adjudication-J13-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
+
+- J14 — 13 معرفًا؛ [تقرير التحكيم](../adjudication/J14/mushaf-style-adjudication-J14-report.md) · [القرارات](../adjudication/J14/mushaf-style-adjudication-J14-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.

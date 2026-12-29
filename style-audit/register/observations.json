@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
+  "source_archive_commit": "7366a489bee00628a893cb66eba48fdf68c3f520",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -29240,7 +29240,7 @@
       "pages": [
         451
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -29290,6 +29290,42 @@
           37
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "«توقف الصفحة عند السؤال» يستبدل الإحالة الإجرائية بتصعيد الحجة. الإحالة إلى ص452 متصلة بالمعنى ويجب إبقاؤها؛ لا مساس بالإنكار القرآني لافتراء الولد.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 451,
+            "line": 107,
+            "surah_number": 37,
+            "verse": 153,
+            "old_exact": "توقف الصفحة عند السؤال، وتكمل السورة في أول الصفحة التالية كشف فساد حكمهم."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0451-01",
+            "page": 451,
+            "line": 107,
+            "old_exact": "توقف الصفحة عند السؤال، وتكمل السورة في أول الصفحة التالية كشف فساد حكمهم.",
+            "new_exact": "وهنا يشتدّ السؤال عليهم، وتواصل السورة في الآيات التالية كشف فساد حكمهم.",
+            "old_byte_start": 15090,
+            "old_byte_end": 15225,
+            "old_utf8_bytes": 135,
+            "new_utf8_bytes": 132,
+            "intended_occurrences": 1,
+            "reason": "إزالة «توقف الصفحة» كتعليمة تخطيط، مع إبقاء أسئلة التنزيه الموجهة للمشركين وتسلسل الحجة في الصافات.",
+            "preserved_meaning_and_evidence": "الصافات 37:153 ثم 37:154؛ يبقى نفي الولد عن الله، وحجة الاعتراض على نسبة البنات إليه، والارتباط بقصص إلياس ولوط ويونس وتحذير مخاطبي الدعوة.",
+            "admin_patch_key": "J14-R0451-01-L107"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -30175,7 +30211,7 @@
       "pages": [
         453
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30225,6 +30261,26 @@
           38
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Keep",
+        "reason": "«وتقف الصفحة هنا» تؤدي وظيفة انتقال مقروء من استعجال المشركين للعذاب إلى الأمر بالصبر ثم ذكر داود. لا وصف استيراد أو إحالة لحالة مسودة أو تكرار مجاور مخل؛ فلا تغيير لمجرد ظهور كلمة صفحة.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 453,
+            "line": 82,
+            "surah_number": 38,
+            "verse": 16,
+            "old_exact": "وتقف الصفحة هنا، عند قوم يستعجلون ما حُذّروا منه."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -30234,7 +30290,7 @@
       "pages": [
         457
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30284,6 +30340,26 @@
           38
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Keep",
+        "reason": "التعبير عن ختم الصفحة بالإقرار يحفظ دلالة استثناء عباد الله المخلصين من كيد إبليس، ويقدم جواب الله في الآية التالية من غير استباق. الجملة قارئية وليست تعليمة ضبط ملف، ولا يصح حذف الوصلة لمجرد قالب ختام.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 457,
+            "line": 108,
+            "surah_number": 38,
+            "verse": 83,
+            "old_exact": "وتُختم الصفحة بإقرار إبليس بوجود عباد لله لا يملك أن يغويهم كما يريد."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -30293,7 +30369,7 @@
       "pages": [
         458
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30372,6 +30448,64 @@
         "reference_surahs": [
           39
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "في س11 تُطرح قاعدة منع تغيير حروف النسخة بدل تمييز قراءة حفص عن القراءات الأخرى، وفي س31 يظهر وصف «آخر سطر» التقني. صدر قرارا إصلاح موضعيين مختلفين مع إبقاء آيات ص 38:84–88 وتفسير الحين وأول الزمر.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 458,
+            "line": 11,
+            "surah_number": 38,
+            "verse": 84,
+            "old_exact": "هذه قراءة أخرى لا نغيّر بها حروف المتن الذي أمامك."
+          },
+          {
+            "page": 458,
+            "line": 31,
+            "surah_number": 38,
+            "verse": 84,
+            "old_exact": "وهذا آخر سطر في سورة ص."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0458-01",
+            "page": 458,
+            "line": 11,
+            "old_exact": "هذه قراءة أخرى لا نغيّر بها حروف المتن الذي أمامك.",
+            "new_exact": "وهذي قراءة أخرى تختلف في الضبط، وتبقى قراءة حفص أمامك كما هي.",
+            "old_byte_start": 1229,
+            "old_byte_end": 1319,
+            "old_utf8_bytes": 90,
+            "new_utf8_bytes": 110,
+            "intended_occurrences": 1,
+            "reason": "تحويل الحديث عن إجراء تغيير حروف نسخة الإنتاج إلى بيان تمايز القراءتين في الضبط؛ الرفع والنصب هما محل التفسير، لا تحريف الحروف.",
+            "preserved_meaning_and_evidence": "ص 38:84؛ محفوظان ﴿فَٱلْحَقُّ﴾ بالرفع و﴿وَٱلْحَقَّ﴾ بالنصب في قراءة حفص، وذكر قراءات أخرى بنصب الكلمتين وتوجيه القسم المنقول عن ابن كثير؛ لا تعديل لأي نص أو تشكيل قرآني.",
+            "admin_patch_key": "J14-R0458-01-L011"
+          },
+          {
+            "patch_id": "J14-R0458-02",
+            "page": 458,
+            "line": 31,
+            "old_exact": "وهذا آخر سطر في سورة ص.",
+            "new_exact": "وتُختَم سورة ص بهذا الإنذار.",
+            "old_byte_start": 5208,
+            "old_byte_end": 5248,
+            "old_utf8_bytes": 40,
+            "new_utf8_bytes": 51,
+            "intended_occurrences": 1,
+            "reason": "التمييز بين ختام السورة من حيث المعنى ومعلومات سطور الإنتاج؛ لا تعديل لمسألة «الحين» أو ترتيب السور.",
+            "preserved_meaning_and_evidence": "ص 38:88؛ يبقى تفسير ابن كثير لاحتمالي بعد الموت ويوم القيامة وتفسير الطبري لعدم حصر الحين، وعدم الجزم بتاريخ لوعيد مخصوص؛ بسملة الزمر في الجزء التالي من الصفحة محفوظة.",
+            "admin_patch_key": "J14-R0458-02-L031"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -30381,7 +30515,7 @@
       "pages": [
         459
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30431,6 +30565,42 @@
           39
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "«اكتملت معاني الصفحة» تجعل تقسيم العرض غاية بذاته؛ النص هنا استدلال متصل بغنى الله وشكر العبد، وله امتداد بالإخلاص في الزمر 39:11. اقتُرح تعديل صدر الخاتمة وحده، لا محو التذكير أو المثال.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 459,
+            "line": 77,
+            "surah_number": 39,
+            "verse": 10,
+            "old_exact": "بهذا اكتملت معاني الصفحة:"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0459-02",
+            "page": 459,
+            "line": 77,
+            "old_exact": "بهذا اكتملت معاني الصفحة:",
+            "new_exact": "ومن هذه الآيات يبقى معك معنى جامع:",
+            "old_byte_start": 20147,
+            "old_byte_end": 20193,
+            "old_utf8_bytes": 46,
+            "new_utf8_bytes": 61,
+            "intended_occurrences": 1,
+            "reason": "إزالة الإيحاء باكتمال المعاني بسبب حدّ الصفحة، مع جعل الخاتمة خلاصة لما قرأه القارئ والعبور الطبيعي إلى الإخلاص في الآيات التالية.",
+            "preserved_meaning_and_evidence": "الزمر 39:6–10؛ غنى الله، وشكره، وصدق مراقبته لعباده، والأمر بالتقوى والإحسان والصبر، وإحالة الزمر 39:11 إلى الصفحة التالية محفوظة.",
+            "admin_patch_key": "J14-R0459-02-L077"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -30440,7 +30610,7 @@
       "pages": [
         462
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30503,6 +30673,26 @@
           39
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Keep",
+        "reason": "خاتمة القارئ تُبرز أن الرسول ﷺ بلّغ ولا يملك إجبار قلوب الآخرين وتصل ذلك بإنزال الكتاب بالحق في أول الزمر 39:41. ذكر موضع النهاية طبيعي ولا يتضمن أمرًا للفريق بتنزيل نص أو إعادة كتابة؛ لا ضرورة لإحلال.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 462,
+            "line": 82,
+            "surah_number": 39,
+            "verse": 40,
+            "old_exact": "وتنتهي الصفحة والرسول ﷺ قد بلّغ قومه بما أُمر به، من غير أن يملك إجبارهم على التصديق."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -30512,7 +30702,7 @@
       "pages": [
         466
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30575,6 +30765,26 @@
           39
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Keep",
+        "reason": "«وتنتهي الصفحة بالحمد» وصف للمضمون الحقيقي من كلام أهل الجنة، ويزيد نفعه أن الزمر 39:75 في الصفحة التالية تذكر حمد الملائكة حول العرش. تكرار الحمد مقصود في الآيات، لا تكرار عيب في النثر.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 466,
+            "line": 77,
+            "surah_number": 39,
+            "verse": 74,
+            "old_exact": "وتنتهي الصفحة بالحمد، وفي الصفحة التالية تكتمل السورة بمشهد الملائكة حول العرش وحمد الله رب العالمين."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -30584,7 +30794,7 @@
       "pages": [
         472
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -30634,6 +30844,42 @@
           40
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "«الآية هنا تتوقف» قد توهم أن نهاية الآية مجرد موضع قطع صناعي، مع أن غافر 40:49 تنتهي فعلًا بسؤالهم وتليها إجابة الخزنة في 40:50. يُضبط لفظ الوصل وحده دون تغيير المشهد أو العبرة.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 472,
+            "line": 82,
+            "surah_number": 40,
+            "verse": 49,
+            "old_exact": "والآية هنا تتوقف عند سؤالهم، وفي الصفحة التالية يأتي ردّ الخزنة ويُذكّرهم ببلوغ الرسل والبينات لهم في الدنيا."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0472-01",
+            "page": 472,
+            "line": 82,
+            "old_exact": "والآية هنا تتوقف عند سؤالهم،",
+            "new_exact": "وفي ختام هذه الآية تسمع سؤالهم،",
+            "old_byte_start": 20840,
+            "old_byte_end": 20892,
+            "old_utf8_bytes": 52,
+            "new_utf8_bytes": 57,
+            "intended_occurrences": 1,
+            "reason": "رفع اللبس بين توقف ملف الشرح وبين انتهاء سؤال أهل النار عند الآية 49، مع إبقاء التمهيد لجواب خزنة جهنم في 40:50.",
+            "preserved_meaning_and_evidence": "غافر 40:49 ثم 40:50؛ يبقى سؤال تخفيف العذاب يومًا واحدًا، وإخبار جواب الخزنة بإرسال الرسل والبينات، واحتراز عدم الجزم بالمصائر المعاصرة.",
+            "admin_patch_key": "J14-R0472-01-L082"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -31464,7 +31710,7 @@
       "pages": [
         478
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -31527,6 +31773,42 @@
           41
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "السطر يشرح بالفعل أن الآية التالية تعرض سؤال أهل النار لجلودهم وجوابها؛ الجملة الأخيرة تعيد هذا الوصل بصيغة «تنتهي الصفحة» وتكرره بلا معنى زائد. حذفها فقط يترك الرابط والشرح كاملين.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 478,
+            "line": 72,
+            "surah_number": 41,
+            "verse": 20,
+            "old_exact": "وهكذا تنتهي الصفحة عند الشهادة، وتكمل الصفحة القادمة بيانها."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0478-01",
+            "page": 478,
+            "line": 72,
+            "old_exact": "وهكذا تنتهي الصفحة عند الشهادة، وتكمل الصفحة القادمة بيانها.",
+            "new_exact": "",
+            "old_byte_start": 16382,
+            "old_byte_end": 16493,
+            "old_utf8_bytes": 111,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "حذف جملة ختامية إجرائية مكررة فقط؛ الجملة السابقة في السطر نفسه توصل بالفعل إلى سؤال الجلود وجوابها في الآية التالية، فلا يُحذف أي ربط تفسيري.",
+            "preserved_meaning_and_evidence": "فصلت 41:20–21؛ سؤال «كيف تشهد الجلود؟» وبداية ردّها في ص479 محفوظان حرفيًا في السطر السابق؛ نثبت وقوع شهادة السمع والبصر والجلود من غير كيفية مبتدعة ولا تحميل ذوي الإعاقة مسؤولية زائدة.",
+            "admin_patch_key": "J14-R0478-01-L072"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -31536,7 +31818,7 @@
       "pages": [
         481
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -31613,6 +31895,49 @@
           41
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "س57 «رسم العرض المتصل» اسم طبقة فنية؛ يُستبدل بعبارة مباشرة مع الإبقاء على بيان تسهيل الهمزة ووجوب المشافهة. أما س77 «تُختم الصفحة بقاعدة واضحة» فيؤدي انتقالًا طبيعيًا من الفصل 41:46 إلى مسؤولية العمل، ويُترك كما هو.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 481,
+            "line": 57,
+            "surah_number": 41,
+            "verse": 44,
+            "old_exact": "رسم العرض المتصل"
+          },
+          {
+            "page": 481,
+            "line": 77,
+            "surah_number": 41,
+            "verse": 44,
+            "old_exact": "تُختم الصفحة بقاعدة واضحة:"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0481-01",
+            "page": 481,
+            "line": 57,
+            "old_exact": "رسم العرض المتصل",
+            "new_exact": "رسم الكلمة أمامك",
+            "old_byte_start": 11397,
+            "old_byte_end": 11427,
+            "old_utf8_bytes": 30,
+            "new_utf8_bytes": 30,
+            "intended_occurrences": 1,
+            "reason": "استبدال اصطلاح طبقة العرض الفني بعبارة تستبقي تعليم الأداء المكتوب دون توهّم أن القراءة تُؤخذ من رسم الشاشة وحده.",
+            "preserved_meaning_and_evidence": "فصلت 41:44؛ مقتطف ﴿ءَا۬عْجَمِىٌّۭ﴾ وجميع العلامات في السطر والآية المحمية، وتسهيل الهمزة الثانية في رواية حفص بالمشافهة، وحدود عدم تعيين سبب نزول لتفصيل الاعتراض محفوظة.",
+            "admin_patch_key": "J14-R0481-01-L057"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -31622,7 +31947,7 @@
       "pages": [
         483
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -31672,6 +31997,42 @@
           42
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "«تقفل الصفحة وتفتح» لغة ترتيب العرض أكثر من كونها شرحًا. البديل يوصل معنى التوكل والإنابة في الشورى 42:10 بما تكشفه آية 42:11 عن عظمة الله وصفاته، دون حذف الأمثلة أو النص القرآني.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 483,
+            "line": 74,
+            "surah_number": 42,
+            "verse": 10,
+            "old_exact": "وهكذا تقفل الصفحة على عبادة القلب، وتفتح الصفحة التالية بمزيد من التعريف بعظمة الرب وصفاته."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0483-01",
+            "page": 483,
+            "line": 74,
+            "old_exact": "وهكذا تقفل الصفحة على عبادة القلب، وتفتح الصفحة التالية بمزيد من التعريف بعظمة الرب وصفاته.",
+            "new_exact": "وبعد هذا المعنى عن التوكل والإنابة، تنتقل الآيات إلى مزيد من التعريف بعظمة الرب وصفاته.",
+            "old_byte_start": 16962,
+            "old_byte_end": 17129,
+            "old_utf8_bytes": 167,
+            "new_utf8_bytes": 159,
+            "intended_occurrences": 1,
+            "reason": "تحويل عبارة «تقفل الصفحة وتفتح» إلى انتقال معنوي من التوكل والإنابة إلى صفات الخالق في أول الشورى 42:11.",
+            "preserved_meaning_and_evidence": "الشورى 42:10–11؛ المقتطف ﴿عَلَيْهِ تَوَكَّلْتُ وَإِلَيْهِ أُنِيبُ﴾، تعريف التوكل مع أخذ الأسباب والإنابة، وأصل ردّ الاختلاف لله وأخذ الحكم من الوحي محفوظ.",
+            "admin_patch_key": "J14-R0483-01-L074"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34300,7 +34661,7 @@
       "pages": [
         454
       ],
-      "status": "اختياري — غير منفذ",
+      "status": "تحكيم: اختياري — لا تعديل",
       "source": "style-audit/B23/mushaf-style-audit-B23-coverage.json",
       "details": {
         "id": "B23-O454-01",
@@ -34325,6 +34686,26 @@
           38
         ],
         "reference_surahs": []
+      },
+      "initial_status": "اختياري — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Optional",
+        "reason": "«أما قوله» صياغة فصيحة مبسطة لكنها مفهومة وطبيعية ضمن الفقرة؛ تضم أقوال ابن كثير والطبري عن فصل الخطاب وتربطها بحكم داود في الخصومة التالية. لا ضرورة حقيقية تجعل التغيير ملزمًا؛ يبقى اختياريًا بلا تنفيذ.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 454,
+            "line": 30,
+            "surah_number": 38,
+            "verse": 20,
+            "old_exact": "أما قوله: ﴿وَفَصْلَ ٱلْخِطَابِ﴾، فمن معانيه القدرة على الفصل في الخصومات والحكم بين الناس."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -35617,7 +35998,7 @@
       "pages": [
         459
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
       "details": {
         "id": "B24-N459-027-01",
@@ -35645,6 +36026,42 @@
           39
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J14",
+        "decision": "Revise",
+        "reason": "«أنت اللي تحتاج ربه» يخلط ضمير الغائب بالمخاطب بلا مرجع صحيح. استبدال «ربه» بـ«ربك» يحل الخلل الحرفي ويبقي الحديث القدسي ومسألة غنى الله دون تغيير.",
+        "source": "style-audit/adjudication/J14/mushaf-style-adjudication-J14-decisions.json",
+        "witnesses": [
+          {
+            "page": 459,
+            "line": 27,
+            "surah_number": 39,
+            "verse": 7,
+            "old_exact": "أنت اللي تحتاج ربه في كل لحظة، أما هو فلا يحتاج إليك."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J14-R0459-01",
+            "page": 459,
+            "line": 27,
+            "old_exact": "أنت اللي تحتاج ربه في كل لحظة",
+            "new_exact": "أنت اللي تحتاج ربك في كل لحظة",
+            "old_byte_start": 6690,
+            "old_byte_end": 6742,
+            "old_utf8_bytes": 52,
+            "new_utf8_bytes": 52,
+            "intended_occurrences": 1,
+            "reason": "تصحيح إحالة الضمير للمخاطب المباشر من «ربه» إلى «ربك» من غير إعادة بناء النص أو حذف الشاهد الصحيح.",
+            "preserved_meaning_and_evidence": "الزمر 39:7؛ حديث قدسي صحيح مسلم 2577 عن أبي ذر في غنى الله، معاني العبادة والشكر، العزو وألفاظه المحمية، وكون نفع الطاعة للعبد لا لله محفوظة.",
+            "admin_patch_key": "J14-R0459-01-L027"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -58222,11 +58639,11 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 197,
+    "decisions_completed": 210,
     "decision_counts": {
-      "Keep": 42,
-      "Revise": 142,
-      "Optional": 11,
+      "Keep": 46,
+      "Revise": 150,
+      "Optional": 12,
       "Document": 2,
       "Blocked": 0
     },
@@ -58244,9 +58661,10 @@
       "J10",
       "J11",
       "J12",
-      "J13"
+      "J13",
+      "J14"
     ],
-    "revision_candidates": 158,
+    "revision_candidates": 167,
     "verified_revision_pages": 43,
     "revision_candidates_written": 102,
     "held_patch_count": 1,
