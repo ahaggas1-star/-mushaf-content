@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+  "source_archive_commit": "21fdcd4591422a740b520b7a2c97aac2f8590477",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -8655,7 +8655,7 @@
       "pages": [
         216
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json",
       "details": {
         "id": "B11-N216-038",
@@ -8681,6 +8681,42 @@
           10
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "ما بعد بيان الوقف وتفسيره في السطر 38 جملة مهنية عن توثيق طبقة الكلمات وميمات الضبط؛ حذفها يحفظ الشرح المفيد من غير تضخيم.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 216,
+            "line": 38,
+            "surah_number": 10,
+            "verse": "65",
+            "old_exact": " وثّقنا موضع العلامة دون نقلها من طبقة الكلمات أو الخلط بينها وبين ميمات الضبط."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0216-01",
+            "page": 216,
+            "line": 38,
+            "old_exact": " وثّقنا موضع العلامة دون نقلها من طبقة الكلمات أو الخلط بينها وبين ميمات الضبط.",
+            "new_exact": "",
+            "old_byte_start": 6396,
+            "old_byte_end": 6539,
+            "old_utf8_bytes": 143,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "الجملة الأخيرة تصف محاسبة النسخ والميمات بدل الوقف اللازم. شرح موضع الوقف ومغزاه مكتمل في أول السطر، فالحذف الموضعي يمنع تكرار الشرح والانتقال إلى لغة الفريق.",
+            "preserved_meaning_and_evidence": "علامة الوقف اللازم ۘ في آية يونس 10:65 وسياق الفصل بين كلام المكذبين وتطمين الله لنبيه محفوظان، مع السعدي دون مس أي رمز قرآني.",
+            "admin_patch_key": "J06-R0216-01-L038"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -8754,7 +8790,7 @@
       "pages": [
         218
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -8790,6 +8826,28 @@
           10
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "الوكيل A رصد عبارة «هذه المسودة» في س75، وهي نفس جزء جملة لاحظها B11. يُحكم عليها بالعلة نفسها لكن يحذف span واحد تحت B11-N218-075؛ لا نكرر الإحلال.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 218,
+            "line": 75,
+            "surah_number": 10,
+            "verse": "88",
+            "old_exact": "ولا نستبق الآيات التالية بنصوص لم تُدرج في هذه المسودة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "B11-N218-075"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -8863,7 +8921,7 @@
       "pages": [
         218
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B11/mushaf-style-audit-B11-coverage.json",
       "details": {
         "id": "B11-N218-075",
@@ -8889,6 +8947,44 @@
           10
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "الإحالة إلى جواب الدعاء في الصفحة التالية صحيحة، لكن جملة حفظ حدّ المسودة تكرار إنتاجي زائد بعد اكتمال الجسر التفسيري.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 218,
+            "line": 75,
+            "surah_number": 10,
+            "verse": "88",
+            "old_exact": " فحتى عند ربط الصفحتين نحفظ حدّهما: الآية 88 هي آخر آية مرقمة هنا، ولا نستبق الآيات التالية بنصوص لم تُدرج في هذه المسودة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0218-01",
+            "page": 218,
+            "line": 75,
+            "old_exact": " فحتى عند ربط الصفحتين نحفظ حدّهما: الآية 88 هي آخر آية مرقمة هنا، ولا نستبق الآيات التالية بنصوص لم تُدرج في هذه المسودة.",
+            "new_exact": "",
+            "old_byte_start": 15857,
+            "old_byte_end": 16074,
+            "old_utf8_bytes": 217,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "هذه الجملة وحدها تشرح ما أدرجه الكاتب في المسودة وكيف حفظ حدها. الجملتان السابقتان تربطان دعاء موسى بجواب الله وتفسير تأمين هارون بالفعل؛ لا حاجة إلى جملة إدارية ثالثة.",
+            "preserved_meaning_and_evidence": "دعاء موسى 10:88 محفوظ، وبيان تأمين هارون المنسوب للسعدي في الآية التالية 10:89 محفوظ معنويًا، ولا تنقل ألفاظ الآية اللاحقة إلى ص218.",
+            "admin_patch_key": "J06-R0218-01-L075"
+          }
+        ],
+        "linked_ids": [
+          "A09-P0218"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -8898,7 +8994,7 @@
       "pages": [
         220
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -8934,6 +9030,42 @@
           10
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "يُستبقى معنى حصر كشف الضر وجلب الخير بالله من 10:107 ربطًا بالنهي عن دعاء غيره في 10:106، وتُرفع صيغة «ما نضيفها» من متن القارئ.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 220,
+            "line": 70,
+            "surah_number": 10,
+            "verse": "106→107",
+            "old_exact": "والآية التالية في يونس ستؤكد أن دفع الضر وجلب الخير كله بيد الله، لكنها بداية الصفحة القادمة؛ ما نضيفها هنا ولا نخلط حدّها بختام هذه الصفحة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0220-01",
+            "page": 220,
+            "line": 70,
+            "old_exact": "والآية التالية في يونس ستؤكد أن دفع الضر وجلب الخير كله بيد الله، لكنها بداية الصفحة القادمة؛ ما نضيفها هنا ولا نخلط حدّها بختام هذه الصفحة.",
+            "new_exact": "وفي الآية التالية يتأكد أن كشف الضر وجلب الخير بيد الله وحده؛ وهذا يكمل النهي عن دعاء غيره في الآية اللي قرأناها.",
+            "old_byte_start": 15210,
+            "old_byte_end": 15464,
+            "old_utf8_bytes": 254,
+            "new_utf8_bytes": 204,
+            "intended_occurrences": 1,
+            "reason": "احتفظنا بمناط الصلة بين التوحيد وكشف الضر في 10:107، وحذفنا تعليمات عدم إضافة الآيات إلى ملف القارئ؛ البديل شرح للمعنى لا نظام لإدارة الصفحات.",
+            "preserved_meaning_and_evidence": "لا يُدخل نص 10:107، ويبقى نفي العبادة عن غير الله في 10:106، والتمييز بين الأسباب المباحة والدعاء التعبدي، وعدم الحكم على قلب فرد.",
+            "admin_patch_key": "J06-R0220-01-L070"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -8943,7 +9075,7 @@
       "pages": [
         221
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9013,6 +9145,51 @@
           10
         ],
         "note": "الملاحظة في سياق السورة المحددة، والصفحة مشتركة."
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "في س77 يوجد span مشترك مع B12 عن استيراد القراءة، ويعالجه J06-R0221-02 مرة واحدة. أما س81 فتظل فيه وصلة مهمة من علم الصدور إلى علم الله بأرزاق الدواب؛ نحذف الجملة الإجرائية التابعة فقط.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 221,
+            "line": 77,
+            "surah_number": 11,
+            "verse": "5",
+            "old_exact": "المعتمد في المتن هو العرض العثماني المتصل الذي استُورد"
+          },
+          {
+            "page": 221,
+            "line": 81,
+            "surah_number": 11,
+            "verse": "5",
+            "old_exact": "؛ نترك نص الآية التالية لصفحتها."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0221-03",
+            "page": 221,
+            "line": 81,
+            "old_exact": "؛ نترك نص الآية التالية لصفحتها.",
+            "new_exact": ".",
+            "old_byte_start": 19269,
+            "old_byte_end": 19327,
+            "old_utf8_bytes": 58,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "اقتصر حذف لغة نقل النص على خاتمة الجملة؛ الجسر السابق فيها إلى علم الله بأرزاق الدواب وأماكنها بقي دون بتر.",
+            "preserved_meaning_and_evidence": "صلة علم الله بذات الصدور في هود 11:5 بعلمه بأرزاق الدواب في هود 11:6، والاحتراز من الحكم على السرائر ومن إثبات إثم كل خاطر، محفوظة حرفيًا.",
+            "admin_patch_key": "J06-R0221-03-L081"
+          }
+        ],
+        "linked_ids": [
+          "B12-N221-077"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9088,7 +9265,7 @@
       "pages": [
         221
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N221-036",
@@ -9115,6 +9292,42 @@
           10
         ],
         "note": "الملاحظة في سياق السورة المحددة، والصفحة مشتركة."
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "إسناد درجة الحديث إلى دار السلام مفيد؛ عبارة «عرض المصدر المفتوح» تقنية وصول تتبدل إلى نسبة واضحة مع الفصل عن حكم الترمذي.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 221,
+            "line": 36,
+            "surah_number": 11,
+            "verse": "1–5 / مقدمة هود",
+            "old_exact": "وعرض المصدر المفتوح تصحيحًا لها عند دار السلام"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0221-01",
+            "page": 221,
+            "line": 36,
+            "old_exact": "وعرض المصدر المفتوح تصحيحًا لها عند دار السلام",
+            "new_exact": "وصحّحها محققو دار السلام",
+            "old_byte_start": 8417,
+            "old_byte_end": 8502,
+            "old_utf8_bytes": 85,
+            "new_utf8_bytes": 45,
+            "intended_occurrences": 1,
+            "reason": "استبدال وصف واجهة الوصول باسم الجهة التي نسبت إليها درجة التصحيح؛ الفصل بين حكم الترمذي وتصحيح دار السلام ضروري علميًا.",
+            "preserved_meaning_and_evidence": "حديث «شيّبتني هود» من الترمذي (3297) مع سور أخرى، وتقدير الترمذي حسن غريب، والتصحيح المنسوب إلى دار السلام، وعدم تعيين آية واحدة سببًا حاسمًا؛ كلها محفوظة.",
+            "admin_patch_key": "J06-R0221-01-L036"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9124,7 +9337,7 @@
       "pages": [
         221
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N221-077",
@@ -9151,6 +9364,44 @@
           10
         ],
         "note": "الملاحظة في سياق السورة المحددة، والصفحة مشتركة."
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "وصف استيراد الرسم من منصة ليس تفسيرًا؛ يُستعاض عنه بتمييز القراءة المنقولة عن ابن عباس من نص الآية التي أمام القارئ.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 221,
+            "line": 77,
+            "surah_number": 11,
+            "verse": "5",
+            "old_exact": "ويذكر الحديث لفظًا في قراءة ابن عباس لا نُنقله إلى نص الآية المرقم هنا، لأن المعتمد في المتن هو العرض العثماني المتصل الذي استُورد."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0221-02",
+            "page": 221,
+            "line": 77,
+            "old_exact": "ويذكر الحديث لفظًا في قراءة ابن عباس لا نُنقله إلى نص الآية المرقم هنا، لأن المعتمد في المتن هو العرض العثماني المتصل الذي استُورد.",
+            "new_exact": "وفي الخبر لفظ في قراءة ابن عباس ليس هو اللفظ الذي تقرؤه في الآية هنا؛ ولذلك نفرّق بين الرواية التفسيرية ونص الآية.",
+            "old_byte_start": 17411,
+            "old_byte_end": 17649,
+            "old_utf8_bytes": 238,
+            "new_utf8_bytes": 206,
+            "intended_occurrences": 1,
+            "reason": "تغيير وصف استيراد طبقة المتن إلى تفريق علمي مفهوم بين ما رُوي عن ابن عباس وبين اللفظ المقروء؛ لا تسوية بين الروايتين ولا نقل قراءة جديدة داخل الآية.",
+            "preserved_meaning_and_evidence": "سياق البخاري (4681)، قول ابن عباس الموقوف وكونه ليس كلامًا نبويًا مباشرًا، ودلالة علم الله بالخفي والمعلن، ورسم آية هود 11:5؛ كلها محفوظة.",
+            "admin_patch_key": "J06-R0221-02-L077"
+          }
+        ],
+        "linked_ids": [
+          "A09-P0221"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9160,7 +9411,7 @@
       "pages": [
         222
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9209,6 +9460,51 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "الملاحظة A تتناول س72 وس74؛ الأول هو بالضبط علة B12-N222-072 ويُحسم في إحلاله. الثاني يستبدل صيغة حجز نص ص223 بجسر موضوعي إلى اعتراض آخر على القرآن.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 222,
+            "line": 72,
+            "surah_number": 11,
+            "verse": "12→13",
+            "old_exact": "اللفظ هناك اقتباس تحريري للتذكير بالمعنى، وليس نقلًا عثمانيًا داخل هذه الصفحة."
+          },
+          {
+            "page": 222,
+            "line": 74,
+            "surah_number": 11,
+            "verse": "12→13",
+            "old_exact": "والآية التالية ستبدأ باتهام آخر للقرآن، لكن نصها في ص٢٢٣، لذلك نقف هنا عند نهاية الآية الثانية عشرة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0222-02",
+            "page": 222,
+            "line": 74,
+            "old_exact": "والآية التالية ستبدأ باتهام آخر للقرآن، لكن نصها في ص٢٢٣، لذلك نقف هنا عند نهاية الآية الثانية عشرة.",
+            "new_exact": "وفي الآية التالية يُثار اعتراض آخر على القرآن، ويأتي الجواب عنه في سياق دعوة النبي ﷺ.",
+            "old_byte_start": 18314,
+            "old_byte_end": 18496,
+            "old_utf8_bytes": 182,
+            "new_utf8_bytes": 155,
+            "intended_occurrences": 1,
+            "reason": "حذف حجة حجز النص في ملف ص223 مع إبقاء الجسر الموضوعي إلى اتهام القرآن والرد عليه في 11:13 وما يليها.",
+            "preserved_meaning_and_evidence": "يبقى توجيه النبي ﷺ إلى تبليغ الوحي كله في 11:12، ومعنى عدم امتلاك الداعي هداية القلوب، والتمييز بين المثال المعاصر ومقام الرسول.",
+            "admin_patch_key": "J06-R0222-02-L074"
+          }
+        ],
+        "linked_ids": [
+          "B12-N222-072"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9280,7 +9576,7 @@
       "pages": [
         222
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N222-072",
@@ -9304,6 +9600,44 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "اصطلاح «اقتباس تحريري» يصلح لسجل التحقق لا للنثر؛ البديل يذكر أنها آية من يونس لا من نص هود دون لمس المقتطف.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 222,
+            "line": 72,
+            "surah_number": 11,
+            "verse": "12 مع إحالة 10:108",
+            "old_exact": "اللفظ هناك اقتباس تحريري للتذكير بالمعنى، وليس نقلًا عثمانيًا داخل هذه الصفحة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0222-01",
+            "page": 222,
+            "line": 72,
+            "old_exact": "اللفظ هناك اقتباس تحريري للتذكير بالمعنى، وليس نقلًا عثمانيًا داخل هذه الصفحة.",
+            "new_exact": "وهذا تذكير بالآية من سورة يونس، وليس جزءًا من آيات هود التي تقرؤها الآن.",
+            "old_byte_start": 17566,
+            "old_byte_end": 17710,
+            "old_utf8_bytes": 144,
+            "new_utf8_bytes": 130,
+            "intended_occurrences": 1,
+            "reason": "استبدال مصطلح فني عن الاقتباس بوصل سورة يونس بهود مفهوم للقارئ؛ عدم خلط المقتطف العابر للصفحة بنص آيات الصفحة يظل مبينًا.",
+            "preserved_meaning_and_evidence": "تبقى «وما أنا عليكم بوكيل» من الصفحة الماضية كما هي تمامًا، ومقتطفا هود 11:12 ومقتضى البلاغ والوكالة، دون مسّ لأي قوس قرآني أو نقل.",
+            "admin_patch_key": "J06-R0222-01-L072"
+          }
+        ],
+        "linked_ids": [
+          "A09-P0222"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9313,7 +9647,7 @@
       "pages": [
         223
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9349,6 +9683,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "سؤال القارئ عن إفلات المكذبين جيد، والتعليل بتقسيم الآيات إنتاجي. يُحتفظ بالسؤال ويُوصل بجواب الآية التالية من غير إضافتها نصيًا.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 223,
+            "line": 64,
+            "surah_number": 11,
+            "verse": "19→20",
+            "old_exact": "تبدأ ص٢٢٤ بالإجابة، ونقف هنا حتى تبقى حدود الآيات واضحة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0223-01",
+            "page": 223,
+            "line": 64,
+            "old_exact": "تبدأ ص٢٢٤ بالإجابة، ونقف هنا حتى تبقى حدود الآيات واضحة.",
+            "new_exact": "والآية التالية تبيّن أنهم ما يستطيعون الإفلات من حساب الله.",
+            "old_byte_start": 15015,
+            "old_byte_end": 15117,
+            "old_utf8_bytes": 102,
+            "new_utf8_bytes": 108,
+            "intended_occurrences": 1,
+            "reason": "ربط سؤال الخاتمة بعاقبة المكذبين في هود 11:20 بدل التعليل الإداري بحدّ الصفحة، من غير إدخال متنها.",
+            "preserved_meaning_and_evidence": "وصف الصدّ عن سبيل الله والكفر بالآخرة، والسؤال عن الإفلات من الله، وعموم الجزاء ضمن قصتهم؛ محفوظ.",
+            "admin_patch_key": "J06-R0223-01-L064"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9420,7 +9790,7 @@
       "pages": [
         224
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9469,6 +9839,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "خاتمة نوح ببيان أنه لا يطلب مالًا مفيدة، وجملة «لا ندخل ألفاظ الآية» لا تضيف معنى. حذف الجزء الإجرائي وحده يكفي.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 224,
+            "line": 68,
+            "surah_number": 11,
+            "verse": "28→29",
+            "old_exact": "؛ فلا نسبق الكلام ولا ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0224-03",
+            "page": 224,
+            "line": 68,
+            "old_exact": "؛ فلا نسبق الكلام ولا ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة.",
+            "new_exact": ".",
+            "old_byte_start": 15412,
+            "old_byte_end": 15519,
+            "old_utf8_bytes": 107,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "حذف تعليمات عدم إدراج ألفاظ 11:29 مع إبقاء الوصلة: في الصفحة التالية يستكمل نوح جوابه بأنه لا يطلب مالًا.",
+            "preserved_meaning_and_evidence": "كلام نوح في 11:28 وحجته وعدم إكراه قومه، والربط المبدئي إلى 11:29، دون استيراد ألفاظ الآية التالية، محفوظ.",
+            "admin_patch_key": "J06-R0224-03-L068"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9540,7 +9946,7 @@
       "pages": [
         224
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N224-064",
@@ -9564,6 +9970,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "الفصل بين وجوه القراءة ولفظ الآية شرط علمي، لكن ذكر تقنية «طبقة المصحف» يخرج القارئ من التفسير. البديل يحفظ الفرق بصياغة مباشرة.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 224,
+            "line": 64,
+            "surah_number": 11,
+            "verse": "28",
+            "old_exact": "لكننا نثبت هنا اللفظ الذي في طبقة المصحف المتصل ولا نستبدله بلفظ قراءة أخرى"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0224-02",
+            "page": 224,
+            "line": 64,
+            "old_exact": "لكننا نثبت هنا اللفظ الذي في طبقة المصحف المتصل ولا نستبدله بلفظ قراءة أخرى",
+            "new_exact": "ومن المهم التفريق بين ألفاظ القراءات وبين لفظ الآية الذي تقرؤه هنا",
+            "old_byte_start": 14144,
+            "old_byte_end": 14281,
+            "old_utf8_bytes": 137,
+            "new_utf8_bytes": 121,
+            "intended_occurrences": 1,
+            "reason": "البديل يفرّق علميًا بين القراءات بدل شرح تقنية نسخ «طبقة المصحف المتصل»؛ بلا استبدال للفظ القرآني.",
+            "preserved_meaning_and_evidence": "نص «فَعُمِّيَتْ عَلَيْكُمْ» في هود 11:28، وجوه الطبري في القراءة وتوجيهها، وأقوال القرطبي في مرجع الضمير واحتراز عدم اختراع حكاية؛ محفوظة.",
+            "admin_patch_key": "J06-R0224-02-L064"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9573,7 +10015,7 @@
       "pages": [
         226
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A09/mushaf-style-audit-A09-report.md",
       "details": {
         "report_lines": [
@@ -9622,6 +10064,64 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "في س25 وس69 جمل عن عدم سبق ترتيب ملف الآية، فيما الرابط المهم هو خروج أهل نوح المستثنين ووصول جوابه في 11:46. حُذف الإجرائي وأُبقي الدليل والسياق.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 226,
+            "line": 25,
+            "surah_number": 11,
+            "verse": "40 و45",
+            "old_exact": "، فلا نسبقه هنا."
+          },
+          {
+            "page": 226,
+            "line": 69,
+            "surah_number": 11,
+            "verse": "40 و45",
+            "old_exact": "لا نضيف جواب الله الآن، لأن الآية التي تليه في الصفحة القادمة ستوضح حد الوعد ومن يدخل في الأهل المذكورين. هكذا تبقى القصة في ترتيبها الذي أنزله الله."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0226-02",
+            "page": 226,
+            "line": 25,
+            "old_exact": "، فلا نسبقه هنا.",
+            "new_exact": ".",
+            "old_byte_start": 4423,
+            "old_byte_end": 4451,
+            "old_utf8_bytes": 28,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "الفقرة تذكر بالفعل أن خطاب الله لنوح بشأن أهل بيته في الصفحة التالية؛ لا تضيف عبارة تنظيم نص أخرى.",
+            "preserved_meaning_and_evidence": "استثناء من سبق عليه القول في هود 11:40، والفصل بين القرابة والنجاة، والانتقال إلى 11:46 مع بقاء الدعاء الآتي، محفوظ.",
+            "admin_patch_key": "J06-R0226-02-L025"
+          },
+          {
+            "patch_id": "J06-R0226-03",
+            "page": 226,
+            "line": 69,
+            "old_exact": "لا نضيف جواب الله الآن، لأن الآية التي تليه في الصفحة القادمة ستوضح حد الوعد ومن يدخل في الأهل المذكورين. هكذا تبقى القصة في ترتيبها الذي أنزله الله.",
+            "new_exact": "وفي الآية التالية يبيّن الله لنوح مَن يشمله وعد النجاة من أهله، فتتضح حدود الوعد الذي ذكّره به نوح.",
+            "old_byte_start": 12806,
+            "old_byte_end": 13075,
+            "old_utf8_bytes": 269,
+            "new_utf8_bytes": 179,
+            "intended_occurrences": 1,
+            "reason": "وصل سؤال نوح في 11:45 بالجواب في 11:46 مباشرة بدل الكلام عن سياسة إضافة الآيات، مع تجنب الجزم بتفاصيل لا يذكرها النص.",
+            "preserved_meaning_and_evidence": "وعد الله حق وحكمته بالغة وشفقة نوح على ابنه، وبيان استثناء الولد من أهل النجاة في ص227، باقية من غير اتهام نوح بالاعتراض.",
+            "admin_patch_key": "J06-R0226-03-L069"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9631,7 +10131,7 @@
       "pages": [
         226
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N226-017",
@@ -9655,6 +10155,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "«الأصل التاريخي» ملف محفوظ لا مصدر تفسيري مستقل؛ النسبة الصحيحة إلى ابن كثير تكفي مع بقاء تأييد السعدي.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 226,
+            "line": 17,
+            "surah_number": 11,
+            "verse": "39",
+            "old_exact": "كما بيّن ابن كثير في تفسير السياق الذي نقله الأصل التاريخي"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0226-01",
+            "page": 226,
+            "line": 17,
+            "old_exact": "كما بيّن ابن كثير في تفسير السياق الذي نقله الأصل التاريخي",
+            "new_exact": "كما بيّن ابن كثير في تفسيره",
+            "old_byte_start": 2246,
+            "old_byte_end": 2352,
+            "old_utf8_bytes": 106,
+            "new_utf8_bytes": 49,
+            "intended_occurrences": 1,
+            "reason": "عبارة «الأصل التاريخي» صفة لسجل البيانات لا دليل شرعي، والأدق نسب التوجيه إلى ابن كثير مباشرة.",
+            "preserved_meaning_and_evidence": "تمييز عذاب الخزي في الدنيا من العذاب المقيم في الآخرة، وإسناد التوجيه إلى ابن كثير مع موافقة تفسير السعدي واحتراز عدم إسقاط العقوبة على معاصرين، محفوظ.",
+            "admin_patch_key": "J06-R0226-01-L017"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9726,7 +10262,7 @@
       "pages": [
         228
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -9783,6 +10319,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "الأمر بعدم إدخال آية 63 في الملف لغة عمل. نذكر جواب صالح المقبل في ص229 دون اقتباسه ولا التضحية باتصال قصة ثمود.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 228,
+            "line": 69,
+            "surah_number": 11,
+            "verse": "62→63",
+            "old_exact": "هنا تقف الصفحة عند جوابهم، ثم يأتي في الآية التالية رد صالح، فلا نستبق كلامه أو ندخل آية 63 في متن هذه الصفحة."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0228-01",
+            "page": 228,
+            "line": 69,
+            "old_exact": "هنا تقف الصفحة عند جوابهم، ثم يأتي في الآية التالية رد صالح، فلا نستبق كلامه أو ندخل آية 63 في متن هذه الصفحة.",
+            "new_exact": "وبعد اعتراض قوم صالح يأتي في الآية التالية جواب نبيهم، فيبيّن لهم لماذا لا يترك الحق حتى يرضوا عنه.",
+            "old_byte_start": 13966,
+            "old_byte_end": 14161,
+            "old_utf8_bytes": 195,
+            "new_utf8_bytes": 179,
+            "intended_occurrences": 1,
+            "reason": "الصفحة التالية تبدأ فعليًا بهود 11:63، وصلة رد صالح بحجته تُبقى، والتوجيه عن نقل الآية إلى الملف يُرفع.",
+            "preserved_meaning_and_evidence": "عتاب قوم صالح في هود 11:62 ودلالة المرجو واتباع الآباء والتمييز بين الشك الموصوف في كلامهم وبين حكم القرآن، كل ذلك محفوظ.",
+            "admin_patch_key": "J06-R0228-01-L069"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -9854,7 +10426,7 @@
       "pages": [
         230
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -9898,6 +10470,26 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Keep",
+        "reason": "«ما نستبقها بتفاصيل من عندنا» هنا احتراز علمي سليم داخل سياق قصة لوط: يمنع التخييل قبل الآية التالية، ويتلوه قيد مهم يمنع إسقاط الوعيد على أشخاص معاصرين. العبارة عربية طبيعية ولا تذكر إدارة ملف أو استيرادًا؛ الحذف يضعف الوقاية من التوسع في الغيب.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 230,
+            "line": 70,
+            "surah_number": 11,
+            "verse": "81→82",
+            "old_exact": "ما نستبقها بتفاصيل من عندنا"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -9907,7 +10499,7 @@
       "pages": [
         231
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -9951,6 +10543,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "سطر 66 يحتوي قبل العبارة خلاصته عن الإصلاح وباب الاستغفار القادم؛ الجملة الأخيرة تعيد وصف توزيع الآيات على الملفات ولا تزيد معنى.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 231,
+            "line": 66,
+            "surah_number": 11,
+            "verse": "88→89",
+            "old_exact": " نترك نص الآية ٨٩ لصفحتها، ونكتفي هنا بما ختمت به الآية ٨٨."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0231-01",
+            "page": 231,
+            "line": 66,
+            "old_exact": " نترك نص الآية ٨٩ لصفحتها، ونكتفي هنا بما ختمت به الآية ٨٨.",
+            "new_exact": "",
+            "old_byte_start": 15448,
+            "old_byte_end": 15553,
+            "old_utf8_bytes": 105,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "بعد وصف استقامة شعيب وإشارته إلى إكمال النصح والتوبة في الآية التالية، جملة توزيع نص الآيات على الصفحات لا تضيف معنى.",
+            "preserved_meaning_and_evidence": "إنما أريد الإصلاح والتوكل والإنابة في 11:88، وصل الدعوة إلى الاستغفار في 11:89، والتمييز بين الآيات، محفوظ.",
+            "admin_patch_key": "J06-R0231-01-L066"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -10022,7 +10650,7 @@
       "pages": [
         232
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -10066,6 +10694,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "إنذارهما من اتباع أمر فرعون إلى عاقبته يوم القيامة وصل مهم، لكن عبارة موعد قراءة 11:98 في ص233 إدارية. يعاد ربط المعنى لا نقل الآية.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 232,
+            "line": 72,
+            "surah_number": 11,
+            "verse": "97→98",
+            "old_exact": "الآية التالية ستريك نهاية هذا الاتباع يوم القيامة، لكن نصها يبدأ في ص٢٣٣ عند هود ٩٨، فلا نقدّمه هنا."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0232-01",
+            "page": 232,
+            "line": 72,
+            "old_exact": "الآية التالية ستريك نهاية هذا الاتباع يوم القيامة، لكن نصها يبدأ في ص٢٣٣ عند هود ٩٨، فلا نقدّمه هنا.",
+            "new_exact": "وفي الآية التالية يبيّن القرآن عاقبة هذا الاتباع يوم القيامة.",
+            "old_byte_start": 14812,
+            "old_byte_end": 14993,
+            "old_utf8_bytes": 181,
+            "new_utf8_bytes": 112,
+            "intended_occurrences": 1,
+            "reason": "تفسير نتيجة اتباع أمر فرعون في هود 11:98 أبقى البنية التفسيرية، وأزيل وصف ترقيم وتوزيع الآية في ملفات الصفحات.",
+            "preserved_meaning_and_evidence": "حكم «وما أمر فرعون برشيد» في هود 11:97، ودلالة اتباع القيادة على خلاف الحق، والسؤال الأخلاقي للقارئ دون تعميم على معاصرين، محفوظ.",
+            "admin_patch_key": "J06-R0232-01-L072"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -36876,7 +37540,7 @@
       "pages": [
         220
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 68,
@@ -36905,6 +37569,26 @@
           10
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Keep",
+        "reason": "«وهكذا تنتهي الصفحة بمعنى يجمع ما مرّ» تلخيص طبيعي لمقاصد 10:106 وسياق السورة، لا أمر للفريق بحجز آية أو منع النص. حذفها يضعف خلاصة التوحيد والاحتراز من الحكم على الناس.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 220,
+            "line": 68,
+            "surah_number": 10,
+            "verse": "106",
+            "old_exact": "وهكذا تنتهي الصفحة بمعنى يجمع ما مرّ"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -36914,7 +37598,7 @@
       "pages": [
         224
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 36,
@@ -36943,6 +37627,42 @@
           11
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J06",
+        "decision": "Revise",
+        "reason": "الملاحظة الإحصائية هنا تكشف حقيقةً لغة عرض: «داخل القوس» ومسافة الرمز بعده من وصف Markdown. نحذفها ونبقي أن الربع يسبق أول كلمة.",
+        "source": "style-audit/adjudication/J06/mushaf-style-adjudication-J06-decisions.json",
+        "witnesses": [
+          {
+            "page": 224,
+            "line": 36,
+            "surah_number": 11,
+            "verse": "24",
+            "old_exact": "داخل القوس، قبل الكلمة الأولى وتليها مسافة،"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J06-R0224-01",
+            "page": 224,
+            "line": 36,
+            "old_exact": "داخل القوس، قبل الكلمة الأولى وتليها مسافة،",
+            "new_exact": "قبل أول كلمة،",
+            "old_byte_start": 6837,
+            "old_byte_end": 6917,
+            "old_utf8_bytes": 80,
+            "new_utf8_bytes": 24,
+            "intended_occurrences": 1,
+            "reason": "الموضع الرقمي «داخل القوس» وقياس المسافة خاصان بتوثيق الرسم، بينما ذكر علامة الربع قبل أول كلمة وتصنيفها بالمصحف مفيدان ويُحفظان.",
+            "preserved_meaning_and_evidence": "علامة الربع ۞ في هود 11:24 داخل الآية محمية، والمثل عن البصيرة وقبول الحق، والاحتراز من السخرية من ذوي الإعاقة، كلها تبقى حرفيًا.",
+            "admin_patch_key": "J06-R0224-01-L036"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -52319,10 +53039,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 72,
+    "decisions_completed": 92,
     "decision_counts": {
-      "Keep": 20,
-      "Revise": 40,
+      "Keep": 22,
+      "Revise": 58,
       "Optional": 10,
       "Document": 2,
       "Blocked": 0
@@ -52333,9 +53053,10 @@
       "J02",
       "J03",
       "J04",
-      "J05"
+      "J05",
+      "J06"
     ],
-    "revision_candidates": 41,
+    "revision_candidates": 59,
     "verified_revision_pages": 0,
     "revision_candidates_written": 21,
     "held_patch_count": 1

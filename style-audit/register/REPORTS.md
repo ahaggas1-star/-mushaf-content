@@ -135,3 +135,5 @@
 - J03 — 13 معرفًا؛ [تقرير التحكيم](../adjudication/J03/mushaf-style-adjudication-J03-report.md) · [القرارات](../adjudication/J03/mushaf-style-adjudication-J03-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
 
 - J05 — 17 معرفًا؛ [تقرير التحكيم](../adjudication/J05/mushaf-style-adjudication-J05-report.md) · [القرارات](../adjudication/J05/mushaf-style-adjudication-J05-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
+
+- J06 — 20 معرفًا؛ [تقرير التحكيم](../adjudication/J06/mushaf-style-adjudication-J06-report.md) · [القرارات](../adjudication/J06/mushaf-style-adjudication-J06-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
