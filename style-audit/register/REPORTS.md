@@ -159,3 +159,5 @@
 - J16 — 15 معرفًا؛ [تقرير التحكيم](../adjudication/J16/mushaf-style-adjudication-J16-report.md) · [القرارات](../adjudication/J16/mushaf-style-adjudication-J16-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
 
 - J17 — 18 معرفًا؛ [تقرير التحكيم](../adjudication/J17/mushaf-style-adjudication-J17-report.md) · [القرارات](../adjudication/J17/mushaf-style-adjudication-J17-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
+
+- J18 — 13 معرفًا؛ [تقرير التحكيم](../adjudication/J18/mushaf-style-adjudication-J18-report.md) · [القرارات](../adjudication/J18/mushaf-style-adjudication-J18-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.

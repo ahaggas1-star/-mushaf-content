@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+  "source_archive_commit": "d0814aaa8cf25e3c73c8c467811df04ee213ead9",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -37892,7 +37892,7 @@
       "pages": [
         551
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -37944,6 +37944,42 @@
         "reference_surahs": [
           60
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "الانتقال من موقف موسى في الصف 61:5 إلى ذكر عيسى في 61:6 مفيد، لكن عبارة «وتقف الصفحة» تضع حدود ملف الإنتاج داخل الشرح. الإحلال يربط القصة في نبرة محادثية ويترك أصل التحذير من إزاغة القلب والربط بين السورتين.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 551,
+            "line": 90,
+            "surah_number": 61,
+            "verse": 5,
+            "old_exact": "وتقف الصفحة هنا عند موقف موسى"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0551-01",
+            "page": 551,
+            "line": 90,
+            "old_exact": "وتقف الصفحة هنا عند موقف موسى.",
+            "new_exact": "وهنا يكتمل مشهد موسى مع قومه.",
+            "old_byte_start": 19824,
+            "old_byte_end": 19878,
+            "old_utf8_bytes": 54,
+            "new_utf8_bytes": 52,
+            "intended_occurrences": 1,
+            "reason": "إزالة حد الملف الإداري مع إبقاء انتقال موسى/عيسى وملخص أدب القول والعمل.",
+            "preserved_meaning_and_evidence": "الصف 61:5: أذى موسى، زيغ القوم وإزاغة القلوب؛ تليها 61:6 في ص552 عن عيسى. يبقى التحذير من إعراض القلب والبيعة وصدق العمل، بلا نسبة موقف معاصر إلى القوم.",
+            "admin_patch_key": "J18-R0551-01-L090"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -37953,7 +37989,7 @@
       "pages": [
         552
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -38016,6 +38052,42 @@
           61
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "الأصل يذكر اختلاف إسناد خبر عبد الله بن سلام عند الترمذي 3309؛ فلا يصح تحويل هذا إلى سبب نزول جازم لآية التجارة. الإحالة إلى «سجل المصادر» شأن داخلي، أما التحفظ الحديثي فجزء من المعنى الواجب صونه.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 552,
+            "line": 46,
+            "surah_number": 61,
+            "verse": 10,
+            "old_exact": "لهذا نذكرها في سجل المصادر مع حكمها وحدودها"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0552-01",
+            "page": 552,
+            "line": 46,
+            "old_exact": "لهذا نذكرها في سجل المصادر مع حكمها وحدودها، ولا نربط نزول آية التجارة بهذا السؤال جزمًا كما لو كان خبرًا لا خلاف في طريقه.",
+            "new_exact": "ولذلك ما نجزم بأن آية التجارة نزلت بسبب هذا السؤال.",
+            "old_byte_start": 10511,
+            "old_byte_end": 10733,
+            "old_utf8_bytes": 222,
+            "new_utf8_bytes": 92,
+            "intended_occurrences": 1,
+            "reason": "حذف إحالة سجل الإنتاج دون حذف الاحتراز من الجزم بسبب نزول التجارة.",
+            "preserved_meaning_and_evidence": "يبقى الترمذي 3309، عبد الله بن سلام وخبر سؤال أحب الأعمال، والتصريح السابق باختلاف الإسناد؛ لا يجزم بأن الصف 61:10 نزل بسبب هذا السؤال، وتبقى التجارة الإيمانية في سياقها لا توجيهًا ميدانيًا للقتال.",
+            "admin_patch_key": "J18-R0552-01-L046"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -38768,7 +38840,7 @@
       "pages": [
         572
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -38844,6 +38916,49 @@
           72
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "اختلاف معنى «رَهَقًا» باختلاف السياق وصل مهم، كما أن حديث الجن يواصل في 72:14 تمييز المسلم والقاسط. جملة «تنتهي آيات الصفحة» تصف آلية توزيع الملفات؛ يكفي إبقاء اتصال كلامهم وذكر الآية التالية في السرد.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 572,
+            "line": 106,
+            "surah_number": 72,
+            "verse": 13,
+            "old_exact": "بهذا تنتهي آيات الصفحة"
+          },
+          {
+            "page": 572,
+            "line": 106,
+            "surah_number": 72,
+            "verse": 13,
+            "old_exact": "وفي الصفحة التالية سيظهر مزيد من التفريق بين مسالكهم"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0572-01",
+            "page": 572,
+            "line": 106,
+            "old_exact": "بهذا تنتهي آيات الصفحة، لكن كلام الجن لم ينته بعد.",
+            "new_exact": "وكلام الجن ما انتهى عند هذا الموضع.",
+            "old_byte_start": 20209,
+            "old_byte_end": 20299,
+            "old_utf8_bytes": 90,
+            "new_utf8_bytes": 63,
+            "intended_occurrences": 1,
+            "reason": "إزالة افتتاحية حدود الصفحة دون حذف استمرار قصة الجن في الآيات التالية.",
+            "preserved_meaning_and_evidence": "الجن 72:13 ثم 72:14: تبقى بشارة عدم بخس الثواب والرهق الظالم، ومقابلة معنى «رهقًا» في الموضعين، وبيان أن الجن فيهم مسلم وقاسط؛ مع إبقاء السؤال التربوي عن الانتفاع بسماع الحق.",
+            "admin_patch_key": "J18-R0572-01-L106"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -38853,7 +38968,7 @@
       "pages": [
         574
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -38929,6 +39044,49 @@
           73
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "الآية 73:19 تذكرة، وآية 73:20 هي خاتمة السورة وفيها بيان التخفيف في قيام الليل؛ فصلها عن السياق يُضعف فهم التدرج والرحمة. يُبدّل وصف حدود الصفحة بانتقال الآيات نفسها مع إبقاء التنبيه إلى الحكم النهائي.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 574,
+            "line": 100,
+            "surah_number": 73,
+            "verse": 19,
+            "old_exact": "بهذا تنتهي الآية التاسعة عشرة، وهي آخر آية في هذه الصفحة"
+          },
+          {
+            "page": 574,
+            "line": 100,
+            "surah_number": 73,
+            "verse": 19,
+            "old_exact": "في الصفحة التالية الآية العشرون"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0574-01",
+            "page": 574,
+            "line": 100,
+            "old_exact": "بهذا تنتهي الآية التاسعة عشرة، وهي آخر آية في هذه الصفحة. لكن آخر السورة لم يأتِ بعد: في الصفحة التالية الآية العشرون، وفيها بيان التخفيف بعد مرحلة قيام الليل.",
+            "new_exact": "وبعد التذكرة في الآية التاسعة عشرة، تأتي خاتمة السورة في الآية العشرين ببيان التخفيف بعد مرحلة قيام الليل.",
+            "old_byte_start": 16648,
+            "old_byte_end": 16935,
+            "old_utf8_bytes": 287,
+            "new_utf8_bytes": 194,
+            "intended_occurrences": 1,
+            "reason": "تحويل ترقيم حدود الصفحة إلى وصل قرآني للتذكرة والتخفيف دون اختصار احتراز الحكم.",
+            "preserved_meaning_and_evidence": "المزمل 73:19 و73:20: يبقى معنى التذكرة ومشيئة العبد داخل مشيئة الله، وبيان التخفيف في قيام الليل، ووجه الرحمة وعدم فصل الحكم النهائي عن ختام السورة؛ لا يُنقل متن الآية 20 إلى ص574.",
+            "admin_patch_key": "J18-R0574-01-L100"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -38938,7 +39096,7 @@
       "pages": [
         575
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -38990,6 +39148,26 @@
         "reference_surahs": [
           73
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Keep",
+        "reason": "«وتختم الصفحة بـ» قبل مقتطف ﴿سَأُرْهِقُهُۥ صَعُودًا﴾ في المدثر 74:17 تؤدي وظيفة الوقفة البلاغية عند الوعيد. لا تفرض خطأً تقنيًا ولا تكرارًا آليًا؛ إبقاؤها أحفظ للإيقاع والاحتراز من الجزم بتفاصيل جبل العذاب.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 575,
+            "line": 103,
+            "surah_number": 74,
+            "verse": 17,
+            "old_exact": "وتختم الصفحة بـ"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -38999,7 +39177,7 @@
       "pages": [
         576
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -39062,6 +39240,26 @@
           74
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Keep",
+        "reason": "الإشارة إلى الوقوف عند كلمة «اليقين» ليست وصفًا للتخزين في هذا السياق؛ إنها وقفة مقصودة بعد تفسير اليقين بالموت عند المدثر 74:47، وتربط اعتراف المكذبين بفوات فرصة العمل. بقيت تتمة السورة في ص577 واضحة، فلا تعديل لمجرد ورود «الصفحة».",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 576,
+            "line": 134,
+            "surah_number": 74,
+            "verse": 47,
+            "old_exact": "وتنتهي الصفحة عند هذه الكلمة: اليقين."
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -39071,7 +39269,7 @@
       "pages": [
         577
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A23/mushaf-style-audit-A23-report.md",
       "details": {
         "report_lines": [
@@ -39123,6 +39321,42 @@
         "reference_surahs": [
           74
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "وعد الله بجمع الوحي للنبي ﷺ وقراءته وبيانه هو المقصد في القيامة 75:16–19، أما «توقّف هذه الصفحة» فيتحول إلى وصف لحد الملف. الإحلال يردّ البداية إلى وعد الوحي نفسه مع إبقاء صلة المدثر بمشهد الحساب والتذكرة.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 577,
+            "line": 135,
+            "surah_number": 75,
+            "verse": 19,
+            "old_exact": "توقّف هذه الصفحة عند وعد الله لنبيه ببيان القرآن."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0577-01",
+            "page": 577,
+            "line": 135,
+            "old_exact": "توقّف هذه الصفحة عند وعد الله لنبيه ببيان القرآن.",
+            "new_exact": "وهكذا يصل الكلام إلى وعد الله لنبيه ﷺ بجمع القرآن وتلاوته وبيانه.",
+            "old_byte_start": 20867,
+            "old_byte_end": 20956,
+            "old_utf8_bytes": 89,
+            "new_utf8_bytes": 119,
+            "intended_occurrences": 1,
+            "reason": "ربط الخاتمة بوعد الله بدل وصف توقف الملف، دون إقحام تفاصيل آيات الصفحة التالية.",
+            "preserved_meaning_and_evidence": "القيامة 75:16–19: يبقى تكفّل الله بجمع القرآن وتلاوته وبيانه للنبي ﷺ، وبيان الفرق بين توجيه النبي في تلقي الوحي والاستفادة التربوية في الإصغاء؛ تبقى القيامة 75:20 وما بعدها في موضعها التالي.",
+            "admin_patch_key": "J18-R0577-01-L135"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -43912,7 +44146,7 @@
       "pages": [
         553
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json",
       "details": {
         "id": "B28-N553-01",
@@ -43940,6 +44174,42 @@
           62
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "«وأحوال كانت فيه» مضطربة في مرجع الضمير وربط الأحوال بالسياق؛ توجد صياغة أنظف تحافظ على وصف الضلال التاريخي وتمنع تعميمه على الأفراد أو نفي ما لديهم من الأخلاق الحسنة.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 553,
+            "line": 30,
+            "surah_number": 62,
+            "verse": 2,
+            "old_exact": "هذا وصف لما كانوا عليه من ضلال في الدين وأحوال كانت فيه، ولا يعني نفي كل خلق كريم عرفه الناس قبل الإسلام أو تسوية كل أفرادهم في الصفات."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0553-01",
+            "page": 553,
+            "line": 30,
+            "old_exact": " وأحوال كانت فيه",
+            "new_exact": "، وأحوالٍ كانت عند بعضهم",
+            "old_byte_start": 7657,
+            "old_byte_end": 7686,
+            "old_utf8_bytes": 29,
+            "new_utf8_bytes": 44,
+            "intended_occurrences": 1,
+            "reason": "إصلاح عطف الأحوال ومرجع الضمير، مع إدراج الفاصلة في نطاق التصحيح نفسه حتى لا يبقى فراغ قبلها.",
+            "preserved_meaning_and_evidence": "تبقى الجمعة 62:2 ﴿وَإِن كَانُوا۟ مِن قَبْلُ لَفِى ضَلَـٰلٍۢ مُّبِينٍۢ﴾، وأمثلة ضياع هدي الأنبياء وظلم الضعفاء، وقيد «بعضهم»، واحتراز عدم تعميم الذم أو نفي الخلق الكريم، وشرح التزكية والعلم وعزو السعدي والطبري.",
+            "admin_patch_key": "J18-R0553-01-L030"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -44026,7 +44296,7 @@
       "pages": [
         555
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json",
       "details": {
         "id": "B28-N555-01",
@@ -44054,6 +44324,42 @@
           63
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "فعل «ينشغلك» غير سليم بهذا التعدي إلى المخاطب؛ الصواب «يشغلك». لا حاجة إلى إعادة صياغة مثال الأب والدوام أو التخفيف من بيان النهي عن الإلهاء.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 555,
+            "line": 64,
+            "surah_number": 63,
+            "verse": 9,
+            "old_exact": "الإلهاء أن ينشغلك شيء حتى يصرفك عما هو أهم."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0555-01",
+            "page": 555,
+            "line": 64,
+            "old_exact": "ينشغلك",
+            "new_exact": "يشغلك",
+            "old_byte_start": 14498,
+            "old_byte_end": 14510,
+            "old_utf8_bytes": 12,
+            "new_utf8_bytes": 10,
+            "intended_occurrences": 1,
+            "reason": "تصحيح فعل الإلهاء فقط.",
+            "preserved_meaning_and_evidence": "المنافقون 63:9: تبقى الآية ﴿لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ﴾، ومحبة المال والأولاد المشروعة، ومثال الأب الذي يؤخر الصلاة، والتمييز بين العمل الحلال والإلهاء المحظور.",
+            "admin_patch_key": "J18-R0555-01-L064"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -46296,7 +46602,7 @@
       "pages": [
         561
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N561-01",
@@ -46324,6 +46630,42 @@
           66
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "سقطت همزة «مألوف» في نثر توضيح الثريد؛ التصحيح إملائي خالص. لفظ الحديث نفسه محمي؛ ومن المهم ألّا يُقتطع صدره ويُترك فضل عائشة في خاتمته.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 561,
+            "line": 74,
+            "surah_number": 66,
+            "verse": 12,
+            "old_exact": "بمالوف الطعام عند المخاطَبين"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0561-01",
+            "page": 561,
+            "line": 74,
+            "old_exact": "بمالوف",
+            "new_exact": "بمألوف",
+            "old_byte_start": 19517,
+            "old_byte_end": 19529,
+            "old_utf8_bytes": 12,
+            "new_utf8_bytes": 12,
+            "intended_occurrences": 1,
+            "reason": "إثبات همزة مألوف دون لمس ألفاظ الحديث.",
+            "preserved_meaning_and_evidence": "التحريم 66:12 في مثال مريم وآسية؛ حديث أبي موسى في البخاري 3411 ومسلم 2431 محفوظ بلفظه كاملًا، وفيه فضل عائشة والثريد، دون تغيير أسماء الصحابة أو أرقام المصادر أو الاستدلال على فضل النساء.",
+            "admin_patch_key": "J18-R0561-01-L074"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -46405,7 +46747,7 @@
       "pages": [
         562
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N562-01",
@@ -46433,6 +46775,42 @@
           67
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "تركيب «تملك إليه أمرك» لا يستقيم، وهو يضعف مطلع سورة الملك. استبدال هذه الكلمات وحدها بعبارة سعودية طبيعية «بيده أمرك» يعيد النسبة إلى الله دون فرض معنى إضافي.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 562,
+            "line": 8,
+            "surah_number": 67,
+            "verse": "1–12 (تمهيد)",
+            "old_exact": "فكل السورة تذكّرك بمن تملك إليه أمرك."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0562-01",
+            "page": 562,
+            "line": 8,
+            "old_exact": "تملك إليه أمرك",
+            "new_exact": "بيده أمرك",
+            "old_byte_start": 1268,
+            "old_byte_end": 1294,
+            "old_utf8_bytes": 26,
+            "new_utf8_bytes": 17,
+            "intended_occurrences": 1,
+            "reason": "إصلاح علاقة الملك والتدبير برب العالمين في التمهيد.",
+            "preserved_meaning_and_evidence": "تبقى إحالة خاتمة التحريم إلى افتتاح الملك 67:1، مع ذكر مكية السورة وثلاثين آية واسم تبارك؛ ويبقى خبر فضلها الترمذي 2891 وأبو داود 1400 والاحتراز من وعد شخصي مضمون بالنجاة.",
+            "admin_patch_key": "J18-R0562-01-L008"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -46519,7 +46897,7 @@
       "pages": [
         564
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N564-01",
@@ -46549,6 +46927,42 @@
         "reference_surahs": [
           68
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "«اللسان» مذكّر، فالصواب «ينطق» لا «تنطق». يستقيم بذلك معنى الإيمان القلبي والعمل والتوكل دون توسعة حكم على أشخاص معاصرين.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 564,
+            "line": 21,
+            "surah_number": 67,
+            "verse": 29,
+            "old_exact": "لا كلمة تنطق بها اللسان وحده."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0564-01",
+            "page": 564,
+            "line": 21,
+            "old_exact": "تنطق بها اللسان",
+            "new_exact": "ينطق بها اللسان",
+            "old_byte_start": 4304,
+            "old_byte_end": 4332,
+            "old_utf8_bytes": 28,
+            "new_utf8_bytes": 28,
+            "intended_occurrences": 1,
+            "reason": "تصحيح المطابقة بين الفعل والفاعل المذكر.",
+            "preserved_meaning_and_evidence": "الملك 67:29: يظل ﴿قُلْ هُوَ ٱلرَّحْمَـٰنُ ءَامَنَّا بِهِۦ وَعَلَيْهِ تَوَكَّلْنَا﴾، والتوكل على الله مع اتخاذ الأسباب، والتفريق بين اتهام المكذبين للنبي ﷺ والحكم على الأفراد اليوم.",
+            "admin_patch_key": "J18-R0564-01-L021"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -47126,7 +47540,7 @@
       "pages": [
         575
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B29/mushaf-style-audit-B29-coverage.json",
       "details": {
         "id": "B29-N575-01",
@@ -47156,6 +47570,42 @@
         "reference_surahs": [
           73
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J18",
+        "decision": "Revise",
+        "reason": "«الصبر الذي يطلب الله به وجهه» توهم أن الطالب هو الله، مع أن المراد أن العبد يقصد بعمله وجه الله. تصحيح الضمير يزيل الالتباس ولا يختزل معنى الإخلاص أو مثال طلب المدح.",
+        "source": "style-audit/adjudication/J18/mushaf-style-adjudication-J18-decisions.json",
+        "witnesses": [
+          {
+            "page": 575,
+            "line": 63,
+            "surah_number": 74,
+            "verse": 7,
+            "old_exact": "الصبر الذي يطلب الله به وجهه، لا مجرد انتظار المديح."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J18-R0575-01",
+            "page": 575,
+            "line": 63,
+            "old_exact": "يطلب الله به وجهه",
+            "new_exact": "تقصد به وجه الله",
+            "old_byte_start": 15161,
+            "old_byte_end": 15192,
+            "old_utf8_bytes": 31,
+            "new_utf8_bytes": 29,
+            "intended_occurrences": 1,
+            "reason": "إعادة قصد الصبر إلى العبد، لا إلى الله، مع حفظ التعبير السعودي الأبيض.",
+            "preserved_meaning_and_evidence": "المدثر 74:7 ﴿وَلِرَبِّكَ فَٱصْبِرْ﴾: تبقى نية الصبر لله، وأذى الدعوة في سياق النبي ﷺ، ومثال من يضعف إذا لم يشكره الناس؛ لا فتوى على نيات أشخاص.",
+            "admin_patch_key": "J18-R0575-01-L063"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -60981,10 +61431,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 256,
+    "decisions_completed": 269,
     "decision_counts": {
-      "Keep": 52,
-      "Revise": 189,
+      "Keep": 54,
+      "Revise": 200,
       "Optional": 13,
       "Document": 2,
       "Blocked": 0
@@ -61007,9 +61457,10 @@
       "J14",
       "J15",
       "J16",
-      "J17"
+      "J17",
+      "J18"
     ],
-    "revision_candidates": 217,
+    "revision_candidates": 228,
     "verified_revision_pages": 69,
     "revision_candidates_written": 138,
     "held_patch_count": 1,
