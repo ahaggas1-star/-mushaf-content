@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:26:57.575Z",
+  "updated_at": "2026-12-29T01:30:57.180Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11830,7 +11830,7 @@
       "with_linked_pages": 228,
       "display_items": 662,
       "decisions_completed": 55,
-      "revision_pages_completed": 6,
+      "revision_pages_completed": 21,
       "verified_revision_pages": 0,
       "batches_total": 19,
       "batches_complete": [
@@ -11847,7 +11847,7 @@
         "Document": 2,
         "Blocked": 0
       },
-      "revision_stage": "R01_candidate_written",
+      "revision_stage": "R01_R02_candidates_written",
       "revision_batches": [
         {
           "batch": "R01",
@@ -11860,6 +11860,30 @@
             77
           ],
           "proof": "style-audit/revisions/R01/PATCH-PROOF.json",
+          "status": "pending_independent_final_check"
+        },
+        {
+          "batch": "R02",
+          "pages": [
+            87,
+            141,
+            150,
+            152,
+            156,
+            158,
+            159,
+            162,
+            164,
+            167,
+            173,
+            176,
+            180,
+            182,
+            187
+          ],
+          "proof": "style-audit/revisions/R02/PATCH-PROOF.json",
+          "patch_count": 19,
+          "held_patch_count": 1,
           "status": "pending_independent_final_check"
         }
       ]

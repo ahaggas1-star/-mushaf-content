@@ -1968,7 +1968,7 @@
       "pages": [
         87
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B00/mushaf-style-audit-B00-editor-calibration.md",
       "details": {
         "report_lines": [
@@ -2056,8 +2056,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0087-style-revised-candidate-v1.md",
+          "git_blob": "dde9f0d6c910490290705a178c8ba1f8ac35ac65",
+          "sha256": "1f1e8af4d9accf469bd38f70cda6a9f40f7f3d6dcd01b57ee9648489da0a45cc",
+          "bytes": 16617,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -4325,7 +4332,7 @@
       "pages": [
         158
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -4404,8 +4411,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0158-style-revised-candidate-v1.md",
+          "git_blob": "2b4d9d8955e6df341e3804989d6adcb54c8ff7e0",
+          "sha256": "cd680aec74d92eea202fb4f16770e8c732908e7a3f95f542a2781e9a4821e13e",
+          "bytes": 18758,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -4502,7 +4516,7 @@
       "pages": [
         159
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 159,
@@ -4560,8 +4574,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0159-style-revised-candidate-v1.md",
+          "git_blob": "bdd371c1654ddc82bb60f3b929df1f9c8c635dab",
+          "sha256": "f49afcf8b6c96bde081090c6018c2d8275a0c10d76a1283d8e9e1721a54e80bb",
+          "bytes": 13968,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -4658,7 +4679,7 @@
       "pages": [
         162
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -4716,8 +4737,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0162-style-revised-candidate-v1.md",
+          "git_blob": "c2b7c40c5d791719e33442941b3a6987fd18f815",
+          "sha256": "3a023d1ba48afc0b9b4df7d2b0fcf46a62e0bc03b50771510b5063cc3df170fc",
+          "bytes": 17625,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -4814,7 +4842,7 @@
       "pages": [
         164
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 164,
@@ -4872,8 +4900,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0164-style-revised-candidate-v1.md",
+          "git_blob": "05b83b66aaa694b51f092a142d122dddc36efef0",
+          "sha256": "52cb0aeebcf2acf463c7859b1610e37bcdf10a3990600589cc229aabc705f81d",
+          "bytes": 14769,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -4883,7 +4918,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -4941,8 +4976,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
+          "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
+          "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
+          "bytes": 17011,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -4981,7 +5023,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 167,
@@ -5039,8 +5081,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
+          "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
+          "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
+          "bytes": 17011,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -5253,7 +5302,7 @@
       "pages": [
         173
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5310,8 +5359,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0173-style-revised-candidate-v1.md",
+          "git_blob": "4fb26ece6775f5c6322213d054b659d9e145fcec",
+          "sha256": "33606d9b735df6072224173872e4c0d3407f65e260442a28d53c18333abd6b93",
+          "bytes": 14423,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -5379,7 +5435,7 @@
       "pages": [
         176
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5437,8 +5493,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0176-style-revised-candidate-v1.md",
+          "git_blob": "bfa3adbedda872cd05968147d142efa8a7983b94",
+          "sha256": "360a4d1eb1b4da876f4df02ef3769fa5ff24b46d7bcbc302be6d128b5772ca58",
+          "bytes": 16994,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -5448,7 +5511,7 @@
       "pages": [
         176
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: مؤجل — عنوان بنيوي محمي يحتاج قرارًا منفصلًا",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 176,
@@ -5506,8 +5569,36 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "held_protected_structural_title",
+        "verified_witnesses": true,
+        "hold_reason": "يتقاطع الإحلال المقترح مع عنوان بنيوي محمي سابقًا؛ لم يُنفَّذ. يحتاج مراجعة مستقلة لنطاق العرض/العنوان دون المساس بالآيات أو الرمز.",
+        "hold_evidence": {
+          "patch": {
+            "id": "J04-R0176-01",
+            "key": "J04-R0176-01-L070",
+            "decision_id": "B09-N176-070-01",
+            "page": 176,
+            "line": 70,
+            "okay": true,
+            "expected": [
+              14105,
+              14182
+            ],
+            "actual": [
+              14105,
+              14182
+            ],
+            "old": "## آخر آية في الأعراف: سجدة لا يُغيَّر رمزها",
+            "new": "## سجدة التلاوة في ختام سورة الأعراف"
+          },
+          "conflicts": [
+            {
+              "id": "TITLE0176-040",
+              "type": "TITLE",
+              "raw": "## آخر آية في الأعراف: سجدة لا يُغيَّر رمزها\n"
+            }
+          ]
+        }
       }
     },
     {
@@ -5749,7 +5840,7 @@
       "pages": [
         182
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -5816,8 +5907,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0182-style-revised-candidate-v1.md",
+          "git_blob": "8e7634b519ed342802bf03b43190c63e85373176",
+          "sha256": "eedea86b46ee42865879df68e8a64edf5a89c0b1533536a32b9cb92fa30b9dd2",
+          "bytes": 18571,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -5972,7 +6070,7 @@
       "pages": [
         187
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json",
       "details": {
         "page": 187,
@@ -6030,8 +6128,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0187-style-revised-candidate-v1.md",
+          "git_blob": "156406cda8e262f99510bef292f389c9f82e0c64",
+          "sha256": "ad7f90d1b3d81ecfaa762a21424c9921301023979f9f1520dc04f46780ed46c3",
+          "bytes": 17019,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -35545,7 +35650,7 @@
       "pages": [
         141
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 88,
@@ -35611,8 +35716,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0141-style-revised-candidate-v1.md",
+          "git_blob": "d88b70f4d91425b82526dd4c6fedd615b62f77e7",
+          "sha256": "dc84532a6e2597e747eb00534c4cdf42de220d143c10b5e40c2c2b4a483f7b74",
+          "bytes": 18765,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -35622,7 +35734,7 @@
       "pages": [
         150
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 78,
@@ -35688,8 +35800,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0150-style-revised-candidate-v1.md",
+          "git_blob": "fa05271834028974d2ae1d331e5819901df590d3",
+          "sha256": "a4d8011c70fcee9655932480450020ba6fe03db9048c352d45af1e4db9decc62",
+          "bytes": 19337,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -35699,7 +35818,7 @@
       "pages": [
         152
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 100,
@@ -35762,8 +35881,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0152-style-revised-candidate-v1.md",
+          "git_blob": "70d10c012a67cdfa16997423671473f5e9cefa90",
+          "sha256": "f6d01ce070249156426d09d036df220e66e7fecc37b4cfa1b484d526068f6ebb",
+          "bytes": 19555,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -35773,7 +35899,7 @@
       "pages": [
         156
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 68,
@@ -35836,8 +35962,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0156-style-revised-candidate-v1.md",
+          "git_blob": "9e8ddeb0df3593bf658c829c81435095670c6a11",
+          "sha256": "0f77e1fa5fad34ce6025aa5bfa9749eb813e487c56a5bd33f8bccf6d64d9051b",
+          "bytes": 16826,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -35847,7 +35980,7 @@
       "pages": [
         180
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 71,
@@ -35910,8 +36043,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0180-style-revised-candidate-v1.md",
+          "git_blob": "0519bbc027fa90d942810b6c86e0251c5997b4fe",
+          "sha256": "e1d4c1570617010f0cf0eaab4895b1477d6e66ce0da2d7dc019bea272aa0f145",
+          "bytes": 17696,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -35921,7 +36061,7 @@
       "pages": [
         187
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 66,
@@ -35984,8 +36124,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R02/p0187-style-revised-candidate-v1.md",
+          "git_blob": "156406cda8e262f99510bef292f389c9f82e0c64",
+          "sha256": "ad7f90d1b3d81ecfaa762a21424c9921301023979f9f1520dc04f46780ed46c3",
+          "bytes": 17019,
+          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -51531,7 +51678,8 @@
     ],
     "revision_candidates": 26,
     "verified_revision_pages": 0,
-    "revision_candidates_written": 6
+    "revision_candidates_written": 21,
+    "held_patch_count": 1
   },
   "scope_enrichment": {
     "count": 181,
