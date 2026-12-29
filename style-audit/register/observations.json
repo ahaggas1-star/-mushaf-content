@@ -2,17 +2,17 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "4e0de1f29f719764f25f88cae3c495e63e7cf302",
+  "source_archive_commit": "a6032d96d4d66728feabb1ab418f09f97b7e73c0",
   "coverage": {
     "auditor": 585,
-    "editor": 502,
-    "both": 502,
+    "editor": 522,
+    "both": 522,
     "any": 585,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
-    "عرض فقط": 510,
+    "عرض فقط": 543,
     "اختياري": 21,
     "تكرار وإيقاع": 156,
     "نثر": 58
@@ -29251,6 +29251,1166 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "B26-D499-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        499
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D499-01",
+        "page": 499,
+        "line": 99,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          45
+        ],
+        "old_exact": "[سجل مصادر الصفحة 499](p0499-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          45
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H500-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        500
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H500-01",
+        "page": 500,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          45
+        ],
+        "old_exact": "الآيات ١٤–٢٢ | الدفعة ٠٥٠",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥٠",
+        "proposed_visible": "الآيات ١٤–٢٢",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ١٤–٢٢» في طبقة القراءة، وانقل «| الدفعة ٠٥٠» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          45
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D500-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        500
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D500-01",
+        "page": 500,
+        "line": 96,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          45
+        ],
+        "old_exact": "[سجل مصادر الصفحة 500](p0500-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          45
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D501-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        501
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D501-01",
+        "page": 501,
+        "line": 92,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          45
+        ],
+        "old_exact": "[سجل مصادر الصفحة 501](p0501-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          45
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H502-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        502
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H502-01",
+        "page": 502,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "shared_page_metadata",
+        "surah_numbers": [
+          45,
+          46
+        ],
+        "old_exact": "الجاثية ٤٥:٣٣–٣٧، ثم الأحقاف ٤٦:١–٥ | الدفعة ٠٥٠",
+        "old_exact_utf8_bytes": 88,
+        "hidden_span_old_exact": " | الدفعة ٠٥٠",
+        "proposed_visible": "الجاثية ٤٥:٣٣–٣٧، ثم الأحقاف ٤٦:١–٥",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الجاثية ٤٥:٣٣–٣٧، ثم الأحقاف ٤٦:١–٥» في طبقة القراءة، وانقل «| الدفعة ٠٥٠» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          45,
+          46
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B26-D502-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        502
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D502-01",
+        "page": 502,
+        "line": 105,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "shared_page_metadata",
+        "surah_numbers": [
+          45,
+          46
+        ],
+        "old_exact": "[سجل مصادر الصفحة 502](p0502-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          45,
+          46
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B26-H503-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        503
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H503-01",
+        "page": 503,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "الآيات ٦–١٤ | الدفعة ٠٥٠",
+        "old_exact_utf8_bytes": 44,
+        "hidden_span_old_exact": " | الدفعة ٠٥٠",
+        "proposed_visible": "الآيات ٦–١٤",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ٦–١٤» في طبقة القراءة، وانقل «| الدفعة ٠٥٠» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D503-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        503
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D503-01",
+        "page": 503,
+        "line": 96,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "[سجل مصادر الصفحة 503](p0503-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D504-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        504
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D504-01",
+        "page": 504,
+        "line": 84,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "[سجل مصادر الصفحة 504](p0504-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٠، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H505-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        505
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H505-01",
+        "page": 505,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "الآيات ٢١–٢٨ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ٢١–٢٨",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ٢١–٢٨» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D505-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        505
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D505-01",
+        "page": 505,
+        "line": 75,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "[سجل مصادر الصفحة 505](p0505-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H506-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        506
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H506-01",
+        "page": 506,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "الآيات ٢٩–٣٥ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ٢٩–٣٥",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ٢٩–٣٥» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D506-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        506
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D506-01",
+        "page": 506,
+        "line": 84,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          46
+        ],
+        "old_exact": "[سجل مصادر الصفحة 506](p0506-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          46
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D507-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        507
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D507-01",
+        "page": 507,
+        "line": 90,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          47
+        ],
+        "old_exact": "[سجل مصادر الصفحة 507](p0507-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          47
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H508-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        508
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H508-01",
+        "page": 508,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          47
+        ],
+        "old_exact": "الآيات ١٢–١٩ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ١٢–١٩",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ١٢–١٩» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          47
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D508-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        508
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D508-01",
+        "page": 508,
+        "line": 96,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          47
+        ],
+        "old_exact": "[سجل مصادر الصفحة 508](p0508-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          47
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D509-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        509
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D509-01",
+        "page": 509,
+        "line": 104,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          47
+        ],
+        "old_exact": "[سجل مصادر الصفحة 509](p0509-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          47
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H510-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        510
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H510-01",
+        "page": 510,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          47
+        ],
+        "old_exact": "الآيات ٣٠–٣٨ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ٣٠–٣٨",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ٣٠–٣٨» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          47
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D510-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        510
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D510-01",
+        "page": 510,
+        "line": 94,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          47
+        ],
+        "old_exact": "[سجل مصادر الصفحة 510](p0510-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          47
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H511-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        511
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H511-01",
+        "page": 511,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "الآيات ١–٩ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 42,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ١–٩",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ١–٩» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D511-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        511
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D511-01",
+        "page": 511,
+        "line": 85,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "[سجل مصادر الصفحة 511](p0511-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H512-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        512
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H512-01",
+        "page": 512,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "الآيات ١٠–١٥ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ١٠–١٥",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ١٠–١٥» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D512-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        512
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D512-01",
+        "page": 512,
+        "line": 73,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "[سجل مصادر الصفحة 512](p0512-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H513-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        513
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H513-01",
+        "page": 513,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "الآيات ١٦–٢٣ | الدفعة ٠٥١",
+        "old_exact_utf8_bytes": 46,
+        "hidden_span_old_exact": " | الدفعة ٠٥١",
+        "proposed_visible": "الآيات ١٦–٢٣",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ١٦–٢٣» في طبقة القراءة، وانقل «| الدفعة ٠٥١» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D513-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        513
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D513-01",
+        "page": 513,
+        "line": 93,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "[سجل مصادر الصفحة 513](p0513-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D514-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        514
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D514-01",
+        "page": 514,
+        "line": 82,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          48
+        ],
+        "old_exact": "[سجل مصادر الصفحة 514](p0514-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥١، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          48
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H515-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        515
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H515-01",
+        "page": 515,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "shared_page_metadata",
+        "surah_numbers": [
+          48,
+          49
+        ],
+        "old_exact": "الفتح ٤٨:٢٩، ثم الحجرات ٤٩:١–٤ | الدفعة ٠٥٢",
+        "old_exact_utf8_bytes": 77,
+        "hidden_span_old_exact": " | الدفعة ٠٥٢",
+        "proposed_visible": "الفتح ٤٨:٢٩، ثم الحجرات ٤٩:١–٤",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الفتح ٤٨:٢٩، ثم الحجرات ٤٩:١–٤» في طبقة القراءة، وانقل «| الدفعة ٠٥٢» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          48,
+          49
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B26-D515-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        515
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D515-01",
+        "page": 515,
+        "line": 80,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "shared_page_metadata",
+        "surah_numbers": [
+          48,
+          49
+        ],
+        "old_exact": "[سجل مصادر الصفحة 515](p0515-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "shared",
+        "local_surahs": [
+          48,
+          49
+        ],
+        "reference_surahs": [],
+        "note": "بيانات رأس/تذييل مشتركة للصفحة؛ تُحسب مرة واحدة في الإجمالي."
+      }
+    },
+    {
+      "id": "B26-D516-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        516
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D516-01",
+        "page": 516,
+        "line": 98,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          49
+        ],
+        "old_exact": "[سجل مصادر الصفحة 516](p0516-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          49
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H517-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        517
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H517-01",
+        "page": 517,
+        "line": 3,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          49
+        ],
+        "old_exact": "الحجرات ٤٩:١٢–١٨ — الدفعة ٠٥٢، مسودة جديدة قيد التحقيق المستقل",
+        "old_exact_utf8_bytes": 116,
+        "hidden_span_old_exact": " — الدفعة ٠٥٢، مسودة جديدة قيد التحقيق المستقل",
+        "proposed_visible": "الحجرات ٤٩:١٢–١٨",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الحجرات ٤٩:١٢–١٨» في طبقة القراءة، وانقل «— الدفعة ٠٥٢، مسودة جديدة قيد التحقيق المستقل» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          49
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D517-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        517
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D517-01",
+        "page": 517,
+        "line": 91,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          49
+        ],
+        "old_exact": "[سجل مصادر الصفحة 517](p0517-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          49
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-H518-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        518
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-H518-01",
+        "page": 518,
+        "line": 2,
+        "kind": "DISPLAY_ONLY_HEADER_METADATA",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          50
+        ],
+        "old_exact": "الآيات ١–١٥ | الدفعة ٠٥٢",
+        "old_exact_utf8_bytes": 44,
+        "hidden_span_old_exact": " | الدفعة ٠٥٢",
+        "proposed_visible": "الآيات ١–١٥",
+        "reason": "في سطر النطاق عنصران مختلفان: تعريف الصفحة ونطاق الآيات مفيدان للقارئ ويجب بقاؤهما، أما رقم الدفعة وحالة مسودة الكاتب فبيانات سير عمل تاريخية، لا جزء من شرح الآيات. إثبات وجود السطر في Markdown لا يثبت عرضه في التطبيق.",
+        "display_only_proposal": "إذا ثبت الظهور في واجهة القارئ فقط، أبقِ «الآيات ١–١٥» في طبقة القراءة، وانقل «| الدفعة ٠٥٢» إلى metadata الإنتاج أو احجبه بصريًا؛ لا تحذف العنوان أو مدى الآيات ولا تغيّر Markdown.",
+        "meaning_and_evidence_preservation": "النطاق القرآني الفعلي والعنوان الحقيقي للصفحة أو السورة، والآيات المرقمة والبسملة والوقف وعلامات الربع، كلها محفوظة حرفيًا؛ التوصية تخص طبقة عرض البيانات التاريخية فقط.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          50
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "B26-D518-01",
+      "batch": "B26",
+      "category": "عرض فقط",
+      "pages": [
+        518
+      ],
+      "status": "مشروط بفحص العرض — غير منفذ",
+      "source": "style-audit/B26/mushaf-style-audit-B26-coverage.json",
+      "details": {
+        "id": "B26-D518-01",
+        "page": 518,
+        "line": 106,
+        "kind": "DISPLAY_ONLY",
+        "surah_attribution": "page_metadata",
+        "surah_numbers": [
+          50
+        ],
+        "old_exact": "[سجل مصادر الصفحة 518](p0518-sources-v1.md) · مسودة الكاتب — الدفعة ٠٥٢، قيد التحقيق المستقل، غير معتمدة للنشر.",
+        "old_exact_utf8_bytes": 181,
+        "reason": "سجل المصادر قابل لأن يكون تنقّلًا مفيدًا، أما ذيل «مسودة الكاتب — الدفعة — قيد التحقيق — غير معتمدة للنشر» فهو بيانات حالة إنتاج تاريخية في Markdown القارئ، وليس آية أو شرحًا أو عنوان سورة. وجوده في الملف لا يثبت ظهوره في التطبيق.",
+        "display_only_proposal": "بعد اختبار ظهور السطر في التطبيق فقط: افصل الرابط إلى تبويب/تنقل «المصادر»، وسجل حالة الإنتاج إلى بيانات الإدارة بعيدًا عن نثر القارئ. إن لم يكن ظاهرًا، فلا إجراء. لا تحذف التذييل من Markdown الحاكم.",
+        "meaning_and_evidence_preservation": "رابط المصادر محفوظ ضمن التنقل، والنطاق والعناوين الحقيقية والقرآن والمقتطفات والحديث والأمثلة والاحترازات لا تمس، دون تغيير تشكيل أو Unicode أو علامات وقف وسكت.",
+        "condition": "unverified_actual_reader_UI_visibility",
+        "reader_file_unchanged": true
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          50
+        ],
+        "reference_surahs": []
+      }
     }
   ],
   "pages": {
@@ -39088,8 +40248,10 @@
       "final_report": "pages/p0499/final-check.md",
       "verification": "pages/p0499/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-D499-01"
+      ]
     },
     "500": {
       "page": 500,
@@ -39106,8 +40268,11 @@
       "final_report": "pages/p0500/final-check.md",
       "verification": "pages/p0500/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H500-01",
+        "B26-D500-01"
+      ]
     },
     "501": {
       "page": 501,
@@ -39124,9 +40289,10 @@
       "final_report": "pages/p0501/final-check.md",
       "verification": "pages/p0501/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A20-P0501"
+        "A20-P0501",
+        "B26-D501-01"
       ]
     },
     "502": {
@@ -39150,9 +40316,11 @@
       "final_report": "pages/p0502/final-check.md",
       "verification": "pages/p0502/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A20-P0502"
+        "A20-P0502",
+        "B26-H502-01",
+        "B26-D502-01"
       ]
     },
     "503": {
@@ -39170,9 +40338,11 @@
       "final_report": "pages/p0503/final-check.md",
       "verification": "pages/p0503/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0503"
+        "A21-P0503",
+        "B26-H503-01",
+        "B26-D503-01"
       ]
     },
     "504": {
@@ -39190,8 +40360,10 @@
       "final_report": "pages/p0504/final-check.md",
       "verification": "pages/p0504/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-D504-01"
+      ]
     },
     "505": {
       "page": 505,
@@ -39208,8 +40380,11 @@
       "final_report": "pages/p0505/final-check.md",
       "verification": "pages/p0505/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H505-01",
+        "B26-D505-01"
+      ]
     },
     "506": {
       "page": 506,
@@ -39226,8 +40401,11 @@
       "final_report": "pages/p0506/final-check.md",
       "verification": "pages/p0506/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H506-01",
+        "B26-D506-01"
+      ]
     },
     "507": {
       "page": 507,
@@ -39244,9 +40422,10 @@
       "final_report": "pages/p0507/final-check.md",
       "verification": "pages/p0507/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0507"
+        "A21-P0507",
+        "B26-D507-01"
       ]
     },
     "508": {
@@ -39264,8 +40443,11 @@
       "final_report": "pages/p0508/final-check.md",
       "verification": "pages/p0508/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H508-01",
+        "B26-D508-01"
+      ]
     },
     "509": {
       "page": 509,
@@ -39282,9 +40464,10 @@
       "final_report": "pages/p0509/final-check.md",
       "verification": "pages/p0509/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0509"
+        "A21-P0509",
+        "B26-D509-01"
       ]
     },
     "510": {
@@ -39302,8 +40485,11 @@
       "final_report": "pages/p0510/final-check.md",
       "verification": "pages/p0510/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H510-01",
+        "B26-D510-01"
+      ]
     },
     "511": {
       "page": 511,
@@ -39320,8 +40506,11 @@
       "final_report": "pages/p0511/final-check.md",
       "verification": "pages/p0511/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H511-01",
+        "B26-D511-01"
+      ]
     },
     "512": {
       "page": 512,
@@ -39338,9 +40527,11 @@
       "final_report": "pages/p0512/final-check.md",
       "verification": "pages/p0512/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0512"
+        "A21-P0512",
+        "B26-H512-01",
+        "B26-D512-01"
       ]
     },
     "513": {
@@ -39358,8 +40549,11 @@
       "final_report": "pages/p0513/final-check.md",
       "verification": "pages/p0513/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H513-01",
+        "B26-D513-01"
+      ]
     },
     "514": {
       "page": 514,
@@ -39376,9 +40570,10 @@
       "final_report": "pages/p0514/final-check.md",
       "verification": "pages/p0514/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0514"
+        "A21-P0514",
+        "B26-D514-01"
       ]
     },
     "515": {
@@ -39402,9 +40597,11 @@
       "final_report": "pages/p0515/final-check.md",
       "verification": "pages/p0515/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0515"
+        "A21-P0515",
+        "B26-H515-01",
+        "B26-D515-01"
       ]
     },
     "516": {
@@ -39422,9 +40619,10 @@
       "final_report": "pages/p0516/final-check.md",
       "verification": "pages/p0516/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0516"
+        "A21-P0516",
+        "B26-D516-01"
       ]
     },
     "517": {
@@ -39442,9 +40640,11 @@
       "final_report": "pages/p0517/final-check.md",
       "verification": "pages/p0517/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
+      "editor_reviewed": true,
       "item_ids": [
-        "A21-P0517"
+        "A21-P0517",
+        "B26-H517-01",
+        "B26-D517-01"
       ]
     },
     "518": {
@@ -39462,8 +40662,11 @@
       "final_report": "pages/p0518/final-check.md",
       "verification": "pages/p0518/verification-v2.md",
       "auditor_reviewed": true,
-      "editor_reviewed": false,
-      "item_ids": []
+      "editor_reviewed": true,
+      "item_ids": [
+        "B26-H518-01",
+        "B26-D518-01"
+      ]
     },
     "519": {
       "page": 519,
@@ -40844,6 +42047,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A23 / B25",
+  "latest_batch": "A23 / B26",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
