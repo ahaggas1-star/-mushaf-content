@@ -1,0 +1,1035 @@
+{
+  "schema": "mushaf-style-revision-proof-v2",
+  "source_adjudication_commit": "0772b1d2e1fa1100fdcbbc32d1e646200a2ec5c7",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "status": "candidate_only_not_approved",
+  "pages": [
+    {
+      "page": 234,
+      "baseline_path": "pages/p0234/reviewed-v2.md",
+      "baseline_git_blob": "41e6fe64294a819c1f95e9d98241c4f5ea62aba1",
+      "baseline_sha256": "113e6a9d23231b1bdeba1685790b8cde96ef19130c6fd04dc0652b8000c44270",
+      "baseline_bytes": 15039,
+      "candidate_filename": "p0234-style-revised-candidate-v1.md",
+      "candidate_sha256": "d5395fed7f71cb988949427bba8d3740efdfc677502af9ec74da053a91859292",
+      "candidate_git_blob": "947c81bd6457a6fab5210cc649382719e45e80d7",
+      "candidate_bytes": 14926,
+      "patches": [
+        {
+          "id": "J07-P0234-01",
+          "key": "J07-P0234-01-L070",
+          "decision_id": "A10-P0234",
+          "page": 234,
+          "line": 70,
+          "okay": true,
+          "expected": [
+            14384,
+            14851
+          ],
+          "actual": [
+            14384,
+            14851
+          ],
+          "old": "وهكذا انتهت ص٢٣٤ بسؤال مهم عن مسؤولية الإنسان في نفسه ومجتمعه: الاستقامة، والبعد عن الظلم، والصلاة، والصبر، والإصلاح. أما أول ص٢٣٥ ففيها كلام عن اختلاف الناس ومشيئة الله، وما الذي ينتفع به المؤمن من هذا كله؛ نحافظ على الحد هنا ولا نستبق تفسير الآية التالية.",
+          "new": "وهكذا تجمع الآيات بين مسؤولية الإنسان عن نفسه ومجتمعه: الاستقامة، والبعد عن الظلم، والصلاة، والصبر، والإصلاح. ثم ينتقل السياق إلى اختلاف الناس ومشيئة الله، وإلى ما ينتفع به المؤمن من هذا المعنى.",
+          "after_byte_start": 14384,
+          "after_byte_end": 14738,
+          "old_bytes": 467,
+          "new_bytes": 354
+        }
+      ],
+      "before_lf": 74,
+      "after_lf": 74,
+      "protected_spans_exact": 23,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0234-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 236,
+      "baseline_path": "pages/p0236/reviewed-v2.md",
+      "baseline_git_blob": "0419d369bb3ff965ffbe33ebcb9da73da289ac87",
+      "baseline_sha256": "b490279682ec93a5052d848f2280aae8939f581188c6ac86ad71e691c8ccfe39",
+      "baseline_bytes": 17341,
+      "candidate_filename": "p0236-style-revised-candidate-v1.md",
+      "candidate_sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
+      "candidate_git_blob": "a6d136d3add3aa52185c6cf19ac0d65232983773",
+      "candidate_bytes": 17152,
+      "patches": [
+        {
+          "id": "J07-P0236-01",
+          "key": "J07-P0236-01-L015",
+          "decision_id": "A10-P0236",
+          "page": 236,
+          "line": 15,
+          "okay": true,
+          "expected": [
+            2499,
+            2572
+          ],
+          "actual": [
+            2499,
+            2572
+          ],
+          "old": "هذا مثال افتراضي من الكاتب، مو ادّعاء أن",
+          "new": "وهذا مثال للتقريب، مو معناه أن",
+          "after_byte_start": 2499,
+          "after_byte_end": 2554,
+          "old_bytes": 73,
+          "new_bytes": 55
+        },
+        {
+          "id": "J07-P0236-02",
+          "key": "J07-P0236-02-L057",
+          "decision_id": "A10-P0236",
+          "page": 236,
+          "line": 57,
+          "okay": true,
+          "expected": [
+            11987,
+            12147
+          ],
+          "actual": [
+            11987,
+            12147
+          ],
+          "old": "مو مطلوب أن ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة.",
+          "new": "ومشهد البئر تكمله الآيات التالية، وما ننسب ليوسف كلامًا لم يذكره القرآن ولم يثبت في السنة.",
+          "after_byte_start": 11969,
+          "after_byte_end": 12133,
+          "old_bytes": 160,
+          "new_bytes": 164
+        },
+        {
+          "id": "J07-P0236-03",
+          "key": "J07-P0236-03-L065",
+          "decision_id": "B12-N236-065",
+          "page": 236,
+          "line": 65,
+          "okay": true,
+          "expected": [
+            13118,
+            13510
+          ],
+          "actual": [
+            13118,
+            13510
+          ],
+          "old": "وفي الكلمات المعروضة ظهر سكون وعلامة أداء بتركيب آخر، وهذا فرق **ضبط وأداء داخل الكلمة** وليس علامة وقف بين الجمل، فلا نغيّر حرفًا من نص المتصل. ولا نستعمل اتفاق الرسم التقريبي دليلًا على أن الطبقتين متطابقتان حرفيًا.",
+          "new": "وفي عرض الكلمات يظهر السكون وعلامة الأداء بتركيب مختلف؛ هذا فرق **ضبط وأداء داخل الكلمة** لا علامة وقف بين الجمل، ولا يدلّ تشابه الرسم على تطابق العرضين حرفيًا أو على تغيير لفظ الآية.",
+          "after_byte_start": 13104,
+          "after_byte_end": 13433,
+          "old_bytes": 392,
+          "new_bytes": 329
+        },
+        {
+          "id": "J07-P0236-04",
+          "key": "J07-P0236-04-L083",
+          "decision_id": "AM-P0236-L083-B16742",
+          "page": 236,
+          "line": 83,
+          "okay": true,
+          "expected": [
+            16733,
+            17339
+          ],
+          "actual": [
+            16733,
+            17339
+          ],
+          "old": "وهنا تنتهي الصفحة عند ردّهم. الأخوة تكلموا عن حمايته من الذئب، لكن حزن أبيهم من الفراق لم يُجب عنه صراحة في كلامهم المنقول. لاحظ هالفرق بين ما أقلق الأب وما ركز عليه الإخوة، دون الجزم بما دار في صدورهم لحظة الرد. الصفحة التالية تنقل ما حدث حين خرج يوسف معهم، وما يلزمنا الآن ألا نضيف إلى هذا الحوار تفاصيل لم ينزل بها قرآن أو تصح بها سنة.",
+          "new": "الإخوة أجابوا عن خوف يعقوب من الذئب، لكنهم ما أجابوا صراحة عن حزنه من فراق يوسف. وهذا فرق بين ما أقلق الأب وما ركّز عليه الإخوة، من غير جزم بما دار في صدورهم لحظة الرد. وبعدها تنقل الآيات ما حدث حين خرج يوسف معهم، وما نزيد على الحوار تفاصيل لم يذكرها القرآن أو تثبت بها السنة.",
+          "after_byte_start": 16656,
+          "after_byte_end": 17150,
+          "old_bytes": 606,
+          "new_bytes": 494
+        }
+      ],
+      "before_lf": 84,
+      "after_lf": 84,
+      "protected_spans_exact": 23,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 237,
+      "baseline_path": "pages/p0237/reviewed-v2.md",
+      "baseline_git_blob": "afc1155683e7e3cc5668d716537470d825bbe69e",
+      "baseline_sha256": "f16ba451666a174dd41bae5ba71b4586f3a593178f8a68d64d318526e195568b",
+      "baseline_bytes": 16222,
+      "candidate_filename": "p0237-style-revised-candidate-v1.md",
+      "candidate_sha256": "233e878b5aef2ddf30196637c11ecbce662e77647f1442545553d99cc1f1f963",
+      "candidate_git_blob": "302e3f4d27179de8266ff78fcee1e49c5e2695e4",
+      "candidate_bytes": 16235,
+      "patches": [
+        {
+          "id": "J07-P0237-01",
+          "key": "J07-P0237-01-L052",
+          "decision_id": "AM-P0237-L052-B10835",
+          "page": 237,
+          "line": 52,
+          "okay": true,
+          "expected": [
+            10828,
+            10922
+          ],
+          "actual": [
+            10828,
+            10922
+          ],
+          "old": "ولا نستورد حكاية العبد الهارب على أنها خبر مقطوع به.",
+          "new": "ولا نجزم بحكاية العبد الهارب كأنها خبر ثابت.",
+          "after_byte_start": 10828,
+          "after_byte_end": 10908,
+          "old_bytes": 94,
+          "new_bytes": 80
+        },
+        {
+          "id": "J07-P0237-02",
+          "key": "J07-P0237-02-L054",
+          "decision_id": "A10-P0237",
+          "page": 237,
+          "line": 54,
+          "okay": true,
+          "expected": [
+            11437,
+            11513
+          ],
+          "actual": [
+            11437,
+            11513
+          ],
+          "old": "هذا تقريب من الكاتب، لا تقرير لسعر تاريخي.",
+          "new": "هذا تقريب للمعنى، مو خبر عن مقدار الدراهم في تلك الواقعة.",
+          "after_byte_start": 11423,
+          "after_byte_end": 11526,
+          "old_bytes": 76,
+          "new_bytes": 103
+        }
+      ],
+      "before_lf": 76,
+      "after_lf": 76,
+      "protected_spans_exact": 29,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0237-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 241,
+      "baseline_path": "pages/p0241/reviewed-v2.md",
+      "baseline_git_blob": "81f6232c5a8b39a7258cc9cfc1f13b0edd605d32",
+      "baseline_sha256": "d0ece69ec8e510c4562a5f9cf5311514e0a2510a47f87494e94280e032d3a427",
+      "baseline_bytes": 15537,
+      "candidate_filename": "p0241-style-revised-candidate-v1.md",
+      "candidate_sha256": "cbefd1a3265dec6396843d8bb73813809b774fe5faef555865b2e8efc458ec2a",
+      "candidate_git_blob": "d387cb76aedf8449e6a4f97961e688bef4eaef9a",
+      "candidate_bytes": 15518,
+      "patches": [
+        {
+          "id": "J07-P0241-01",
+          "key": "J07-P0241-01-L054",
+          "decision_id": "A10-P0241",
+          "page": 241,
+          "line": 54,
+          "okay": true,
+          "expected": [
+            10663,
+            10808
+          ],
+          "actual": [
+            10663,
+            10808
+          ],
+          "old": "المثال من الكاتب، وليس أمرًا شرعيًا بأن يؤخر كل مظلوم فرصة الخروج أو قبول العفو.",
+          "new": "هذا المثال للتقريب، مو حكمًا يطلب من كل مظلوم تأخير فرصة خروجه أو رفض العفو.",
+          "after_byte_start": 10663,
+          "after_byte_end": 10800,
+          "old_bytes": 145,
+          "new_bytes": 137
+        },
+        {
+          "id": "J07-P0241-02",
+          "key": "J07-P0241-02-L072",
+          "decision_id": "A10-P0241",
+          "page": 241,
+          "line": 72,
+          "okay": true,
+          "expected": [
+            15177,
+            15340
+          ],
+          "actual": [
+            15177,
+            15340
+          ],
+          "old": "والصفحة التالية المحققة أسلوبيًا تبسط لك الخلاف نفسه؛ لذلك ما أكرر شرحها ولا أغيّرها هنا.",
+          "new": "والخلاف في صاحب هذا القول له أثر في فهم الحوار، فاقرأ أقوال المفسرين مع سياق الآيات.",
+          "after_byte_start": 15169,
+          "after_byte_end": 15321,
+          "old_bytes": 163,
+          "new_bytes": 152
+        }
+      ],
+      "before_lf": 76,
+      "after_lf": 76,
+      "protected_spans_exact": 45,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0241-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 243,
+      "baseline_path": "pages/p0243/reviewed-v2.md",
+      "baseline_git_blob": "1776a9bd07c962385ad89ce0749d23e8a9f86380",
+      "baseline_sha256": "2ce0a181f6951fc59eddd8d4ec9617be5968954995da030d5678ea9cc44c074b",
+      "baseline_bytes": 13856,
+      "candidate_filename": "p0243-style-revised-candidate-v1.md",
+      "candidate_sha256": "b032829ee142702a8b656a02009069136c90e9415256c2b9a0dbe963a4cc02b0",
+      "candidate_git_blob": "e192031b93aa2833519d7fb04dd32defe6f514da",
+      "candidate_bytes": 13887,
+      "patches": [
+        {
+          "id": "J07-P0243-01",
+          "key": "J07-P0243-01-L062",
+          "decision_id": "A10-P0243",
+          "page": 243,
+          "line": 62,
+          "okay": true,
+          "expected": [
+            13489,
+            13676
+          ],
+          "actual": [
+            13489,
+            13676
+          ],
+          "old": "نترك وصف الحادثة التالية لصفحة ٢٤٤، التي تبدأ بالآية ٧٠، من غير ما نستبقها بشرح عمليات أو اتهامات لأحد.",
+          "new": "والآيات التالية تكمل ما جرى بعد اجتماع يوسف بأخيه، من غير أن نضيف حكايات عن طريقة تدبير الأمر أو نتّهم أحدًا بما لم يثبت.",
+          "after_byte_start": 13489,
+          "after_byte_end": 13707,
+          "old_bytes": 187,
+          "new_bytes": 218
+        }
+      ],
+      "before_lf": 66,
+      "after_lf": 66,
+      "protected_spans_exact": 38,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0243-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 245,
+      "baseline_path": "pages/p0245/reviewed-v2.md",
+      "baseline_git_blob": "06865b82a860981f86b8e229e5101d6881ee2b2b",
+      "baseline_sha256": "5c74fd17afa0583e8915615c366a2027415485bcf768a86a7e8da083a91fc8f9",
+      "baseline_bytes": 13307,
+      "candidate_filename": "p0245-style-revised-candidate-v1.md",
+      "candidate_sha256": "22e286b3a722fd933075e651b722467b8fb67bb4298c223cb091c38068a2e589",
+      "candidate_git_blob": "27be0e764bc8e39f84c69c909d0d1359196f5142",
+      "candidate_bytes": 13264,
+      "patches": [
+        {
+          "id": "J07-P0245-01",
+          "key": "J07-P0245-01-L068",
+          "decision_id": "A10-P0245",
+          "page": 245,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            12824,
+            13116
+          ],
+          "actual": [
+            12824,
+            13116
+          ],
+          "old": "هنا ينتهي نطاق ص٢٤٥ عند الآية ٨٦. والآية التي تليها تبدأ بتوجيه يعقوب أبناءه للبحث عن يوسف وأخيه، فتظهر ثمرة رجائه في تصرفه، لكن نترك نصها وشرحها للصفحة التالية.",
+          "new": "وبعد ما أظهر يعقوب رجاءه في الله، ستراه في الآية التالية يوجّه أبناءه للبحث عن يوسف وأخيه؛ فيظهر أثر هذا الرجاء في سعيه، مو في كلامه وحده.",
+          "after_byte_start": 12824,
+          "after_byte_end": 13073,
+          "old_bytes": 292,
+          "new_bytes": 249
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 26,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0245-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 248,
+      "baseline_path": "pages/p0248/reviewed-v2.md",
+      "baseline_git_blob": "82d36a31b6a708c7c9b6275213e1e2b4f1a81add",
+      "baseline_sha256": "69aa93712cee6c7e6295b5cc50018df4f42d780c8d0473d0b6c199f30ce85ecd",
+      "baseline_bytes": 15636,
+      "candidate_filename": "p0248-style-revised-candidate-v1.md",
+      "candidate_sha256": "6e579649c49bf45f1f4c385bf092616e66e09dc46717f62d4de27d66e5e4005e",
+      "candidate_git_blob": "712f71d7a6eb91dea79dd623bd9ec5814c96323a",
+      "candidate_bytes": 15668,
+      "patches": [
+        {
+          "id": "J07-P0248-01",
+          "key": "J07-P0248-01-L060",
+          "decision_id": "A10-P0248",
+          "page": 248,
+          "line": 60,
+          "okay": true,
+          "expected": [
+            12612,
+            12782
+          ],
+          "actual": [
+            12612,
+            12782
+          ],
+          "old": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى.",
+          "new": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة.",
+          "after_byte_start": 12612,
+          "after_byte_end": 12814,
+          "old_bytes": 170,
+          "new_bytes": 202
+        }
+      ],
+      "before_lf": 74,
+      "after_lf": 74,
+      "protected_spans_exact": 38,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0248-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 249,
+      "baseline_path": "pages/p0249/reviewed-v2.md",
+      "baseline_git_blob": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+      "baseline_sha256": "141e08321e41e5fff80ebf254abbac26f70073ea1e960caa3c9a9a89d8166f29",
+      "baseline_bytes": 13589,
+      "candidate_filename": "p0249-style-revised-candidate-v1.md",
+      "candidate_sha256": "975494623b19f46a91d9ac0e3a80823124e902a85b93d2568c6d8293723fdea2",
+      "candidate_git_blob": "89d7c1abe7670d8581a9a7473898c45497366dda",
+      "candidate_bytes": 13373,
+      "patches": [
+        {
+          "id": "J07-P0249-01",
+          "key": "J07-P0249-01-L014",
+          "decision_id": "B13-N249-014",
+          "page": 249,
+          "line": 14,
+          "okay": true,
+          "expected": [
+            1498,
+            1706
+          ],
+          "actual": [
+            1498,
+            1706
+          ],
+          "old": "نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه. ",
+          "new": "",
+          "after_byte_start": 1498,
+          "after_byte_end": 1498,
+          "old_bytes": 208,
+          "new_bytes": 0
+        },
+        {
+          "id": "J07-P0249-02",
+          "key": "J07-P0249-02-L062",
+          "decision_id": "AM-P0249-L062-B13214",
+          "page": 249,
+          "line": 62,
+          "okay": true,
+          "expected": [
+            13212,
+            13399
+          ],
+          "actual": [
+            13212,
+            13399
+          ],
+          "old": "وتنتهي الصفحة هنا، أما الرعد 6 وما بعدها فموضعه الصفحة التالية، وفيه بيان اجتماع مغفرة الله وشدة عقابه.",
+          "new": "وبعد هذا الوعيد تأتي الآية التالية بذكر مغفرة الله مع شدة عقابه؛ فلا يُفصل هذا السياق عن سعة رحمته.",
+          "after_byte_start": 13004,
+          "after_byte_end": 13183,
+          "old_bytes": 187,
+          "new_bytes": 179
+        }
+      ],
+      "before_lf": 66,
+      "after_lf": 66,
+      "protected_spans_exact": 36,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0249-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 251,
+      "baseline_path": "pages/p0251/reviewed-v2.md",
+      "baseline_git_blob": "9bb94bcb97d6e88be2f9491534414b246e22285a",
+      "baseline_sha256": "035732b99a9a8504c5d783594ada2b44e8e18888c0288d8bab1e00b8a1e888e6",
+      "baseline_bytes": 15377,
+      "candidate_filename": "p0251-style-revised-candidate-v1.md",
+      "candidate_sha256": "260149254d6d14dae74b68fd7b390dde51770b3054159acfa614b5c0bb69053a",
+      "candidate_git_blob": "ca9a96f5a6b228b67bcdabacbe16f16b563848ae",
+      "candidate_bytes": 15348,
+      "patches": [
+        {
+          "id": "J07-P0251-01",
+          "key": "J07-P0251-01-L025",
+          "decision_id": "B13-N251-025",
+          "page": 251,
+          "line": 25,
+          "okay": true,
+          "expected": [
+            4723,
+            4986
+          ],
+          "actual": [
+            4723,
+            4986
+          ],
+          "old": "أثبتنا العلامة داخل الآية قبل رقمها؛ أما تفاصيل أحكام سجود التلاوة للمكلّفين ومواضع الخلاف الفقهي، فلها تحقيق مستقل، وليست هي موضوع هذه الفقرة.",
+          "new": "موضعها هنا قبل رقم الآية، أما أحكام سجود التلاوة للمكلّفين والخلاف الفقهي فيها فلها تفصيل عند أهل العلم، وليست موضوع هذه الفقرة.",
+          "after_byte_start": 4723,
+          "after_byte_end": 4957,
+          "old_bytes": 263,
+          "new_bytes": 234
+        }
+      ],
+      "before_lf": 65,
+      "after_lf": 65,
+      "protected_spans_exact": 12,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0251-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 256,
+      "baseline_path": "pages/p0256/reviewed-v2.md",
+      "baseline_git_blob": "81153ca10cb82e48c9ddab1bad8d173275e6a589",
+      "baseline_sha256": "e806dd8da7e2aa8832e2599459bfbe1572128de536c5c3b12eb8a0d2ca253409",
+      "baseline_bytes": 14202,
+      "candidate_filename": "p0256-style-revised-candidate-v1.md",
+      "candidate_sha256": "5a248e59240060d7ae62e4d410b0b0e4f1b38d8d9369a0a453142a62ea26baa7",
+      "candidate_git_blob": "5356ccd8d81e9bd6faafcaa98c53ccbc87eaad88",
+      "candidate_bytes": 14194,
+      "patches": [
+        {
+          "id": "J08-R0256-01",
+          "key": "J08-R0256-01-L032",
+          "decision_id": "B13-N256-032",
+          "page": 256,
+          "line": 32,
+          "okay": true,
+          "expected": [
+            7789,
+            7994
+          ],
+          "actual": [
+            7789,
+            7994
+          ],
+          "old": "لم أجعل هذه الجمل جزءًا من آية إبراهيم، بل هي شاهد حديثي مستقل بلفظه ومعناه، ومصدره المباشر مبيّن في سجل التحقيق.",
+          "new": "وهذه الجمل من الحديث القدسي الذي رواه مسلم (٢٥٧٧)، وليست من نص آية إبراهيم؛ وهي شاهد مستقل على غنى الله وعدله.",
+          "after_byte_start": 7789,
+          "after_byte_end": 7986,
+          "old_bytes": 205,
+          "new_bytes": 197
+        }
+      ],
+      "before_lf": 58,
+      "after_lf": 58,
+      "protected_spans_exact": 12,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0256-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 257,
+      "baseline_path": "pages/p0257/reviewed-v2.md",
+      "baseline_git_blob": "b279d9f8a990d3b6cdab600d89c54904ccb1683c",
+      "baseline_sha256": "7287813e1fb2d5dba62f37759a5706951a5fadcd706452fc2eba14b8ad177b1e",
+      "baseline_bytes": 12837,
+      "candidate_filename": "p0257-style-revised-candidate-v1.md",
+      "candidate_sha256": "7ddcac2b884b793586609c683f1ea3ebcf72aee5398019592d202bd45d9b3d53",
+      "candidate_git_blob": "0b4c0f6c07439c4ad1b6c21c162fee41d5d1c1f6",
+      "candidate_bytes": 12791,
+      "patches": [
+        {
+          "id": "J08-R0257-01",
+          "key": "J08-R0257-01-L056",
+          "decision_id": "A11-P0257",
+          "page": 257,
+          "line": 56,
+          "okay": true,
+          "expected": [
+            12288,
+            12335
+          ],
+          "actual": [
+            12288,
+            12335
+          ],
+          "old": "، من غير أن نستبق نصها هنا.",
+          "new": ".",
+          "after_byte_start": 12288,
+          "after_byte_end": 12289,
+          "old_bytes": 47,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 62,
+      "after_lf": 62,
+      "protected_spans_exact": 16,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0257-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 259,
+      "baseline_path": "pages/p0259/reviewed-v2.md",
+      "baseline_git_blob": "fd457f72c0ba9e1db5aac01d7eaf7fc0a7b8e621",
+      "baseline_sha256": "d109e26bb71c5b69bc75a86df40298a504ccd1ae5caabae3c8b3ce717352d4f6",
+      "baseline_bytes": 20399,
+      "candidate_filename": "p0259-style-revised-candidate-v1.md",
+      "candidate_sha256": "f02d14520e7566626efce4aadde0e99de74182d25e1068626e52f60477af4ddd",
+      "candidate_git_blob": "5e3b982788c718a9e62800330fc56ab0cb15175f",
+      "candidate_bytes": 20304,
+      "patches": [
+        {
+          "id": "J08-R0259-01",
+          "key": "J08-R0259-01-L046",
+          "decision_id": "A11-P0259",
+          "page": 259,
+          "line": 46,
+          "okay": true,
+          "expected": [
+            10188,
+            10214
+          ],
+          "actual": [
+            10188,
+            10214
+          ],
+          "old": "داخل القوس قبل",
+          "new": "تظهر قبل",
+          "after_byte_start": 10188,
+          "after_byte_end": 10203,
+          "old_bytes": 26,
+          "new_bytes": 15
+        },
+        {
+          "id": "J08-R0259-02",
+          "key": "J08-R0259-02-L052",
+          "decision_id": "A11-P0259",
+          "page": 259,
+          "line": 52,
+          "okay": true,
+          "expected": [
+            12028,
+            12153
+          ],
+          "actual": [
+            12028,
+            12153
+          ],
+          "old": "لكنه ربط تحريري من الكاتب، وليس قولًا مسندًا لمفسر إلا إذا نُسب إليه.",
+          "new": "وهذي مقارنة للتأمل، ما ننسبها إلى مفسّر بغير دليل.",
+          "after_byte_start": 12017,
+          "after_byte_end": 12108,
+          "old_bytes": 125,
+          "new_bytes": 91
+        },
+        {
+          "id": "J08-R0259-03",
+          "key": "J08-R0259-03-L084",
+          "decision_id": "A11-P0259",
+          "page": 259,
+          "line": 84,
+          "okay": true,
+          "expected": [
+            19900,
+            19951
+          ],
+          "actual": [
+            19900,
+            19951
+          ],
+          "old": "، لكن نصها ليس من هذه الصفحة.",
+          "new": ".",
+          "after_byte_start": 19855,
+          "after_byte_end": 19856,
+          "old_bytes": 51,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 88,
+      "after_lf": 88,
+      "protected_spans_exact": 38,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0259-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 261,
+      "baseline_path": "pages/p0261/reviewed-v2.md",
+      "baseline_git_blob": "143696030635cf065f100b52b0b9072d117d65a4",
+      "baseline_sha256": "ddf01369535e574b1bf989f17de53aab9a2d832243636b3b04d076bd85966aa9",
+      "baseline_bytes": 14465,
+      "candidate_filename": "p0261-style-revised-candidate-v1.md",
+      "candidate_sha256": "cc57343cffb009c8d8553193b44f1df745fb4dc1e9389247fc344179d9094742",
+      "candidate_git_blob": "0248cefd657731bdbd856487b2b26aef20b0d5de",
+      "candidate_bytes": 14418,
+      "patches": [
+        {
+          "id": "J08-R0261-01",
+          "key": "J08-R0261-01-L066",
+          "decision_id": "A11-P0261",
+          "page": 261,
+          "line": 66,
+          "okay": true,
+          "expected": [
+            14208,
+            14256
+          ],
+          "actual": [
+            14208,
+            14256
+          ],
+          "old": "، ولا ندخلها في هذه الصفحة.",
+          "new": ".",
+          "after_byte_start": 14208,
+          "after_byte_end": 14209,
+          "old_bytes": 48,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 70,
+      "after_lf": 70,
+      "protected_spans_exact": 21,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0261-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 262,
+      "baseline_path": "pages/p0262/reviewed-v2.md",
+      "baseline_git_blob": "edc78489211e8df56a9abb8f35ba34ffa20f0d65",
+      "baseline_sha256": "5f5c5ae23f7170a162a9e9bbefb09e4185b1eaad46248db1fd7f8d42d12dc23c",
+      "baseline_bytes": 14361,
+      "candidate_filename": "p0262-style-revised-candidate-v1.md",
+      "candidate_sha256": "57fb28e8ae926f1cdd8da406d7cffe0688ecd9b0b92dbabf000be5eeb6a67efe",
+      "candidate_git_blob": "6fa23c90ccb8c33429876f17fb16d28fe97c0cf3",
+      "candidate_bytes": 14361,
+      "patches": [
+        {
+          "id": "J08-R0262-01",
+          "key": "J08-R0262-01-L058",
+          "decision_id": "B14-N262-058-01",
+          "page": 262,
+          "line": 58,
+          "okay": true,
+          "expected": [
+            9640,
+            9779
+          ],
+          "actual": [
+            9640,
+            9779
+          ],
+          "old": "هذا يحتاج ضبطًا في تحقيق النص والطبقات، لكنه مو سبب نبدّل حرفًا من آية بظننا.",
+          "new": "واختلاف طريقة العرض يحتاج إلى التثبت من النص، مو أن نبدّل حرفًا من آية بظننا.",
+          "after_byte_start": 9640,
+          "after_byte_end": 9779,
+          "old_bytes": 139,
+          "new_bytes": 139
+        }
+      ],
+      "before_lf": 90,
+      "after_lf": 90,
+      "protected_spans_exact": 38,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0262-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 264,
+      "baseline_path": "pages/p0264/reviewed-v2.md",
+      "baseline_git_blob": "63801e0bb5aa31c976367c021b109081c460bf35",
+      "baseline_sha256": "efc1104eb6bfa12b074b9387303cfd43de764b6ba8f293298e3e2a265da95c11",
+      "baseline_bytes": 14958,
+      "candidate_filename": "p0264-style-revised-candidate-v1.md",
+      "candidate_sha256": "46c8a00c62b9f2e68e846d1890061457ced2d71e406f02749445e4c34f22be19",
+      "candidate_git_blob": "81c2cc5376c76b7f563d241aa72603c970fa37c5",
+      "candidate_bytes": 14933,
+      "patches": [
+        {
+          "id": "J08-R0264-01",
+          "key": "J08-R0264-01-L049",
+          "decision_id": "B14-N264-049-01",
+          "page": 264,
+          "line": 49,
+          "okay": true,
+          "expected": [
+            6974,
+            7138
+          ],
+          "actual": [
+            6974,
+            7138
+          ],
+          "old": "نحفظ اللفظ الذي في العرض المتصل، ولا نخلط به قراءة أخرى نُقلت في كتب التفسير ولا نبدّل رسم ",
+          "new": "والقراءات التي ذكرها المفسرون لها توجيهها، أما لفظ الآية الذي تقرؤه هنا فهو ",
+          "after_byte_start": 6974,
+          "after_byte_end": 7113,
+          "old_bytes": 164,
+          "new_bytes": 139
+        }
+      ],
+      "before_lf": 95,
+      "after_lf": 95,
+      "protected_spans_exact": 39,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0264-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 265,
+      "baseline_path": "pages/p0265/reviewed-v2.md",
+      "baseline_git_blob": "5f6b4371de98015871c55dd2f4aa14a03fcad3d9",
+      "baseline_sha256": "5e5fb5398da8446e55e0464c2c27ecc141fb589a684ad47a63789a836751c5d1",
+      "baseline_bytes": 12989,
+      "candidate_filename": "p0265-style-revised-candidate-v1.md",
+      "candidate_sha256": "742214940b99cca5e8d67bed7ec17f2cf3b3fce5043b42b12db30c56b0ed64d3",
+      "candidate_git_blob": "12d8cc6dc89faaecbc6d20b31c1e421ca2e7cf3f",
+      "candidate_bytes": 12949,
+      "patches": [
+        {
+          "id": "J08-R0265-01",
+          "key": "J08-R0265-01-L081",
+          "decision_id": "A11-P0265",
+          "page": 265,
+          "line": 81,
+          "okay": true,
+          "expected": [
+            12356,
+            12470
+          ],
+          "actual": [
+            12356,
+            12470
+          ],
+          "old": "لا نضيف هنا جواب لوط الذي سيأتي بعد الآية ٧٠ في الصفحة التالية،",
+          "new": "وفي الآية التالية يواصل لوط جوابه لقومه،",
+          "after_byte_start": 12356,
+          "after_byte_end": 12430,
+          "old_bytes": 114,
+          "new_bytes": 74
+        }
+      ],
+      "before_lf": 87,
+      "after_lf": 87,
+      "protected_spans_exact": 31,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0265-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 269,
+      "baseline_path": "pages/p0269/reviewed-v2.md",
+      "baseline_git_blob": "99f61121fe33a2e8edf24bc5b610c93ef7f021ab",
+      "baseline_sha256": "e2c80cb11e95848898aa36108f030e0c4405391db23ab7e7b91b6f38aabcb778",
+      "baseline_bytes": 15109,
+      "candidate_filename": "p0269-style-revised-candidate-v1.md",
+      "candidate_sha256": "365a3c11cd71ba4a224175118dfeda31831ac138c664793e410bc9b431cd1fd4",
+      "candidate_git_blob": "e89a040bd0978a1c0c74f129fca04631d920befb",
+      "candidate_bytes": 15081,
+      "patches": [
+        {
+          "id": "J08-R0269-01",
+          "key": "J08-R0269-01-L060",
+          "decision_id": "A11-P0269",
+          "page": 269,
+          "line": 60,
+          "okay": true,
+          "expected": [
+            12562,
+            12657
+          ],
+          "actual": [
+            12562,
+            12657
+          ],
+          "old": "هي مقارنة تحريرية بين الموضعين، لا تفسير لفظي مرويّ.",
+          "new": "وهذي مقارنة للتأمل في المعنى، مو تفسير لفظي منقول عن المفسرين.",
+          "after_byte_start": 12562,
+          "after_byte_end": 12675,
+          "old_bytes": 95,
+          "new_bytes": 113
+        },
+        {
+          "id": "J08-R0269-02",
+          "key": "J08-R0269-02-L068",
+          "decision_id": "A11-P0269",
+          "page": 269,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            14488,
+            14535
+          ],
+          "actual": [
+            14488,
+            14535
+          ],
+          "old": "، من غير أن ندخل آياته هنا.",
+          "new": ".",
+          "after_byte_start": 14506,
+          "after_byte_end": 14507,
+          "old_bytes": 47,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 43,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0269-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 272,
+      "baseline_path": "pages/p0272/reviewed-v2.md",
+      "baseline_git_blob": "54f99589752ccc6827b2bd9d0888b9113f3d9b12",
+      "baseline_sha256": "e98f8f47dbaf27a718e1105df476214343e46d2db04c7dbdaef445effb4a783a",
+      "baseline_bytes": 15671,
+      "candidate_filename": "p0272-style-revised-candidate-v1.md",
+      "candidate_sha256": "2d80aa77b4dfdde11d90885b52094c8301dcb9eacbeb7f843701709ed7a1cc6f",
+      "candidate_git_blob": "4a6bf4301e67b8034ea6834461d38390225abe7c",
+      "candidate_bytes": 15532,
+      "patches": [
+        {
+          "id": "J08-R0272-01",
+          "key": "J08-R0272-01-L058",
+          "decision_id": "B14-N272-058-01",
+          "page": 272,
+          "line": 58,
+          "okay": true,
+          "expected": [
+            11771,
+            11939
+          ],
+          "actual": [
+            11771,
+            11939
+          ],
+          "old": "وعند نهاية هذه الآية تظهر علامة سجدة التلاوة في المصحف؛ أثبتناها داخل قوس النص كما في المتصل",
+          "new": "وفي آخر هذه الآية تظهر علامة سجدة التلاوة في المصحف قبل رقم الآية",
+          "after_byte_start": 11771,
+          "after_byte_end": 11889,
+          "old_bytes": 168,
+          "new_bytes": 118
+        },
+        {
+          "id": "J08-R0272-02",
+          "key": "J08-R0272-02-L058",
+          "decision_id": "A11-P0272",
+          "page": 272,
+          "line": 58,
+          "okay": true,
+          "expected": [
+            11942,
+            12117
+          ],
+          "actual": [
+            11942,
+            12117
+          ],
+          "old": "وبيان الأحكام العملية لسجود التلاوة يرجع للمراجعة الفقهية المتخصصة، مو فتوى لهذا القارئ أو ذاك.",
+          "new": "وأحكام سجود التلاوة العملية فيها تفصيل عند أهل العلم، وما يصح نأخذ من العلامة وحدها فتوى لحالة قارئ بعينه.",
+          "after_byte_start": 11892,
+          "after_byte_end": 12085,
+          "old_bytes": 175,
+          "new_bytes": 193
+        },
+        {
+          "id": "J08-R0272-03",
+          "key": "J08-R0272-03-L064",
+          "decision_id": "A11-P0272",
+          "page": 272,
+          "line": 64,
+          "okay": true,
+          "expected": [
+            12834,
+            12994
+          ],
+          "actual": [
+            12834,
+            12994
+          ],
+          "old": "والربع المطبوع عند أول هذه الآية علامة مصحفية محفوظة في موضعها، وليس جزءًا من نثر الشرح.",
+          "new": "وفي أول الآية علامة ربع الحزب، وهي لتقسيم المصحف، مو كلمة من ألفاظ الآية.",
+          "after_byte_start": 12802,
+          "after_byte_end": 12934,
+          "old_bytes": 160,
+          "new_bytes": 132
+        },
+        {
+          "id": "J08-R0272-04",
+          "key": "J08-R0272-04-L076",
+          "decision_id": "A11-P0272",
+          "page": 272,
+          "line": 76,
+          "okay": true,
+          "expected": [
+            15376,
+            15456
+          ],
+          "actual": [
+            15376,
+            15456
+          ],
+          "old": "، فنقف هنا عند نهاية الآية الرابعة والخمسين.",
+          "new": ".",
+          "after_byte_start": 15316,
+          "after_byte_end": 15317,
+          "old_bytes": 80,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 80,
+      "after_lf": 80,
+      "protected_spans_exact": 25,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R04/p0272-style-revised-candidate-v1.md"
+    }
+  ],
+  "held": [],
+  "protected_spans_exact": 533,
+  "patch_count": 30,
+  "linked_decisions_covered": 2,
+  "all_inverse_exact": true,
+  "published": false,
+  "baseline_readers_modified": false
+}

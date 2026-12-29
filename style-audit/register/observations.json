@@ -11161,7 +11161,7 @@
       "pages": [
         234
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11239,8 +11239,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0234-style-revised-candidate-v1.md",
+          "git_blob": "947c81bd6457a6fab5210cc649382719e45e80d7",
+          "sha256": "d5395fed7f71cb988949427bba8d3740efdfc677502af9ec74da053a91859292",
+          "bytes": 14926,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -11312,7 +11319,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11435,8 +11442,15 @@
         "linked_ids": [
           "AM-P0236-L057-B12008"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
+          "git_blob": "a6d136d3add3aa52185c6cf19ac0d65232983773",
+          "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
+          "bytes": 17152,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -11446,7 +11460,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N236-065",
@@ -11504,8 +11518,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
+          "git_blob": "a6d136d3add3aa52185c6cf19ac0d65232983773",
+          "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
+          "bytes": 17152,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -11515,7 +11536,7 @@
       "pages": [
         237
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11593,8 +11614,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0237-style-revised-candidate-v1.md",
+          "git_blob": "302e3f4d27179de8266ff78fcee1e49c5e2695e4",
+          "sha256": "233e878b5aef2ddf30196637c11ecbce662e77647f1442545553d99cc1f1f963",
+          "bytes": 16235,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -11872,7 +11900,7 @@
       "pages": [
         241
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11993,8 +12021,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0241-style-revised-candidate-v1.md",
+          "git_blob": "d387cb76aedf8449e6a4f97961e688bef4eaef9a",
+          "sha256": "cbefd1a3265dec6396843d8bb73813809b774fe5faef555865b2e8efc458ec2a",
+          "bytes": 15518,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -12169,7 +12204,7 @@
       "pages": [
         243
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -12247,8 +12282,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0243-style-revised-candidate-v1.md",
+          "git_blob": "e192031b93aa2833519d7fb04dd32defe6f514da",
+          "sha256": "b032829ee142702a8b656a02009069136c90e9415256c2b9a0dbe963a4cc02b0",
+          "bytes": 13887,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -12366,7 +12408,7 @@
       "pages": [
         245
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -12471,8 +12513,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0245-style-revised-candidate-v1.md",
+          "git_blob": "27be0e764bc8e39f84c69c909d0d1359196f5142",
+          "sha256": "22e286b3a722fd933075e651b722467b8fb67bb4298c223cb091c38068a2e589",
+          "bytes": 13264,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -12698,7 +12747,7 @@
       "pages": [
         248
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -12778,8 +12827,15 @@
         "linked_ids": [
           "B13-N248-060"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0248-style-revised-candidate-v1.md",
+          "git_blob": "712f71d7a6eb91dea79dd623bd9ec5814c96323a",
+          "sha256": "6e579649c49bf45f1f4c385bf092616e66e09dc46717f62d4de27d66e5e4005e",
+          "bytes": 15668,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -12861,7 +12917,7 @@
       "pages": [
         248
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N248-060",
@@ -12921,8 +12977,16 @@
         "linked_ids": [
           "A10-P0248"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0248-style-revised-candidate-v1.md",
+          "git_blob": "712f71d7a6eb91dea79dd623bd9ec5814c96323a",
+          "sha256": "6e579649c49bf45f1f4c385bf092616e66e09dc46717f62d4de27d66e5e4005e",
+          "bytes": 15668,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "shared_patch_key": "J07-P0248-01-L060"
       }
     },
     {
@@ -13004,7 +13068,7 @@
       "pages": [
         249
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N249-014",
@@ -13062,8 +13126,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0249-style-revised-candidate-v1.md",
+          "git_blob": "89d7c1abe7670d8581a9a7473898c45497366dda",
+          "sha256": "975494623b19f46a91d9ac0e3a80823124e902a85b93d2568c6d8293723fdea2",
+          "bytes": 13373,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -13145,7 +13216,7 @@
       "pages": [
         251
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N251-025",
@@ -13203,8 +13274,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0251-style-revised-candidate-v1.md",
+          "git_blob": "ca9a96f5a6b228b67bcdabacbe16f16b563848ae",
+          "sha256": "260149254d6d14dae74b68fd7b390dde51770b3054159acfa614b5c0bb69053a",
+          "bytes": 15348,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -13472,7 +13550,7 @@
       "pages": [
         256
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N256-032",
@@ -13530,8 +13608,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0256-style-revised-candidate-v1.md",
+          "git_blob": "5356ccd8d81e9bd6faafcaa98c53ccbc87eaad88",
+          "sha256": "5a248e59240060d7ae62e4d410b0b0e4f1b38d8d9369a0a453142a62ea26baa7",
+          "bytes": 14194,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -13541,7 +13626,7 @@
       "pages": [
         257
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -13619,8 +13704,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0257-style-revised-candidate-v1.md",
+          "git_blob": "0b4c0f6c07439c4ad1b6c21c162fee41d5d1c1f6",
+          "sha256": "7ddcac2b884b793586609c683f1ea3ebcf72aee5398019592d202bd45d9b3d53",
+          "bytes": 12791,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -13738,7 +13830,7 @@
       "pages": [
         259
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -13917,8 +14009,15 @@
         "linked_ids": [
           "AM-P0259-L084-B19651"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0259-style-revised-candidate-v1.md",
+          "git_blob": "5e3b982788c718a9e62800330fc56ab0cb15175f",
+          "sha256": "f02d14520e7566626efce4aadde0e99de74182d25e1068626e52f60477af4ddd",
+          "bytes": 20304,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -14072,7 +14171,7 @@
       "pages": [
         261
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -14163,8 +14262,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0261-style-revised-candidate-v1.md",
+          "git_blob": "0248cefd657731bdbd856487b2b26aef20b0d5de",
+          "sha256": "cc57343cffb009c8d8553193b44f1df745fb4dc1e9389247fc344179d9094742",
+          "bytes": 14418,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -14282,7 +14388,7 @@
       "pages": [
         262
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B14/mushaf-style-audit-B14-coverage.json",
       "details": {
         "id": "B14-N262-058-01",
@@ -14343,8 +14449,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0262-style-revised-candidate-v1.md",
+          "git_blob": "6fa23c90ccb8c33429876f17fb16d28fe97c0cf3",
+          "sha256": "57fb28e8ae926f1cdd8da406d7cffe0688ecd9b0b92dbabf000be5eeb6a67efe",
+          "bytes": 14361,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -14426,7 +14539,7 @@
       "pages": [
         264
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B14/mushaf-style-audit-B14-coverage.json",
       "details": {
         "id": "B14-N264-049-01",
@@ -14487,8 +14600,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0264-style-revised-candidate-v1.md",
+          "git_blob": "81c2cc5376c76b7f563d241aa72603c970fa37c5",
+          "sha256": "46c8a00c62b9f2e68e846d1890061457ced2d71e406f02749445e4c34f22be19",
+          "bytes": 14933,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -14498,7 +14618,7 @@
       "pages": [
         265
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -14576,8 +14696,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0265-style-revised-candidate-v1.md",
+          "git_blob": "12d8cc6dc89faaecbc6d20b31c1e421ca2e7cf3f",
+          "sha256": "742214940b99cca5e8d67bed7ec17f2cf3b3fce5043b42b12db30c56b0ed64d3",
+          "bytes": 12949,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -14695,7 +14822,7 @@
       "pages": [
         269
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -14816,8 +14943,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0269-style-revised-candidate-v1.md",
+          "git_blob": "e89a040bd0978a1c0c74f129fca04631d920befb",
+          "sha256": "365a3c11cd71ba4a224175118dfeda31831ac138c664793e410bc9b431cd1fd4",
+          "bytes": 15081,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -15116,7 +15250,7 @@
       "pages": [
         272
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -15309,8 +15443,15 @@
         "linked_ids": [
           "B14-N272-058-01"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0272-style-revised-candidate-v1.md",
+          "git_blob": "4a6bf4301e67b8034ea6834461d38390225abe7c",
+          "sha256": "2d80aa77b4dfdde11d90885b52094c8301dcb9eacbeb7f843701709ed7a1cc6f",
+          "bytes": 15532,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -15392,7 +15533,7 @@
       "pages": [
         272
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/B14/mushaf-style-audit-B14-coverage.json",
       "details": {
         "id": "B14-N272-058-01",
@@ -15455,8 +15596,15 @@
         "linked_ids": [
           "A11-P0272"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0272-style-revised-candidate-v1.md",
+          "git_blob": "4a6bf4301e67b8034ea6834461d38390225abe7c",
+          "sha256": "2d80aa77b4dfdde11d90885b52094c8301dcb9eacbeb7f843701709ed7a1cc6f",
+          "bytes": 15532,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -39112,7 +39260,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 57,
@@ -39177,8 +39325,16 @@
         "linked_ids": [
           "A10-P0236"
         ],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
+          "git_blob": "a6d136d3add3aa52185c6cf19ac0d65232983773",
+          "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
+          "bytes": 17152,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "shared_patch_key": "J07-P0236-02-L057"
       }
     },
     {
@@ -39188,7 +39344,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 83,
@@ -39251,8 +39407,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
+          "git_blob": "a6d136d3add3aa52185c6cf19ac0d65232983773",
+          "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
+          "bytes": 17152,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -39262,7 +39425,7 @@
       "pages": [
         237
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 52,
@@ -39325,8 +39488,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0237-style-revised-candidate-v1.md",
+          "git_blob": "302e3f4d27179de8266ff78fcee1e49c5e2695e4",
+          "sha256": "233e878b5aef2ddf30196637c11ecbce662e77647f1442545553d99cc1f1f963",
+          "bytes": 16235,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -39510,7 +39680,7 @@
       "pages": [
         249
       ],
-      "status": "تحكيم: إحلال مقترح — لم ينفذ",
+      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 62,
@@ -39573,8 +39743,15 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "pending_independent_verification",
-        "verified_witnesses": true
+        "execution_status": "candidate_written_pending_independent_final_check",
+        "verified_witnesses": true,
+        "candidate": {
+          "path": "style-audit/revisions/R04/p0249-style-revised-candidate-v1.md",
+          "git_blob": "89d7c1abe7670d8581a9a7473898c45497366dda",
+          "sha256": "975494623b19f46a91d9ac0e3a80823124e902a85b93d2568c6d8293723fdea2",
+          "bytes": 13373,
+          "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        }
       }
     },
     {
@@ -54690,7 +54867,7 @@
     ],
     "revision_candidates": 91,
     "verified_revision_pages": 13,
-    "revision_candidates_written": 44,
+    "revision_candidates_written": 62,
     "held_patch_count": 1,
     "pending_revision_pages": 1,
     "final_review_batches": [
