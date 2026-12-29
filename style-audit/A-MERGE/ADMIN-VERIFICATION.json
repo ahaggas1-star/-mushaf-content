@@ -1,0 +1,259 @@
+{
+  "stage": "verification of independently generated A-MERGE",
+  "identities": 604,
+  "coverage_exact": true,
+  "source_batches": 25,
+  "surahs": 114,
+  "words_total": 754089,
+  "questions_total": 3240,
+  "tayyib_transitions": 434,
+  "exact_anchor_checks": 528,
+  "anchor_pages": 238,
+  "failures": 0,
+  "added_candidates": 26,
+  "linked_existing": 38,
+  "linked_evidence": [
+    {
+      "page": 198,
+      "line": 58,
+      "quote": "ندخل الآية التالية في هذه الصفحة",
+      "id": "A08-P0198"
+    },
+    {
+      "page": 212,
+      "line": 48,
+      "quote": "نستورد",
+      "id": "A09-P0212"
+    },
+    {
+      "page": 224,
+      "line": 68,
+      "quote": "ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة",
+      "id": "A09-P0224"
+    },
+    {
+      "page": 228,
+      "line": 69,
+      "quote": "ندخل آية 63 في متن هذه الصفحة",
+      "id": "A10-P0228"
+    },
+    {
+      "page": 259,
+      "line": 46,
+      "quote": "داخل القوس",
+      "id": "A11-P0259"
+    },
+    {
+      "page": 261,
+      "line": 66,
+      "quote": "ندخلها في هذه الصفحة",
+      "id": "A11-P0261"
+    },
+    {
+      "page": 293,
+      "line": 63,
+      "quote": "في الملف",
+      "id": "A12-P0293"
+    },
+    {
+      "page": 293,
+      "line": 63,
+      "quote": "في الملف",
+      "id": "B15-N293-063-01"
+    },
+    {
+      "page": 299,
+      "line": 60,
+      "quote": "داخل القوس",
+      "id": "A12-P0299"
+    },
+    {
+      "page": 299,
+      "line": 60,
+      "quote": "داخل القوس",
+      "id": "B16-N299-060-01"
+    },
+    {
+      "page": 299,
+      "line": 74,
+      "quote": "تنتهي الصفحة",
+      "id": "A12-P0299"
+    },
+    {
+      "page": 303,
+      "line": 63,
+      "quote": "ندخله في هذه الصفحة",
+      "id": "A13-P0303"
+    },
+    {
+      "page": 313,
+      "line": 87,
+      "quote": "تنتهي الصفحة",
+      "id": "A13-P0313"
+    },
+    {
+      "page": 314,
+      "line": 74,
+      "quote": "نستورد",
+      "id": "A13-P0314"
+    },
+    {
+      "page": 341,
+      "line": 38,
+      "quote": "داخل القوس",
+      "id": "A14-P0341"
+    },
+    {
+      "page": 363,
+      "line": 83,
+      "quote": "تنتهي الصفحة",
+      "id": "A15-P0363"
+    },
+    {
+      "page": 372,
+      "line": 77,
+      "quote": "ينتهي نطاق الصفحة",
+      "id": "A15-P0372"
+    },
+    {
+      "page": 400,
+      "line": 55,
+      "quote": "تنتهي الصفحة",
+      "id": "A16-P0400"
+    },
+    {
+      "page": 428,
+      "line": 68,
+      "quote": "تنتهي الصفحة",
+      "id": "A18-P0428"
+    },
+    {
+      "page": 435,
+      "line": 54,
+      "quote": "سجل المصادر",
+      "id": "B22-N435-054-01"
+    },
+    {
+      "page": 450,
+      "line": 96,
+      "quote": "تنتهي الصفحة",
+      "id": "A18-P0450"
+    },
+    {
+      "page": 462,
+      "line": 82,
+      "quote": "تنتهي الصفحة",
+      "id": "A19-P0462"
+    },
+    {
+      "page": 466,
+      "line": 77,
+      "quote": "تنتهي الصفحة",
+      "id": "A19-P0466"
+    },
+    {
+      "page": 478,
+      "line": 72,
+      "quote": "تنتهي الصفحة",
+      "id": "A20-P0478"
+    },
+    {
+      "page": 503,
+      "line": 38,
+      "quote": "سجل المصادر",
+      "id": "A21-P0503"
+    },
+    {
+      "page": 507,
+      "line": 86,
+      "quote": "تنتهي الصفحة",
+      "id": "A21-P0507"
+    },
+    {
+      "page": 514,
+      "line": 78,
+      "quote": "تنتهي الصفحة",
+      "id": "A21-P0514"
+    },
+    {
+      "page": 520,
+      "line": 60,
+      "quote": "ندخل في آيات الصفحة",
+      "id": "A21-P0520"
+    },
+    {
+      "page": 525,
+      "line": 106,
+      "quote": "ندخل شيئًا من متنها في هذه الصفحة",
+      "id": "A21-P0525"
+    },
+    {
+      "page": 533,
+      "line": 123,
+      "quote": "نطاق الصفحة",
+      "id": "A22-P0533"
+    },
+    {
+      "page": 540,
+      "line": 46,
+      "quote": "سجل المصادر",
+      "id": "A22-P0540"
+    },
+    {
+      "page": 540,
+      "line": 86,
+      "quote": "تنتهي الصفحة",
+      "id": "A22-P0540"
+    },
+    {
+      "page": 543,
+      "line": 74,
+      "quote": "تنتهي الصفحة",
+      "id": "A22-P0543"
+    },
+    {
+      "page": 552,
+      "line": 46,
+      "quote": "سجل المصادر",
+      "id": "A22-P0552"
+    },
+    {
+      "page": 576,
+      "line": 134,
+      "quote": "تنتهي الصفحة",
+      "id": "A23-P0576"
+    },
+    {
+      "page": 588,
+      "line": 37,
+      "quote": "سجل المصادر",
+      "id": "A24-P0588"
+    },
+    {
+      "page": 211,
+      "line": 68,
+      "quote": "نترك نص الآية التالية لصفحتها",
+      "id": "A09-P0211"
+    },
+    {
+      "page": 221,
+      "line": 81,
+      "quote": "نترك نص الآية التالية لصفحتها",
+      "id": "A09-P0221"
+    }
+  ],
+  "library_artifacts": [
+    {
+      "name": "mushaf-style-audit-A-MERGE-report.md",
+      "id": "libfile_b100e2182b808191bb30f3c0c9304db4",
+      "bytes": 40755
+    },
+    {
+      "name": "mushaf-style-audit-A-MERGE-data.json",
+      "id": "libfile_f3362078b54c8191a5a8ffd7de005daf",
+      "bytes": 2307193
+    }
+  ],
+  "no_reader_edits": true,
+  "no_publication": true
+}

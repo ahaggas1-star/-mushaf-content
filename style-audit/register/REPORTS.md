@@ -115,3 +115,5 @@
 
 - B28 — الصفحات 541–560؛ 20 صفحة، 1 Keep و19 Flag. [التقرير](../B28/mushaf-style-audit-B28-editor-review-path-corrected-v2.md) (66284 بايت) · [بيانات التدقيق](../B28/mushaf-style-audit-B28-coverage-path-corrected-v2.json) (136981 بايت).
   - **B28 توثيق المسارات فقط:** [الأصل MD](../B28/mushaf-style-audit-B28-editor-review.md) و[الأصل JSON](../B28/mushaf-style-audit-B28-coverage.json) محفوظان دون تعديل؛ النسختان v2 صححتا 40 مسارًا حصريًا بمطابقة وإعادة حساب بصمة Git للملفات الأربعين. [سجل التصحيح والعكس](../B28/PATH-CORRECTION-v2.json). لا تغيير للملاحظات أو القرارات أو القارئ.
+
+- A-MERGE — الدمج الإحصائي المستقل 604/604، المقام الموحد 754,089 كلمة، 528 شاهدًا تحقق حرفيًا و604 هوية مطابقة للبيان. [التقرير](../A-MERGE/mushaf-style-audit-A-MERGE-report.md) (40755 بايت) · [البيانات](../A-MERGE/mushaf-style-audit-A-MERGE-data.json) (2307193 بايت). لا تغيير في المتون.

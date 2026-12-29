@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T00:26:41.102Z",
+  "updated_at": "2026-12-29T00:32:03.333Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11768,7 +11768,13 @@
       "A23_exact_partition_verified": true,
       "A24_protected_spans_verified": 1098,
       "A24_writer_segments_verified": 981,
-      "A24_exact_partition_verified": true
+      "A24_exact_partition_verified": true,
+      "merge_status": "A-MERGE_complete",
+      "merge_report": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-report.md",
+      "merge_data": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "writer_words_unified": 754089,
+      "writer_words_historical": 754108,
+      "merge_anchor_checks": 528
     },
     "dual_reviewed_pages": 562,
     "any_reviewed_pages": 604

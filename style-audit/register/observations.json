@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "60cb388a798fe7713309c77cefb5d2ec28c79618",
+  "source_archive_commit": "2b31090b1efaad4e3877259af59a4c366a1b7b10",
   "coverage": {
     "auditor": 604,
     "editor": 562,
@@ -15,7 +15,8 @@
     "عرض فقط": 611,
     "اختياري": 21,
     "تكرار وإيقاع": 158,
-    "نثر": 64
+    "نثر": 64,
+    "مرشح دمج إحصائي": 26
   },
   "items": [
     {
@@ -4977,7 +4978,20 @@
           }
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 198,
+            "surah": 9,
+            "verse": 72,
+            "line": 58,
+            "quote": "ندخل الآية التالية في هذه الصفحة",
+            "start_byte0": 14685,
+            "end_byte0": 14744,
+            "reader_blob": "d87e3be4578f177bc60b6a4ca598941c707822df",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -5679,7 +5693,20 @@
           }
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 211,
+            "surah": 10,
+            "verse": 25,
+            "line": 68,
+            "quote": "نترك نص الآية التالية لصفحتها",
+            "start_byte0": 18784,
+            "end_byte0": 18838,
+            "reader_blob": "234e794f2821bd3be8a3e6abce2410b4137b70a4",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -5836,7 +5863,20 @@
           }
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 212,
+            "surah": 10,
+            "verse": 30,
+            "line": 48,
+            "quote": "نستورد",
+            "start_byte0": 11792,
+            "end_byte0": 11804,
+            "reader_blob": "5285f69ba3af7c199f048773f8592151958df926",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -6492,7 +6532,20 @@
           "number": 11,
           "name": "هود",
           "note": "السطران 77 و81 في سياق هود بعد افتتاحها؛ إحالة صفحة مشتركة تحت يونس لا تعني ملاحظة على نثر يونس."
-        }
+        },
+        "merge_evidence": [
+          {
+            "page": 221,
+            "surah": 11,
+            "verse": 5,
+            "line": 81,
+            "quote": "نترك نص الآية التالية لصفحتها",
+            "start_byte0": 19272,
+            "end_byte0": 19326,
+            "reader_blob": "73d08ad3504b7e7b9f9e8afb032952d8795da6da",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -6938,7 +6991,20 @@
           }
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 224,
+            "surah": 11,
+            "verse": 28,
+            "line": 68,
+            "quote": "ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة",
+            "start_byte0": 15451,
+            "end_byte0": 15518,
+            "reader_blob": "23f312d4876228b00874864ff51ac7458b40bac8",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -7239,7 +7305,20 @@
           69
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 228,
+            "surah": 11,
+            "verse": 62,
+            "line": 69,
+            "quote": "ندخل آية 63 في متن هذه الصفحة",
+            "start_byte0": 14110,
+            "end_byte0": 14160,
+            "reader_blob": "f88d4059a7c1243b19c2eeae07476e7c8177d7c2",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -9759,7 +9838,20 @@
           84
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 259,
+            "surah": 14,
+            "verse": 28,
+            "line": 46,
+            "quote": "داخل القوس",
+            "start_byte0": 10188,
+            "end_byte0": 10207,
+            "reader_blob": "fd457f72c0ba9e1db5aac01d7eaf7fc0a7b8e621",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -9956,7 +10048,20 @@
           66
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 261,
+            "surah": 14,
+            "verse": 52,
+            "line": 66,
+            "quote": "ندخلها في هذه الصفحة",
+            "start_byte0": 14218,
+            "end_byte0": 14255,
+            "reader_blob": "143696030635cf065f100b52b0b9072d117d65a4",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -11964,7 +12069,20 @@
           75
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 293,
+            "surah": 18,
+            "verse": 1,
+            "line": 63,
+            "quote": "في الملف",
+            "start_byte0": 13659,
+            "end_byte0": 13674,
+            "reader_blob": "6bddcc58b0d2edc0ca433eb6faeb865fa81ee3b7",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "shared",
@@ -12166,7 +12284,31 @@
           74
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 299,
+            "surah": 18,
+            "verse": 51,
+            "line": 60,
+            "quote": "داخل القوس",
+            "start_byte0": 13496,
+            "end_byte0": 13515,
+            "reader_blob": "a3c348dfb4a1b0e530bec05d2de1c05637a92d06",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          },
+          {
+            "page": 299,
+            "surah": 18,
+            "verse": 53,
+            "line": 74,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 16241,
+            "end_byte0": 16264,
+            "reader_blob": "a3c348dfb4a1b0e530bec05d2de1c05637a92d06",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -13218,7 +13360,20 @@
         "reason": "السطر يشرح علامة سكت صحيحة محمية `ۜ` (U+06DC) في الكهف ١٨:١، وأداءها يحتاج ضبطًا؛ جملة «في الملف ... بايتًا ببايت» لغة ضبط إنتاج لا شرح قارئ. تُحفظ المعلومة بعبارة موضعية لا تستبدل العلامة.",
         "meaning_and_evidence_impact": "السكت `ۜ` بعد «عِوَجَا» في ١٨:١ محفوظ حرفًا وموضعًا، ولا يُسوّى وقفًا أو حذفًا أو سكتًا آخر؛ تعليم الأداء لأهل القراءة لا يتغير.",
         "reader_only_proposal": true,
-        "applied": false
+        "applied": false,
+        "merge_evidence": [
+          {
+            "page": 293,
+            "surah": 18,
+            "verse": 1,
+            "line": 63,
+            "quote": "في الملف",
+            "start_byte0": 13659,
+            "end_byte0": 13674,
+            "reader_blob": "6bddcc58b0d2edc0ca433eb6faeb865fa81ee3b7",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -13630,7 +13785,20 @@
           63
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 303,
+            "surah": 18,
+            "verse": 97,
+            "line": 63,
+            "quote": "ندخله في هذه الصفحة",
+            "start_byte0": 11581,
+            "end_byte0": 11616,
+            "reader_blob": "8f4ae319117772d360550516d53df021ab226f2d",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -14040,7 +14208,20 @@
           87
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 313,
+            "surah": 20,
+            "verse": 37,
+            "line": 87,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 11294,
+            "end_byte0": 11317,
+            "reader_blob": "f61b3c25adf48645e44d518472b7470098519f67",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -14099,7 +14280,20 @@
           74
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 314,
+            "surah": 20,
+            "verse": 51,
+            "line": 74,
+            "quote": "نستورد",
+            "start_byte0": 13467,
+            "end_byte0": 13479,
+            "reader_blob": "e8f4dfc155fadee6c2de2eb5ffae900812140aeb",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -14384,7 +14578,20 @@
         "severity": "EDITORIAL_NARRATIVE",
         "new_proposed_full_line": "ثم ﴿وَمَا كُنتُ مُتَّخِذَ ٱلْمُضِلِّينَ عَضُدًۭا﴾. «العضد» في الكلام مَن يعين غيره ويقوّيه، مأخوذ من عضد اليد. الله غني عن كل معين، فليس للمضلين مشاركة في الخلق ولا نصرة لله. وعلامة ربع الحزب في أول هذه الآية من علامات تقسيم المصحف داخل القوس، وليست لفظًا نتلوه ولا سجدة.",
         "reader_only_proposal": true,
-        "applied": false
+        "applied": false,
+        "merge_evidence": [
+          {
+            "page": 299,
+            "surah": 18,
+            "verse": 51,
+            "line": 60,
+            "quote": "داخل القوس",
+            "start_byte0": 13496,
+            "end_byte0": 13515,
+            "reader_blob": "a3c348dfb4a1b0e530bec05d2de1c05637a92d06",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -15959,7 +16166,20 @@
           38
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 341,
+            "surah": 22,
+            "verse": 77,
+            "line": 38,
+            "quote": "داخل القوس",
+            "start_byte0": 6640,
+            "end_byte0": 6659,
+            "reader_blob": "d4ae055e6d7d21a664a0f8366e9b250e96a9a04c",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -17606,7 +17826,20 @@
           83
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 363,
+            "surah": 25,
+            "verse": 43,
+            "line": 83,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 12132,
+            "end_byte0": 12155,
+            "reader_blob": "532e486261352e78d4b29f86f84319e3cfae5aff",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -17809,7 +18042,20 @@
           77
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 372,
+            "surah": 26,
+            "verse": 136,
+            "line": 77,
+            "quote": "ينتهي نطاق الصفحة",
+            "start_byte0": 12498,
+            "end_byte0": 12530,
+            "reader_blob": "c86ec0738fd1c784a95b5566c92659714d813200",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -19565,7 +19811,20 @@
           55
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 400,
+            "surah": 29,
+            "verse": 38,
+            "line": 55,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 11039,
+            "end_byte0": 11062,
+            "reader_blob": "39931be456120d3dbcc6ddd13ef0ef04761f789d",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -20765,7 +21024,20 @@
           68
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 428,
+            "surah": 34,
+            "verse": 7,
+            "line": 68,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 12373,
+            "end_byte0": 12396,
+            "reader_blob": "0068b65f59316088ad8c05d65008bbf07dab3413",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -21322,7 +21594,20 @@
           96
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 450,
+            "surah": 37,
+            "verse": 126,
+            "line": 96,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 14832,
+            "end_byte0": 14855,
+            "reader_blob": "9c7cfb3e45da4ae3be4c71434e771805090afd77",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -22538,7 +22823,20 @@
           82
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 462,
+            "surah": 39,
+            "verse": 40,
+            "line": 82,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 16175,
+            "end_byte0": 16198,
+            "reader_blob": "f9d0f211f16db897ca0b934c4892c571a82d13f0",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -22597,7 +22895,20 @@
           77
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 466,
+            "surah": 39,
+            "verse": 74,
+            "line": 77,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 18088,
+            "end_byte0": 18111,
+            "reader_blob": "f53c4aa5516e1d39876baa4becbd1cafb892beeb",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -23448,7 +23759,20 @@
           72
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 478,
+            "surah": 41,
+            "verse": 20,
+            "line": 72,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 16393,
+            "end_byte0": 16416,
+            "reader_blob": "e6eaa808ad8e81d2be9ea56663ed26480be1a1d2",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -24543,7 +24867,20 @@
         "reason": "إحالة إلى سجل إنتاج إداري تقطع استرسال شرح فضل الذكر، رغم أن السياق ذكر سند الحديث والفرق بين رواية ابن ماجه وأحمد أصلًا. البديل يذكر أهمية اختلاف الإسناد للقارئ دون إحالته إلى ملف داخلي.",
         "meaning_and_evidence_preservation": "الإبقاء على نسبة حديث النعمان إلى ابن ماجه (٣٨٠٩) وأحمد، وحكم الألباني على رواية ابن ماجه، وعدم تركيب لفظ التسبيح والتهليل والتحميد والتكبير من طريقين، وذكر اختلاف «عن أبيه أو عن أخيه» كما هو، مع عدم وصف كيفيات الغيب بما لم يثبت. الآية ٣٥:١٠ وجميع المقتطفات والضبط لا تُمس.",
         "current_reader_unchanged": true,
-        "new_proposed_full_line": "وفي حديث النعمان بن بشير، الذي رواه ابن ماجه (٣٨٠٩) وأحمد، أن كلمات الذكر تكون حول العرش ولها دويّ كدويّ النحل، وتذكّر بصاحبها. رواية ابن ماجه تذكر التسبيح والتهليل والتحميد، وفي لفظ أحمد ذُكر التكبير كذلك؛ فلا نركّب اللفظين في اقتباس واحد. صحّح الألباني رواية ابن ماجه، ومعها يُذكر اختلاف «عن أبيه أو عن أخيه» في الإسناد؛ وهذا الاختلاف يؤخذ في الحسبان عند النظر في الإسناد. الحديث في فضل الذكر، ولا يلزم أن نتخيّل كيفيته الغيبية بما لم يثبت."
+        "new_proposed_full_line": "وفي حديث النعمان بن بشير، الذي رواه ابن ماجه (٣٨٠٩) وأحمد، أن كلمات الذكر تكون حول العرش ولها دويّ كدويّ النحل، وتذكّر بصاحبها. رواية ابن ماجه تذكر التسبيح والتهليل والتحميد، وفي لفظ أحمد ذُكر التكبير كذلك؛ فلا نركّب اللفظين في اقتباس واحد. صحّح الألباني رواية ابن ماجه، ومعها يُذكر اختلاف «عن أبيه أو عن أخيه» في الإسناد؛ وهذا الاختلاف يؤخذ في الحسبان عند النظر في الإسناد. الحديث في فضل الذكر، ولا يلزم أن نتخيّل كيفيته الغيبية بما لم يثبت.",
+        "merge_evidence": [
+          {
+            "page": 435,
+            "surah": 35,
+            "verse": 10,
+            "line": 54,
+            "quote": "سجل المصادر",
+            "start_byte0": 11398,
+            "end_byte0": 11419,
+            "reader_blob": "be511cdfbd6f5664779664659dae4190518f877b",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -24701,7 +25038,20 @@
           38
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 503,
+            "surah": 46,
+            "verse": 9,
+            "line": 38,
+            "quote": "سجل المصادر",
+            "start_byte0": 8380,
+            "end_byte0": 8401,
+            "reader_blob": "ba68b7a0f0dee1a5fdf378771bdc2fd7170f592e",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -24760,7 +25110,20 @@
           86
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 507,
+            "surah": 47,
+            "verse": 11,
+            "line": 86,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 17216,
+            "end_byte0": 17239,
+            "reader_blob": "6adacb2c1e2d15fbd3873f682745537b4def19e7",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -24937,7 +25300,20 @@
           78
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 514,
+            "surah": 48,
+            "verse": 28,
+            "line": 78,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 17405,
+            "end_byte0": 17428,
+            "reader_blob": "57bcae6a3bdba075377be2446be51b467cfd2c64",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -25202,7 +25578,20 @@
           88
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 520,
+            "surah": 50,
+            "verse": 45,
+            "line": 60,
+            "quote": "ندخل في آيات الصفحة",
+            "start_byte0": 14619,
+            "end_byte0": 14654,
+            "reader_blob": "538180d160381ae33d259205f72c09117931b312",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -25501,7 +25890,20 @@
           106
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 525,
+            "surah": 52,
+            "verse": 49,
+            "line": 106,
+            "quote": "ندخل شيئًا من متنها في هذه الصفحة",
+            "start_byte0": 22176,
+            "end_byte0": 22236,
+            "reader_blob": "72c4696708911947b8c6ffbb75ea42248a7f42dd",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -26605,7 +27007,20 @@
           123
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 533,
+            "surah": 55,
+            "verse": 67,
+            "line": 123,
+            "quote": "نطاق الصفحة",
+            "start_byte0": 18364,
+            "end_byte0": 18385,
+            "reader_blob": "562df5f5d443afc1c4dabff84aa9218ef8830149",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -26838,7 +27253,31 @@
           86
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 540,
+            "surah": 57,
+            "verse": 21,
+            "line": 46,
+            "quote": "سجل المصادر",
+            "start_byte0": 11749,
+            "end_byte0": 11770,
+            "reader_blob": "9606962ab4e14886a9607a0335edc4eaae33bbd9",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          },
+          {
+            "page": 540,
+            "surah": 57,
+            "verse": 24,
+            "line": 86,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 20452,
+            "end_byte0": 20475,
+            "reader_blob": "9606962ab4e14886a9607a0335edc4eaae33bbd9",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -26956,7 +27395,20 @@
           74
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 543,
+            "surah": 58,
+            "verse": 11,
+            "line": 74,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 17157,
+            "end_byte0": 17180,
+            "reader_blob": "62e12cf9b1d0591e13f464c79a09c5547e8dc7dd",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -27312,7 +27764,20 @@
           46
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 552,
+            "surah": 61,
+            "verse": 10,
+            "line": 46,
+            "quote": "سجل المصادر",
+            "start_byte0": 10538,
+            "end_byte0": 10559,
+            "reader_blob": "550173cbbca161db808231e1bf03d064198fcd2a",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -28302,7 +28767,20 @@
           134
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 576,
+            "surah": 74,
+            "verse": 47,
+            "line": 134,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 22592,
+            "end_byte0": 22615,
+            "reader_blob": "ea2e4da5833e8bb9848a6f913e2047f90397aa21",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -30461,7 +30939,20 @@
           37
         ],
         "no_automated_edits": true,
-        "scope": "statistical_editorial_not_sharia_approval"
+        "scope": "statistical_editorial_not_sharia_approval",
+        "merge_evidence": [
+          {
+            "page": 588,
+            "surah": 83,
+            "verse": 14,
+            "line": 37,
+            "quote": "سجل المصادر",
+            "start_byte0": 7202,
+            "end_byte0": 7223,
+            "reader_blob": "900975619bc4cca9b2abf5d49495632eeaf02d9b",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ]
       },
       "projection": {
         "kind": "local",
@@ -33289,6 +33780,996 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "AM-P0141-L088-B18261",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        141
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 88,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "6:110",
+        "context": "وهنا تنتهي الصفحة عند الآية 110. والسؤال عن الآيات المقترحة ما انتهى، لكن تتمة الجواب تبدأ في أول ص142؛ لذلك نقف هنا ولا نستبق نصها.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 141,
+            "surah": 6,
+            "verse": 110,
+            "line": 88,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 18261,
+            "end_byte0": 18284,
+            "reader_blob": "89b85d14d054dfb6333f15eb177b8ef44c7ca94e",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          6
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0150-L078-B19138",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        150
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 78,
+        "old_exact": "ندخل الآية التالية من سورة أخرى في هذه الصفحة",
+        "surah_verse_context": "6:165",
+        "context": "وهنا تختم السورة التي بدأت بحمد الله خالق السماوات والأرض، ثم عالجت شرك القوم، وحججهم في التحليل والتحريم، وما نسبوه إلى القدر، وبيّنت هدى الأنبياء والكتب. وفي خاتمتها يعلن النبي ﷺ أن صلاته ونسكه ومحياه ومماته لله وحده، ثم تذكّرنا آخر آية بأن ما أعطانا الله في الأرض اختبار، وأن المرجع إليه. هذه قراءة جامعة لموضوعات مرت بنا، وليست نقلًا عن مفسر بلفظها. **نقف هنا عند آخر آية من الأنعام، ولا ندخل الآية التالية من سورة أخرى في هذه الصفحة.**",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 150,
+            "surah": 6,
+            "verse": 165,
+            "line": 78,
+            "quote": "ندخل الآية التالية من سورة أخرى في هذه الصفحة",
+            "start_byte0": 19138,
+            "end_byte0": 19220,
+            "reader_blob": "4d56fa6c7d800aa6991449ac1f162dad62804633",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          6
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0152-L100-B19003",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        152
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 100,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "7:22",
+        "context": "وهنا تنتهي الصفحة عند الآية 22، قبل جواب آدم وزوجه. جوابُهما وباب التوبة يأتيان مع أول آية من ص153؛ نخلي النص للصفحة القادمة، وما نستبقها في هذا المتن.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 152,
+            "surah": 7,
+            "verse": 22,
+            "line": 100,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 19003,
+            "end_byte0": 19026,
+            "reader_blob": "bfa8aec1f946746d4d2cbe89d29c1e14a504196c",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          7
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0156-L068-B16596",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        156
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 68,
+        "old_exact": "نستورد",
+        "surah_verse_context": "7:51",
+        "context": "وخاتمة الآية تقول إنهم كانوا بآيات الله يجحدون؛ والجحود إنكار الحق مع ظهوره، وليس مجرد سؤال لم يفهم صاحبه جوابه. تنتهي هنا ص١٥٦ عند الآية ٥١، وتبدأ الصفحة التالية ببيان أن الله جاءهم بكتاب مفصل على علم. ما نستورد آيتها إلى هذه الصفحة، ويبقى أمامنا من هذه المشاهد معنى واضح: في الدنيا فرصة أن يسمع الإنسان ويتعلم ويرجع إلى الحق، أما مشاهد الحساب التي حكاها القرآن فلا تُصلح ما ضاع من وقت العمل.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 156,
+            "surah": 7,
+            "verse": 51,
+            "line": 68,
+            "quote": "نستورد",
+            "start_byte0": 16596,
+            "end_byte0": 16608,
+            "reader_blob": "9edb0ea6f3456b61989d137a7df133fd166c5388",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          7
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0180-L071-B15358",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        180
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 71,
+        "old_exact": "نستورد",
+        "surah_verse_context": "8:33",
+        "context": "وجاء الجواب بأن الله لم يكن ليعذبهم والنبي ﷺ بين أظهرهم. السعدي يفسر ذلك بأن وجود الرسول بينهم كان سببًا لدفع العذاب عنهم في ذلك المقام. وهذا لا يعني أنهم ما أصابهم أذى أو أن كل عقوبة دنيوية كانت ممتنعة على أي أحد مطلقًا؛ ففي الصفحة التالية كلام متصل عن عذابهم بسبب صدّهم عن المسجد الحرام. نحن هنا نقف عند الآية ٣٣ ولا نستورد التالية.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 180,
+            "surah": 8,
+            "verse": 33,
+            "line": 71,
+            "quote": "نستورد",
+            "start_byte0": 15358,
+            "end_byte0": 15370,
+            "reader_blob": "9a4f2fd96bb9a4aecbc5399466be9d22b0b69122",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          8
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0187-L066-B16751",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        187
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 66,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "9:6",
+        "context": "عند هذه النقطة تنتهي الصفحة بالآية السادسة. وفي الصفحة التالية يُعاد السؤال عن العهود، ثم يُذكر الاستثناء مرة أخرى: ما دام الطرف الآخر مستقيمًا على عهده، فالوفاء له باقٍ. وهكذا تتضح صلة الصفحتين، دون إدخال الآية السابعة في متن هذه الصفحة.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 187,
+            "surah": 9,
+            "verse": 6,
+            "line": 66,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 16751,
+            "end_byte0": 16774,
+            "reader_blob": "27d5823be2f7bb2d87c24c937f1b651021080872",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          9
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0200-L060-B13982",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        200
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 60,
+        "old_exact": "نستورد",
+        "surah_verse_context": "9:86",
+        "context": "ومعناها الذي قد تراجِع به نفسك: النعمة مسؤولية أيضًا. قد يملك إنسان وقتًا ومالًا وفرصة لفعل خير مشروع واضح، ثم لا ينتفع بشيء منها. لا نستطيع أن نحكم على قلوب الناس من حجم تبرعاتهم أو مشاركتهم، لكن كل واحد يعرف من نفسه أين يستطيع أن يبذل ولا يبذل. والسورة تواصل الحديث عن أولئك في الآية التالية، فنقف عند **٨٦** ولا نستورد نص ٨٧ من الصفحة اللاحقة.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 200,
+            "surah": 9,
+            "verse": 86,
+            "line": 60,
+            "quote": "نستورد",
+            "start_byte0": 13982,
+            "end_byte0": 13994,
+            "reader_blob": "bd72b1b98a7c9d00dddbfa22c5d4b77b43ce1cf2",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          9
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0202-L070-B15769",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        202
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 70,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "9:99",
+        "context": "وتنتهي الصفحة عند الرحمة والمغفرة: بدأتها أعذار غير صادقة، ثم انتقلت إلى أصناف من أهل البادية، وانتهت بأناس صادقين يرجون قرب الله. والآية التالية في ص203 تبدأ بذكر السابقين الأولين من المهاجرين والأنصار؛ نتركها لصفحتها، ولا ندخل من نصها شيئًا هنا.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 202,
+            "surah": 9,
+            "verse": 99,
+            "line": 70,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 15769,
+            "end_byte0": 15792,
+            "reader_blob": "46b63252e32a5a287f5db16d8f02c104bea75309",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          9
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0220-L068-B14927",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        220
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 68,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "10:106",
+        "context": "«فَإِنَّكَ إِذًۭا مِّنَ ٱلظَّـٰلِمِينَ» تحذير جاء بصيغة الشرط. والله يخاطب نبيّه ﷺ، وهو أبعد الناس عن الشرك؛ فلا تدل العبارة على أنه وقع فيه، وإنما تبيّن شدة خطر صرف العبادة لغير الله. وهكذا تنتهي الصفحة بمعنى يجمع ما مرّ: دعوة صادقة، وإيمان لا يصنعه الإكراه، واستقامة على التوحيد. ومو من حق القارئ أن يحوّلها إلى اتهام لأحد بعينه أو حكم على قلبه.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 220,
+            "surah": 10,
+            "verse": 106,
+            "line": 68,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 14927,
+            "end_byte0": 14950,
+            "reader_blob": "2f3fcf50860a1f4c73b7ae0d6dd0a9e16a01c96c",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          10
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0224-L036-B6837",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        224
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 36,
+        "old_exact": "داخل القوس",
+        "surah_verse_context": "11:24",
+        "context": "في صدر الآية علامة الربع `۞` داخل القوس، قبل الكلمة الأولى وتليها مسافة، وهي علامة تقسيم لا كلمة من الآية ولا وقف. ثم يضرب القرآن مثل الفريقين: حال من أعرض عن الحق كحال من لا يرى الطريق ولا يسمع إرشادًا ينفعه، وحال من آمن وانتفع بالبراهين كحال من يرى ويسمع فيستدل. هذا مثل **للبصيرة وقبول الهداية**، وليس حكمًا على الأشخاص ذوي الإعاقة، ولا يجوز استعماله للسخرية منهم أو التقليل من كرامتهم أو أهليتهم.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 224,
+            "surah": 11,
+            "verse": 24,
+            "line": 36,
+            "quote": "داخل القوس",
+            "start_byte0": 6837,
+            "end_byte0": 6856,
+            "reader_blob": "23f312d4876228b00874864ff51ac7458b40bac8",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          11
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0233-L066-B12799",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        233
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 66,
+        "old_exact": "داخل القوس",
+        "surah_verse_context": "11:108",
+        "context": "والآن تقابلها آية أهل السعادة. ﴿وَأَمَّا ٱلَّذِينَ سُعِدُوا۟ فَفِى ٱلْجَنَّةِ خَـٰلِدِينَ﴾، والآية تبدأ بعلامة الربع داخل القوس قبل «وأما». وُصفوا بالخلود في الجنة، وجاء الاستثناء أيضًا. ذكر ابن كثير أن دوام النعيم فضل من الله ومشيئة منه، لا حق يملكه أحد استقلالًا عنه. ونقل عن بعض السلف أن الاستثناء يتعلق بمدة بقاء عصاة الموحدين قبل دخولهم الجنة؛ فلا نصنع من احتمال التفسير شكًّا في دوام الجنة.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 233,
+            "surah": 11,
+            "verse": 108,
+            "line": 66,
+            "quote": "داخل القوس",
+            "start_byte0": 12799,
+            "end_byte0": 12818,
+            "reader_blob": "e5fcf8e4006b6b87644a62c797946feb17f29da1",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          11
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0236-L057-B12008",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        236
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 57,
+        "old_exact": "ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة",
+        "surah_verse_context": "12:10",
+        "context": "ومع كل ذلك، كانت عاقبة يوسف بعلم الله وتدبيره، لكننا هنا لا نعرف كل ما سيأتي. يكفي أن الله حفظ لنا هذا القرار في سياق القصة لنرى كيف بدأ ظلم الإخوة، وكيف لم تنته حكاية يوسف عند اجتماعهم على الإضرار به. مو مطلوب أن ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 236,
+            "surah": 12,
+            "verse": 10,
+            "line": 57,
+            "quote": "ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة",
+            "start_byte0": 12008,
+            "end_byte0": 12146,
+            "reader_blob": "0419d369bb3ff965ffbe33ebcb9da73da289ac87",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0236-L083-B16742",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        236
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 83,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "12:14",
+        "context": "وهنا تنتهي الصفحة عند ردّهم. الأخوة تكلموا عن حمايته من الذئب، لكن حزن أبيهم من الفراق لم يُجب عنه صراحة في كلامهم المنقول. لاحظ هالفرق بين ما أقلق الأب وما ركز عليه الإخوة، دون الجزم بما دار في صدورهم لحظة الرد. الصفحة التالية تنقل ما حدث حين خرج يوسف معهم، وما يلزمنا الآن ألا نضيف إلى هذا الحوار تفاصيل لم ينزل بها قرآن أو تصح بها سنة.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 236,
+            "surah": 12,
+            "verse": 14,
+            "line": 83,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 16742,
+            "end_byte0": 16765,
+            "reader_blob": "0419d369bb3ff965ffbe33ebcb9da73da289ac87",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0237-L052-B10835",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        237
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 52,
+        "old_exact": "نستورد",
+        "surah_verse_context": "12:20",
+        "context": "كلمة «وَشَرَوْهُ» هنا معناها باعوه. الطبري صرّح أن المقصود إخوة يوسف، وهذا أيضًا ما اختاره السعدي في تصويره للقصة. وابن كثير يورد الخلاف: هل البائعون إخوته أو أهل القافلة؟ ويرجّح الإخوة. نذكر الراجح عند هؤلاء المفسرين، ونحفظ أن الآية نفسها ما سمّت البائع، ولا نستورد حكاية العبد الهارب على أنها خبر مقطوع به.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 237,
+            "surah": 12,
+            "verse": 20,
+            "line": 52,
+            "quote": "نستورد",
+            "start_byte0": 10835,
+            "end_byte0": 10847,
+            "reader_blob": "afc1155683e7e3cc5668d716537470d825bbe69e",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0237-L072-B15528",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        237
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 72,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "12:22",
+        "context": "وتنتهي الصفحة وقد عرفت يوسف الذي ألقاه إخوته في البئر، ثم وجدته في مصر بعد أن آتاه الله علمًا وحكمًا. الصفحة التالية تبدأ بموقف شديد داخل البيت الذي أُكرم فيه؛ وسترى كيف يثبت على ما يرضي الله في موقف لم يكن هو الذي طلبه.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 237,
+            "surah": 12,
+            "verse": 22,
+            "line": 72,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 15528,
+            "end_byte0": 15551,
+            "reader_blob": "afc1155683e7e3cc5668d716537470d825bbe69e",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0246-L069-B14276",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        246
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 69,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "12:95",
+        "context": "وفي عبارة الذين ردّوا عليه قسوة، وقد نقل الطبري عن قتادة أنها كلمة غليظة ما كان ينبغي أن تُقال للأب ولا للنبي. إذا عجزت عن فهم رجاء شخص موجوع أو ما زلت ترى أنه مخطئ، هذا ما يعطيك الحق أن تهينه. وتنتهي الصفحة قبل وصول البشير؛ في الصفحة التالية ستعرف ماذا حدث عندما جاء القميص فعلًا.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 246,
+            "surah": 12,
+            "verse": 95,
+            "line": 69,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 14276,
+            "end_byte0": 14299,
+            "reader_blob": "f0148fb2e828a23795415704c3154eacf43f211a",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          12
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0249-L058-B11586",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        249
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 58,
+        "old_exact": "داخل القوس",
+        "surah_verse_context": "13:5",
+        "context": "في بداية الآية علامة ربع الحزب `۞` **داخل القوس القرآني** قبل اللفظ الأول، وليست كلمة ولا رقم آية ولا علامة وقف. وبعد عرض دلائل الخلق يأتي الاستغراب من إنكار البعث: ﴿أَءِذَا كُنَّا تُرَٰبًا أَءِنَّا لَفِى خَلْقٍۢ جَدِيدٍ﴾. هؤلاء استبعدوا أن يعود الإنسان حيًّا بعد أن يصير ترابًا، لأنهم قاسوا قدرة الله بقدرة البشر، كما شرح السعدي وابن كثير.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 249,
+            "surah": 13,
+            "verse": 5,
+            "line": 58,
+            "quote": "داخل القوس",
+            "start_byte0": 11586,
+            "end_byte0": 11605,
+            "reader_blob": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0249-L062-B13214",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        249
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 62,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "13:5",
+        "context": "ثم جاء الوعيد ﴿وَأُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلنَّارِ ۖ هُمْ فِيهَا خَـٰلِدُونَ﴾. هذا وصف لمآل المكذبين في سياق الآية، ولا يصح تحويله إلى حكم على شخص من أهل زماننا باسمه أو القول إن مصيبة دنيوية دليل على هذا المصير. وتنتهي الصفحة هنا، أما الرعد 6 وما بعدها فموضعه الصفحة التالية، وفيه بيان اجتماع مغفرة الله وشدة عقابه.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 249,
+            "surah": 13,
+            "verse": 5,
+            "line": 62,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 13214,
+            "end_byte0": 13237,
+            "reader_blob": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          13
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0259-L084-B19651",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        259
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 84,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "14:33",
+        "context": "وتنتهي الصفحة عند هذا التعداد: سماء وأرض وماء وثمر وسفن وأنهار وشمس وقمر وليل ونهار. الآية التالية في الصفحة 260 ستفتح سؤالًا عن إحصاء النعم، لكن نصها ليس من هذه الصفحة. مثل الشجرة الذي بدأ في ص258 اكتمل هنا، وبعده رأيت كيف تكون كلمة الإيمان ثباتًا وعملًا، ثم كيف يوجّهك القرآن إلى الصلاة والإنفاق وشكر النعم.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 259,
+            "surah": 14,
+            "verse": 33,
+            "line": 84,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 19651,
+            "end_byte0": 19674,
+            "reader_blob": "fd457f72c0ba9e1db5aac01d7eaf7fc0a7b8e621",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          14
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0301-L072-B14120",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        301
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 72,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "18:74",
+        "context": "وتنتهي الصفحة عند اعتراض موسى، من غير أن تعطينا الآيات هنا تفسير ما وقع. سيأتي البيان في الآيات التالية، وبه يكتمل سياق السفينة والغلام والجدار. وحتى ذلك الموضع، لا نخترع علة للأذى ولا نستخرج من القصة فتوى على طفل أو على إنسان معاصر.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 301,
+            "surah": 18,
+            "verse": 74,
+            "line": 72,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 14120,
+            "end_byte0": 14143,
+            "reader_blob": "ff33ae127016be34f7035457f8738c25c1ac93a9",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          18
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0307-L077-B13574",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        307
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 77,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "19:38",
+        "context": "وهنا تنتهي الصفحة التي بدأت بتوجيه مريم للصمت في موقف مخصوص، ثم أسمعنا الله كلمة ابنها وهو يعلن عبوديته ورسالته. وفي الصفحة المقبلة ينتقل القرآن إلى حديث إبراهيم عليه السلام مع أبيه عن السمع والبصر وعبادة الله. يظل معنى الرحمة والبيان والقول الحق حاضرًا بين القصتين.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 307,
+            "surah": 19,
+            "verse": 38,
+            "line": 77,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 13574,
+            "end_byte0": 13597,
+            "reader_blob": "bb1ff42779e2abbb9359add39880d09843a9c859",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          19
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0315-L064-B11190",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        315
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 64,
+        "old_exact": "نستورد",
+        "surah_verse_context": "20:64",
+        "context": "وفي آخر الصفحة حثّ بعضهم بعضًا على جمع كيدهم والمجيء صفًا، وقالوا إن الفلاح لمن يعلو ذلك اليوم. هذا تصوير لما أرادوه هم من الغلبة والسمعة، وليس حكم القرآن بأن صاحب الكيد هو المفلح. والآيات التالية ستكشف الفرق بين هذا الظنّ وبين الحق. نقف عند طه ٦٤، فلا نستورد ما وقع بعدها إلى متن هذه الصفحة.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 315,
+            "surah": 20,
+            "verse": 64,
+            "line": 64,
+            "quote": "نستورد",
+            "start_byte0": 11190,
+            "end_byte0": 11202,
+            "reader_blob": "a863f9d0891c4ab51666be45e320fc9b0640137f",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0317-L074-B14271",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        317
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 74,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "20:87",
+        "context": "تنتهي الصفحة عند اعتذار القوم وذكر إلقاء السامري. أما ما أخرجه السامري وما قاله بنو إسرائيل بعد ذلك فتذكره الآيات التالية؛ فلا نستعجل تفاصيلها قبل ورودها، ولا نضع على ألسنتهم كلامًا لم يرد. ويبقى المعنى الذي يجمع المشهدين: نعمة الله تحتاج إلى شكر، والعبد يحتاج مع الشكر إلى توبة وهدى يحفظ به طريقه.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 317,
+            "surah": 20,
+            "verse": 87,
+            "line": 74,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 14271,
+            "end_byte0": 14294,
+            "reader_blob": "53b04c916dff28e59830432285914d416a341633",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          20
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0395-L056-B12217",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        395
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 56,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "28:84",
+        "context": "وتنتهي الصفحة بميزان الجزاء: من جاء بالحسنة فله خير منها، ومن جاء بالسيئة فلا يُجزى إلا بما عمل. قال السعدي إن التعبير بجاء بالحسنة ينبه إلى أن العبرة بأن يأتي العبد يوم القيامة بحسنة مقبولة، فقد يعمل عملًا ثم يقترن به ما يفسده أو يبطله. ولهذا يهتم المؤمن بأصل العمل وبالإخلاص فيه وحفظه مما يضيّعه، ولا يجزم على عمل معين لشخص أنه قُبل أو رُدّ؛ فهذا إلى الله.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 395,
+            "surah": 28,
+            "verse": 84,
+            "line": 56,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 12217,
+            "end_byte0": 12240,
+            "reader_blob": "48a28f0348c1ca3cc245bfdf70ea12b1df7caa61",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          28
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0420-L059-B12428",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        420
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 59,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "33:22",
+        "context": "وختم الله الآية بأن ما رأوه لم يزدهم إلا إيمانًا وتسليمًا. الإيمان زاد في قلوبهم، والتسليم ظهر في قبولهم أمر الله والثبات عليه. والإيمان يزيد وينقص كما قرره أهل السنة، وهذه الآية من شواهده. وهكذا تنتهي الصفحة بصورة من صدقوا الوعد، بعد أن بدأت بصور من اعتذروا عنه وحاولوا تركه.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 420,
+            "surah": 33,
+            "verse": 22,
+            "line": 59,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 12428,
+            "end_byte0": 12451,
+            "reader_blob": "04ffc4e55bec28564dc26bded0884c8daa17d8fa",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          33
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "AM-P0523-L125-B24374",
+      "batch": "A-MERGE",
+      "category": "مرشح دمج إحصائي",
+      "pages": [
+        523
+      ],
+      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+      "details": {
+        "line": 125,
+        "old_exact": "تنتهي الصفحة",
+        "surah_verse_context": "52:14",
+        "context": "وآخر آية هنا: ﴿هَـٰذِهِ ٱلنَّارُ ٱلَّتِى كُنتُم بِهَا تُكَذِّبُونَ﴾. ما أنكروه في الدنيا يصير يوم القيامة حقيقة يواجهونها، فيُقال لهم هذا توبيخًا على تكذيبهم. ونقل ابن كثير أن الزبانية تقول لهم ذلك، وهو توجيه تفسيري في تعيين القائل؛ أما اللفظ القرآني نفسه فهو الذي بين يديك. وتنتهي الصفحة عند هذه المواجهة، وتأتي في أول الصفحة التالية أسئلة تكمل المشهد، فنقف عند حدود ما قرأناه هنا.",
+        "reason": "شاهد حرفي من رصد تسرّب لغة العمل التحريري. يحتاج قراءة سياقية؛ لا يحذف الرابط التفسيري الطبيعي أو دليلًا أو احترازًا.",
+        "merge_evidence": [
+          {
+            "page": 523,
+            "surah": 52,
+            "verse": 14,
+            "line": 125,
+            "quote": "تنتهي الصفحة",
+            "start_byte0": 24374,
+            "end_byte0": 24397,
+            "reader_blob": "a7137cecb870a6f773480afad362d456d4f00c2c",
+            "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json"
+          }
+        ],
+        "meaning_and_evidence_impact": "لا تعديل؛ حافظ على الآية والمقتطفات والنقول والمعنى، وميّز بيانات العرض عن النثر."
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          52
+        ],
+        "reference_surahs": [
+          51
+        ]
+      }
     }
   ],
   "pages": {
@@ -35722,7 +37203,8 @@
       "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B08-D141-092"
+        "B08-D141-092",
+        "AM-P0141-L088-B18261"
       ]
     },
     "142": {
@@ -35878,7 +37360,8 @@
       "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B08-D150-081"
+        "B08-D150-081",
+        "AM-P0150-L078-B19138"
       ]
     },
     "151": {
@@ -35914,7 +37397,8 @@
       "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B08-D152-104"
+        "B08-D152-104",
+        "AM-P0152-L100-B19003"
       ]
     },
     "153": {
@@ -35983,7 +37467,9 @@
       "verification": "pages/p0156/verification-v2.md",
       "auditor_reviewed": true,
       "editor_reviewed": true,
-      "item_ids": []
+      "item_ids": [
+        "AM-P0156-L068-B16596"
+      ]
     },
     "157": {
       "page": 157,
@@ -36428,7 +37914,8 @@
       "editor_reviewed": true,
       "item_ids": [
         "B10-D180-003",
-        "B10-D180-081"
+        "B10-D180-081",
+        "AM-P0180-L071-B15358"
       ]
     },
     "181": {
@@ -36568,7 +38055,8 @@
       "editor_reviewed": true,
       "item_ids": [
         "B10-N187-006",
-        "B10-D187-002"
+        "B10-D187-002",
+        "AM-P0187-L066-B16751"
       ]
     },
     "188": {
@@ -36842,7 +38330,8 @@
       "editor_reviewed": true,
       "item_ids": [
         "B11-D200-002",
-        "B11-D200-064"
+        "B11-D200-064",
+        "AM-P0200-L060-B13982"
       ]
     },
     "201": {
@@ -36885,7 +38374,8 @@
       "item_ids": [
         "A08-P0202",
         "B11-D202-002",
-        "B11-D202-074"
+        "B11-D202-074",
+        "AM-P0202-L070-B15769"
       ]
     },
     "203": {
@@ -37252,7 +38742,8 @@
       "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "A09-P0220"
+        "A09-P0220",
+        "AM-P0220-L068-B14927"
       ]
     },
     "221": {
@@ -37350,7 +38841,8 @@
         "A09-P0224",
         "B12-N224-064",
         "B12-D224-002",
-        "B12-D224-072"
+        "B12-D224-072",
+        "AM-P0224-L036-B6837"
       ]
     },
     "225": {
@@ -37535,7 +39027,8 @@
       "editor_reviewed": true,
       "item_ids": [
         "B12-D233-002",
-        "B12-D233-074"
+        "B12-D233-074",
+        "AM-P0233-L066-B12799"
       ]
     },
     "234": {
@@ -37602,7 +39095,9 @@
       "editor_reviewed": true,
       "item_ids": [
         "B12-N236-065",
-        "A10-P0236"
+        "A10-P0236",
+        "AM-P0236-L057-B12008",
+        "AM-P0236-L083-B16742"
       ]
     },
     "237": {
@@ -37624,7 +39119,9 @@
       "item_ids": [
         "B12-D237-002",
         "B12-D237-076",
-        "A10-P0237"
+        "A10-P0237",
+        "AM-P0237-L052-B10835",
+        "AM-P0237-L072-B15528"
       ]
     },
     "238": {
@@ -37813,7 +39310,8 @@
       "editor_reviewed": true,
       "item_ids": [
         "B13-D246-003",
-        "B13-D246-073"
+        "B13-D246-073",
+        "AM-P0246-L069-B14276"
       ]
     },
     "247": {
@@ -37879,7 +39377,9 @@
       "item_ids": [
         "B13-N249-014",
         "B13-D249-002",
-        "B13-D249-066"
+        "B13-D249-066",
+        "AM-P0249-L058-B11586",
+        "AM-P0249-L062-B13214"
       ]
     },
     "250": {
@@ -38093,7 +39593,8 @@
       "item_ids": [
         "A11-P0259",
         "B14-D259-002",
-        "B14-D259-088"
+        "B14-D259-088",
+        "AM-P0259-L084-B19651"
       ]
     },
     "260": {
@@ -38986,7 +40487,8 @@
       "editor_reviewed": true,
       "item_ids": [
         "B16-D301-002",
-        "B16-D301-076"
+        "B16-D301-076",
+        "AM-P0301-L072-B14120"
       ],
       "auditor_reviewed": true
     },
@@ -39116,7 +40618,8 @@
       "verification": "pages/p0307/verification-v2.md",
       "editor_reviewed": true,
       "item_ids": [
-        "B16-D307-003"
+        "B16-D307-003",
+        "AM-P0307-L077-B13574"
       ],
       "auditor_reviewed": true
     },
@@ -39297,7 +40800,8 @@
         "A13-P0315",
         "B16-D315-002",
         "B16-D315-068",
-        "B16-O315-060-01"
+        "B16-O315-060-01",
+        "AM-P0315-L064-B11190"
       ],
       "auditor_reviewed": true
     },
@@ -39337,7 +40841,8 @@
       "verification": "pages/p0317/verification-v2.md",
       "editor_reviewed": true,
       "item_ids": [
-        "B16-D317-002"
+        "B16-D317-002",
+        "AM-P0317-L074-B14271"
       ],
       "auditor_reviewed": true
     },
@@ -40970,7 +42475,8 @@
       "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B20-D395-01"
+        "B20-D395-01",
+        "AM-P0395-L056-B12217"
       ]
     },
     "396": {
@@ -41489,7 +42995,8 @@
       "auditor_reviewed": true,
       "editor_reviewed": true,
       "item_ids": [
-        "B22-D420-01"
+        "B22-D420-01",
+        "AM-P0420-L059-B12428"
       ]
     },
     "421": {
@@ -43665,7 +45172,8 @@
         "A21-P0523",
         "B27-H523-01",
         "B27-D523-01",
-        "B27-N523-01"
+        "B27-N523-01",
+        "AM-P0523-L125-B24374"
       ]
     },
     "524": {
@@ -45481,5 +46989,18 @@
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
   "latest_batch": "A24 / B28",
-  "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
+  "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة.",
+  "corpus_statistics": {
+    "stage": "complete",
+    "report": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-report.md",
+    "data": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
+    "writer_words": 754089,
+    "questions": 3240,
+    "tayyib_discourse": 434,
+    "literal_repeated_sentence_types": 16,
+    "selected_procedural_witnesses": 60,
+    "distinct_new_candidates": 26,
+    "linked_existing_evidence": 38,
+    "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
+  }
 }
