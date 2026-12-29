@@ -1,0 +1,278 @@
+{
+  "batch_id": "R02-P0167-v2",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "candidate_commit": "cf01a05535178ff67ad7d276c8c4282cf8f3e27c",
+  "candidate_v1_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+  "manifest_commit": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+  "source_patch_proof_path": "style-audit/revisions/R02/P0167-CORRECTION-PROOF-v2.json",
+  "source_patch_proof_git_blob": "6da81e2fb2f974f9b637514e9f49953d737201cb",
+  "source_r02_initial_patch_proof_blob": "3cd2f274714f6d0115f136341ec5fea031b5fd7d",
+  "source_r02b_final_report_path": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.json",
+  "source_r02b_final_report_git_blob": "24cb9d345f155da813574412c6765451df5e2d01",
+  "manifest_path": "progress/CORPUS-STYLE-AUDIT-v1.json",
+  "manifest_git_blob": "76317a1e17822a722b404a98f95f7af24a85fba4",
+  "evaluation": "independent_followup_to_R02B_not_part_of_R04A",
+  "pages": [
+    {
+      "page": 167,
+      "verse_scope": "الأعراف 7:138–143",
+      "baseline_git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
+      "baseline_sha256": "05d3e68e7d7f628d7ddc2c6959f43dd105636c2de0eed83f4ab4193e1c2bf273",
+      "baseline_bytes": 17241,
+      "candidate_git_blob": "fb26e12b9c0b890c7682d66cf3bb6d0ac05658da",
+      "candidate_sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99",
+      "candidate_bytes": 16933,
+      "decision": "Pass",
+      "reason": "أُغلق Revise الوحيد السابق في R02B: أُزيل تكرار عبارة «أنكر هذا الطلب» من س17، وبقي حكم الترمذي ونص خبر أبي واقد واحتراز عدم تعيين الغزوة كاملًا؛ إحلال س77 السابق سليم بلا تغيير جديد. البايتات المحمية والإحلالان من baseline إلى v2 والعكس مطابقة.",
+      "meaning_and_evidence": "حديث أبي واقد الليثي في الترمذي 2180: اسم الراوي وذات أنواط وطلب تعليق السلاح وإنكار النبي ﷺ والتشبيه بقول قوم موسى وحكم الترمذي «حسن صحيح» محفوظ. المرجع المباشر Sunnah.com يعرض «خَيْبَرَ» في المتن العربي و«Hunain» في ترجمته الإنجليزية؛ هذا فرق عرض موثق في sources-v1 وfinal-check ولا يحسمه نص القارئ بترجيح غزوة. لا حكم بالكفر الأكبر على شخص لمجرد تشابه شكل الفعل؛ خبر التجلي وأقوال أهل العلم في الرؤية وتوبة موسى في ص167 باقية بلا تغيير.",
+      "style": "الصياغة السعودية البيضاء «أما اسم الغزوة، فما نجزم به هنا» مباشرة وغير مكررة، وأزالت تقرير طريقة وصول المصدر من النص التعليمي؛ احتفاظ كامل بالتوثيق التفصيلي في sources-v1.",
+      "patches": [
+        {
+          "key": "J04-R0167-01-L017",
+          "id": "J04-R0167-01",
+          "decision_id": "B09-N167-017-01",
+          "line": 17,
+          "expected": [
+            3613,
+            3894
+          ],
+          "after": [
+            3613,
+            3670
+          ],
+          "old": "**وللأمانة:** نص الترمذي العربي المفتوح يذكر الخروج إلى خيبر، وتظهر في ترجمته الإنجليزية كلمة حنين؛ لذا لا نحدّد هنا اسم الغزوة ولا نخلط لفظ الرواية بغيرها.",
+          "new": "أما اسم الغزوة، فما نجزم به هنا.",
+          "patch_decision": "Pass",
+          "analysis": "تصحيح R02B من v1 إلى v2 أزال تكرار إنكار النبي ﷺ وترك الاحتراز من تسمية الغزوة مع استمرار حفظ اختلاف عرض المصدر في ملف المصادر.",
+          "old_bytes": 281,
+          "new_bytes": 57,
+          "old_occurrences_in_full_baseline": 1,
+          "new_occurrences_in_full_candidate": 1,
+          "old_offset_span_matches": true,
+          "candidate_offset_span_matches": true,
+          "actual_baseline_line": 17,
+          "patch_forward_and_inverse_verified": true,
+          "proposed_correction_if_any": null
+        },
+        {
+          "key": "J04-R0167-01-L077",
+          "id": "J04-R0167-01",
+          "decision_id": "A07-P0167",
+          "line": 77,
+          "expected": [
+            17155,
+            17239
+          ],
+          "after": [
+            16931,
+            16931
+          ],
+          "old": " لا نستبق تفاصيل تلك الأحداث في متن هذه الصفحة.",
+          "new": "",
+          "patch_decision": "Pass",
+          "analysis": "الحذف يترك خبر الانتقال إلى الاصطفاء والألواح في 7:144 دون استيراد الآية، ويحفظ احترازات تكليم الله ورؤية المؤمنين له في الآخرة والآثار المختلفة.",
+          "old_bytes": 84,
+          "new_bytes": 0,
+          "old_occurrences_in_full_baseline": 1,
+          "new_occurrences_in_full_candidate": null,
+          "old_offset_span_matches": true,
+          "candidate_offset_span_matches": true,
+          "actual_baseline_line": 77,
+          "patch_forward_and_inverse_verified": true,
+          "proposed_correction_if_any": null
+        }
+      ],
+      "baseline_path": "pages/p0167/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
+      "baseline_ref_url": "https://raw.githubusercontent.com/ahaggas1-star/-mushaf-content/8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372/pages/p0167/reviewed-v2.md",
+      "candidate_ref_url": "https://raw.githubusercontent.com/ahaggas1-star/-mushaf-content/cf01a05535178ff67ad7d276c8c4282cf8f3e27c/style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
+      "source_path": "pages/p0167/sources-v1.md",
+      "final_report_path": "pages/p0167/final-check.md",
+      "verification_path": "pages/p0167/verification-v2.md",
+      "read_evidence": {
+        "baseline_read_to_eof": true,
+        "candidate_read_to_eof": true,
+        "final_report_read_to_eof": true,
+        "verification_read_to_eof": true,
+        "sources_v1_read_to_eof": true,
+        "final_report": {
+          "path": "pages/p0167/final-check.md",
+          "git_blob": "189747a149fc79dc56ebd33aa89e8f39e11a1f2d",
+          "bytes": 33898,
+          "lf": 192,
+          "manifest_git_blob_and_bytes_match": true
+        },
+        "verification": {
+          "path": "pages/p0167/verification-v2.md",
+          "git_blob": "e6297aaa55994917830d20ce828f328c8a2e8341",
+          "bytes": 61822,
+          "lf": 296,
+          "manifest_git_blob_and_bytes_match": true
+        },
+        "sources_v1": {
+          "path": "pages/p0167/sources-v1.md",
+          "git_blob": "3fba5aa35d101c95ae2e6aa825389f98f3217d3a",
+          "bytes": 29812,
+          "lf": 154
+        },
+        "candidate_v1_read_to_eof": true,
+        "candidate_v2_read_to_eof": true,
+        "R02B_report_read_to_eof": true,
+        "R02B_prior_report_git_blob": "24cb9d345f155da813574412c6765451df5e2d01"
+      },
+      "patch_ids": [
+        "J04-R0167-01",
+        "J04-R0167-01"
+      ],
+      "patch_keys": [
+        "J04-R0167-01-L017",
+        "J04-R0167-01-L077"
+      ],
+      "baseline_lf": 78,
+      "candidate_lf": 78,
+      "terminal_lf_unchanged": true,
+      "cr_before": 0,
+      "cr_after": 0,
+      "exact_reverse": true,
+      "protected_scope_unchanged": true,
+      "git_sha1_and_sha256_recalculated": true,
+      "library_file_id": null,
+      "delta_bytes": -308,
+      "proposed_correction_if_any": null,
+      "protected_scope_checks": {
+        "full_verse_lines_unchanged": true,
+        "all_quran_angle_spans_unchanged": true,
+        "all_quoted_guillemet_spans_unchanged": true,
+        "all_headings_unchanged": true,
+        "all_marker_codepoints_unchanged": true,
+        "footers_unchanged": true,
+        "numbered_verse_lines_count": 6,
+        "all_quran_angle_spans_count": 6,
+        "all_quoted_guillemet_spans_count": 30,
+        "headings_count": 6,
+        "marker_codepoint_occurrences_count": 25,
+        "proof_protected_spans_exact": 43,
+        "all_bytes_outside_two_baseline_to_v2_patches_unchanged": true
+      },
+      "candidate_version": "v2",
+      "previous_R02B_verdict": "Revise",
+      "previous_R02B_raised_issue": "إعادة جملة أن النبي ﷺ أنكر الطلب مع أنها وردت سابقًا في الفقرة ذاتها.",
+      "correction_v1_to_v2": {
+        "old_exact": "والمهم في هالخبر أن النبي ﷺ أنكر هذا الطلب؛ أما اسم الغزوة فلا نجزم به هنا.",
+        "new_exact": "أما اسم الغزوة، فما نجزم به هنا.",
+        "v1_byte_interval": [
+          3613,
+          3748
+        ],
+        "v2_byte_interval": [
+          3613,
+          3670
+        ],
+        "old_bytes": 135,
+        "new_bytes": 57,
+        "baseline_line": 17,
+        "old_occurrences_in_v1": 1,
+        "new_occurrences_in_v2": 1,
+        "v1_to_v2_full_exact": true,
+        "v2_to_v1_full_exact": true,
+        "metadata_proof_git_blob": "6da81e2fb2f974f9b637514e9f49953d737201cb",
+        "no_other_changes_between_v1_and_v2": true
+      },
+      "versions": {
+        "production": {
+          "commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+          "git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
+          "sha256": "05d3e68e7d7f628d7ddc2c6959f43dd105636c2de0eed83f4ab4193e1c2bf273",
+          "bytes": 17241,
+          "LF": 78
+        },
+        "v1": {
+          "commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
+          "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
+          "bytes": 17011,
+          "LF": 78
+        },
+        "v2": {
+          "commit": "cf01a05535178ff67ad7d276c8c4282cf8f3e27c",
+          "git_blob": "fb26e12b9c0b890c7682d66cf3bb6d0ac05658da",
+          "sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99",
+          "bytes": 16933,
+          "LF": 78
+        }
+      },
+      "version_chain_tests": {
+        "baseline_to_v1_forward_exact": true,
+        "v1_to_baseline_reverse_exact": true,
+        "v1_to_v2_forward_exact": true,
+        "v2_to_v1_reverse_exact": true,
+        "baseline_to_v2_forward_exact": true,
+        "v2_to_baseline_reverse_exact": true,
+        "all_reader_git_sha1_and_sha256_recomputed": true,
+        "all_reader_sizes_LF_CR_checked": true,
+        "all_three_terminal_LF": true,
+        "all_three_CR_count": 0,
+        "full_quran_lines_preserved": 6,
+        "full_angle_quran_spans_preserved": 6,
+        "all_guillemets_preserved": 30,
+        "all_headings_preserved": 6,
+        "all_marker_codepoints_preserved": 25,
+        "proof_protected_spans_exact": 43,
+        "correction_at_line_17": true,
+        "old_and_new_occurrences_once": true
+      }
+    }
+  ],
+  "counts": {
+    "pages": 1,
+    "Pass": 1,
+    "Revise": 0,
+    "Keep original": 0,
+    "baseline_to_v2_patch_spans": 2,
+    "v1_to_v2_correction_spans": 1,
+    "baseline_bytes_total": 17241,
+    "candidate_v1_bytes_total": 17011,
+    "candidate_bytes_total": 16933,
+    "byte_delta_baseline_to_v2": -308,
+    "byte_delta_v1_to_v2": -78,
+    "baseline_lf_total": 78,
+    "candidate_v1_lf_total": 78,
+    "candidate_lf_total": 78,
+    "whole_forward_and_inverse_pass": 1,
+    "quran_verse_block_lines_preserved": 6,
+    "inline_quran_spans_preserved": 6,
+    "guillemet_spans_preserved": 30,
+    "headings_preserved": 6,
+    "all_marker_codepoints_preserved": 25,
+    "protected_spans_proof_claim_preserved": 43,
+    "reader_git_sha1_sha256_size_verified": 3,
+    "candidate_copies_in_project_library": 0
+  },
+  "unresolved": [
+    {
+      "kind": "project_library_candidate_copy",
+      "page": 167,
+      "description": "لم يُودع القارئ المرشح v2 نفسه في Library لأن مخرجات GitHub النصية لا توفر ملفًا raw يمكن نقله إلى الحاوية بإثبات مطابق للبايتات. المرجع المثبت في commit متاح، library_file_id=null؛ لا ادعاء رفع."
+    },
+    {
+      "kind": "printed_mushaf_and_human_sharia",
+      "description": "تم حفظ الآيات والوقف كما في baseline المقيّد، لكن لا مقابلة مطبوعة جديدة أو اختبار خط التطبيق أو مراجعة شرعية بشرية أو إذن نشر."
+    }
+  ],
+  "actions": {
+    "modified_production": false,
+    "modified_candidates": false,
+    "pushed_to_github": false,
+    "modified_original": false,
+    "modified_app": false,
+    "published": false,
+    "human_sharia_approved": false
+  },
+  "evidence": {
+    "tirmidhi_2180_direct": "https://sunnah.com/tirmidhi:2180",
+    "tirmidhi_2180_disagreement": "Sunnah.com displays خيبر in Arabic and Hunain in English translation. This is documented without attributing certainty to a single campaign.",
+    "r02b_prior_report_path": "https://raw.githubusercontent.com/ahaggas1-star/-mushaf-content/cf01a05535178ff67ad7d276c8c4282cf8f3e27c/style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.json",
+    "source_v1_path": "pages/p0167/sources-v1.md"
+  },
+  "method": "Separate review from R04A. Fetched complete baseline, R02 v1 and R02 v2 readers plus original R02 patch proof, R02 correction proof, R02B final report JSON from pinned commit and Library, p167 baseline final check, verification-v2 and sources-v1 to EOF. Recomputed Git blob SHA-1 and SHA-256 on all 3 readers, confirmed sizes 17241/17011/16933 and 78 LF each, terminal LF, zero CR; verified original two patches and correction locations, unique occurrences, complete forward and full inverse tests for baseline↔v1, v1↔v2, baseline↔v2 without Unicode normalization. Compared protected verse, quote, heading and marker sequences exactly; checked the Arabic and English source display for Tirmidhi 2180 directly. No edits or publication."
+}

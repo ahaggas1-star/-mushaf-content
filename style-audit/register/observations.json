@@ -5025,7 +5025,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5083,7 +5083,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "corrected_candidate_v2_pending_independent_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
@@ -5093,11 +5093,11 @@
           "verification": "style-audit/revisions/R02/P0167-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
-          "batch": "R02B",
-          "decision": "Revise",
-          "reason": "إحلال س77 Pass، أما س17 فأزال التفصيل التشغيلي لمقارنة العربية بالإنجليزية دون تحويله إلى جزم تاريخي، لكنه أعاد جملة «أنكر النبي ﷺ الطلب» المذكورة قبلها مباشرة في الفقرة ذاتها. هذا التكرار غير لازم ويضعف طبيعية الإيقاع؛ لذلك لا أقبل نسخة المرشح نهائيًا دون تصحيح مقترح، مع إبقاء الأصل الحاكم بلا تعديل.",
-          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
-          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "batch": "R02-P0167-v2",
+          "decision": "Pass",
+          "reason": "أُغلق Revise الوحيد السابق في R02B: أُزيل تكرار عبارة «أنكر هذا الطلب» من س17، وبقي حكم الترمذي ونص خبر أبي واقد واحتراز عدم تعيين الغزوة كاملًا؛ إحلال س77 السابق سليم بلا تغيير جديد. البايتات المحمية والإحلالان من baseline إلى v2 والعكس مطابقة.",
+          "report": "style-audit/revisions/R02/R02-P0167-v2-final-check/mushaf-style-revision-R02-P0167-v2-final-check.md",
+          "candidate_commit": "cf01a05535178ff67ad7d276c8c4282cf8f3e27c",
           "admin_verified": true
         },
         "candidate_history": [
@@ -5107,6 +5107,16 @@
             "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
             "bytes": 17011,
             "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+          }
+        ],
+        "final_review_history": [
+          {
+            "batch": "R02B",
+            "decision": "Revise",
+            "reason": "إحلال س77 Pass، أما س17 فأزال التفصيل التشغيلي لمقارنة العربية بالإنجليزية دون تحويله إلى جزم تاريخي، لكنه أعاد جملة «أنكر النبي ﷺ الطلب» المذكورة قبلها مباشرة في الفقرة ذاتها. هذا التكرار غير لازم ويضعف طبيعية الإيقاع؛ لذلك لا أقبل نسخة المرشح نهائيًا دون تصحيح مقترح، مع إبقاء الأصل الحاكم بلا تعديل.",
+            "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+            "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+            "admin_verified": true
           }
         ]
       }
@@ -5147,7 +5157,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 167,
@@ -5205,7 +5215,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "corrected_candidate_v2_pending_independent_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
@@ -5215,11 +5225,11 @@
           "verification": "style-audit/revisions/R02/P0167-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
-          "batch": "R02B",
-          "decision": "Revise",
-          "reason": "إحلال س77 Pass، أما س17 فأزال التفصيل التشغيلي لمقارنة العربية بالإنجليزية دون تحويله إلى جزم تاريخي، لكنه أعاد جملة «أنكر النبي ﷺ الطلب» المذكورة قبلها مباشرة في الفقرة ذاتها. هذا التكرار غير لازم ويضعف طبيعية الإيقاع؛ لذلك لا أقبل نسخة المرشح نهائيًا دون تصحيح مقترح، مع إبقاء الأصل الحاكم بلا تعديل.",
-          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
-          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "batch": "R02-P0167-v2",
+          "decision": "Pass",
+          "reason": "أُغلق Revise الوحيد السابق في R02B: أُزيل تكرار عبارة «أنكر هذا الطلب» من س17، وبقي حكم الترمذي ونص خبر أبي واقد واحتراز عدم تعيين الغزوة كاملًا؛ إحلال س77 السابق سليم بلا تغيير جديد. البايتات المحمية والإحلالان من baseline إلى v2 والعكس مطابقة.",
+          "report": "style-audit/revisions/R02/R02-P0167-v2-final-check/mushaf-style-revision-R02-P0167-v2-final-check.md",
+          "candidate_commit": "cf01a05535178ff67ad7d276c8c4282cf8f3e27c",
           "admin_verified": true
         },
         "candidate_history": [
@@ -5229,6 +5239,16 @@
             "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
             "bytes": 17011,
             "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+          }
+        ],
+        "final_review_history": [
+          {
+            "batch": "R02B",
+            "decision": "Revise",
+            "reason": "إحلال س77 Pass، أما س17 فأزال التفصيل التشغيلي لمقارنة العربية بالإنجليزية دون تحويله إلى جزم تاريخي، لكنه أعاد جملة «أنكر النبي ﷺ الطلب» المذكورة قبلها مباشرة في الفقرة ذاتها. هذا التكرار غير لازم ويضعف طبيعية الإيقاع؛ لذلك لا أقبل نسخة المرشح نهائيًا دون تصحيح مقترح، مع إبقاء الأصل الحاكم بلا تعديل.",
+            "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+            "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+            "admin_verified": true
           }
         ]
       }
@@ -11509,7 +11529,7 @@
       "pages": [
         234
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11587,7 +11607,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0234-style-revised-candidate-v1.md",
@@ -11595,6 +11615,14 @@
           "sha256": "d5395fed7f71cb988949427bba8d3740efdfc677502af9ec74da053a91859292",
           "bytes": 14926,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "حفظت الخاتمة معاني الاستقامة والإصلاح والبعد عن الظلم والصلاة والصبر، ثم وصلت موضوع 11:117 بما بعده في 11:118 دون إعلان انتهاء ملف الصفحة أو استيراد الآية التالية. لا يُعمَّم وعيد هلاك الأمم على كل مصيبة معاصرة.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -11667,7 +11695,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11790,7 +11818,7 @@
         "linked_ids": [
           "AM-P0236-L057-B12008"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
@@ -11798,6 +11826,14 @@
           "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
           "bytes": 17152,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "الأربعة الإحلالات ترفع صياغات إنتاجية وتقرّب أمثلة القارئ بلا اتهام الأفراد بالحسد؛ تحفظ ما ورد عن يعقوب وإخوته دون إضافة أقوال ليوسف أو تعيين بواطن الإخوة. شرح اختلاف أداء ﴿لَا تَأْمَ۫نَّا﴾ وU+06EB باقٍ، ولا يُحمل على وقف أو تبديل حرف من النص العثماني.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -11808,7 +11844,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B12/mushaf-style-audit-B12-coverage.json",
       "details": {
         "id": "B12-N236-065",
@@ -11866,7 +11902,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
@@ -11874,6 +11910,14 @@
           "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
           "bytes": 17152,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "الأربعة الإحلالات ترفع صياغات إنتاجية وتقرّب أمثلة القارئ بلا اتهام الأفراد بالحسد؛ تحفظ ما ورد عن يعقوب وإخوته دون إضافة أقوال ليوسف أو تعيين بواطن الإخوة. شرح اختلاف أداء ﴿لَا تَأْمَ۫نَّا﴾ وU+06EB باقٍ، ولا يُحمل على وقف أو تبديل حرف من النص العثماني.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -11884,7 +11928,7 @@
       "pages": [
         237
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -11962,7 +12006,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0237-style-revised-candidate-v1.md",
@@ -11970,6 +12014,14 @@
           "sha256": "233e878b5aef2ddf30196637c11ecbce662e77647f1442545553d99cc1f1f963",
           "bytes": 16235,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "حُفظ قول المفسرين المختلف في البائع بهوية البائع دون نسبته إلى نص الآية التي لم تسَمِّه، وحُفظ قيد عدم تصديق حكاية العبد الهارب دون شاهد. المقارنة بقلة الثمن مثال معنوي، لا تحديد تاريخي لعدد الدراهم أو ثمن يوسف.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -12248,7 +12300,7 @@
       "pages": [
         241
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -12369,7 +12421,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0241-style-revised-candidate-v1.md",
@@ -12377,6 +12429,14 @@
           "sha256": "cbefd1a3265dec6396843d8bb73813809b774fe5faef555865b2e8efc458ec2a",
           "bytes": 15518,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "بقي التفريق بين خروج يوسف من السجن وظهور براءته، مع نقل حديث البخاري 4694 صحيحًا ومع عدم تعميم المثال على كل مظلوم. وحُذفت إشارة مراجعة الملف أسلوبيًا لصالح وصل إلى السؤال التفسيري عن قائل «وما أبرئ نفسي» في 12:53، دون نسبة قطعية لقائل القول المختلف فيه.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -12552,7 +12612,7 @@
       "pages": [
         243
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -12630,7 +12690,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0243-style-revised-candidate-v1.md",
@@ -12638,6 +12698,14 @@
           "sha256": "b032829ee142702a8b656a02009069136c90e9415256c2b9a0dbe963a4cc02b0",
           "bytes": 13887,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "آخر الفقرة يربط اجتماع يوسف بأخيه بما بعده في آيات 12:70 وما يليها من دون إدخال أي آية خارج 12:64–69. بقيت روايات ابن كثير والسعدي عن إخفاء المعرفة والخطة منسوبة إلى تفسيرهما لا إلى نص قرآن أو حديث صحيح، ولا اختلاق لحوار أو اتهام.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -12756,7 +12824,7 @@
       "pages": [
         245
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -12861,7 +12929,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0245-style-revised-candidate-v1.md",
@@ -12869,6 +12937,14 @@
           "sha256": "22e286b3a722fd933075e651b722467b8fb67bb4298c223cb091c38068a2e589",
           "bytes": 13264,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "بقي رجاء يعقوب بالله في 12:86 دون أن ينقلب إلى ضمان شخصي لمبتلى في عصرنا، ووُصِل بما بعده من توجيه يعقوب أبناءه للبحث عن يوسف وأخيه في 12:87 دون إيراد نص الآية التالية. حُذفت لغة حدود الملفات.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -13095,7 +13171,7 @@
       "pages": [
         248
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A10/mushaf-style-audit-A10-report.md",
       "details": {
         "report_lines": [
@@ -13175,7 +13251,7 @@
         "linked_ids": [
           "B13-N248-060"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0248-style-revised-candidate-v1.md",
@@ -13183,6 +13259,14 @@
           "sha256": "6e579649c49bf45f1f4c385bf092616e66e09dc46717f62d4de27d66e5e4005e",
           "bytes": 15668,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "استبدال وصف طبقة العرض التقنية بتفريق مفهوم للقارئ بين اللفظ القرآني برواية حفص والقراءات المذكورة في التفسير. بقي تفسير عائشة لصيغة «قد كذبوا» وحدود نسبته ثابتًا، ولم يضف التعديل قولًا ليوسف عليه السلام أو تفصيلًا قصصيًا مخترعًا.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -13265,7 +13349,7 @@
       "pages": [
         248
       ],
-      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N248-060",
@@ -13325,7 +13409,7 @@
         "linked_ids": [
           "A10-P0248"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0248-style-revised-candidate-v1.md",
@@ -13334,7 +13418,15 @@
           "bytes": 15668,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
         },
-        "shared_patch_key": "J07-P0248-01-L060"
+        "shared_patch_key": "J07-P0248-01-L060",
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "استبدال وصف طبقة العرض التقنية بتفريق مفهوم للقارئ بين اللفظ القرآني برواية حفص والقراءات المذكورة في التفسير. بقي تفسير عائشة لصيغة «قد كذبوا» وحدود نسبته ثابتًا، ولم يضف التعديل قولًا ليوسف عليه السلام أو تفصيلًا قصصيًا مخترعًا.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
+        }
       }
     },
     {
@@ -13416,7 +13508,7 @@
       "pages": [
         249
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N249-014",
@@ -13474,7 +13566,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0249-style-revised-candidate-v1.md",
@@ -13482,6 +13574,14 @@
           "sha256": "975494623b19f46a91d9ac0e3a80823124e902a85b93d2568c6d8293723fdea2",
           "bytes": 13373,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "الإحلال الأول يحذف حالة وصول تقنية إلى Quran.com لا تفيد القارئ، وتبقى البسملة العثمانية المكتوبة والتمهيد المستقل والحد بين السورتين. الثاني يصل وعيد الرعد 13:5 بذكر مغفرة الله وشدة عقابه في 13:6 دون نسخ آية من الصفحة اللاحقة أو إلغاء الوعيد.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -13564,7 +13664,7 @@
       "pages": [
         251
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N251-025",
@@ -13622,7 +13722,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0251-style-revised-candidate-v1.md",
@@ -13630,6 +13730,14 @@
           "sha256": "260149254d6d14dae74b68fd7b390dde51770b3054159acfa614b5c0bb69053a",
           "bytes": 15348,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "انتقل وصف علامة سجدة التلاوة من «أثبتنا العلامة» الإجرائية إلى بيان موضعها قبل رقم الآية، مع إبقاء التفصيل الفقهي عند أهل العلم. علامة السجدة ۩ داخل قوس 13:15 لم تتغير ولم تُعطَ من النص فتوى لأفراد.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -13898,7 +14006,7 @@
       "pages": [
         256
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B13/mushaf-style-audit-B13-coverage.json",
       "details": {
         "id": "B13-N256-032",
@@ -13956,7 +14064,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0256-style-revised-candidate-v1.md",
@@ -13964,6 +14072,14 @@
           "sha256": "5a248e59240060d7ae62e4d410b0b0e4f1b38d8d9369a0a453142a62ea26baa7",
           "bytes": 14194,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "جعلت العبارة المرشحة العزو صريحًا إلى الحديث القدسي في صحيح مسلم 2577، وفصلت فقرات غنى الله وعدله عن متن آية إبراهيم 14:8. النص المباشر للحديث يثبت حديث أبي ذر مع مثال المِخيط وأعمال العباد التي تُحصى.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -13974,7 +14090,7 @@
       "pages": [
         257
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -14052,7 +14168,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0257-style-revised-candidate-v1.md",
@@ -14060,6 +14176,14 @@
           "sha256": "7ddcac2b884b793586609c683f1ea3ebcf72aee5398019592d202bd45d9b3d53",
           "bytes": 12791,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "الإحلال يزيل تنبيهًا إداريًا عن عدم استباق الصفحة ويُبقي الخاتمة عند مثل الرماد وهوان أعمال الكافرين في الآخرة، والتمهيد إلى 14:19. لا تغيير لحدود القصة والوعيد ولا إسقاط للاحتراز من تنزيله على الأشخاص المعاصرين.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -14178,7 +14302,7 @@
       "pages": [
         259
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A11/mushaf-style-audit-A11-report.md",
       "details": {
         "report_lines": [
@@ -14357,7 +14481,7 @@
         "linked_ids": [
           "AM-P0259-L084-B19651"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0259-style-revised-candidate-v1.md",
@@ -14365,6 +14489,14 @@
           "sha256": "f02d14520e7566626efce4aadde0e99de74182d25e1068626e52f60477af4ddd",
           "bytes": 20304,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "الإحلال الأول يصف موضع الربع بلغة طبيعية دون تغيير مكان ۞ داخل قوس 14:28. والثاني يفصل مقارنة الكاتب بين «قرار» الشجرة الخبيثة و«بئس القرار» عن التفسير المنسوب. والثالث يحذف تكرارًا إداريًا بعد التمهيد لآية تعداد النعم التالية دون نقل 14:34 إلى هذه الصفحة.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -42910,7 +43042,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 57,
@@ -42975,7 +43107,7 @@
         "linked_ids": [
           "A10-P0236"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
@@ -42984,7 +43116,15 @@
           "bytes": 17152,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
         },
-        "shared_patch_key": "J07-P0236-02-L057"
+        "shared_patch_key": "J07-P0236-02-L057",
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "الأربعة الإحلالات ترفع صياغات إنتاجية وتقرّب أمثلة القارئ بلا اتهام الأفراد بالحسد؛ تحفظ ما ورد عن يعقوب وإخوته دون إضافة أقوال ليوسف أو تعيين بواطن الإخوة. شرح اختلاف أداء ﴿لَا تَأْمَ۫نَّا﴾ وU+06EB باقٍ، ولا يُحمل على وقف أو تبديل حرف من النص العثماني.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
+        }
       }
     },
     {
@@ -42994,7 +43134,7 @@
       "pages": [
         236
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 83,
@@ -43057,7 +43197,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0236-style-revised-candidate-v1.md",
@@ -43065,6 +43205,14 @@
           "sha256": "8bf69061e8c4d59b22daa27ae875344696306b1619e2e50cb2e7bdc6d4a453c9",
           "bytes": 17152,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "الأربعة الإحلالات ترفع صياغات إنتاجية وتقرّب أمثلة القارئ بلا اتهام الأفراد بالحسد؛ تحفظ ما ورد عن يعقوب وإخوته دون إضافة أقوال ليوسف أو تعيين بواطن الإخوة. شرح اختلاف أداء ﴿لَا تَأْمَ۫نَّا﴾ وU+06EB باقٍ، ولا يُحمل على وقف أو تبديل حرف من النص العثماني.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -43075,7 +43223,7 @@
       "pages": [
         237
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 52,
@@ -43138,7 +43286,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0237-style-revised-candidate-v1.md",
@@ -43146,6 +43294,14 @@
           "sha256": "233e878b5aef2ddf30196637c11ecbce662e77647f1442545553d99cc1f1f963",
           "bytes": 16235,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04A",
+          "decision": "Pass",
+          "reason": "حُفظ قول المفسرين المختلف في البائع بهوية البائع دون نسبته إلى نص الآية التي لم تسَمِّه، وحُفظ قيد عدم تصديق حكاية العبد الهارب دون شاهد. المقارنة بقلة الثمن مثال معنوي، لا تحديد تاريخي لعدد الدراهم أو ثمن يوسف.",
+          "report": "style-audit/revisions/R04/R04A-final-check/mushaf-style-revision-R04A-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -43330,7 +43486,7 @@
       "pages": [
         249
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 62,
@@ -43393,7 +43549,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R04/p0249-style-revised-candidate-v1.md",
@@ -43401,6 +43557,14 @@
           "sha256": "975494623b19f46a91d9ac0e3a80823124e902a85b93d2568c6d8293723fdea2",
           "bytes": 13373,
           "verification": "style-audit/revisions/R04/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R04B",
+          "decision": "Pass",
+          "reason": "الإحلال الأول يحذف حالة وصول تقنية إلى Quran.com لا تفيد القارئ، وتبقى البسملة العثمانية المكتوبة والتمهيد المستقل والحد بين السورتين. الثاني يصل وعيد الرعد 13:5 بذكر مغفرة الله وشدة عقابه في 13:6 دون نسخ آية من الصفحة اللاحقة أو إلغاء الوعيد.",
+          "report": "style-audit/revisions/R04/R04B-final-check/mushaf-style-revision-R04B-final-check.md",
+          "candidate_commit": "d2f1e61bbcb2c7330e48af43b851c3612132ef64",
+          "admin_verified": true
         }
       }
     },
@@ -58665,10 +58829,10 @@
       "J14"
     ],
     "revision_candidates": 167,
-    "verified_revision_pages": 43,
+    "verified_revision_pages": 56,
     "revision_candidates_written": 102,
     "held_patch_count": 1,
-    "pending_revision_pages": 1,
+    "pending_revision_pages": 0,
     "final_review_batches": [
       {
         "batch": "R01",
@@ -58712,6 +58876,27 @@
       },
       {
         "batch": "R01-P0058-v2",
+        "pages": 1,
+        "Pass": 1,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R04A",
+        "pages": 6,
+        "Pass": 6,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R04B",
+        "pages": 6,
+        "Pass": 6,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R02-P0167-v2",
         "pages": 1,
         "Pass": 1,
         "Revise": 0,

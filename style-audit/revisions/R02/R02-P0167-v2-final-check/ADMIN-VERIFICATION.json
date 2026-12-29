@@ -1,0 +1,29 @@
+{
+  "batch": "R02-P0167-v2",
+  "source_report_files": [
+    {
+      "name": "mushaf-style-revision-R02-P0167-v2-final-check.md",
+      "library_id": "libfile_91100108e5dc81919bd19d9f48b6b2c5",
+      "bytes": 7573
+    },
+    {
+      "name": "mushaf-style-revision-R02-P0167-v2-final-check.json",
+      "library_id": "libfile_bd0cc3e85d808191aab356099c7c1448",
+      "bytes": 14327
+    }
+  ],
+  "checked": [
+    {
+      "batch": "R02-P0167-v2",
+      "page": 167,
+      "decision": "Pass",
+      "candidate_sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 43,
+      "patches": 2
+    }
+  ],
+  "baseline_and_candidate_verified": true,
+  "style_review_not_human_approval": true
+}
