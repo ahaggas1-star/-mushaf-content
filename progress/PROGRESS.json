@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T02:57:48.939Z",
+  "updated_at": "2026-12-29T03:08:33.368Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11831,7 +11831,7 @@
       "display_items": 662,
       "decisions_completed": 275,
       "revision_pages_completed": 166,
-      "verified_revision_pages": 110,
+      "verified_revision_pages": 125,
       "batches_total": 19,
       "batches_complete": [
         "J01",
@@ -11875,7 +11875,7 @@
             77
           ],
           "proof": "style-audit/revisions/R01/PATCH-PROOF.json",
-          "status": "6_pass_7_reviewed_6_total"
+          "status": "6_pass_7_review_operations_6_total"
         },
         {
           "batch": "R02",
@@ -11899,7 +11899,7 @@
           "proof": "style-audit/revisions/R02/PATCH-PROOF.json",
           "patch_count": 19,
           "held_patch_count": 1,
-          "status": "15_pass_16_reviewed_15_total"
+          "status": "15_pass_16_review_operations_15_total"
         },
         {
           "batch": "R03",
@@ -11931,7 +11931,7 @@
           "proof": "style-audit/revisions/R03/PATCH-PROOF.json",
           "patch_count": 33,
           "held_patch_count": 0,
-          "status": "23_pass_23_reviewed_23_total"
+          "status": "23_pass_23_review_operations_23_total"
         },
         {
           "batch": "R04",
@@ -11958,7 +11958,7 @@
           "proof": "style-audit/revisions/R04/PATCH-PROOF.json",
           "patch_count": 30,
           "held_patch_count": 0,
-          "status": "18_pass_18_reviewed_18_total"
+          "status": "18_pass_18_review_operations_18_total"
         },
         {
           "batch": "R05",
@@ -11987,7 +11987,7 @@
           "proof": "style-audit/revisions/R05/PATCH-PROOF.json",
           "patch_count": 31,
           "held_patch_count": 0,
-          "status": "20_pass_21_reviewed_20_total"
+          "status": "20_pass_21_review_operations_20_total"
         },
         {
           "batch": "R06",
@@ -12016,7 +12016,7 @@
           "proof": "style-audit/revisions/R06/PATCH-PROOF.json",
           "patch_count": 23,
           "held_patch_count": 0,
-          "status": "20_pass_20_reviewed_20_total"
+          "status": "20_pass_20_review_operations_20_total"
         },
         {
           "batch": "R07",
@@ -12041,7 +12041,7 @@
           "proof": "style-audit/revisions/R07/PATCH-PROOF.json",
           "patch_count": 18,
           "held_patch_count": 0,
-          "status": "8_pass_8_reviewed_16_total"
+          "status": "16_pass_16_review_operations_16_total"
         },
         {
           "batch": "R08",
@@ -12070,7 +12070,7 @@
           "proof": "style-audit/revisions/R08/PATCH-PROOF.json",
           "patch_count": 28,
           "held_patch_count": 0,
-          "status": "pending_independent_final_check"
+          "status": "7_pass_7_review_operations_20_total"
         },
         {
           "batch": "R09",
@@ -12248,6 +12248,20 @@
           "batch": "R05-P0303-v2",
           "pages": 1,
           "Pass": 1,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R07B",
+          "pages": 8,
+          "Pass": 8,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R08A",
+          "pages": 7,
+          "Pass": 7,
           "Revise": 0,
           "Keep_original": 0
         }

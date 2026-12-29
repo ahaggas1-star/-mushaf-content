@@ -30190,7 +30190,7 @@
       "pages": [
         450
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -30287,7 +30287,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0450-style-revised-candidate-v1.md",
@@ -30295,6 +30295,14 @@
           "sha256": "47bcbfaa7f5998a1f6287e8c0ee23f45276de4a1cb17982608f3d5ea2c1d0c78",
           "bytes": 15144,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "أزيلت عبارة قطع الصفحة إلى وصلة سلسة من دعوة إلياس للتوحيد إلى جواب قومه في الصافات 37:127، من غير إدخال أي آية جديدة أو الجزم بتفصيل في فداء ابن إبراهيم.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -30305,7 +30313,7 @@
       "pages": [
         451
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -30389,7 +30397,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0451-style-revised-candidate-v1.md",
@@ -30397,6 +30405,14 @@
           "sha256": "aa7c449e45fd9fe6b9097c0b8f9142dec093a104d724e6392d707b10d0466b51",
           "bytes": 15772,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "استُبدلت «توقف الصفحة» بانتقال إلى استمرار الحجة بعد الصافات 37:153، مع بقاء الاعتراض على افتراء نسبة الولد إلى الله في سياقه وإنكار القول، دون تحويله إلى كلام خبري صحيح.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -31449,7 +31465,7 @@
       "pages": [
         458
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -31584,7 +31600,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0458-style-revised-candidate-v1.md",
@@ -31592,6 +31608,14 @@
           "sha256": "e08c051166cc2230d3b3ed3691fe2b5843a904506e6ab5888961cef9ebf1be82",
           "bytes": 17315,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "انحصر التصحيح في شرح أوجه القراءات بلفظ مألوف مع إبقاء حركة ﴿فَٱلْحَقُّ﴾ و﴿وَٱلْحَقَّ﴾ عند حفص، واستبدال «آخر سطر» بختام سورة ص؛ لا تغيير للآيات أو بسملة الزمر.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -31602,7 +31626,7 @@
       "pages": [
         459
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -31686,7 +31710,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0459-style-revised-candidate-v1.md",
@@ -31694,6 +31718,14 @@
           "sha256": "c85a43f110041877e88454859099e6171b82ad9a13b8f57250b52822c861fef6",
           "bytes": 20938,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "تصحيح ضمير المخاطب «تحتاج ربه» إلى «تحتاج ربك» لازم نحويًا ودلاليًا؛ والختام يربط الاستفادة بالآيات نفسها، لا بحدود الصفحة.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -31888,7 +31920,7 @@
       "pages": [
         472
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A19/mushaf-style-audit-A19-report.md",
       "details": {
         "report_lines": [
@@ -31972,7 +32004,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0472-style-revised-candidate-v1.md",
@@ -31980,6 +32012,14 @@
           "sha256": "77e4279dc2aee359413c338baeb801b2252882580e2205d1060b6ee03f070d40",
           "bytes": 21441,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "صياغة «وفي ختام هذه الآية تسمع سؤالهم» تربط غافر 40:49 بسؤال أهل النار عن تخفيف العذاب ثم بجواب الخزنة في 40:50، دون نقل الآية التالية أو تعيين مصير معاصر.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -32827,7 +32867,7 @@
       "pages": [
         478
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -32924,7 +32964,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0478-style-revised-candidate-v1.md",
@@ -32932,6 +32972,14 @@
           "sha256": "1d9244af61af5905c1f9d397df8fed2efa13bb3440bc09f69c168d0905fc6da9",
           "bytes": 16571,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "حُذفت جملة إنتاجية مكررة عن نهاية الصفحة وبقي سؤال «كيف تشهد الجلود؟» والجواب في سياق فصلت 41:20–21 دون إفاضة غيبية مخترعة. بقي فراغ ASCII في نهاية السطر 72 في المرشح؛ ملاحظة تنسيق غير ملزمة، ولم يُعدل.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -32942,7 +32990,7 @@
       "pages": [
         481
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -33060,7 +33108,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0481-style-revised-candidate-v1.md",
@@ -33068,6 +33116,14 @@
           "sha256": "5d6441cdf5aa50e7a2b035bd30eb8711f6567a6a0fa0076660d7c1ff37e8a38a",
           "bytes": 17906,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "أزيل مصطلح «رسم العرض المتصل» فصارت الإشارة إلى رسم كلمة ﴿ءَا۬عْجَمِىٌّۭ﴾ نفسها، مع إبقاء بيان تسهيل الهمزة الثانية عند حفص وأخذ القراءة بالمشافهة.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -33078,7 +33134,7 @@
       "pages": [
         483
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -33162,7 +33218,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0483-style-revised-candidate-v1.md",
@@ -33170,6 +33226,14 @@
           "sha256": "a967f258dc3d379fd6e19772a18f3b041bc70db557849b85df52babb14de4d84",
           "bytes": 17310,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "استُبدلت خاتمة تقطيع الصفحة بوصلة إلى الشورى 42:11 بعد وصف التوكل والإنابة في 42:10؛ بقي المقتطف وأمثلة الأخذ بالأسباب، دون استيراد نص 42:11.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -33180,7 +33244,7 @@
       "pages": [
         484
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -33264,7 +33328,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0484-style-revised-candidate-v1.md",
@@ -33272,6 +33336,14 @@
           "sha256": "96813667c170189eee9a3d90f42990382da9db9e89133e5bdeaa3e05826b8b06",
           "bytes": 20307,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "البديل يشرح اختلاف المفسرين في معنى «لا حجة بيننا وبينكم» دون تحويل أحد أوجه التفسير إلى منع عام للحوار والبيان أو إجازة لترك العدل. بقيت الأوامر بالدعوة والاستقامة والعدل وحقوق الناس كاملة.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -33282,7 +33354,7 @@
       "pages": [
         486
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -33400,7 +33472,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0486-style-revised-candidate-v1.md",
@@ -33408,6 +33480,14 @@
           "sha256": "c8f51ccaa9afc8b8edb16c5a7f06602480ffbb564e86be5503f78db0d0ca919e",
           "bytes": 19321,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "استبدال «تختم الصفحة» بـ«تختم الآيات» في الشورى 42:31 ينقل التركيز إلى معنى عدم إعجاز الله، ولا يمس نسبة الأقوال أو ضمانات التوبة والرزق، ولا يحمل المصائب على أشخاص معينين.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -33418,7 +33498,7 @@
       "pages": [
         492
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -33517,7 +33597,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0492-style-revised-candidate-v1.md",
@@ -33525,6 +33605,14 @@
           "sha256": "1ceb7d994dbc1676294ef69976e16263362281fc8358c33cddc11f7cf6305d00",
           "bytes": 24632,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "حذف جملة إجرائية زائدة عن الوقوف عند حد الصفحة، وربط غنى الدنيا وزينتها بموقف فرعون في بدء القصة دون جزم بتفصيل لم يرد في آيات الزخرف 43:46–47؛ مع حفظ جميع ألفاظ النص ونسب الروايات. المصادر الحاكمة sources-v2 لا sources-v1.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -33614,7 +33702,7 @@
       "pages": [
         502
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A20/mushaf-style-audit-A20-report.md",
       "details": {
         "report_lines": [
@@ -33749,7 +33837,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0502-style-revised-candidate-v1.md",
@@ -33757,6 +33845,14 @@
           "sha256": "fed8fadb1d8f59d2ff15b95d34d26e821806025bd487f7643d66434c0ac386cc",
           "bytes": 22179,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "شرح صحيح وواضح لفرق الإعراب: «العزيزُ الحكيمُ» في ختام الجاثية 45:37 بالرفع، و«العزيزِ الحكيمِ» في افتتاح الأحقاف 46:2 بالجر؛ دون تغيير أي رسم أو ضبط في الآيتين. وحُوّل آخر الصفحة إلى جسر لمشهد حشر من عُبدوا من دون الله في 46:6، دون إضافته إلى المتن.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -34536,7 +34632,7 @@
       "pages": [
         503
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34633,7 +34729,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0503-style-revised-candidate-v1.md",
@@ -34641,6 +34737,14 @@
           "sha256": "41fab2da439b47441491a67d96e64be1d66fb8689849a83821863a101ed9a1be",
           "bytes": 22786,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "استبدال إحالة إدارية إلى سجل المصادر بعبارة «مذكور في أقوال المفسرين» في الأحقاف 46:9؛ حفظ الخلاف بين التفسير الدنيوي وبين القول بالنسخ دون جزم غير ثابت، وأبقى الاحتراز من عدم معرفة الرسول ﷺ بمصيره بعد بيان الوحي له. وحُفظ اختلاف تعيين الشاهد في 46:10.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -34743,7 +34847,7 @@
       "pages": [
         509
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34827,7 +34931,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0509-style-revised-candidate-v1.md",
@@ -34835,6 +34939,14 @@
           "sha256": "7e0334dc49d6921eb742bd860b612a7b1619f826b0947a6b97627f5786fb9edf",
           "bytes": 19404,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "استبدال خاتمة تحيل إلى الصفحة المقبلة بانتقال دلالي نحو إظهار الله ما خفي من ضغائن المنافقين. لم تنسب أحداثًا لأشخاص معاصرين، ولم تخلط بين أخبار الحرب التاريخية وبين أوامر عامة للأفراد، وبقي معنى صلة الرحم والتدبر ثابتًا.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -38756,7 +38868,7 @@
       "pages": [
         459
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B24/mushaf-style-audit-B24-coverage.json",
       "details": {
         "id": "B24-N459-027-01",
@@ -38818,7 +38930,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R07/p0459-style-revised-candidate-v1.md",
@@ -38826,6 +38938,14 @@
           "sha256": "c85a43f110041877e88454859099e6171b82ad9a13b8f57250b52822c861fef6",
           "bytes": 20938,
           "verification": "style-audit/revisions/R07/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R07B",
+          "decision": "Pass",
+          "reason": "تصحيح ضمير المخاطب «تحتاج ربه» إلى «تحتاج ربك» لازم نحويًا ودلاليًا؛ والختام يربط الاستفادة بالآيات نفسها، لا بحدود الصفحة.",
+          "report": "style-audit/revisions/R07/R07B-final-check/mushaf-style-revision-R07B-final-check.md",
+          "candidate_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+          "admin_verified": true
         }
       }
     },
@@ -40512,7 +40632,7 @@
       "pages": [
         485
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B25/mushaf-style-audit-B25-coverage.json",
       "details": {
         "id": "B25-N485-054-01",
@@ -40578,7 +40698,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0485-style-revised-candidate-v1.md",
@@ -40586,6 +40706,14 @@
           "sha256": "e899d10e2e21be7f6c76aecd58ff035b83cc2c36b8e0b417cd84cc7ccc26d2e2",
           "bytes": 19816,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08A",
+          "decision": "Pass",
+          "reason": "تصحيح معجمي موضعي «الخاتم الشديد» إلى «الوعيد الشديد» في شرح الشورى 42:20؛ حافظ على كامل الوعيد «وما له في الآخرة من نصيب» دون تغيير رسم الآية. والأهم أن تصحيح M485-01 السابق لمقصد الرياء بقي كاملًا خارج نطاق هذا الإحلال.",
+          "report": "style-audit/revisions/R08/R08A-final-check/mushaf-style-revision-R08A-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -62345,7 +62473,7 @@
       "J19"
     ],
     "revision_candidates": 234,
-    "verified_revision_pages": 110,
+    "verified_revision_pages": 125,
     "revision_candidates_written": 166,
     "held_patch_count": 1,
     "pending_revision_pages": 0,
@@ -62478,6 +62606,20 @@
         "batch": "R05-P0303-v2",
         "pages": 1,
         "Pass": 1,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R07B",
+        "pages": 8,
+        "Pass": 8,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R08A",
+        "pages": 7,
+        "Pass": 7,
         "Revise": 0,
         "Keep_original": 0
       }
