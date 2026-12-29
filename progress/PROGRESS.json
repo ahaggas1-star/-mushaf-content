@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:55:43.916Z",
+  "updated_at": "2026-12-29T01:56:03.890Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11829,7 +11829,7 @@
       "canonical_pages": 221,
       "with_linked_pages": 228,
       "display_items": 662,
-      "decisions_completed": 142,
+      "decisions_completed": 158,
       "revision_pages_completed": 62,
       "verified_revision_pages": 13,
       "batches_total": 19,
@@ -11842,13 +11842,14 @@
         "J06",
         "J07",
         "J08",
-        "J09"
+        "J09",
+        "J10"
       ],
       "no_publication": true,
       "decision_counts": {
-        "Keep": 32,
-        "Revise": 98,
-        "Optional": 10,
+        "Keep": 35,
+        "Revise": 110,
+        "Optional": 11,
         "Document": 2,
         "Blocked": 0
       },
