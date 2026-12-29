@@ -1,0 +1,89 @@
+{
+  "batch": "R02B",
+  "source_report_files": [
+    {
+      "name": "mushaf-style-revision-R02B-final-check.md",
+      "library_id": "libfile_194e25f4c9c08191b10a5d347f383b55",
+      "bytes": 37510
+    },
+    {
+      "name": "mushaf-style-revision-R02B-final-check.json",
+      "library_id": "libfile_6e29c84f3a688191a92f619f968f98cc",
+      "bytes": 49891
+    }
+  ],
+  "checked": [
+    {
+      "batch": "R02B",
+      "page": 164,
+      "decision": "Pass",
+      "candidate_sha256": "52cb0aeebcf2acf463c7859b1610e37bcdf10a3990600589cc229aabc705f81d",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 40,
+      "patches": 1
+    },
+    {
+      "batch": "R02B",
+      "page": 167,
+      "decision": "Revise",
+      "candidate_sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 43,
+      "patches": 2
+    },
+    {
+      "batch": "R02B",
+      "page": 173,
+      "decision": "Pass",
+      "candidate_sha256": "33606d9b735df6072224173872e4c0d3407f65e260442a28d53c18333abd6b93",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 24,
+      "patches": 1
+    },
+    {
+      "batch": "R02B",
+      "page": 176,
+      "decision": "Pass",
+      "candidate_sha256": "360a4d1eb1b4da876f4df02ef3769fa5ff24b46d7bcbc302be6d128b5772ca58",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 44,
+      "patches": 1
+    },
+    {
+      "batch": "R02B",
+      "page": 180,
+      "decision": "Pass",
+      "candidate_sha256": "e1d4c1570617010f0cf0eaab4895b1477d6e66ce0da2d7dc019bea272aa0f145",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 21,
+      "patches": 1
+    },
+    {
+      "batch": "R02B",
+      "page": 182,
+      "decision": "Pass",
+      "candidate_sha256": "eedea86b46ee42865879df68e8a64edf5a89c0b1533536a32b9cb92fa30b9dd2",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 34,
+      "patches": 1
+    },
+    {
+      "batch": "R02B",
+      "page": 187,
+      "decision": "Pass",
+      "candidate_sha256": "ad7f90d1b3d81ecfaa762a21424c9921301023979f9f1520dc04f46780ed46c3",
+      "exact_reverse": true,
+      "raw_git_identity": true,
+      "protected_roots": 32,
+      "patches": 2
+    }
+  ],
+  "baseline_and_candidate_verified": true,
+  "style_review_not_human_approval": true
+}

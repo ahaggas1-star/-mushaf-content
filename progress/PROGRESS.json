@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T01:56:03.890Z",
+  "updated_at": "2026-12-29T01:59:54.252Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11831,7 +11831,7 @@
       "display_items": 662,
       "decisions_completed": 158,
       "revision_pages_completed": 62,
-      "verified_revision_pages": 13,
+      "verified_revision_pages": 27,
       "batches_total": 19,
       "batches_complete": [
         "J01",
@@ -11853,7 +11853,7 @@
         "Document": 2,
         "Blocked": 0
       },
-      "revision_stage": "p58_corrected_v2_pending_independent_check",
+      "revision_stage": "independent_review_in_progress",
       "revision_batches": [
         {
           "batch": "R01",
@@ -11866,7 +11866,7 @@
             77
           ],
           "proof": "style-audit/revisions/R01/PATCH-PROOF.json",
-          "status": "five_pass_one_requires_correction"
+          "status": "5_pass_6_reviewed_6_total"
         },
         {
           "batch": "R02",
@@ -11890,7 +11890,7 @@
           "proof": "style-audit/revisions/R02/PATCH-PROOF.json",
           "patch_count": 19,
           "held_patch_count": 1,
-          "status": "eight_pass_seven_pending"
+          "status": "14_pass_15_reviewed_15_total"
         },
         {
           "batch": "R03",
@@ -11922,7 +11922,7 @@
           "proof": "style-audit/revisions/R03/PATCH-PROOF.json",
           "patch_count": 33,
           "held_patch_count": 0,
-          "status": "pending_independent_final_check"
+          "status": "8_pass_8_reviewed_23_total"
         },
         {
           "batch": "R04",
@@ -11964,6 +11964,20 @@
           "pages": 8,
           "Pass": 8,
           "Revise": 0
+        },
+        {
+          "batch": "R02B",
+          "pages": 7,
+          "Pass": 6,
+          "Revise": 1,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R03A",
+          "pages": 8,
+          "Pass": 8,
+          "Revise": 0,
+          "Keep_original": 0
         }
       ]
     }

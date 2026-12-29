@@ -4931,7 +4931,7 @@
       "pages": [
         164
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 164,
@@ -4989,7 +4989,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0164-style-revised-candidate-v1.md",
@@ -4997,6 +4997,14 @@
           "sha256": "52cb0aeebcf2acf463c7859b1610e37bcdf10a3990600589cc229aabc705f81d",
           "bytes": 14769,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "إحلال س75 يزيل وصف الاحتفاظ بمسافة Unicode وأسلوب نقل الكاتب، ويترك بيان العلامة ربعًا لتقسيم المصحف لا كلامًا من قصة موسى، مع استمرار السرد إلى تلقف العصا لما ألقاه السحرة.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -5007,7 +5015,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5065,7 +5073,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "correction_required_after_independent_check",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
@@ -5073,6 +5081,14 @@
           "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
           "bytes": 17011,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Revise",
+          "reason": "إحلال س77 Pass، أما س17 فأزال التفصيل التشغيلي لمقارنة العربية بالإنجليزية دون تحويله إلى جزم تاريخي، لكنه أعاد جملة «أنكر النبي ﷺ الطلب» المذكورة قبلها مباشرة في الفقرة ذاتها. هذا التكرار غير لازم ويضعف طبيعية الإيقاع؛ لذلك لا أقبل نسخة المرشح نهائيًا دون تصحيح مقترح، مع إبقاء الأصل الحاكم بلا تعديل.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -5112,7 +5128,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 167,
@@ -5170,7 +5186,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "correction_required_after_independent_check",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
@@ -5178,6 +5194,14 @@
           "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
           "bytes": 17011,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Revise",
+          "reason": "إحلال س77 Pass، أما س17 فأزال التفصيل التشغيلي لمقارنة العربية بالإنجليزية دون تحويله إلى جزم تاريخي، لكنه أعاد جملة «أنكر النبي ﷺ الطلب» المذكورة قبلها مباشرة في الفقرة ذاتها. هذا التكرار غير لازم ويضعف طبيعية الإيقاع؛ لذلك لا أقبل نسخة المرشح نهائيًا دون تصحيح مقترح، مع إبقاء الأصل الحاكم بلا تعديل.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -5391,7 +5415,7 @@
       "pages": [
         173
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5448,7 +5472,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0173-style-revised-candidate-v1.md",
@@ -5456,6 +5480,14 @@
           "sha256": "33606d9b735df6072224173872e4c0d3407f65e260442a28d53c18333abd6b93",
           "bytes": 14423,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "أزيل خطاب «نطاق الصفحة» واستُبدل بصلة دلالية مفهومة من التوفيق للهداية في 7:178 إلى وصف قلوب وأسماع وأبصار لا يُنتفع بها في 7:179. لا جزم بتعيين صاحب 7:175 ولا قطع بتفاصيل ميثاق الغيب.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -5524,7 +5556,7 @@
       "pages": [
         176
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5582,7 +5614,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0176-style-revised-candidate-v1.md",
@@ -5590,6 +5622,14 @@
           "sha256": "360a4d1eb1b4da876f4df02ef3769fa5ff24b46d7bcbc302be6d128b5772ca58",
           "bytes": 16994,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "إحلال س80 حصرًا يحذف تعليمات إدخال بسملة الأنفال في الصفحة بدلًا من شرح معنى الخاتمة، ويبقي أنها مستقلة وغير مرقمة في السورة التالية، وتمام الأعراف عند 7:206.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -5600,7 +5640,7 @@
       "pages": [
         176
       ],
-      "status": "تحكيم: مؤجل — عنوان بنيوي محمي يحتاج قرارًا منفصلًا",
+      "status": "تحكيم: العنوان المحمي محفوظ؛ يؤجل إلى مراجعة العرض",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 176,
@@ -5658,7 +5698,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "held_protected_structural_title",
+        "execution_status": "deferred_display_title_review_protected_unchanged",
         "verified_witnesses": true,
         "hold_reason": "يتقاطع الإحلال المقترح مع عنوان بنيوي محمي سابقًا؛ لم يُنفَّذ. يحتاج مراجعة مستقلة لنطاق العرض/العنوان دون المساس بالآيات أو الرمز.",
         "hold_evidence": {
@@ -5687,6 +5727,13 @@
               "raw": "## آخر آية في الأعراف: سجدة لا يُغيَّر رمزها\n"
             }
           ]
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Document",
+          "reason": "العنوان القديم ليس حكمًا شرعيًا ولا نصًا قرآنيًا؛ مرجعية السجدة محفوظة في 7:206 وبالعلامة ۩ نفسها والشرح والحديث. صياغته أقرب لتعليم محرر، ويمكن بحث تحسينها لاحقًا في مسار عرض منفصل وبعد تفويض وصيانة حماية TITLE، لا في R02B.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "admin_verified": true
         }
       }
     },
@@ -5929,7 +5976,7 @@
       "pages": [
         182
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -5996,7 +6043,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0182-style-revised-candidate-v1.md",
@@ -6004,6 +6051,14 @@
           "sha256": "eedea86b46ee42865879df68e8a64edf5a89c0b1533536a32b9cb92fa30b9dd2",
           "bytes": 18571,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "تُحذف جملة تقسيم العمل «نكمل هناك ولا نستبق نصها» ويبقى الانتقال إلى الأمر بالطاعة والنهي عن التنازع في 8:46 ثابتًا دون اقتباس الآية خارج حدود الأنفال 8:41–45.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -6159,7 +6214,7 @@
       "pages": [
         187
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json",
       "details": {
         "page": 187,
@@ -6217,7 +6272,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0187-style-revised-candidate-v1.md",
@@ -6225,6 +6280,14 @@
           "sha256": "ad7f90d1b3d81ecfaa762a21424c9921301023979f9f1520dc04f46780ed46c3",
           "bytes": 17019,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "س6 يزيل «نقلنا» من شرح غياب البسملة عند التوبة ويُبقي عدم نقصان النص؛ وس66 يحوّل إرشاد حدود الصفحة إلى ربط الأمان بالوفاء المستمر بالعهد في 9:7. لا تُعمّم الآيات على أفراد أو نزاعات حديثة.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -6235,7 +6298,7 @@
       "pages": [
         188
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -6306,7 +6369,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0188-style-revised-candidate-v1.md",
@@ -6314,6 +6377,14 @@
           "sha256": "0759214c926077f6f313baf75649cf5e1465c40dcf9d09973f97ed5f382cb68e",
           "bytes": 17118,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "التحويل من خطاب تحريري عن عدم ضم 9:14 إلى انتقال يربط الآيات التالية بالوفاء بالعهد والأمان والتوبة يُبقي حدّ الصفحة عند 9:13. السياق قبل الإحلال يعدد الوفاء لمن استقام على العهد، والأمان لمستمع القرآن، والتوبة وأخوّة الدين، ثم خصائص المعتدين؛ فلا يُفصل الوعيد عن الاستثناءات.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -6411,7 +6482,7 @@
       "pages": [
         190
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -6482,7 +6553,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0190-style-revised-candidate-v1.md",
@@ -6490,6 +6561,14 @@
           "sha256": "7311ebac5371cf38bfb8a0359a5a88a92cc3e29e7ab57a46d31670ea9ad74e33",
           "bytes": 14726,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "بقي التمييز بين هزيمة الخصوم في حُنين وعدم إغلاق باب التوبة على كل من كان في الجانب الآخر، مع الإحالة إلى مضمون التوبة 9:27 من غير إقحامها في صفحة 190 (آيات 21–26 فقط). حذف «نقف هنا» وتحديد الصفحة ليس حذفًا لدليل أو شرط.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -6558,7 +6637,7 @@
       "pages": [
         191
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -6629,7 +6708,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0191-style-revised-candidate-v1.md",
@@ -6637,6 +6716,14 @@
           "sha256": "b801b504e3cd3201a9a4a0989d1ac22e0d7483b3f869c7301f3ca01dd739edb6",
           "bytes": 15127,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "حذف جملة تشغيلية مكررة «نقرأ تلك الآية في ص192، من غير أن نستبق متنها هنا»؛ بقي قبلها الوصل الدلالي المستقل بعودة ذكر «الأفواه» وإطفاء النور في الصفحة التالية. لم تُستورد آية التوبة 9:32 إلى النص المرقّم لصفحة 191.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -6705,7 +6792,7 @@
       "pages": [
         192
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -6776,7 +6863,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0192-style-revised-candidate-v1.md",
@@ -6784,6 +6871,14 @@
           "sha256": "4880e11bcb9bba99bc8fe01d1ba9f0a4516739f37f10ffbf84dd03f49833e621",
           "bytes": 19283,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "تبديل التنبيه التحريري «لا ندخل نص الآية 9:37» بجملة تشرح اتصال «النسيء» بتبديل حرمة الشهور. في آخر س78 بقي تعريف النسيء، فالجملة التالية «خطأ هذا التبديل» لها مرجع واضح وهي مدعومة بالتوبة 9:37 من دون نقل نصها.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -6968,7 +7063,7 @@
       "pages": [
         196
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json",
       "details": {
         "page": 196,
@@ -7030,7 +7125,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0196-style-revised-candidate-v1.md",
@@ -7038,6 +7133,14 @@
           "sha256": "f4a445f936721eea6338fc68ed84d645612556678fe34306ea860e1fa66d7bb2",
           "bytes": 20793,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "إحلالان لا يُغيّران سندًا أو حكمًا: الأول استبدل ملاحظة عن تعذر فتح رابط في جولة قديمة بتصريح صحيح أن نقل حديث المسكين المتعفّف بالمعنى لا بالحرف. فتحنا نص البخاري 1479 العربي مباشرة ووجدنا أن الحديث يثبت قلة ذات اليد وعدم سؤال الناس وعدم التفات الناس إليه. الثاني استبدل ملاحظة تقنية عن فتح رابط ابن كثير بتمييز أقوال المذاهب في استيعاب أصناف الزكاة؛ فتحنا ابن كثير العربي مباشرة على Quran.com عند التوبة 9:60، وفيه الشافعي في الاستيعاب ومالك ومن وافقه في جواز الصرف لصنف واحد، ونقل قول ابن جرير. الخبر المصدّر عند ابن كثير عن أبي داود فيه ضعف باعترافه فلا يُحوَّل إلى حديث صحيح لإثبات القسمة. سياق المرشح يبقي الخلاف والاحتراز من فتوى فردية بلا ادعاء تحقق من KSU الذي تعذر فتحه مباشرة.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -7048,7 +7151,7 @@
       "pages": [
         196
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B10/mushaf-style-audit-B10-coverage.json",
       "details": {
         "page": 196,
@@ -7110,7 +7213,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0196-style-revised-candidate-v1.md",
@@ -7118,6 +7221,14 @@
           "sha256": "f4a445f936721eea6338fc68ed84d645612556678fe34306ea860e1fa66d7bb2",
           "bytes": 20793,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "إحلالان لا يُغيّران سندًا أو حكمًا: الأول استبدل ملاحظة عن تعذر فتح رابط في جولة قديمة بتصريح صحيح أن نقل حديث المسكين المتعفّف بالمعنى لا بالحرف. فتحنا نص البخاري 1479 العربي مباشرة ووجدنا أن الحديث يثبت قلة ذات اليد وعدم سؤال الناس وعدم التفات الناس إليه. الثاني استبدل ملاحظة تقنية عن فتح رابط ابن كثير بتمييز أقوال المذاهب في استيعاب أصناف الزكاة؛ فتحنا ابن كثير العربي مباشرة على Quran.com عند التوبة 9:60، وفيه الشافعي في الاستيعاب ومالك ومن وافقه في جواز الصرف لصنف واحد، ونقل قول ابن جرير. الخبر المصدّر عند ابن كثير عن أبي داود فيه ضعف باعترافه فلا يُحوَّل إلى حديث صحيح لإثبات القسمة. سياق المرشح يبقي الخلاف والاحتراز من فتوى فردية بلا ادعاء تحقق من KSU الذي تعذر فتحه مباشرة.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -7186,7 +7297,7 @@
       "pages": [
         198
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -7270,7 +7381,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0198-style-revised-candidate-v1.md",
@@ -7278,6 +7389,14 @@
           "sha256": "d5fa28adfbe64911fba3ac4d7a8c33dba004e54d0e5c541f52fe809bdeafa22f",
           "bytes": 15323,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "خاتمة آية التوبة 9:72 لم تُحذف، وإنما تحوّل التعليق الإداري عن حد الصفحة إلى دعوة لتأمل الفرق بين وعيد المنافقين وبشارة المؤمنين. جملة «مع وعد الله للمؤمنين» في الآية نفسها، والتأمل في تتمة س58. لا تُضاف التوبة 9:73 إلى صفحة 198.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -7538,7 +7657,7 @@
       "pages": [
         202
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A08/mushaf-style-audit-A08-report.md",
       "details": {
         "report_lines": [
@@ -7611,7 +7730,7 @@
         "linked_ids": [
           "AM-P0202-L070-B15769"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0202-style-revised-candidate-v1.md",
@@ -7619,6 +7738,14 @@
           "sha256": "a197d7da303af22c3fe5a5c1f9cb2ed8f1540564abe375be61384f483250942f",
           "bytes": 16331,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "حُفظ انتقال الآيات 94–99 من الأعذار الباطلة إلى أصناف الأعراب وبيان المؤمنين منهم، وكذلك ذكر رحمة الله ومغفرته دون تعميم الذم. وُصل الانتقال التالي إلى السابقين الأولين من المهاجرين والأنصار (9:100) في جملة تمهيدية دون استيراد نص الآية. **الأساس reviewed-v3 حصريًا**، وتقرير final-check-v2 والتحقق verification-v3؛ لم تُستخدم reviewed-v2 ولا v1 أساسًا.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -39923,7 +40050,7 @@
       "pages": [
         180
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 71,
@@ -39986,7 +40113,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0180-style-revised-candidate-v1.md",
@@ -39994,6 +40121,14 @@
           "sha256": "e1d4c1570617010f0cf0eaab4895b1477d6e66ce0da2d7dc019bea272aa0f145",
           "bytes": 17696,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "حذف جملة «نقف عند الآية 33 ولا نستورد التالية» يترك اتصال 8:33 بآية 8:34 مفهومًا من غير وصف لطريقة إعداد الملفات.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -40004,7 +40139,7 @@
       "pages": [
         187
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 66,
@@ -40067,7 +40202,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R02/p0187-style-revised-candidate-v1.md",
@@ -40075,6 +40210,14 @@
           "sha256": "ad7f90d1b3d81ecfaa762a21424c9921301023979f9f1520dc04f46780ed46c3",
           "bytes": 17019,
           "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R02B",
+          "decision": "Pass",
+          "reason": "س6 يزيل «نقلنا» من شرح غياب البسملة عند التوبة ويُبقي عدم نقصان النص؛ وس66 يحوّل إرشاد حدود الصفحة إلى ربط الأمان بالوفاء المستمر بالعهد في 9:7. لا تُعمّم الآيات على أفراد أو نزاعات حديثة.",
+          "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
+          "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+          "admin_verified": true
         }
       }
     },
@@ -40085,7 +40228,7 @@
       "pages": [
         200
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 60,
@@ -40152,7 +40295,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0200-style-revised-candidate-v1.md",
@@ -40160,6 +40303,14 @@
           "sha256": "7da7239644ecda561782fe08f8c33e31c6f2912450a388b7a8e5e8f04ea8dd09",
           "bytes": 14389,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "استبدل ملاحظة «نقف عند 86» بالإشارة إلى أن الآية التالية تواصل ذكر الذين رضوا بالقعود رغم السعة؛ مضمون التوبة 9:87 يتصل بأصحاب «أولو الطول» في 9:86. لم تُستورد آية 87، وبقي التفريق بين المتخلف بعذر والمنافق القادر، وعدم الجزم بباطن أشخاص اليوم.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
         }
       }
     },
@@ -40170,7 +40321,7 @@
       "pages": [
         202
       ],
-      "status": "تحكيم: إحلال مشترك في النسخة المرشحة — التحقق قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 70,
@@ -40220,7 +40371,7 @@
         "linked_ids": [
           "A08-P0202"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R03/p0202-style-revised-candidate-v1.md",
@@ -40229,7 +40380,15 @@
           "bytes": 16331,
           "verification": "style-audit/revisions/R03/PATCH-PROOF.json"
         },
-        "shared_patch_key": "J05-P0202-01-L070"
+        "shared_patch_key": "J05-P0202-01-L070",
+        "final_review": {
+          "batch": "R03A",
+          "decision": "Pass",
+          "reason": "حُفظ انتقال الآيات 94–99 من الأعذار الباطلة إلى أصناف الأعراب وبيان المؤمنين منهم، وكذلك ذكر رحمة الله ومغفرته دون تعميم الذم. وُصل الانتقال التالي إلى السابقين الأولين من المهاجرين والأنصار (9:100) في جملة تمهيدية دون استيراد نص الآية. **الأساس reviewed-v3 حصريًا**، وتقرير final-check-v2 والتحقق verification-v3؛ لم تُستخدم reviewed-v2 ولا v1 أساسًا.",
+          "report": "style-audit/revisions/R03/R03A-final-check/mushaf-style-revision-R03A-final-check.md",
+          "candidate_commit": "7270126d6f3d4fe3e9866243cd3d6b3eda427e8f",
+          "admin_verified": true
+        }
       }
     },
     {
@@ -56140,10 +56299,10 @@
       "J10"
     ],
     "revision_candidates": 125,
-    "verified_revision_pages": 13,
+    "verified_revision_pages": 27,
     "revision_candidates_written": 62,
     "held_patch_count": 1,
-    "pending_revision_pages": 1,
+    "pending_revision_pages": 2,
     "final_review_batches": [
       {
         "batch": "R01",
@@ -56156,6 +56315,20 @@
         "pages": 8,
         "Pass": 8,
         "Revise": 0
+      },
+      {
+        "batch": "R02B",
+        "pages": 7,
+        "Pass": 6,
+        "Revise": 1,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R03A",
+        "pages": 8,
+        "Pass": 8,
+        "Revise": 0,
+        "Keep_original": 0
       }
     ]
   },
