@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "5f6166a08d3b9520b2c924fe665ec5714c4a5862",
+  "source_archive_commit": "0233a7c0578e6553ea3f0dbbd7eab76b2c62b4e0",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -34178,7 +34178,7 @@
       "pages": [
         516
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34228,6 +34228,42 @@
           49
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "القراءة الأخرى «فتثبّتوا» مهمة مع عَزْوها، لكن «ما غيّرناه» يحوّل الشرح إلى محضر تعديل للمصحف. التصحيح موضعي في جملة واحدة مع حفظ قراءة حفص والقراءات المنقولة.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 516,
+            "line": 22,
+            "surah_number": 49,
+            "verse": 6,
+            "old_exact": "ما غيّرناه إلى قراءة أخرى"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0516-01",
+            "page": 516,
+            "line": 22,
+            "old_exact": "لكن رسم الآية هنا باقٍ كما في المصحف المتصل برواية حفص، ما غيّرناه إلى قراءة أخرى.",
+            "new_exact": "والآية التي تقرؤها هنا برواية حفص، والقراءة الأخرى لها لفظها؛ فلا نخلط بين القراءتين.",
+            "old_byte_start": 4182,
+            "old_byte_end": 4330,
+            "old_utf8_bytes": 148,
+            "new_utf8_bytes": 156,
+            "intended_occurrences": 1,
+            "reason": "تحويل «ما غيّرناه» من محضر تصحيح للمصحف إلى شرح مباشر لحدود القراءات دون خلط الحرف أو الضبط.",
+            "preserved_meaning_and_evidence": "الحجرات 49:6: تبقى فتبيّنوا قراءة حفص، وفتثبّتوا قراءة متواترة منسوبة لحمزة والكسائي وخلف العاشر، وبيان السعدي للخبر الصادق والفاسق والتثبت، والاحتراز من الحكم على ناقل خبر معاصر بالفسق.",
+            "admin_patch_key": "J16-R0516-01-L022"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34237,7 +34273,7 @@
       "pages": [
         517
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34287,6 +34323,42 @@
           49
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "الخاتمة تربط علم الله في الحجرات 49:18 بافتتاح ق، وهو رابط مطلوب. وحدها جملة «من غير أن ندخل» تتحدث عن قرار إنشاء ملف فلا حاجة لها.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 517,
+            "line": 87,
+            "surah_number": 49,
+            "verse": 18,
+            "old_exact": "من غير أن ندخل في نصها هنا"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0517-01",
+            "page": 517,
+            "line": 87,
+            "old_exact": "، من غير أن ندخل في نصها هنا.",
+            "new_exact": ".",
+            "old_byte_start": 23050,
+            "old_byte_end": 23100,
+            "old_utf8_bytes": 50,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "إسقاط تعليمات عدم إدراج نص سورة ق مع الإبقاء على الانتقال الطبيعي من ختام الحجرات إلى افتتاحها.",
+            "preserved_meaning_and_evidence": "الحجرات 49:18؛ بقاء استحضار علم الله بالغيب والقلوب وميزان أدب التعامل، وبداية سورة ق في ص518؛ لا مساس بالآية أو الاقتباس.",
+            "admin_patch_key": "J16-R0517-01-L087"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34296,7 +34368,7 @@
       "pages": [
         520
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34388,6 +34460,64 @@
         "reference_surahs": [
           50
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "بعد وصف الذاريات وصفحة مشتركة مع ق، تتكرر تعليمات حصر الآيات في س60 وس88؛ تُحذف إحداهما، وتُستبدل الأخرى بربط فعلي بقسم السماء وأقوال المكذبين في 51:7 وما بعدها. عدم نسبة س60 إلى ق 50:45 مهم.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 520,
+            "line": 60,
+            "surah_number": 51,
+            "verse": "1–6",
+            "old_exact": "ولا ندخل في آيات الصفحة التالية"
+          },
+          {
+            "page": 520,
+            "line": 88,
+            "surah_number": 51,
+            "verse": 6,
+            "old_exact": "ونقف هنا عند الآية السادسة؛ وما بعدها من السورة للصفحة القادمة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0520-01",
+            "page": 520,
+            "line": 60,
+            "old_exact": " هنا نقرأ مطلعها إلى الآية السادسة فقط؛ ولا ندخل في آيات الصفحة التالية.",
+            "new_exact": "",
+            "old_byte_start": 14540,
+            "old_byte_end": 14670,
+            "old_utf8_bytes": 130,
+            "new_utf8_bytes": 0,
+            "intended_occurrences": 1,
+            "reason": "الجملة الأخيرة تحصي الآيات وتشرح عدم إدراجها؛ حذفها يترك التمهيد الكامل للذاريات والقسم والبعث في العبارة السابقة.",
+            "preserved_meaning_and_evidence": "السورة المنسوبة هي الذاريات 51:1–6 لا ق 50:45؛ تبقى صلتها بختام سورة ق، واسم الذاريات، وتفسير ذرو الرياح، والمكية وإثبات البعث والجزاء.",
+            "admin_patch_key": "J16-R0520-01-L060"
+          },
+          {
+            "patch_id": "J16-R0520-02",
+            "page": 520,
+            "line": 88,
+            "old_exact": "ونقف هنا عند الآية السادسة؛ وما بعدها من السورة للصفحة القادمة.",
+            "new_exact": "وفي الصفحة التالية يبدأ قسم جديد بالسماء، وتُعرض أقوال المكذبين عن البعث والرسالة.",
+            "old_byte_start": 20448,
+            "old_byte_end": 20563,
+            "old_utf8_bytes": 115,
+            "new_utf8_bytes": 151,
+            "intended_occurrences": 1,
+            "reason": "إحلال إعلان قص الملف بالصلة التفسيرية الفعلية إلى القسم بالسماء وأقوال المكذبين في أول ص521.",
+            "preserved_meaning_and_evidence": "الذاريات 51:6 نهاية الأقسام الأربعة ثم 51:7 وما بعدها؛ يبقى المثال على عدم ضياع الكلمة والمعروف والحق، والاحتراز من وعد فردي أو الحكم على باطن إنسان.",
+            "admin_patch_key": "J16-R0520-02-L088"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34397,7 +34527,7 @@
       "pages": [
         521
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34447,6 +34577,26 @@
           51
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Keep",
+        "reason": "«وتقف الصفحة هنا عند حكمة الله وعلمه» تلخيص طبيعي لعاقبة بشارة إبراهيم بقول الملائكة «الحكيم العليم» في 51:30، ويحفظ صلة بقية خبر الضيوف ب51:31؛ لا تصف طبقة تقنية ولا تنطوي على تكرار مخل. يُترك النص على حاله.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 521,
+            "line": 109,
+            "surah_number": 51,
+            "verse": 30,
+            "old_exact": "وتقف الصفحة هنا عند حكمة الله وعلمه"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -34456,7 +34606,7 @@
       "pages": [
         522
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34506,6 +34656,42 @@
           51
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "تكرار «إني لكم منه نذير مبين» مقصود في 51:50–51 وليس عيب إيقاع؛ لا مساس به ولا بعزوه. فقط «ولم ندخله هنا» بيان عمل توزيع صفحات زائد بعد الإحالة النافعة إلى المكذبين لاحقًا.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 522,
+            "line": 115,
+            "surah_number": 51,
+            "verse": 51,
+            "old_exact": "ولم ندخله هنا"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0522-01",
+            "page": 522,
+            "line": 115,
+            "old_exact": "، ولم ندخله هنا.",
+            "new_exact": ".",
+            "old_byte_start": 21132,
+            "old_byte_end": 21160,
+            "old_utf8_bytes": 28,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "حذف تعليمات الكاتب عن عدم إدراج الآيات اللاحقة، مع إبقاء الإحالة إلى الصفحة التالية ومعنى الإنذار المكرر.",
+            "preserved_meaning_and_evidence": "الذاريات 51:50 و51:51 فيهما تكرار مقصود لقول «إني لكم منه نذير مبين» بعد الفرار والنهي عن الشرك؛ يبقى المقتطف القرآني والإنذار في سياقه، والاحتراز من الأحكام الفردية.",
+            "admin_patch_key": "J16-R0522-01-L115"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34515,7 +34701,7 @@
       "pages": [
         523
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34567,6 +34753,44 @@
         "reference_surahs": [
           51
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "س125 يقدّم توجيه ابن كثير في تعيين القائل ويصل الوعيد بأسئلة ص524. الجملة الأخيرة «فنقف عند حدود...» تكرر إعلان الحد وتُحذف دون مَسّ ذكر المواجهة ولا قول ابن كثير؛ ملاحظة AM في الجزء الأسبق من السطر مستقلة وتبقى Keep.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 523,
+            "line": 125,
+            "surah_number": 52,
+            "verse": 14,
+            "old_exact": "فنقف عند حدود ما قرأناه هنا"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0523-02",
+            "page": 523,
+            "line": 125,
+            "old_exact": "، فنقف عند حدود ما قرأناه هنا.",
+            "new_exact": ".",
+            "old_byte_start": 24514,
+            "old_byte_end": 24567,
+            "old_utf8_bytes": 53,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "رفع الخاتمة الإجرائية الزائدة بعد اكتمال وصل الآية بأسئلة الصفحة التالية؛ لم يُحذف قيد ابن كثير ولا معنى المواجهة.",
+            "preserved_meaning_and_evidence": "الطور 52:14؛ يبقى مقتطف النار وعدم فصل الوعيد عن سياقه، وتوجيه ابن كثير أن الزبانية تقول ذلك دون رفعه إلى لفظ الآية، وتبقى عبارة «تنتهي الصفحة عند هذه المواجهة» انتقالًا طبيعيًا.",
+            "admin_patch_key": "J16-R0523-02-L125"
+          }
+        ],
+        "linked_ids": [
+          "AM-P0523-L125-B24374"
+        ],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34576,7 +34800,7 @@
       "pages": [
         524
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34626,6 +34850,42 @@
           52
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "بعد ردّ التربص في الطور 52:31، عبارة «تنتهي آيات الصفحة» إجرائية؛ البديل يصف محاجّة المكذبين بأسئلة تبدأ فعلًا في ص525 مع حفظ الاحتراز من تحويل الردّ إلى تهديد معاصر.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 524,
+            "line": 104,
+            "surah_number": 52,
+            "verse": 31,
+            "old_exact": "وهنا تنتهي آيات الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0524-01",
+            "page": 524,
+            "line": 104,
+            "old_exact": "وهنا تنتهي آيات الصفحة؛ أما الأسئلة التي تبدأ بعدها في سورة الطور فمكانها الصفحة التالية.",
+            "new_exact": "وفي الصفحة التالية تواصل السورة محاجّة المكذّبين بأسئلة تكشف خلل حجتهم.",
+            "old_byte_start": 22780,
+            "old_byte_end": 22943,
+            "old_utf8_bytes": 163,
+            "new_utf8_bytes": 131,
+            "intended_occurrences": 1,
+            "reason": "استبدال وصف توقف ملف القارئ بوصلة تفسيرية إلى أسئلة الطور اللاحقة.",
+            "preserved_meaning_and_evidence": "الطور 52:31؛ يبقى سياق تربص المكذبين بالموت، وردّ النبي ﷺ بما أمره الله، وعدم اتخاذ ذلك إذنًا لإيذاء شخص اليوم، وامتداد المحاجّة في ص525.",
+            "admin_patch_key": "J16-R0524-01-L104"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34635,7 +34895,7 @@
       "pages": [
         525
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34698,6 +34958,42 @@
           52
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "ختام الطور بالصبر والذكر والصلاة وصف صادق متصل بمطلع النجم؛ لا تغيير له أو لشواهد ركعتي الفجر. يحذف فقط بيان قرار عدم إدخال نص النجم.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 525,
+            "line": 106,
+            "surah_number": 52,
+            "verse": 49,
+            "old_exact": "فلم ندخل شيئًا من متنها في هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0525-01",
+            "page": 525,
+            "line": 106,
+            "old_exact": "، فلم ندخل شيئًا من متنها في هذه الصفحة.",
+            "new_exact": ".",
+            "old_byte_start": 22166,
+            "old_byte_end": 22237,
+            "old_utf8_bytes": 71,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "حذف تعليمات عدم إدراج متن النجم، وبقاء ختام الطور والدلالة على افتتاح السورة التالية.",
+            "preserved_meaning_and_evidence": "الطور 52:49؛ تبقى أحاديث فضل ركعتي الفجر والعزو إلى الصحيحين وخلاف المفسرين حول إدبار النجوم، وموعظة الصبر والذكر والعمل مع مسؤوليات الحياة؛ الصفحة التالية النجم.",
+            "admin_patch_key": "J16-R0525-01-L106"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -34707,7 +35003,7 @@
       "pages": [
         527
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -34757,6 +35053,42 @@
           53
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "وصلة إماتة الله وإحيائه في النجم 53:44 بما يليها من الخلق لازمة، وهي موجودة قبل العبارة محل المراجعة. حذف التحديد الملفّي الزائد يحفظ الثروة والمعنى والعبرة والأسباب.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 527,
+            "line": 123,
+            "surah_number": 53,
+            "verse": 44,
+            "old_exact": "لكننا نقف مع الصفحة هنا عند الآية الرابعة والأربعين"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0527-01",
+            "page": 527,
+            "line": 123,
+            "old_exact": "، لكننا نقف مع الصفحة هنا عند الآية الرابعة والأربعين، ونترك ما بعدها لموضعه في المصحف.",
+            "new_exact": ".",
+            "old_byte_start": 27581,
+            "old_byte_end": 27739,
+            "old_utf8_bytes": 158,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "حذف تحديد حد ملف النثر دون حذف الربط بدلالات قدرة الله في الآيات التالية.",
+            "preserved_meaning_and_evidence": "النجم 53:44 ثم 53:45؛ يبقى بيان الله يميت ويحيي وما يستتبعه من قدرة الخلق والبعث، والاحتراز من الجزم بحكم غيبي على مرض إنسان أو وفاته.",
+            "admin_patch_key": "J16-R0527-01-L123"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -35486,7 +35818,7 @@
       "pages": [
         528
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -35564,6 +35896,79 @@
           54
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "أ) سجدة النجم 53:62 محفوظة بموضعها ۩، لكن «المتصل/قوس الآية» لغة تحقق؛ فُصل الإحلال إلى نطاقين مستقلين يحيطان بالرمز دون لمسه. ب) تتمة النداء في القمر 54:7 تظل مذكورة بوصلة طبيعية، مع عدم حذف أسماء السعدي والطبري أو تفسير الداعي.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 528,
+            "line": 94,
+            "surah_number": 53,
+            "verse": 62,
+            "old_exact": "وفي المتصل عند نهاية الآية علامة السجدة ۩ داخل قوس الآية"
+          },
+          {
+            "page": 528,
+            "line": 138,
+            "surah_number": 54,
+            "verse": 6,
+            "old_exact": "لكنه يبدأ في الصفحة التالية، لذلك نقف هنا عند النداء نفسه"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0528-01",
+            "page": 528,
+            "line": 94,
+            "old_exact": "وفي المتصل عند نهاية الآية علامة السجدة ",
+            "new_exact": "وعند نهاية هذه الآية تظهر علامة السجدة ",
+            "old_byte_start": 15946,
+            "old_byte_end": 16019,
+            "old_utf8_bytes": 73,
+            "new_utf8_bytes": 71,
+            "intended_occurrences": 1,
+            "reason": "إزالة اسم طبقة الإنتاج مع إبقاء علامة السجدة في موضعها خارج نطاق الاستبدال.",
+            "preserved_meaning_and_evidence": "النجم 53:62؛ علامة السجدة ۩ نفسها منفصلة بين إحلالين بلا لمس، مع مقتطف «فاسجدوا لله واعبدوا»، وشرح الخضوع، وشواهد سجود النبي ﷺ من البخاري ومسلم.",
+            "admin_patch_key": "J16-R0528-01-L094"
+          },
+          {
+            "patch_id": "J16-R0528-02",
+            "page": 528,
+            "line": 94,
+            "old_exact": " داخل قوس الآية بعد كلمة ",
+            "new_exact": " بعد كلمة ",
+            "old_byte_start": 16021,
+            "old_byte_end": 16065,
+            "old_utf8_bytes": 44,
+            "new_utf8_bytes": 17,
+            "intended_occurrences": 1,
+            "reason": "إزالة لغة طبقة «قوس الآية» دون تغيير الحرف القرآني أو علامة السجدة المجاورة.",
+            "preserved_meaning_and_evidence": "النجم 53:62؛ تبقى ۩ بعد كلمة وَٱعْبُدُوا۟ في موضعها، والتفريق بين علامة المصحف واللفظ المنطوق محفوظ.",
+            "admin_patch_key": "J16-R0528-02-L094"
+          },
+          {
+            "patch_id": "J16-R0528-03",
+            "page": 528,
+            "line": 138,
+            "old_exact": "، لكنه يبدأ في الصفحة التالية، لذلك نقف هنا عند النداء نفسه.",
+            "new_exact": "، وستقرأ تتمته في الصفحة التالية.",
+            "old_byte_start": 25617,
+            "old_byte_end": 25725,
+            "old_utf8_bytes": 108,
+            "new_utf8_bytes": 60,
+            "intended_occurrences": 1,
+            "reason": "اختصار التعليل المتصل بتقسيم الصفحة مع إبقاء صلة خبر الداعي بمشهد خروج الناس من قبورهم.",
+            "preserved_meaning_and_evidence": "القمر 54:6 ثم 54:7؛ يبقى التفريق بين تفسير السعدي في تعيين إسرافيل وتفسير الطبري لموقف الحساب، وعدم إدخال تفصيل غيبي مبتدع؛ النداء والبعث مرتبطان.",
+            "admin_patch_key": "J16-R0528-03-L138"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -35573,7 +35978,7 @@
       "pages": [
         529
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -35677,6 +36082,86 @@
           54
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "الربع ۞ في 54:9 وتفسيره محفوظ؛ تعديل س28 يزيل شرح عملية نسخه فقط. س118 وس122 ينتقلان من حدود ملفات الإنتاج إلى اتصال قصة الناقة بالقمر 54:28 مع إبقاء الاحتراز من القصص التي لم تثبت.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 529,
+            "line": 28,
+            "surah_number": 54,
+            "verse": 9,
+            "old_exact": "لذلك بقيت في موضعها من النص المتصل"
+          },
+          {
+            "page": 529,
+            "line": 118,
+            "surah_number": 54,
+            "verse": 27,
+            "old_exact": "لكن الصفحة هنا تقف عند إعلان الامتحان"
+          },
+          {
+            "page": 529,
+            "line": 122,
+            "surah_number": 54,
+            "verse": 27,
+            "old_exact": "فلا نضيف من آياتها شيئًا هنا"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0529-01",
+            "page": 529,
+            "line": 28,
+            "old_exact": "؛ لذلك بقيت في موضعها من النص المتصل.",
+            "new_exact": ".",
+            "old_byte_start": 4453,
+            "old_byte_end": 4519,
+            "old_utf8_bytes": 66,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "إزالة وصف قرار حفظ علامة ربع الحزب من نثر القارئ؛ يبقى تعريفها غير اللفظية.",
+            "preserved_meaning_and_evidence": "القمر 54:9؛ علامة ربع الحزب ۞ أمام كلمة كذبت محفوظة في سطر الآية، وعبارة القارئ التي تعرّفها علامة تقسيم لا وقف ولا كلمة باقية.",
+            "admin_patch_key": "J16-R0529-01-L028"
+          },
+          {
+            "patch_id": "J16-R0529-02",
+            "page": 529,
+            "line": 118,
+            "old_exact": "لكن الصفحة هنا تقف عند إعلان الامتحان، فلا نكمل أحداث الصفحة التالية ولا نتوسع",
+            "new_exact": "وتتواصل قصتها في الآيات التالية، وما نتوسع",
+            "old_byte_start": 20192,
+            "old_byte_end": 20335,
+            "old_utf8_bytes": 143,
+            "new_utf8_bytes": 78,
+            "intended_occurrences": 1,
+            "reason": "إحلال ملاحظة قص نطاق الصفحة بوصلة استمرار قصة الناقة، مع حفظ الاحتراز من تفاصيل غير ثابتة.",
+            "preserved_meaning_and_evidence": "القمر 54:27–28؛ الناقة اختبار لثمود ودليل لصدق صالح، والتفاصيل الأخرى في مواضع قرآنية، ولا تُخترع هيئة الناقة أو قصة خروجها.",
+            "admin_patch_key": "J16-R0529-02-L118"
+          },
+          {
+            "patch_id": "J16-R0529-03",
+            "page": 529,
+            "line": 122,
+            "old_exact": "، فلا نضيف من آياتها شيئًا هنا.",
+            "new_exact": ".",
+            "old_byte_start": 21262,
+            "old_byte_end": 21317,
+            "old_utf8_bytes": 55,
+            "new_utf8_bytes": 1,
+            "intended_occurrences": 1,
+            "reason": "إزالة تكرار تعليمات عدم استيراد آيات الصفحة اللاحقة، مع حفظ الوصل الطبيعي بقصة الناقة.",
+            "preserved_meaning_and_evidence": "القمر 54:27–28؛ تبقى موعظة تيسير القرآن للذكر، وصلة تكملة فتنة الناقة بالآيات التالية من غير إضافات أو أحكام على المعاصرين.",
+            "admin_patch_key": "J16-R0529-03-L122"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -35686,7 +36171,7 @@
       "pages": [
         530
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -35763,6 +36248,33 @@
           54
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Keep",
+        "reason": "«وتختم الصفحة بقول الله» تقديم سياقي لآخر آية في القمر 54:49، و«أما هنا فنقف عند الأساس» فصلٌ بين نفاذ الأمر في الآية التالية وأصل علم الله والاختيار. العبارة تعمل لخدمة شرح مراتب القدر لا لإدارة نسخة؛ تعديلها تنويع آلي غير لازم.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 530,
+            "line": 96,
+            "surah_number": 54,
+            "verse": 49,
+            "old_exact": "وتختم الصفحة بقول الله"
+          },
+          {
+            "page": 530,
+            "line": 99,
+            "surah_number": 54,
+            "verse": 49,
+            "old_exact": "أما هنا فنقف عند الأساس"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -40125,7 +40637,7 @@
       "pages": [
         521
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json",
       "details": {
         "id": "B27-N521-01",
@@ -40153,6 +40665,42 @@
           51
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "«وما جاء هنا خبرًا» غير مستقيمة في سياق الإثبات التاريخي؛ يحتمل منها النفي وينكسر الإعراب. البديل يثبت الخبر التاريخي ويحفظ منع تنزيل وصف المكذبين على مَن نختلف معه اليوم.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 521,
+            "line": 6,
+            "surah_number": 51,
+            "verse": "7–30",
+            "old_exact": "وما جاء هنا خبرًا تاريخيًا عن المكذبين، مو وصفًا نحكم به على إنسان نختلف معه اليوم."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0521-01",
+            "page": 521,
+            "line": 6,
+            "old_exact": "وما جاء هنا خبرًا تاريخيًا عن المكذبين، مو وصفًا نحكم به على إنسان نختلف معه اليوم.",
+            "new_exact": "والكلام هنا خبر تاريخي عن المكذبين، مو وصفًا نحكم به على إنسان نختلف معه اليوم.",
+            "old_byte_start": 643,
+            "old_byte_end": 793,
+            "old_utf8_bytes": 150,
+            "new_utf8_bytes": 143,
+            "intended_occurrences": 1,
+            "reason": "إصلاح التباس النفي والنصب في «وما جاء هنا خبرًا» بنثر سعودي واضح، دون تغيير الاحتراز أو مضمون التاريخ.",
+            "preserved_meaning_and_evidence": "الذاريات 51:7–30؛ يبقى ذكر مكية السورة، جدال المكذبين حول البعث والوحي، سياق المحسنين وإبراهيم، ومنع تنزيل وصف المكذبين على فرد معاصر لمجرد خلافه.",
+            "admin_patch_key": "J16-R0521-01-L006"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -40314,7 +40862,7 @@
       "pages": [
         523
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json",
       "details": {
         "id": "B27-N523-01",
@@ -40344,6 +40892,42 @@
         "reference_surahs": [
           52
         ]
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Revise",
+        "reason": "«من يعمله له» خطأ محادثي يبدّل دور من يعمل، والصواب «من يعمل له». التصحيح يقتصر على هذه الصلة، دون تسوية نص الحديث أو القرآن أو مفاهيم غنى الله ورزقه.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 523,
+            "line": 41,
+            "surah_number": 51,
+            "verse": 57,
+            "old_exact": "المخلوق قد يحتاج إلى من يعمله له أو يطعمه، أما الله سبحانه فغنيّ عن العالمين."
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J16-R0523-01",
+            "page": 523,
+            "line": 41,
+            "old_exact": "من يعمله له",
+            "new_exact": "من يعمل له",
+            "old_byte_start": 7581,
+            "old_byte_end": 7601,
+            "old_utf8_bytes": 20,
+            "new_utf8_bytes": 18,
+            "intended_occurrences": 1,
+            "reason": "تصحيح فعل العمل من «يعمله له» إلى «يعمل له»، بدون مساس بالسطر أو بمثال غنى الله.",
+            "preserved_meaning_and_evidence": "الذاريات 51:57–58: يبقى تمييز حاجة المخلوق عن غنى الخالق، و«ما أريد أن يطعمون» و«الله هو الرزاق»، ونفي طلب الرزق والمنفعة عن الله مع بيان انتفاع العبد بعبادته.",
+            "admin_patch_key": "J16-R0523-01-L041"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -44573,7 +45157,7 @@
       "pages": [
         523
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 125,
@@ -44604,6 +45188,28 @@
         "reference_surahs": [
           51
         ]
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J16",
+        "decision": "Keep",
+        "reason": "مرسى «تنتهي الصفحة» في [24374,24397) يصف موضع توقف حقيقي عند الطور 52:14 بعد مواجهة النار، وتليه أسئلة مكملة. هذا انتقال قارئي مقبول لا يعني أن المضمون منقطع؛ ليس نفس span الذي تعالجه A21 في آخر السطر.",
+        "source": "style-audit/adjudication/J16/mushaf-style-adjudication-J16-decisions.json",
+        "witnesses": [
+          {
+            "page": 523,
+            "line": 125,
+            "surah_number": 52,
+            "verse": 14,
+            "old_exact": "تنتهي الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [
+          "A21-P0523"
+        ],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -59370,10 +59976,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 223,
+    "decisions_completed": 238,
     "decision_counts": {
-      "Keep": 49,
-      "Revise": 159,
+      "Keep": 52,
+      "Revise": 171,
       "Optional": 13,
       "Document": 2,
       "Blocked": 0
@@ -59394,9 +60000,10 @@
       "J12",
       "J13",
       "J14",
-      "J15"
+      "J15",
+      "J16"
     ],
-    "revision_candidates": 178,
+    "revision_candidates": 195,
     "verified_revision_pages": 56,
     "revision_candidates_written": 118,
     "held_patch_count": 1,
