@@ -1,0 +1,1201 @@
+{
+  "schema": "mushaf-style-revision-proof-v2",
+  "source_adjudication_commit": "44162994317e1353d87005f485368861e813de0b",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "status": "candidate_only_not_approved",
+  "pages": [
+    {
+      "page": 188,
+      "baseline_path": "pages/p0188/reviewed-v2.md",
+      "baseline_git_blob": "f79024bbb28643302a0b78c12f59f014ab25723d",
+      "baseline_sha256": "4b4a4926e87b430c1d6ab2a97c3e2068b3cd74628685ebeeac1fb7d9d1eea79f",
+      "baseline_bytes": 17203,
+      "candidate_filename": "p0188-style-revised-candidate-v1.md",
+      "candidate_sha256": "0759214c926077f6f313baf75649cf5e1465c40dcf9d09973f97ed5f382cb68e",
+      "candidate_git_blob": "81a4c61c0f4484eb25a63d4e3a9c2bd71d6dc0d4",
+      "candidate_bytes": 17118,
+      "patches": [
+        {
+          "id": "J05-P0188-01",
+          "key": "J05-P0188-01-L068",
+          "decision_id": "A08-P0188",
+          "page": 188,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            16909,
+            17202
+          ],
+          "actual": [
+            16909,
+            17202
+          ],
+          "old": "وتقف الصفحة عند الآية الثالثة عشرة. ما بعدها يواصل الحديث عن هذه الوقائع، لكننا لا نضمّ الآية الرابعة عشرة إلى متن هذه الصفحة، ولا نستخرج منها خاتمة لم تُقرأ بعد.",
+          "new": "وفي الآيات اللي بعدها يستمر الحديث عن هذه الوقائع؛ فلا تفصل جانب الوعيد عمّا مرّ من الوفاء بالعهد والأمان والتوبة.",
+          "after_byte_start": 16909,
+          "after_byte_end": 17117,
+          "old_bytes": 293,
+          "new_bytes": 208
+        }
+      ],
+      "before_lf": 68,
+      "after_lf": 68,
+      "protected_spans_exact": 43,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0188-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 190,
+      "baseline_path": "pages/p0190/reviewed-v2.md",
+      "baseline_git_blob": "61df4f3eb47a4be596c65583cd54cf8c9b523447",
+      "baseline_sha256": "60d35cbab73544e2543e1cbb15d5d872d754b3c031a3c48a325e1cb579ff8044",
+      "baseline_bytes": 14915,
+      "candidate_filename": "p0190-style-revised-candidate-v1.md",
+      "candidate_sha256": "7311ebac5371cf38bfb8a0359a5a88a92cc3e29e7ab57a46d31670ea9ad74e33",
+      "candidate_git_blob": "b4a0049e4ef20e5e15cd8e76a57bef388d5fdff4",
+      "candidate_bytes": 14726,
+      "patches": [
+        {
+          "id": "J05-P0190-01",
+          "key": "J05-P0190-01-L061",
+          "decision_id": "A08-P0190",
+          "page": 190,
+          "line": 61,
+          "okay": true,
+          "expected": [
+            14192,
+            14603
+          ],
+          "actual": [
+            14192,
+            14603
+          ],
+          "old": "ونقف هنا عند الآية السادسة والعشرين. قصّة حنين في القرآن لم تُغلق باب التوبة عن كل من كان في الجانب الآخر؛ فالآية التالية تذكر أن الله يتوب بعد ذلك على من يشاء. نصل إليها في موضعها من الصفحة التالية، دون نقل متنها إلى هذه الصفحة.",
+          "new": "وقصّة حنين في القرآن ما أغلقت باب التوبة عن كل من كان في الجانب الآخر؛ فالآية التالية تذكر أن الله يتوب بعد ذلك على من يشاء.",
+          "after_byte_start": 14192,
+          "after_byte_end": 14414,
+          "old_bytes": 411,
+          "new_bytes": 222
+        }
+      ],
+      "before_lf": 65,
+      "after_lf": 65,
+      "protected_spans_exact": 19,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0190-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 191,
+      "baseline_path": "pages/p0191/reviewed-v2.md",
+      "baseline_git_blob": "49fded1ff956ee109539f5cbafaff2cc79daacef",
+      "baseline_sha256": "6e1c47f4faf6b26962657796efcdb99f92c42f7f38a27d5490dbf7bf760d3219",
+      "baseline_bytes": 15214,
+      "candidate_filename": "p0191-style-revised-candidate-v1.md",
+      "candidate_sha256": "b801b504e3cd3201a9a4a0989d1ac22e0d7483b3f869c7301f3ca01dd739edb6",
+      "candidate_git_blob": "5f69652c3ff75b6f7df9e9ac19f1f9deac66b8b0",
+      "candidate_bytes": 15127,
+      "patches": [
+        {
+          "id": "J05-P0191-01",
+          "key": "J05-P0191-01-L062",
+          "decision_id": "A08-P0191",
+          "page": 191,
+          "line": 62,
+          "okay": true,
+          "expected": [
+            14851,
+            14938
+          ],
+          "actual": [
+            14851,
+            14938
+          ],
+          "old": " نقرأ تلك الآية في ص192، من غير أن نستبق متنها هنا.",
+          "new": "",
+          "after_byte_start": 14851,
+          "after_byte_end": 14851,
+          "old_bytes": 87,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 66,
+      "after_lf": 66,
+      "protected_spans_exact": 36,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0191-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 192,
+      "baseline_path": "pages/p0192/reviewed-v2.md",
+      "baseline_git_blob": "78012abcb16081460f2a5dcfa94067dc379c5189",
+      "baseline_sha256": "749076083b0f1dc1716e1e997ff94152b3374a358eae69fcb77e61a484cb3726",
+      "baseline_bytes": 19303,
+      "candidate_filename": "p0192-style-revised-candidate-v1.md",
+      "candidate_sha256": "4880e11bcb9bba99bc8fe01d1ba9f0a4516739f37f10ffbf84dd03f49833e621",
+      "candidate_git_blob": "e8aaab5867f34273d9ce19b564150a0ca017d69a",
+      "candidate_bytes": 19283,
+      "patches": [
+        {
+          "id": "J05-P0192-01",
+          "key": "J05-P0192-01-L078",
+          "decision_id": "A08-P0192",
+          "page": 192,
+          "line": 78,
+          "okay": true,
+          "expected": [
+            18937,
+            19027
+          ],
+          "actual": [
+            18937,
+            19027
+          ],
+          "old": "هذا هو الموضوع التالي، ولا ندخل نص الآية 9:37 في ص192.",
+          "new": "وتُبيّن الآية التالية خطأ هذا التبديل.",
+          "after_byte_start": 18937,
+          "after_byte_end": 19007,
+          "old_bytes": 90,
+          "new_bytes": 70
+        }
+      ],
+      "before_lf": 82,
+      "after_lf": 82,
+      "protected_spans_exact": 35,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0192-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 196,
+      "baseline_path": "pages/p0196/reviewed-v2.md",
+      "baseline_git_blob": "66e52e806a5293eee36223343644d41fe26f1ad7",
+      "baseline_sha256": "c956266405cba8bbf7cf90a812ab9e345d7a96ffdcec467810102ab2a354e04b",
+      "baseline_bytes": 20930,
+      "candidate_filename": "p0196-style-revised-candidate-v1.md",
+      "candidate_sha256": "f4a445f936721eea6338fc68ed84d645612556678fe34306ea860e1fa66d7bb2",
+      "candidate_git_blob": "53d607707bfd245dacfcabb823e2a8f0608ad54b",
+      "candidate_bytes": 20793,
+      "patches": [
+        {
+          "id": "J05-P0196-01",
+          "key": "J05-P0196-01-L048",
+          "decision_id": "B10-N196-048",
+          "page": 196,
+          "line": 48,
+          "okay": true,
+          "expected": [
+            10585,
+            10717
+          ],
+          "actual": [
+            10585,
+            10717
+          ],
+          "old": "ظهر نص الحديث في البحث، لكن لم تُفتح صفحته المفردة مباشرةً في هذه الجولة.",
+          "new": "وهذا نقل لمعناه، مو اقتباس حرفي لألفاظه.",
+          "after_byte_start": 10585,
+          "after_byte_end": 10658,
+          "old_bytes": 132,
+          "new_bytes": 73
+        },
+        {
+          "id": "J05-P0196-02",
+          "key": "J05-P0196-02-L066",
+          "decision_id": "B10-N196-066",
+          "page": 196,
+          "line": 66,
+          "okay": true,
+          "expected": [
+            17059,
+            17275
+          ],
+          "actual": [
+            17059,
+            17275
+          ],
+          "old": "وقد قُرئ نص تفسير ابن كثير العربي مباشرةً في نسخته الموجودة على Quran.com، بينما تعذّر رابط جامعة الملك سعود المفرد للموضع.",
+          "new": "وهذه أقوال تفسير وفقه، مو نصًّا يفرض من الآية قسمة تفصيلية واحدة على الجميع.",
+          "after_byte_start": 17000,
+          "after_byte_end": 17138,
+          "old_bytes": 216,
+          "new_bytes": 138
+        }
+      ],
+      "before_lf": 78,
+      "after_lf": 78,
+      "protected_spans_exact": 40,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0196-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 198,
+      "baseline_path": "pages/p0198/reviewed-v2.md",
+      "baseline_git_blob": "d87e3be4578f177bc60b6a4ca598941c707822df",
+      "baseline_sha256": "77557538b46dc65443495b62a5e1ebc9f8b88e56e69c34290d4cd9481553d87c",
+      "baseline_bytes": 15338,
+      "candidate_filename": "p0198-style-revised-candidate-v1.md",
+      "candidate_sha256": "d5fa28adfbe64911fba3ac4d7a8c33dba004e54d0e5c541f52fe809bdeafa22f",
+      "candidate_git_blob": "e44fc0b69f8340795a4149c2e5b023018b238ff9",
+      "candidate_bytes": 15323,
+      "patches": [
+        {
+          "id": "J05-P0198-01",
+          "key": "J05-P0198-01-L058",
+          "decision_id": "A08-P0198",
+          "page": 198,
+          "line": 58,
+          "okay": true,
+          "expected": [
+            14678,
+            14789
+          ],
+          "actual": [
+            14678,
+            14789
+          ],
+          "old": "ولا ندخل الآية التالية في هذه الصفحة؛ ص198 تنتهي عند التوبة 9:72.",
+          "new": "ومع وعد الله للمؤمنين في التوبة ٩:٧٢، تأمّل المقابلة:",
+          "after_byte_start": 14678,
+          "after_byte_end": 14774,
+          "old_bytes": 111,
+          "new_bytes": 96
+        }
+      ],
+      "before_lf": 62,
+      "after_lf": 62,
+      "protected_spans_exact": 33,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0198-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 200,
+      "baseline_path": "pages/p0200/reviewed-v2.md",
+      "baseline_git_blob": "bd72b1b98a7c9d00dddbfa22c5d4b77b43ce1cf2",
+      "baseline_sha256": "ecc162dc4d19fd8ae21c0a3654e445b286572f9c0019688d1a8f57619b948d84",
+      "baseline_bytes": 14387,
+      "candidate_filename": "p0200-style-revised-candidate-v1.md",
+      "candidate_sha256": "7da7239644ecda561782fe08f8c33e31c6f2912450a388b7a8e5e8f04ea8dd09",
+      "candidate_git_blob": "24bc1f4c4073ac1871ea642c4128acbac735e1af",
+      "candidate_bytes": 14389,
+      "patches": [
+        {
+          "id": "J05-P0200-01",
+          "key": "J05-P0200-01-L060",
+          "decision_id": "AM-P0200-L060-B13982",
+          "page": 200,
+          "line": 60,
+          "okay": true,
+          "expected": [
+            13862,
+            14038
+          ],
+          "actual": [
+            13862,
+            14038
+          ],
+          "old": "والسورة تواصل الحديث عن أولئك في الآية التالية، فنقف عند **٨٦** ولا نستورد نص ٨٧ من الصفحة اللاحقة.",
+          "new": "والآية التالية تواصل الحديث عن هؤلاء الذين جعلوا النعمة سببًا للتثاقل عن الواجب بدل الانتفاع بها.",
+          "after_byte_start": 13862,
+          "after_byte_end": 14040,
+          "old_bytes": 176,
+          "new_bytes": 178
+        }
+      ],
+      "before_lf": 64,
+      "after_lf": 64,
+      "protected_spans_exact": 21,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0200-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 202,
+      "baseline_path": "pages/p0202/reviewed-v3.md",
+      "baseline_git_blob": "46b63252e32a5a287f5db16d8f02c104bea75309",
+      "baseline_sha256": "1e9bd9e6344e3c1f56755bc6661af8a7fddac6e0153996a33c02b3c2d75ae2e9",
+      "baseline_bytes": 16405,
+      "candidate_filename": "p0202-style-revised-candidate-v1.md",
+      "candidate_sha256": "a197d7da303af22c3fe5a5c1f9cb2ed8f1540564abe375be61384f483250942f",
+      "candidate_git_blob": "a2d9a03557c966685e2c558697612d58122196ee",
+      "candidate_bytes": 16331,
+      "patches": [
+        {
+          "id": "J05-P0202-01",
+          "key": "J05-P0202-01-L070",
+          "decision_id": "A08-P0202",
+          "page": 202,
+          "line": 70,
+          "okay": true,
+          "expected": [
+            15767,
+            16215
+          ],
+          "actual": [
+            15767,
+            16215
+          ],
+          "old": "وتنتهي الصفحة عند الرحمة والمغفرة: بدأتها أعذار غير صادقة، ثم انتقلت إلى أصناف من أهل البادية، وانتهت بأناس صادقين يرجون قرب الله. والآية التالية في ص203 تبدأ بذكر السابقين الأولين من المهاجرين والأنصار؛ نتركها لصفحتها، ولا ندخل من نصها شيئًا هنا.",
+          "new": "وتتدرّج هذه الآيات من أعذار غير صادقة إلى الحديث عن أصناف من أهل البادية، ثم تختم بأناس صادقين يرجون رحمة الله ومغفرته. وبعدها يأتي ذكر السابقين الأولين من المهاجرين والأنصار، فتنتقل السورة إلى بيان فضلهم.",
+          "after_byte_start": 15767,
+          "after_byte_end": 16141,
+          "old_bytes": 448,
+          "new_bytes": 374
+        }
+      ],
+      "before_lf": 75,
+      "after_lf": 75,
+      "protected_spans_exact": 37,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0202-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 208,
+      "baseline_path": "pages/p0208/reviewed-v2.md",
+      "baseline_git_blob": "fbc2a6386f0a8272165ac5c7398f2c509373b434",
+      "baseline_sha256": "7998dab2fc7e572ce6012bca7c06e8d79773ecee0cfa5689a3dfb51f5055c735",
+      "baseline_bytes": 15485,
+      "candidate_filename": "p0208-style-revised-candidate-v1.md",
+      "candidate_sha256": "7c3408927c0df93678dd8e4ef54642963a76303f6913f72f9e9780f288f2a5a7",
+      "candidate_git_blob": "c37ee812075f573d6ae33069e6cbbe1136a35cc1",
+      "candidate_bytes": 15397,
+      "patches": [
+        {
+          "id": "J05-P0208-01",
+          "key": "J05-P0208-01-L068",
+          "decision_id": "A09-P0208",
+          "page": 208,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            15074,
+            15163
+          ],
+          "actual": [
+            15074,
+            15163
+          ],
+          "old": "؛ نقرأها في الصفحة التالية دون استباق آياتها هنا.",
+          "new": ".",
+          "after_byte_start": 15074,
+          "after_byte_end": 15075,
+          "old_bytes": 89,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 41,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0208-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 211,
+      "baseline_path": "pages/p0211/reviewed-v2.md",
+      "baseline_git_blob": "234e794f2821bd3be8a3e6abce2410b4137b70a4",
+      "baseline_sha256": "3f5e10b7f82e274d5e998a06e29fa543bf595509283493dfee27618f46a4d435",
+      "baseline_bytes": 19028,
+      "candidate_filename": "p0211-style-revised-candidate-v1.md",
+      "candidate_sha256": "994c3fdb0bc5f207e2c8788fac4554500eb4a47f2007bde7778f6baaa0b698e6",
+      "candidate_git_blob": "3b81e1432b6279fc64f677fa57b6ce9b53a7c061",
+      "candidate_bytes": 18934,
+      "patches": [
+        {
+          "id": "J05-P0211-01",
+          "key": "J05-P0211-01-L038",
+          "decision_id": "B11-N211-038",
+          "page": 211,
+          "line": 38,
+          "okay": true,
+          "expected": [
+            10677,
+            10742
+          ],
+          "actual": [
+            10677,
+            10742
+          ],
+          "old": "وحُكم عليه بالصحة في المصدر المفتوح",
+          "new": "وصححه الألباني",
+          "after_byte_start": 10677,
+          "after_byte_end": 10704,
+          "old_bytes": 65,
+          "new_bytes": 27
+        },
+        {
+          "id": "J05-P0211-02",
+          "key": "J05-P0211-02-L068",
+          "decision_id": "A09-P0211",
+          "page": 211,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            18783,
+            18839
+          ],
+          "actual": [
+            18783,
+            18839
+          ],
+          "old": " نترك نص الآية التالية لصفحتها.",
+          "new": "",
+          "after_byte_start": 18745,
+          "after_byte_end": 18745,
+          "old_bytes": 56,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 42,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0211-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 212,
+      "baseline_path": "pages/p0212/reviewed-v2.md",
+      "baseline_git_blob": "5285f69ba3af7c199f048773f8592151958df926",
+      "baseline_sha256": "d02e74c2524be6f91075ecdb2279aca7dccf09804203889ce1109210e377620e",
+      "baseline_bytes": 19480,
+      "candidate_filename": "p0212-style-revised-candidate-v1.md",
+      "candidate_sha256": "1b47e17732da835b2a2a3140e667230b813afe0ec4b6451017900b713873c744",
+      "candidate_git_blob": "10ad39475f17bf0574e9129888f1560c08250b7a",
+      "candidate_bytes": 19337,
+      "patches": [
+        {
+          "id": "J05-P0212-01",
+          "key": "J05-P0212-01-L048",
+          "decision_id": "B11-N212-048",
+          "page": 212,
+          "line": 48,
+          "okay": true,
+          "expected": [
+            11613,
+            11816
+          ],
+          "actual": [
+            11613,
+            11816
+          ],
+          "old": "لكن الآية المكتوبة أمامنا هي النص المتصل الذي نلتزمه؛ لا ننقل إلى القرآن لفظًا من طبقة أو قراءة لم نستوردها هنا.",
+          "new": "لكن ذكر أوجه القراءة في التفسير ما يعني أننا نغيّر لفظ الآية اللي تقرؤها هنا.",
+          "after_byte_start": 11613,
+          "after_byte_end": 11752,
+          "old_bytes": 203,
+          "new_bytes": 139
+        },
+        {
+          "id": "J05-P0212-02",
+          "key": "J05-P0212-02-L078",
+          "decision_id": "A09-P0212",
+          "page": 212,
+          "line": 78,
+          "okay": true,
+          "expected": [
+            19212,
+            19291
+          ],
+          "actual": [
+            19212,
+            19291
+          ],
+          "old": " هذا سؤال الآية 10:34 في ص213، ولا ندخل نصها هنا.",
+          "new": "",
+          "after_byte_start": 19148,
+          "after_byte_end": 19148,
+          "old_bytes": 79,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 82,
+      "after_lf": 82,
+      "protected_spans_exact": 46,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0212-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 214,
+      "baseline_path": "pages/p0214/reviewed-v2.md",
+      "baseline_git_blob": "9c91e59c7ab9cc0b6d255e599e4762eb241242bb",
+      "baseline_sha256": "297cfb4748d24c7b046740ff622c6659b178b217f30924d4a175be1afbf0c6ff",
+      "baseline_bytes": 14666,
+      "candidate_filename": "p0214-style-revised-candidate-v1.md",
+      "candidate_sha256": "2e4eb89ba98a4aff7228d1b4d242d8cefab33ef267dcd95089282165ee387886",
+      "candidate_git_blob": "4b0e06f9f146bf80e81864d994cc3733179db287",
+      "candidate_bytes": 14635,
+      "patches": [
+        {
+          "id": "J05-P0214-01",
+          "key": "J05-P0214-01-L068",
+          "decision_id": "A09-P0214",
+          "page": 214,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            14075,
+            14334
+          ],
+          "actual": [
+            14075,
+            14334
+          ],
+          "old": "وقفت الآيات هنا عند ٥٣؛ والآية التالية تذكر الحسرة يوم يرون العذاب، ونتركها لصفحتها، مع بقاء مجال التوبة والعمل ما دام الإنسان في زمن التكليف.",
+          "new": "وتذكر الآية التالية حسرة من يرى العذاب بعد فوات فرصته؛ أما الإنسان ما دام في زمن التكليف فباب التوبة والعمل ما زال مفتوحًا له.",
+          "after_byte_start": 14075,
+          "after_byte_end": 14303,
+          "old_bytes": 259,
+          "new_bytes": 228
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 21,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0214-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 216,
+      "baseline_path": "pages/p0216/reviewed-v2.md",
+      "baseline_git_blob": "08913c2a0c63269430693fb873979fbdcc57e0a7",
+      "baseline_sha256": "ec337a107c84fe241fb436849eddbc17073407fd82a2f98e345b606d9fbd8d7e",
+      "baseline_bytes": 12662,
+      "candidate_filename": "p0216-style-revised-candidate-v1.md",
+      "candidate_sha256": "d7a43a16a7296cee5591c60b52c5e8c026b5ba3fd06abfda38f15dbc038e9cee",
+      "candidate_git_blob": "405fc1956ab59a58ccde2fd467e2d94b5f08f4b4",
+      "candidate_bytes": 12519,
+      "patches": [
+        {
+          "id": "J06-R0216-01",
+          "key": "J06-R0216-01-L038",
+          "decision_id": "B11-N216-038",
+          "page": 216,
+          "line": 38,
+          "okay": true,
+          "expected": [
+            6396,
+            6539
+          ],
+          "actual": [
+            6396,
+            6539
+          ],
+          "old": " وثّقنا موضع العلامة دون نقلها من طبقة الكلمات أو الخلط بينها وبين ميمات الضبط.",
+          "new": "",
+          "after_byte_start": 6396,
+          "after_byte_end": 6396,
+          "old_bytes": 143,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 16,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0216-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 218,
+      "baseline_path": "pages/p0218/reviewed-v2.md",
+      "baseline_git_blob": "4f0892de170e67def806a12672b576ab473232c4",
+      "baseline_sha256": "7af5895b2b7e96f5092a66ded22e392782340b66d41747d1af4bd6e29062b614",
+      "baseline_bytes": 16361,
+      "candidate_filename": "p0218-style-revised-candidate-v1.md",
+      "candidate_sha256": "1895ac63d7c59fd1ebc314073a0f23e1ca05420fbeecb9d26f276c578a8e09c5",
+      "candidate_git_blob": "733c7a561ab81cf630359aeb229d7b74f06c6013",
+      "candidate_bytes": 16144,
+      "patches": [
+        {
+          "id": "J06-R0218-01",
+          "key": "J06-R0218-01-L075",
+          "decision_id": "B11-N218-075",
+          "page": 218,
+          "line": 75,
+          "okay": true,
+          "expected": [
+            15857,
+            16074
+          ],
+          "actual": [
+            15857,
+            16074
+          ],
+          "old": " فحتى عند ربط الصفحتين نحفظ حدّهما: الآية 88 هي آخر آية مرقمة هنا، ولا نستبق الآيات التالية بنصوص لم تُدرج في هذه المسودة.",
+          "new": "",
+          "after_byte_start": 15857,
+          "after_byte_end": 15857,
+          "old_bytes": 217,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 79,
+      "after_lf": 79,
+      "protected_spans_exact": 30,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0218-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 220,
+      "baseline_path": "pages/p0220/reviewed-v2.md",
+      "baseline_git_blob": "2f3fcf50860a1f4c73b7ae0d6dd0a9e16a01c96c",
+      "baseline_sha256": "840ec58ee940ad245f8c0f2d917273942c6489a36bbc22674574ff70536e187a",
+      "baseline_bytes": 15558,
+      "candidate_filename": "p0220-style-revised-candidate-v1.md",
+      "candidate_sha256": "f27be8582747a934297be90a93fbd599c2c4679a750cfbd6323f08a4dc204809",
+      "candidate_git_blob": "bf99a00cbf2d54f36ff76e39bc89efb0d71a887a",
+      "candidate_bytes": 15508,
+      "patches": [
+        {
+          "id": "J06-R0220-01",
+          "key": "J06-R0220-01-L070",
+          "decision_id": "A09-P0220",
+          "page": 220,
+          "line": 70,
+          "okay": true,
+          "expected": [
+            15210,
+            15464
+          ],
+          "actual": [
+            15210,
+            15464
+          ],
+          "old": "والآية التالية في يونس ستؤكد أن دفع الضر وجلب الخير كله بيد الله، لكنها بداية الصفحة القادمة؛ ما نضيفها هنا ولا نخلط حدّها بختام هذه الصفحة.",
+          "new": "وفي الآية التالية يتأكد أن كشف الضر وجلب الخير بيد الله وحده؛ وهذا يكمل النهي عن دعاء غيره في الآية اللي قرأناها.",
+          "after_byte_start": 15210,
+          "after_byte_end": 15414,
+          "old_bytes": 254,
+          "new_bytes": 204
+        }
+      ],
+      "before_lf": 74,
+      "after_lf": 74,
+      "protected_spans_exact": 27,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0220-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 221,
+      "baseline_path": "pages/p0221/reviewed-v2.md",
+      "baseline_git_blob": "73d08ad3504b7e7b9f9e8afb032952d8795da6da",
+      "baseline_sha256": "4187e38de1d98832deb9014b3441036432c1ae5926dccc0919c1b7769f77afee",
+      "baseline_bytes": 19527,
+      "candidate_filename": "p0221-style-revised-candidate-v1.md",
+      "candidate_sha256": "b4ff18d9a044e972a154941ad4a0759bbff8f0844130d87e9b1f93c18acd752b",
+      "candidate_git_blob": "922cdc5d446ee51ff6a7f077f940ed1af42d64a0",
+      "candidate_bytes": 19398,
+      "patches": [
+        {
+          "id": "J06-R0221-01",
+          "key": "J06-R0221-01-L036",
+          "decision_id": "B12-N221-036",
+          "page": 221,
+          "line": 36,
+          "okay": true,
+          "expected": [
+            8417,
+            8502
+          ],
+          "actual": [
+            8417,
+            8502
+          ],
+          "old": "وعرض المصدر المفتوح تصحيحًا لها عند دار السلام",
+          "new": "وصحّحها محققو دار السلام",
+          "after_byte_start": 8417,
+          "after_byte_end": 8462,
+          "old_bytes": 85,
+          "new_bytes": 45
+        },
+        {
+          "id": "J06-R0221-02",
+          "key": "J06-R0221-02-L077",
+          "decision_id": "B12-N221-077",
+          "page": 221,
+          "line": 77,
+          "okay": true,
+          "expected": [
+            17411,
+            17649
+          ],
+          "actual": [
+            17411,
+            17649
+          ],
+          "old": "ويذكر الحديث لفظًا في قراءة ابن عباس لا نُنقله إلى نص الآية المرقم هنا، لأن المعتمد في المتن هو العرض العثماني المتصل الذي استُورد.",
+          "new": "وفي الخبر لفظ في قراءة ابن عباس ليس هو اللفظ الذي تقرؤه في الآية هنا؛ ولذلك نفرّق بين الرواية التفسيرية ونص الآية.",
+          "after_byte_start": 17371,
+          "after_byte_end": 17577,
+          "old_bytes": 238,
+          "new_bytes": 206
+        },
+        {
+          "id": "J06-R0221-03",
+          "key": "J06-R0221-03-L081",
+          "decision_id": "A09-P0221",
+          "page": 221,
+          "line": 81,
+          "okay": true,
+          "expected": [
+            19269,
+            19327
+          ],
+          "actual": [
+            19269,
+            19327
+          ],
+          "old": "؛ نترك نص الآية التالية لصفحتها.",
+          "new": ".",
+          "after_byte_start": 19197,
+          "after_byte_end": 19198,
+          "old_bytes": 58,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 85,
+      "after_lf": 85,
+      "protected_spans_exact": 43,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0221-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 222,
+      "baseline_path": "pages/p0222/reviewed-v2.md",
+      "baseline_git_blob": "95f002110f8cc7f7928e4ab3afb22bc214357b86",
+      "baseline_sha256": "9936409add7596d38e2226ae83a90877bf036239222d29adbf0ddae0f6ae6844",
+      "baseline_bytes": 18685,
+      "candidate_filename": "p0222-style-revised-candidate-v1.md",
+      "candidate_sha256": "0965827c0fe8ce4bb0d7c1f65b3fb3c7dd225e554a729ceff37edc6e56e0ea1e",
+      "candidate_git_blob": "309fe143145819c2b5feee2404266c2940b83427",
+      "candidate_bytes": 18644,
+      "patches": [
+        {
+          "id": "J06-R0222-01",
+          "key": "J06-R0222-01-L072",
+          "decision_id": "B12-N222-072",
+          "page": 222,
+          "line": 72,
+          "okay": true,
+          "expected": [
+            17566,
+            17710
+          ],
+          "actual": [
+            17566,
+            17710
+          ],
+          "old": "اللفظ هناك اقتباس تحريري للتذكير بالمعنى، وليس نقلًا عثمانيًا داخل هذه الصفحة.",
+          "new": "وهذا تذكير بالآية من سورة يونس، وليس جزءًا من آيات هود التي تقرؤها الآن.",
+          "after_byte_start": 17566,
+          "after_byte_end": 17696,
+          "old_bytes": 144,
+          "new_bytes": 130
+        },
+        {
+          "id": "J06-R0222-02",
+          "key": "J06-R0222-02-L074",
+          "decision_id": "A09-P0222",
+          "page": 222,
+          "line": 74,
+          "okay": true,
+          "expected": [
+            18314,
+            18496
+          ],
+          "actual": [
+            18314,
+            18496
+          ],
+          "old": "والآية التالية ستبدأ باتهام آخر للقرآن، لكن نصها في ص٢٢٣، لذلك نقف هنا عند نهاية الآية الثانية عشرة.",
+          "new": "وفي الآية التالية يُثار اعتراض آخر على القرآن، ويأتي الجواب عنه في سياق دعوة النبي ﷺ.",
+          "after_byte_start": 18300,
+          "after_byte_end": 18455,
+          "old_bytes": 182,
+          "new_bytes": 155
+        }
+      ],
+      "before_lf": 78,
+      "after_lf": 78,
+      "protected_spans_exact": 43,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0222-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 223,
+      "baseline_path": "pages/p0223/reviewed-v2.md",
+      "baseline_git_blob": "d06d0a22f9ad074ef2790bcf56d6904afe5f0ad7",
+      "baseline_sha256": "40be8061298f0a4d713dcfa0fb1afdf961d66d7cb7052f1a0422b80a95d2596c",
+      "baseline_bytes": 15425,
+      "candidate_filename": "p0223-style-revised-candidate-v1.md",
+      "candidate_sha256": "1e6173b6034ec4469812108d3301b507d5abc33ad817fbf76aec78cea3179839",
+      "candidate_git_blob": "dcf5689659f7a4c5b96affdfc92cd253fa753f22",
+      "candidate_bytes": 15431,
+      "patches": [
+        {
+          "id": "J06-R0223-01",
+          "key": "J06-R0223-01-L064",
+          "decision_id": "A09-P0223",
+          "page": 223,
+          "line": 64,
+          "okay": true,
+          "expected": [
+            15015,
+            15117
+          ],
+          "actual": [
+            15015,
+            15117
+          ],
+          "old": "تبدأ ص٢٢٤ بالإجابة، ونقف هنا حتى تبقى حدود الآيات واضحة.",
+          "new": "والآية التالية تبيّن أنهم ما يستطيعون الإفلات من حساب الله.",
+          "after_byte_start": 15015,
+          "after_byte_end": 15123,
+          "old_bytes": 102,
+          "new_bytes": 108
+        }
+      ],
+      "before_lf": 68,
+      "after_lf": 68,
+      "protected_spans_exact": 23,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0223-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 224,
+      "baseline_path": "pages/p0224/reviewed-v2.md",
+      "baseline_git_blob": "23f312d4876228b00874864ff51ac7458b40bac8",
+      "baseline_sha256": "e8361b192c43f3da2c9d567bf1d6b84fd46ab0e6d2c23b12308fefef04ce2587",
+      "baseline_bytes": 15827,
+      "candidate_filename": "p0224-style-revised-candidate-v1.md",
+      "candidate_sha256": "b8a4ee976cf9456275ee209d89f6e86b49fb45ab97dbec04252fcb147f4928c8",
+      "candidate_git_blob": "3842c7ae66297333842e1acf8f94f6ab63f0cdaf",
+      "candidate_bytes": 15649,
+      "patches": [
+        {
+          "id": "J06-R0224-01",
+          "key": "J06-R0224-01-L036",
+          "decision_id": "AM-P0224-L036-B6837",
+          "page": 224,
+          "line": 36,
+          "okay": true,
+          "expected": [
+            6837,
+            6917
+          ],
+          "actual": [
+            6837,
+            6917
+          ],
+          "old": "داخل القوس، قبل الكلمة الأولى وتليها مسافة،",
+          "new": "قبل أول كلمة،",
+          "after_byte_start": 6837,
+          "after_byte_end": 6861,
+          "old_bytes": 80,
+          "new_bytes": 24
+        },
+        {
+          "id": "J06-R0224-02",
+          "key": "J06-R0224-02-L064",
+          "decision_id": "B12-N224-064",
+          "page": 224,
+          "line": 64,
+          "okay": true,
+          "expected": [
+            14144,
+            14281
+          ],
+          "actual": [
+            14144,
+            14281
+          ],
+          "old": "لكننا نثبت هنا اللفظ الذي في طبقة المصحف المتصل ولا نستبدله بلفظ قراءة أخرى",
+          "new": "ومن المهم التفريق بين ألفاظ القراءات وبين لفظ الآية الذي تقرؤه هنا",
+          "after_byte_start": 14088,
+          "after_byte_end": 14209,
+          "old_bytes": 137,
+          "new_bytes": 121
+        },
+        {
+          "id": "J06-R0224-03",
+          "key": "J06-R0224-03-L068",
+          "decision_id": "A09-P0224",
+          "page": 224,
+          "line": 68,
+          "okay": true,
+          "expected": [
+            15412,
+            15519
+          ],
+          "actual": [
+            15412,
+            15519
+          ],
+          "old": "؛ فلا نسبق الكلام ولا ندخل ألفاظ الآية ٢٩ في متن هذه الصفحة.",
+          "new": ".",
+          "after_byte_start": 15340,
+          "after_byte_end": 15341,
+          "old_bytes": 107,
+          "new_bytes": 1
+        }
+      ],
+      "before_lf": 72,
+      "after_lf": 72,
+      "protected_spans_exact": 28,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0224-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 226,
+      "baseline_path": "pages/p0226/reviewed-v2.md",
+      "baseline_git_blob": "b20299f48c6c5f6f74fa2104237f78e10df38e0a",
+      "baseline_sha256": "d67ab22c30a6469c987bfcc9f54e2b93ab1e7fec1b9d66f3bad0617a74851842",
+      "baseline_bytes": 13076,
+      "candidate_filename": "p0226-style-revised-candidate-v1.md",
+      "candidate_sha256": "a26fa281a63c2a3a723656c01a05eb9137a45a266002028164df190e7b4215ec",
+      "candidate_git_blob": "c99404c0ab6b4128ce24f33e75f8b300ce00d5a5",
+      "candidate_bytes": 12902,
+      "patches": [
+        {
+          "id": "J06-R0226-01",
+          "key": "J06-R0226-01-L017",
+          "decision_id": "B12-N226-017",
+          "page": 226,
+          "line": 17,
+          "okay": true,
+          "expected": [
+            2246,
+            2352
+          ],
+          "actual": [
+            2246,
+            2352
+          ],
+          "old": "كما بيّن ابن كثير في تفسير السياق الذي نقله الأصل التاريخي",
+          "new": "كما بيّن ابن كثير في تفسيره",
+          "after_byte_start": 2246,
+          "after_byte_end": 2295,
+          "old_bytes": 106,
+          "new_bytes": 49
+        },
+        {
+          "id": "J06-R0226-02",
+          "key": "J06-R0226-02-L025",
+          "decision_id": "A09-P0226",
+          "page": 226,
+          "line": 25,
+          "okay": true,
+          "expected": [
+            4423,
+            4451
+          ],
+          "actual": [
+            4423,
+            4451
+          ],
+          "old": "، فلا نسبقه هنا.",
+          "new": ".",
+          "after_byte_start": 4366,
+          "after_byte_end": 4367,
+          "old_bytes": 28,
+          "new_bytes": 1
+        },
+        {
+          "id": "J06-R0226-03",
+          "key": "J06-R0226-03-L069",
+          "decision_id": "A09-P0226",
+          "page": 226,
+          "line": 69,
+          "okay": true,
+          "expected": [
+            12806,
+            13075
+          ],
+          "actual": [
+            12806,
+            13075
+          ],
+          "old": "لا نضيف جواب الله الآن، لأن الآية التي تليه في الصفحة القادمة ستوضح حد الوعد ومن يدخل في الأهل المذكورين. هكذا تبقى القصة في ترتيبها الذي أنزله الله.",
+          "new": "وفي الآية التالية يبيّن الله لنوح مَن يشمله وعد النجاة من أهله، فتتضح حدود الوعد الذي ذكّره به نوح.",
+          "after_byte_start": 12722,
+          "after_byte_end": 12901,
+          "old_bytes": 269,
+          "new_bytes": 179
+        }
+      ],
+      "before_lf": 69,
+      "after_lf": 69,
+      "protected_spans_exact": 19,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0226-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 228,
+      "baseline_path": "pages/p0228/reviewed-v3.md",
+      "baseline_git_blob": "f88d4059a7c1243b19c2eeae07476e7c8177d7c2",
+      "baseline_sha256": "7e2318d9b7318f5bb7aa6ef3c7ec351ba44daa93a24a704bb0636300ce77c6ef",
+      "baseline_bytes": 14473,
+      "candidate_filename": "p0228-style-revised-candidate-v1.md",
+      "candidate_sha256": "10ceef33b48261ad77916997d1177435d9bb96de1296a3706da41198e540385a",
+      "candidate_git_blob": "74eb8e59fb4110dba7f849e419afb9b81a6d2655",
+      "candidate_bytes": 14457,
+      "patches": [
+        {
+          "id": "J06-R0228-01",
+          "key": "J06-R0228-01-L069",
+          "decision_id": "A10-P0228",
+          "page": 228,
+          "line": 69,
+          "okay": true,
+          "expected": [
+            13966,
+            14161
+          ],
+          "actual": [
+            13966,
+            14161
+          ],
+          "old": "هنا تقف الصفحة عند جوابهم، ثم يأتي في الآية التالية رد صالح، فلا نستبق كلامه أو ندخل آية 63 في متن هذه الصفحة.",
+          "new": "وبعد اعتراض قوم صالح يأتي في الآية التالية جواب نبيهم، فيبيّن لهم لماذا لا يترك الحق حتى يرضوا عنه.",
+          "after_byte_start": 13966,
+          "after_byte_end": 14145,
+          "old_bytes": 195,
+          "new_bytes": 179
+        }
+      ],
+      "before_lf": 73,
+      "after_lf": 73,
+      "protected_spans_exact": 29,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0228-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 231,
+      "baseline_path": "pages/p0231/reviewed-v2.md",
+      "baseline_git_blob": "0a588b93e88f7a1f26bcce434c6cab56a1d93b73",
+      "baseline_sha256": "a6c9dcf611fb8375af61ca6aa4d0ff29bf16cffc359d16dabb3ebc68d1ed1758",
+      "baseline_bytes": 15744,
+      "candidate_filename": "p0231-style-revised-candidate-v1.md",
+      "candidate_sha256": "cf375dd92ffebed6cd3015288bc8b0a74184bee5f96cb1620e51b8bf9cccbef3",
+      "candidate_git_blob": "ee16d8f84266425407f36099fe40018e514bfe1f",
+      "candidate_bytes": 15639,
+      "patches": [
+        {
+          "id": "J06-R0231-01",
+          "key": "J06-R0231-01-L066",
+          "decision_id": "A10-P0231",
+          "page": 231,
+          "line": 66,
+          "okay": true,
+          "expected": [
+            15448,
+            15553
+          ],
+          "actual": [
+            15448,
+            15553
+          ],
+          "old": " نترك نص الآية ٨٩ لصفحتها، ونكتفي هنا بما ختمت به الآية ٨٨.",
+          "new": "",
+          "after_byte_start": 15448,
+          "after_byte_end": 15448,
+          "old_bytes": 105,
+          "new_bytes": 0
+        }
+      ],
+      "before_lf": 71,
+      "after_lf": 71,
+      "protected_spans_exact": 37,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0231-style-revised-candidate-v1.md"
+    },
+    {
+      "page": 232,
+      "baseline_path": "pages/p0232/reviewed-v2.md",
+      "baseline_git_blob": "23685e74ac63a608c8d5ffff73d70ff3e6d632e3",
+      "baseline_sha256": "8ce20b5db16fc26d6c68ff1fa2a539c0160fe19baa6071b541be051e74278980",
+      "baseline_bytes": 15480,
+      "candidate_filename": "p0232-style-revised-candidate-v1.md",
+      "candidate_sha256": "3c34ab516da8b357d2f1a4fc4e18300f9a33b9c9b688c4d59525a5b520f88c16",
+      "candidate_git_blob": "ae4f38c5595971525d8eca8fea22d5f1f8db9d5e",
+      "candidate_bytes": 15411,
+      "patches": [
+        {
+          "id": "J06-R0232-01",
+          "key": "J06-R0232-01-L072",
+          "decision_id": "A10-P0232",
+          "page": 232,
+          "line": 72,
+          "okay": true,
+          "expected": [
+            14812,
+            14993
+          ],
+          "actual": [
+            14812,
+            14993
+          ],
+          "old": "الآية التالية ستريك نهاية هذا الاتباع يوم القيامة، لكن نصها يبدأ في ص٢٣٣ عند هود ٩٨، فلا نقدّمه هنا.",
+          "new": "وفي الآية التالية يبيّن القرآن عاقبة هذا الاتباع يوم القيامة.",
+          "after_byte_start": 14812,
+          "after_byte_end": 14924,
+          "old_bytes": 181,
+          "new_bytes": 112
+        }
+      ],
+      "before_lf": 77,
+      "after_lf": 77,
+      "protected_spans_exact": 36,
+      "byte_reverse_exact": true,
+      "terminal_lf_unchanged": true,
+      "semantic_final_review": "pending",
+      "candidate_path": "style-audit/revisions/R03/p0232-style-revised-candidate-v1.md"
+    }
+  ],
+  "held": [],
+  "protected_spans_exact": 745,
+  "patch_count": 33,
+  "linked_decisions_covered": 2,
+  "all_inverse_exact": true,
+  "published": false,
+  "baseline_readers_modified": false
+}
