@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T03:08:33.368Z",
+  "updated_at": "2026-12-29T03:18:02.879Z",
   "total_pages": 604,
   "automated_final_check_passed": 604,
   "calibration_to_revisit": 0,
@@ -11831,7 +11831,7 @@
       "display_items": 662,
       "decisions_completed": 275,
       "revision_pages_completed": 166,
-      "verified_revision_pages": 125,
+      "verified_revision_pages": 138,
       "batches_total": 19,
       "batches_complete": [
         "J01",
@@ -12070,7 +12070,7 @@
           "proof": "style-audit/revisions/R08/PATCH-PROOF.json",
           "patch_count": 28,
           "held_patch_count": 0,
-          "status": "7_pass_7_review_operations_20_total"
+          "status": "20_pass_20_review_operations_20_total"
         },
         {
           "batch": "R09",
@@ -12262,6 +12262,20 @@
           "batch": "R08A",
           "pages": 7,
           "Pass": 7,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R08B",
+          "pages": 7,
+          "Pass": 7,
+          "Revise": 0,
+          "Keep_original": 0
+        },
+        {
+          "batch": "R08C",
+          "pages": 6,
+          "Pass": 6,
           "Revise": 0,
           "Keep_original": 0
         }

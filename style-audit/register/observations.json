@@ -35036,7 +35036,7 @@
       "pages": [
         514
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35133,7 +35133,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0514-style-revised-candidate-v1.md",
@@ -35141,6 +35141,14 @@
           "sha256": "582f61afeca9b60103066d6bd65980a7fb49d88c63ddaf05d7037bbb6877e456",
           "bytes": 18050,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "استبدال حدّ الصفحة بحدّ الآية الصحيح؛ «وَكَفَىٰ بِٱللَّهِ شَهِيدًۭا» خاتمة 48:28، لا تتمّة أو إضافة إلى الصفحة. لم يتغيّر المعنى أو الحديث أو سياق صلح الحديبية.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35151,7 +35159,7 @@
       "pages": [
         515
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35237,7 +35245,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0515-style-revised-candidate-v1.md",
@@ -35245,6 +35253,14 @@
           "sha256": "ef78a5e855109406123f5294c7fc027c08884e6c7c862cfcfa8b8d8a3fec8008",
           "bytes": 23004,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "نقل الربط من تعبير «الصفحة تنتهي» إلى صبر القوم وانتظار خروج النبي ﷺ في الحجرات 49:5؛ أبقى ثناء الصحابة وأدب مخاطبة الرسول وحدود زيارة الحجرات.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35255,7 +35271,7 @@
       "pages": [
         516
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35339,7 +35355,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0516-style-revised-candidate-v1.md",
@@ -35347,6 +35363,14 @@
           "sha256": "fbd8934372e844b50e8e649ded26251f6234c497fe77a28e31c8f474ede2102a",
           "bytes": 24032,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "فصل واضح بين تلاوة حفص «فَتَبَيَّنُوا» والوجه المتواتر «فَتَثَبَّتُوا»، دون تغيير حرف قرآني أو درجة استدلال.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35357,7 +35381,7 @@
       "pages": [
         517
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35441,7 +35465,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0517-style-revised-candidate-v1.md",
@@ -35449,6 +35473,14 @@
           "sha256": "7d36f0a21406632aa5e059e57dce72ad70deebd9516cfa7de9e6c75c045f3292",
           "bytes": 23240,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "حذف عبارة تنظيم الملف فقط بعد ذكر أن سورة ق تلي الحجرات؛ بقيت خاتمة علم الله بالغيب ومحاسبة النفس دون بتر أو نسخ الآيات.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35459,7 +35491,7 @@
       "pages": [
         520
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35607,7 +35639,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0520-style-revised-candidate-v1.md",
@@ -35615,6 +35647,14 @@
           "sha256": "3b5fb8338ad5aedfd895269cc595f06f726dfeeba848cdd4c220a67be23fbd9a",
           "bytes": 20658,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "الإحلال الأول يحذف تعليمات حصر الصفحة عند بداية الذاريات، والثاني يصل التذكير بالجزاء بقسم السماء في 51:7 وما يليه؛ لا حذف لمعنى القسم أو لختام سورة ق.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35704,7 +35744,7 @@
       "pages": [
         522
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35788,7 +35828,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0522-style-revised-candidate-v1.md",
@@ -35796,6 +35836,14 @@
           "sha256": "0380beae0264a6d92ea01025e84d266853c32fcc3a05c52ec00d8346ba5291ee",
           "bytes": 21322,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "حذف «ولم ندخله هنا» بوصفها عبارة فنية لإدارة الصفحات؛ بقي الربط بخبر المكذبين اللاحق وتكرار النذارة المقصود في 51:50–51.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35806,7 +35854,7 @@
       "pages": [
         523
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35894,7 +35942,7 @@
         "linked_ids": [
           "AM-P0523-L125-B24374"
         ],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0523-style-revised-candidate-v1.md",
@@ -35902,6 +35950,14 @@
           "sha256": "d404bf24a6c33a6a7ae6c6faa1cc7762e838c9b7434873182573cd4a5dc4363c",
           "bytes": 24702,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "إصلاح «من يعمله له» إلى «من يعمل له» يحسن تركيب الجملة في نفي حاجة الله لرزق أو عمل المخلوق، مع بقاء غناه سبحانه ومعنى العبادة. الإحلال الثاني يحذف تعليلًا تشغيليًا زائدًا لحد الصفحة، ويترك الربط بأسئلة الطور التالية.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -35912,7 +35968,7 @@
       "pages": [
         524
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -35996,7 +36052,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0524-style-revised-candidate-v1.md",
@@ -36004,6 +36060,14 @@
           "sha256": "a7331a97d3d5670f3082ed049782778eb390cc2ea28542f2be96e15b4a69f740",
           "bytes": 23100,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "حُوِّل سطر إغلاق الصفحة من وصف إداري للترقيم إلى انتقال يهيئ القارئ لأسئلة الطور 52:32 وما بعدها؛ لا يستبق نص آية ولا يضيف خبرًا عن المكذبين أو عن الغيب.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -36014,7 +36078,7 @@
       "pages": [
         525
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -36111,7 +36175,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0525-style-revised-candidate-v1.md",
@@ -36119,6 +36183,14 @@
           "sha256": "a2f0e39921bc4cef0f31f0cc7f82df393bd21acb2ef692c1cf797b7567e617cf",
           "bytes": 22356,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "إزالة عبارة «لم ندخل شيئًا من متنها» تعالج لغة تشغيلية؛ ختام الفقرة ما زال يربط الصبر والذكر والصلاة بخاتمة سورة الطور، ويخبر ببدء النجم في الصفحة التالية دون نقل آياتها.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -36129,7 +36201,7 @@
       "pages": [
         527
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A21/mushaf-style-audit-A21-report.md",
       "details": {
         "report_lines": [
@@ -36213,7 +36285,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0527-style-revised-candidate-v1.md",
@@ -36221,6 +36293,14 @@
           "sha256": "6089bfabbe7d49327d284b42f3268c0df73a1efd24f851d613738ffe5c5aa25c",
           "bytes": 27771,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "حذف التنبيه الإداري بشأن انتهاء الصفحة عند النجم 53:44 أبقى الربط بين إنكار الظن ومشاهد الحياة والموت وأشار إلى دلائل الخلق الآتية دون صياغة عقيدة جديدة.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -36951,7 +37031,7 @@
       "pages": [
         528
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -37100,7 +37180,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0528-style-revised-candidate-v1.md",
@@ -37108,6 +37188,14 @@
           "sha256": "3a43fed9e1f9811edcecceee3f5cb357d22b073c9c86a64165f9af5e7bfd469d",
           "bytes": 26461,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "الإحلالان الأولان في س94 يشرحان موضع علامة السجدة بلغة أسهل ولا ينقلانها من داخل الآية 53:62 أو يغيّران ماهيتها؛ الثالث يحذف إشارة تشغيلية إلى الحد ويترك التمهيد لمشهد البعث في القمر 54:7.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -37118,7 +37206,7 @@
       "pages": [
         529
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/A22/mushaf-style-audit-A22-report.md",
       "details": {
         "report_lines": [
@@ -37300,7 +37388,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0529-style-revised-candidate-v1.md",
@@ -37308,6 +37396,14 @@
           "sha256": "41fc959e7a0a5ccce0c9cb28059b0e1db06d79a15fbc97525917c3876e4ccfdc",
           "bytes": 21322,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "تزيل الإحلالات الأول والثالث عبارتي تشغيل عن موضع علامة الربع وعدم استيراد آيات الصفحة اللاحقة، مع إبقاء الإشارتين في موضعهما. والإحلال الثاني يُبقي قصة ناقة صالح مفتوحة في سياقها ويمنع القصص غير المسندة.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -42737,7 +42833,7 @@
       "pages": [
         521
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json",
       "details": {
         "id": "B27-N521-01",
@@ -42799,7 +42895,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0521-style-revised-candidate-v1.md",
@@ -42807,6 +42903,14 @@
           "sha256": "21af029b342b01843703261aa7fb0bd2c15ae0dd71e2cffd35d1508d6ccbf586",
           "bytes": 21409,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08B",
+          "decision": "Pass",
+          "reason": "تصحيح التعثر «وما جاء هنا خبرًا» إلى «والكلام هنا خبر تاريخي»؛ أزال احتمال النفي غير المراد مع بقاء التحذير من إنزال وصف المكذبين على أفراد اليوم.",
+          "report": "style-audit/revisions/R08/R08B-final-check/mushaf-style-revision-R08B-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -42969,7 +43073,7 @@
       "pages": [
         523
       ],
-      "status": "تحكيم: نسخة مرشحة منفذة — التحقق المستقل قائم",
+      "status": "تحكيم: اجتاز الفحص الأسلوبي المستقل — لا اعتماد شرعي أو نشر",
       "source": "style-audit/B27/mushaf-style-audit-B27-coverage.json",
       "details": {
         "id": "B27-N523-01",
@@ -43033,7 +43137,7 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "candidate_written_pending_independent_final_check",
+        "execution_status": "independent_style_check_pass",
         "verified_witnesses": true,
         "candidate": {
           "path": "style-audit/revisions/R08/p0523-style-revised-candidate-v1.md",
@@ -43041,6 +43145,14 @@
           "sha256": "d404bf24a6c33a6a7ae6c6faa1cc7762e838c9b7434873182573cd4a5dc4363c",
           "bytes": 24702,
           "verification": "style-audit/revisions/R08/PATCH-PROOF.json"
+        },
+        "final_review": {
+          "batch": "R08C",
+          "decision": "Pass",
+          "reason": "إصلاح «من يعمله له» إلى «من يعمل له» يحسن تركيب الجملة في نفي حاجة الله لرزق أو عمل المخلوق، مع بقاء غناه سبحانه ومعنى العبادة. الإحلال الثاني يحذف تعليلًا تشغيليًا زائدًا لحد الصفحة، ويترك الربط بأسئلة الطور التالية.",
+          "report": "style-audit/revisions/R08/R08C-final-check/mushaf-style-revision-R08C-final-check.md",
+          "candidate_commit": "ca4d5f0a69a418d36cedadc2eab29397c06945c5",
+          "admin_verified": true
         }
       }
     },
@@ -62473,7 +62585,7 @@
       "J19"
     ],
     "revision_candidates": 234,
-    "verified_revision_pages": 125,
+    "verified_revision_pages": 138,
     "revision_candidates_written": 166,
     "held_patch_count": 1,
     "pending_revision_pages": 0,
@@ -62620,6 +62732,20 @@
         "batch": "R08A",
         "pages": 7,
         "Pass": 7,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R08B",
+        "pages": 7,
+        "Pass": 7,
+        "Revise": 0,
+        "Keep_original": 0
+      },
+      {
+        "batch": "R08C",
+        "pages": 6,
+        "Pass": 6,
         "Revise": 0,
         "Keep_original": 0
       }
