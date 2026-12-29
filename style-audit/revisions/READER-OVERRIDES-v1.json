@@ -1227,7 +1227,255 @@
         "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
         "admin_verified": true
       }
+    },
+    "295": {
+      "page": 295,
+      "baseline_path": "pages/p0295/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0295-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "170b161e2fd9c77aefe6c690fa9d158881647818",
+      "sha256": "30af29ab76bd11ccf3ae4e096b6a431f11bff2794acebfe96ec0eb16a62ec465",
+      "bytes": 12571,
+      "library_file_id": "libfile_704b8d392b14819185d53a468155a667",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Pass",
+        "reason": "Pass: تبديل تعليق «نقف عند الآية العشرين» إلى بيان مفهوم أن تفاصيل شراء الطعام ووصول المرسل لم ترد بعد، من دون اختلاق حركة أو نتيجة. بقي في س44 قيد الإكراه: خطر الرضا بالكفر اختيارًا لا ينطبق على المكره على إظهاره وقلبه مطمئن بالإيمان (النحل 16:106). لا تطبيق على أفراد معاصرين.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "298": {
+      "page": 298,
+      "baseline_path": "pages/p0298/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0298-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "91ed0822836e1fb4746e1ca7f95a4440ed20a085",
+      "sha256": "56cdcde5a17fbca25f026bde0f93184a8ef5099ee2956ce3fcf37c1702ac95d8",
+      "bytes": 16215,
+      "library_file_id": "libfile_1e94ad7f14848191ba6e7c5df81a7667",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Pass",
+        "reason": "Pass: تحوّل كلام التقنيات «عرض حفص المتصل/طبقة الكلمات» إلى شرح واضح للفرق بين لفظ المصحف وأوجه القراءة؛ ﴿لَّـٰكِنَّا۠﴾ باقية دون تغيير. التعليق اللغوي عند البخاري ليس حديثًا مرفوعًا، وخلاف الطبري في الألف وصلًا ووقفًا محفوظ.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "299": {
+      "page": 299,
+      "baseline_path": "pages/p0299/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0299-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "a824485a56e47940dee2609a19912a7c322e7703",
+      "sha256": "8f7ebfe3eb3d83bf8f0b3202bdaa08f901d64a370ac763bbe4749714c97588ed",
+      "bytes": 16539,
+      "library_file_id": "libfile_fb1eacff0da081919a8ecd46673a4df6",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Pass",
+        "reason": "Pass: علامة الربع ۞ قبل الكهف 18:51 باقية حرفيًا وغير محسوبة سجدة أو كلمة؛ العبارة البديلة تعرّفها للقارئ. الانتقال إلى تصريف الأمثال لا يستورد آية 18:54، ولا يُسقط قيد عدم الجزم بمصير شخص متوفى أو زيادة تفاصيل جهنم فوق الحديث الصحيح.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "302": {
+      "page": 302,
+      "baseline_path": "pages/p0302/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0302-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "df0027e60fa4ec45db1ee3360cd8cea3bf5e8707",
+      "sha256": "15b3a065947d23e6d96179fe176ac657ed2605245a5681a2466dc89fd8ae90a2",
+      "bytes": 14243,
+      "library_file_id": "libfile_c8044d390384819181460900312e010a",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Pass",
+        "reason": "Pass: حذف جدول الأرقام من السرد مع إبقاء حديث أُبيّ بن كعب في غلام الخضر حديثًا خاصًا ثابتًا في صحيح مسلم، منفصلًا عن حديث أطفال المشركين. أرقام «عبد الباقي 2661 / منصة 2662a» محفوظة في المصادر والتحقيق؛ لم يتحول خبر الغلام إلى حكم على طفل معاصر أو تعليل لفقد أحد.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "304": {
+      "page": 304,
+      "baseline_path": "pages/p0304/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0304-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "ec29dd4f54fb53265000f2192f045f4cee4345bb",
+      "sha256": "d8726c6c9a5c1181fffe36c4ef7800e98cf27b085a3831ecd7692a3741192ce7",
+      "bytes": 15482,
+      "library_file_id": "libfile_640a5dcdb19881919a5bfb73b5c960c9",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Pass",
+        "reason": "Pass: وصلة تفسيرية بين ثبات أصحاب الكهف وتواضع موسى ورد ذي القرنين الفضل لله تُعرض كاستنباط قارئ، لا حديث مرفوع أو نص مفسر بعينه. بقي التوحيد في 18:110 وشرطا الإخلاص وموافقة الشرع والحديث القدسي في مسلم 2985، دون حكم على نية شخص.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "305": {
+      "page": 305,
+      "baseline_path": "pages/p0305/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0305-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "3d33a3a6275780920b353029c9014afc9f41db47",
+      "sha256": "567c688b7e6a4a92342e04df9b633d482db28ff2799be4c8c5d1c61820bc8a83",
+      "bytes": 12920,
+      "library_file_id": "libfile_4a1b790df1308191b292cd0473be0690",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Pass",
+        "reason": "Pass: إحلالات س57 الأربعة تقصر شرح فرق نوع الوقف على موضعه دون مساس بعلامة المتصل ۚ في مريم 19:10 أو رمز الكلمات ۖ في العرض الآخر. خبر أم سلمة عن جعفر والنجاشي في س9 لم يتغير؛ هو خبر تاريخي مسند، لا حديث نبوي مرفوع ولا سبب نزول لسورة مريم. لا إحداث تفاصيل في بشارة زكريا وعلامة ثلاث ليال.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "308": {
+      "page": 308,
+      "baseline_path": "pages/p0308/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0308-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "87dda0a0610a1eaf6e532dbed6a2e20be60c45cd",
+      "sha256": "56dd85167537316285ed6303d1ad261ec7533113e800891bd5737e2d51e5d2d6",
+      "bytes": 16269,
+      "library_file_id": "libfile_519891333d688191b760d404cd77d13d",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05C",
+        "decision": "Pass",
+        "reason": "حُفظ وصف موسى في مريم 51 «مُخْلَصًا» بفتح اللام برواية حفص، وبقي التفريق عن «مُخلِصًا» بالكسر كما نقله السعدي والطبري؛ الإحلال يبين اختلاف الضبط دون إدخاله إلى نص الآية. ولم تتغير وقائع إبراهيم مع أبيه وحدود الاستغفار والأمانة في الروايات.",
+        "report": "style-audit/revisions/R05/R05C-final-check/mushaf-style-revision-R05C-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "309": {
+      "page": 309,
+      "baseline_path": "pages/p0309/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0309-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "9c6e7ec67595f6efcd4af4f8e72e3083f33db451",
+      "sha256": "5d5162e2645a25129b9b26e08e9bc508d8522942b4a81d8f196f473cb2f82d02",
+      "bytes": 18284,
+      "library_file_id": "libfile_315533a5ca9481919d967804c96cd85e",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05C",
+        "decision": "Pass",
+        "reason": "الإحلال الأول حذف وصفًا تشغيليًا «داخل قوسها» فقط؛ لا يزال الربع ۞ في أول مريم 59 داخل غلاف الآية الفعلي، والسجدة ۩ بعد مريم 58 في موضعها. والإحلال الثاني حذف تنبيه حدوديًّا زائدًا عن آية 65، مع حفظ حديث ابن عباس في البخاري 4731 وسياق جبريل وعدم نسيان الله للنبي ﷺ.",
+        "report": "style-audit/revisions/R05/R05C-final-check/mushaf-style-revision-R05C-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "312": {
+      "page": 312,
+      "baseline_path": "pages/p0312/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0312-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "c7a22b862ff623a5b9b80816dca3cadb3f116fb7",
+      "sha256": "71d32bf8baf7a871a573b9004ad4e3eb7f8b44652dd52feb583a3fe30c9d5f0d",
+      "bytes": 11838,
+      "library_file_id": "libfile_acbce89edeb48191a340f627e3364ae2",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05C",
+        "decision": "Pass",
+        "reason": "حذف تعليمات نهاية الصفحة فقط؛ بقي بيان افتتاح طه، والبسملة غير المرقمة، والكلام الإلهي لموسى والتوقف عند آية 12، مع بقاء التحفظ من القطع بأسباب خلع النعلين أو تعيين اسم طه حديثًا نبويًا.",
+        "report": "style-audit/revisions/R05/R05C-final-check/mushaf-style-revision-R05C-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "314": {
+      "page": 314,
+      "baseline_path": "pages/p0314/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0314-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "d315103ad1f644f5331b254df7cd792012092351",
+      "sha256": "e0d85a4cc827f92ae60dc3fd8d4f19bbc2076bcb09d56ee7d9267603166d398c",
+      "bytes": 13858,
+      "library_file_id": "libfile_234b33225e3c819182d9592e05d5ed6b",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05C",
+        "decision": "Pass",
+        "reason": "المحذوف فقط عبارة إدارية عن عدم استيراد آية 52؛ بقي نص 20:39 «وَلِتُصْنَعَ عَلَىٰ عَيْنِىٓ» وتفسير الرعاية مع إثبات صفة العين لله على الوجه اللائق بجلاله بلا تشبيه ولا تكييف ولا تعطيل، وكذلك «إِنَّنِى مَعَكُمَآ أَسْمَعُ وَأَرَىٰ» في طه 46 ومعية التأييد. ولم يُخترع قول لأم موسى أو حوار في مدين.",
+        "report": "style-audit/revisions/R05/R05C-final-check/mushaf-style-revision-R05C-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "315": {
+      "page": 315,
+      "baseline_path": "pages/p0315/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0315-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "cf40ae90056d530451ac85ba3af23100eb44499e",
+      "sha256": "d0dbc699736ddedb3093f9a57c45638f811609b817215e374a0bf61ea09fdcd6",
+      "bytes": 11368,
+      "library_file_id": "libfile_e3f5b73ec97081918f180a59e831cec0",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05C",
+        "decision": "Pass",
+        "reason": "صيغة «في قراءة حفص» كافية لتمييز المتن المحفوظ «إِنْ هَـٰذَٰنِ لَسَـٰحِرَٰنِ» من القراءات الأخرى، دون تغيير النص أو نقاشه العقدي. وحذف عبارة منع استيراد الصفحة التالية أزال تنبيهًا تقنيًا فقط؛ لا شيء من طه 65 دخل الآيات. يوم الزينة لم يُجزم بأنه عاشوراء، وبقي اتهام السحرة حكاية قولهم لا حقيقة عن موسى وهارون.",
+        "report": "style-audit/revisions/R05/R05C-final-check/mushaf-style-revision-R05C-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
+    },
+    "319": {
+      "page": 319,
+      "baseline_path": "pages/p0319/reviewed-v2.md",
+      "candidate_path": "style-audit/revisions/R05/p0319-style-revised-candidate-v1.md",
+      "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+      "git_blob": "1c67d75249685b85cf520a40114e0415d3201ffd",
+      "sha256": "5299904a700e36d07ad8693fd1e1e195823443c31c8c9c81eae330dd82b48208",
+      "bytes": 17356,
+      "library_file_id": "libfile_a932081b449c81918976c1c3fbab2974",
+      "library_copy_admin_verified": true,
+      "final_review": {
+        "batch": "R05C",
+        "decision": "Pass",
+        "reason": "الإحلال يزيل التنبيه الإجرائي عن ص320 ويضع نقطة؛ يبقى الربط بين قصة موسى والتحذير من الإعراض ومشاهد الحساب والشفاعة بإذن الله، ثم ختام طه 113. لم تدخل الآية 114. لم يُنقص حديث أو اقتباس قرآني أو احتراز من الحكم على بواطن الأشخاص.",
+        "report": "style-audit/revisions/R05/R05C-final-check/mushaf-style-revision-R05C-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      }
     }
   },
-  "pending_corrections": []
+  "pending_corrections": [
+    {
+      "page": 303,
+      "final_review": {
+        "batch": "R05B",
+        "decision": "Revise",
+        "reason": "Revise تحريرية محددة في J10-R0303-02: المرشح بعد إعادة صياغة فقرة 18:91 يقول أولًا إن الله أحاط بما لدى ذي القرنين، ثم إنه يعلم ما لديه، ثم يعيد «علم الله محيط بما لديه»؛ تكرار ثالث قريب لا يزيد توضيحًا. يُقبل الجانب الحسابي والحماية وقيد عدم استيراد وقف من طبقة الكلمات، ويقترح اختصار الشطر الأخير وإبقاء ربط «كَذَٰلِكَ» بالسياق، دون تنفيذ.",
+        "report": "style-audit/revisions/R05/R05B-final-check/mushaf-style-revision-R05B-final-check.md",
+        "candidate_commit": "6e671ed87bda2c9bbff4416bcd3db828bcbadc1a",
+        "admin_verified": true
+      },
+      "proposed": {
+        "patch_key": "J10-R0303-02-L037",
+        "old": " فيربط الكلام بما سبق من خبره، ثم تؤكد الآية أن علم الله محيط بما لديه.",
+        "new": " فيربط هذا المشهد بما قبله من خبر ذي القرنين.",
+        "reason": "يكفي شرح علم الله في صدر السطر 37؛ البديل يحتفظ بمرجع «كَذَٰلِكَ» دون تكرار الدعوى ثلاثًا.",
+        "not_applied": true
+      },
+      "candidate_path": "style-audit/revisions/R05/p0303-style-revised-candidate-v1.md"
+    }
+  ]
 }
