@@ -1,0 +1,934 @@
+{
+  "batch_id": "J04",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 152,
+      "reader_path": "pages/p0152/reviewed-v2.md",
+      "reader_git_blob": "bfa8aec1f946746d4d2cbe89d29c1e14a504196c",
+      "reader_bytes": 19563,
+      "final_report_path": "pages/p0152/final-check.md",
+      "verification_path": "pages/p0152/verification-v2.md"
+    },
+    {
+      "page": 156,
+      "reader_path": "pages/p0156/reviewed-v2.md",
+      "reader_git_blob": "9edb0ea6f3456b61989d137a7df133fd166c5388",
+      "reader_bytes": 16935,
+      "final_report_path": "pages/p0156/final-check.md",
+      "verification_path": "pages/p0156/verification-v2.md"
+    },
+    {
+      "page": 158,
+      "reader_path": "pages/p0158/reviewed-v2.md",
+      "reader_git_blob": "913fbdbb528a765e16029394ea8cd5d0bf5847db",
+      "reader_bytes": 18902,
+      "final_report_path": "pages/p0158/final-check.md",
+      "verification_path": "pages/p0158/verification-v2.md"
+    },
+    {
+      "page": 159,
+      "reader_path": "pages/p0159/reviewed-v2.md",
+      "reader_git_blob": "f18f678329874f74af512cd27c457223197238eb",
+      "reader_bytes": 13996,
+      "final_report_path": "pages/p0159/final-check.md",
+      "verification_path": "pages/p0159/verification-v2.md"
+    },
+    {
+      "page": 162,
+      "reader_path": "pages/p0162/reviewed-v2.md",
+      "reader_git_blob": "74a3f601e1e1f284b02ec54c06f0dae0963dacaa",
+      "reader_bytes": 17712,
+      "final_report_path": "pages/p0162/final-check.md",
+      "verification_path": "pages/p0162/verification-v2.md"
+    },
+    {
+      "page": 164,
+      "reader_path": "pages/p0164/reviewed-v2.md",
+      "reader_git_blob": "c8ed957ae5d1fde92cb2dc6199e8a606fdb9eb7b",
+      "reader_bytes": 14891,
+      "final_report_path": "pages/p0164/final-check.md",
+      "verification_path": "pages/p0164/verification-v2.md"
+    },
+    {
+      "page": 167,
+      "reader_path": "pages/p0167/reviewed-v2.md",
+      "reader_git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
+      "reader_bytes": 17241,
+      "final_report_path": "pages/p0167/final-check.md",
+      "verification_path": "pages/p0167/verification-v2.md"
+    },
+    {
+      "page": 173,
+      "reader_path": "pages/p0173/reviewed-v2.md",
+      "reader_git_blob": "c1dbe905cf5239bf4e224f2e3190c60ea2cb5563",
+      "reader_bytes": 14460,
+      "final_report_path": "pages/p0173/final-check.md",
+      "verification_path": "pages/p0173/verification-v2.md"
+    },
+    {
+      "page": 176,
+      "reader_path": "pages/p0176/reviewed-v2.md",
+      "reader_git_blob": "ea1509762f45f0742320d6b8888992e880967453",
+      "reader_bytes": 17041,
+      "final_report_path": "pages/p0176/final-check.md",
+      "verification_path": "pages/p0176/verification-v2.md"
+    },
+    {
+      "page": 180,
+      "reader_path": "pages/p0180/reviewed-v2.md",
+      "reader_git_blob": "9a4f2fd96bb9a4aecbc5399466be9d22b0b69122",
+      "reader_bytes": 17776,
+      "final_report_path": "pages/p0180/final-check.md",
+      "verification_path": "pages/p0180/verification-v2.md"
+    },
+    {
+      "page": 182,
+      "reader_path": "pages/p0182/reviewed-v2.md",
+      "reader_git_blob": "3ccc77525ef47b62fea7cd995db1cd46e366b0cb",
+      "reader_bytes": 18671,
+      "final_report_path": "pages/p0182/final-check.md",
+      "verification_path": "pages/p0182/verification-v2.md"
+    },
+    {
+      "page": 187,
+      "reader_path": "pages/p0187/reviewed-v2.md",
+      "reader_git_blob": "27d5823be2f7bb2d87c24c937f1b651021080872",
+      "reader_bytes": 17157,
+      "final_report_path": "pages/p0187/final-check.md",
+      "verification_path": "pages/p0187/verification-v2.md"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "AM-P0152-L100-B19003",
+      "page": 152,
+      "linked_pages": [
+        152
+      ],
+      "decision": "Revise",
+      "reason": "العبارة لا تكتفي بوصل قصة آدم وزوجه بالتوبة؛ بل تتحدث عن انتهاء الصفحة وحجز النص للمسودة المقبلة، وهذا خطاب إدارة تحرير. الأهم هو وصل العتاب بدعائهما دون بتر الفكرة. الشاهد الأساسي 7:22، والآية التالية 7:23 في قارئ ص153 تبدأ بدعائهما.",
+      "witnesses": [
+        {
+          "page": 152,
+          "line": 100,
+          "surah_number": 7,
+          "verse": "7:22 / 7:23",
+          "old_exact": "وهنا تنتهي الصفحة عند الآية 22، قبل جواب آدم وزوجه. جوابُهما وباب التوبة يأتيان مع أول آية من ص153؛ نخلي النص للصفحة القادمة، وما نستبقها في هذا المتن."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0152-01",
+          "page": 152,
+          "line": 100,
+          "old_exact": "وهنا تنتهي الصفحة عند الآية 22، قبل جواب آدم وزوجه. جوابُهما وباب التوبة يأتيان مع أول آية من ص153؛ نخلي النص للصفحة القادمة، وما نستبقها في هذا المتن.",
+          "new_exact": "وبعد عتاب الله لآدم وزوجه يأتي في الآية التالية دعاؤهما بالمغفرة والرحمة. فالقصة ما تقف عند لحظة الخطأ؛ فيها أيضًا باب التوبة والرجوع إلى الله.",
+          "old_byte_start": 18994,
+          "old_byte_end": 19262,
+          "old_utf8_bytes": 268,
+          "new_utf8_bytes": 260,
+          "intended_occurrences": 1,
+          "reason": "العبارة لا تكتفي بوصل قصة آدم وزوجه بالتوبة؛ بل تتحدث عن انتهاء الصفحة وحجز النص للمسودة المقبلة، وهذا خطاب إدارة تحرير. الأهم هو وصل العتاب بدعائهما دون بتر الفكرة. الشاهد الأساسي 7:22، والآية التالية 7:23 في قارئ ص153 تبدأ بدعائهما.",
+          "preserved_meaning_and_evidence": "بقاء العتاب والنهي وعداوة الشيطان في الشرح السابق، والاعتراف بالخطأ والدعاء بالمغفرة في الآية التالية بوصفهما معنىً لا نقلًا حرفيًا من صفحة أخرى؛ لا تغيير لأي V أو Q."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0156-L068-B16596",
+      "page": 156,
+      "linked_pages": [
+        156
+      ],
+      "decision": "Revise",
+      "reason": "«ما نستورد آيتها إلى هذه الصفحة» من عمل حفظ حدود الملفات وليس من تفسير جحود 7:51. يمكن ذكر أن القرآن يتلوه بيان الكتاب المفصل في 7:52 دون الحديث عن استيراد نصٍّ أو ضبط نطاق إنتاج.",
+      "witnesses": [
+        {
+          "page": 156,
+          "line": 68,
+          "surah_number": 7,
+          "verse": "7:51 / 7:52",
+          "old_exact": "تنتهي هنا ص١٥٦ عند الآية ٥١، وتبدأ الصفحة التالية ببيان أن الله جاءهم بكتاب مفصل على علم. ما نستورد آيتها إلى هذه الصفحة،"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0156-01",
+          "page": 156,
+          "line": 68,
+          "old_exact": "تنتهي هنا ص١٥٦ عند الآية ٥١، وتبدأ الصفحة التالية ببيان أن الله جاءهم بكتاب مفصل على علم. ما نستورد آيتها إلى هذه الصفحة،",
+          "new_exact": "وتأتي الآية التالية ببيان أن الله جاءهم بكتاب مفصّل على علم،",
+          "old_byte_start": 16429,
+          "old_byte_end": 16648,
+          "old_utf8_bytes": 219,
+          "new_utf8_bytes": 110,
+          "intended_occurrences": 1,
+          "reason": "«ما نستورد آيتها إلى هذه الصفحة» من عمل حفظ حدود الملفات وليس من تفسير جحود 7:51. يمكن ذكر أن القرآن يتلوه بيان الكتاب المفصل في 7:52 دون الحديث عن استيراد نصٍّ أو ضبط نطاق إنتاج.",
+          "preserved_meaning_and_evidence": "تفسير الجحود وعدم مساواته بسؤال صادق، والانتقال إلى 7:52، والاحتراز من الجزم بمصائر أفراد، والتمييز بين وقت العمل ومشاهد الحساب؛ الآية التالية إحالة معنوية فقط."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A07-P0158",
+      "page": 158,
+      "linked_pages": [
+        158
+      ],
+      "decision": "Revise",
+      "reason": "س70 يجعل ربع الحزب «من طبقة المصحف» ثم يتحدث عن علامة وقف تضاف في الشرح؛ معنى الربع مفيد لكن صيغة معالجة البيانات ليست لغة شرح. س88 يقول «هذه المسودة» و«لا ننقلها» بدل وصلة هود إلى رسالاته ونصحه في 7:68. كلا الموضعين إخلال محدد، لا مجرد تكرار لفظ.",
+      "witnesses": [
+        {
+          "page": 158,
+          "line": 70,
+          "surah_number": 7,
+          "verse": "7:65",
+          "old_exact": "هي من طبقة المصحف وليست علامة وقف تُزاد في وسط الشرح."
+        },
+        {
+          "page": 158,
+          "line": 88,
+          "surah_number": 7,
+          "verse": "7:67 / 7:68",
+          "old_exact": "وهنا تقف الصفحة عند الآية ٦٧، وهود عليه السلام لم يكمل كلامه بعد. في الآية التالية يبدأ قوله عن تبليغ رسالات الله والنصح والأمانة؛ نتركها للصفحة ١٥٩، ولا ننقلها إلى هذه المسودة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0158-01",
+          "page": 158,
+          "line": 70,
+          "old_exact": "هي من طبقة المصحف وليست علامة وقف تُزاد في وسط الشرح.",
+          "new_exact": "هي علامة لتقسيم المصحف، وليست علامة وقف.",
+          "old_byte_start": 14977,
+          "old_byte_end": 15072,
+          "old_utf8_bytes": 95,
+          "new_utf8_bytes": 73,
+          "intended_occurrences": 1,
+          "reason": "س70 يجعل ربع الحزب «من طبقة المصحف» ثم يتحدث عن علامة وقف تضاف في الشرح؛ معنى الربع مفيد لكن صيغة معالجة البيانات ليست لغة شرح. س88 يقول «هذه المسودة» و«لا ننقلها» بدل وصلة هود إلى رسالاته ونصحه في 7:68. كلا الموضعين إخلال محدد، لا مجرد تكرار لفظ.",
+          "preserved_meaning_and_evidence": "يبقى ذكر الربع ۞ في 7:65 وأنه ليس وقفًا، وبقاء نسب هود إلى عاد ودعوته وأدبه والاحتراز من إسقاط القصة على معاصرين؛ كما يبقى أن كلام هود يستمر في 7:68 وص159 بلا إدخال آية أو نص من خارج الصفحة."
+        },
+        {
+          "patch_id": "J04-R0158-02",
+          "page": 158,
+          "line": 88,
+          "old_exact": "وهنا تقف الصفحة عند الآية ٦٧، وهود عليه السلام لم يكمل كلامه بعد. في الآية التالية يبدأ قوله عن تبليغ رسالات الله والنصح والأمانة؛ نتركها للصفحة ١٥٩، ولا ننقلها إلى هذه المسودة.",
+          "new_exact": "وما انتهى كلام هود عليه السلام مع قومه؛ ففي الآية التالية يواصل بيان أنه يبلّغ رسالات ربه، وأنه لهم ناصح أمين.",
+          "old_byte_start": 18579,
+          "old_byte_end": 18900,
+          "old_utf8_bytes": 321,
+          "new_utf8_bytes": 199,
+          "intended_occurrences": 1,
+          "reason": "س70 يجعل ربع الحزب «من طبقة المصحف» ثم يتحدث عن علامة وقف تضاف في الشرح؛ معنى الربع مفيد لكن صيغة معالجة البيانات ليست لغة شرح. س88 يقول «هذه المسودة» و«لا ننقلها» بدل وصلة هود إلى رسالاته ونصحه في 7:68. كلا الموضعين إخلال محدد، لا مجرد تكرار لفظ.",
+          "preserved_meaning_and_evidence": "يبقى ذكر الربع ۞ في 7:65 وأنه ليس وقفًا، وبقاء نسب هود إلى عاد ودعوته وأدبه والاحتراز من إسقاط القصة على معاصرين؛ كما يبقى أن كلام هود يستمر في 7:68 وص159 بلا إدخال آية أو نص من خارج الصفحة."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B09-N159-022-01",
+      "page": 159,
+      "linked_pages": [
+        159
+      ],
+      "decision": "Revise",
+      "reason": "«أبقينا الرسم والضبط ولا نعيد كتابة...» قرار نسخ وحماية موجَّه لفريق المحتوى. المعلومة التفسيرية المهمة هي معنى البسطة وقوة عاد مع ظهور الصاد والسين الصغيرة، لا تاريخ قرار المحرر.",
+      "witnesses": [
+        {
+          "page": 159,
+          "line": 22,
+          "surah_number": 7,
+          "verse": "7:69",
+          "old_exact": "أبقينا الرسم والضبط كما جاءا، ولا نعيد كتابة الكلمة بتهجئة عادية بدل نص المصحف."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0159-01",
+          "page": 159,
+          "line": 22,
+          "old_exact": "أبقينا الرسم والضبط كما جاءا، ولا نعيد كتابة الكلمة بتهجئة عادية بدل نص المصحف.",
+          "new_exact": "وهذي علامة من ضبط المصحف، ما تغيّر المعنى اللي شرحناه عن البسطة.",
+          "old_byte_start": 4026,
+          "old_byte_end": 4170,
+          "old_utf8_bytes": 144,
+          "new_utf8_bytes": 116,
+          "intended_occurrences": 1,
+          "reason": "«أبقينا الرسم والضبط ولا نعيد كتابة...» قرار نسخ وحماية موجَّه لفريق المحتوى. المعلومة التفسيرية المهمة هي معنى البسطة وقوة عاد مع ظهور الصاد والسين الصغيرة، لا تاريخ قرار المحرر.",
+          "preserved_meaning_and_evidence": "قول السعدي في السعة والقوة، ونقل ابن كثير في الطول والقوة، وامتناع تحديد مقاسات غير ثابتة، وملاحظة السين الصغيرة والصاد في النص المصحفي؛ لا تعديل لكلمة قرآنية أو رسم أو مقتطف."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A07-P0162",
+      "page": 162,
+      "linked_pages": [
+        162
+      ],
+      "decision": "Revise",
+      "reason": "عبارات «هنا ينتهي نطاق ص162» و«ما نأخذ نصها ولا نستبق شرحها» معرّفات إنتاج، وهي ليست شرحًا لابتلاء الأمم بالشدة والرخاء. الإحالة إلى بركات 7:96 مجاورة طبيعية تُبقى بمعناها.",
+      "witnesses": [
+        {
+          "page": 162,
+          "line": 88,
+          "surah_number": 7,
+          "verse": "7:95 / 7:96",
+          "old_exact": "هنا ينتهي نطاق ص162 عند الآية 95. الصفحة اللي بعدها تبدأ بالآية 96 وتتحدث عن البركات عند الإيمان والتقوى، لكننا ما نأخذ نصها ولا نستبق شرحها. يكفينا هنا فهم أن الشدة والرخاء كلاهما قد يكون موضع ابتلاء، وأن معرفة حكمة مصيبة شخص بعينه ليست مما أُعطينا علمه."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0162-01",
+          "page": 162,
+          "line": 88,
+          "old_exact": "هنا ينتهي نطاق ص162 عند الآية 95. الصفحة اللي بعدها تبدأ بالآية 96 وتتحدث عن البركات عند الإيمان والتقوى، لكننا ما نأخذ نصها ولا نستبق شرحها. يكفينا هنا فهم أن الشدة والرخاء كلاهما قد يكون موضع ابتلاء، وأن معرفة حكمة مصيبة شخص بعينه ليست مما أُعطينا علمه.",
+          "new_exact": "وبعد هذه المشاهد تأتي الآية التالية لتذكر أن أهل القرى لو آمنوا واتقوا لفتح الله عليهم بركات من السماء والأرض. ويبقى هنا معنى مهم: الشدة والرخاء كلاهما قد يكون موضع ابتلاء، وما نعرف حكمة مصيبة شخص بعينه.",
+          "old_byte_start": 16957,
+          "old_byte_end": 17411,
+          "old_utf8_bytes": 454,
+          "new_utf8_bytes": 367,
+          "intended_occurrences": 1,
+          "reason": "عبارات «هنا ينتهي نطاق ص162» و«ما نأخذ نصها ولا نستبق شرحها» معرّفات إنتاج، وهي ليست شرحًا لابتلاء الأمم بالشدة والرخاء. الإحالة إلى بركات 7:96 مجاورة طبيعية تُبقى بمعناها.",
+          "preserved_meaning_and_evidence": "معنى ابتلاء الأمم بالضراء والسراء، وأننا لا نعلم الحكمة الخاصة في مصيبة شخص، مع ذكر الشرط الوارد في 7:96 من غير ضمان شخصي ببركة دنيوية؛ لا ذكر لآية منقولة حرفيًا ولا تغيير لتفسير الرجفة أو البأساء."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B09-N164-075-01",
+      "page": 164,
+      "linked_pages": [
+        164
+      ],
+      "decision": "Revise",
+      "reason": "عبارة «بقيت في نص الآية كما ظهرت في العرض المتصل، ومعها المسافة» فحص نسخه وUnicode، وليست بيانًا من قصة موسى. يمكن حذفها مع إبقاء علامة الربع نفسها وتعريفها ومتابعة القصة.",
+      "witnesses": [
+        {
+          "page": 164,
+          "line": 75,
+          "surah_number": 7,
+          "verse": "7:117",
+          "old_exact": "وقد بقيت في نص الآية كما ظهرت في العرض المتصل، ومعها المسافة التي بعدها. هي علامة تقسيم للمصحف"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0164-01",
+          "page": 164,
+          "line": 75,
+          "old_exact": "وقد بقيت في نص الآية كما ظهرت في العرض المتصل، ومعها المسافة التي بعدها. هي علامة تقسيم للمصحف",
+          "new_exact": "وهي من علامات تقسيم المصحف",
+          "old_byte_start": 12009,
+          "old_byte_end": 12179,
+          "old_utf8_bytes": 170,
+          "new_utf8_bytes": 48,
+          "intended_occurrences": 1,
+          "reason": "عبارة «بقيت في نص الآية كما ظهرت في العرض المتصل، ومعها المسافة» فحص نسخه وUnicode، وليست بيانًا من قصة موسى. يمكن حذفها مع إبقاء علامة الربع نفسها وتعريفها ومتابعة القصة.",
+          "preserved_meaning_and_evidence": "جسم 7:117 بما فيه ۞ ومسافته غير متغير، والفرق بين علامة الربع وكلام موسى محفوظ؛ معنى إلقاء العصا بعد سحر السحرة باقٍ، ومصادر ابن كثير والسعدي لا تمس."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A07-P0167",
+      "page": 167,
+      "linked_pages": [
+        167
+      ],
+      "decision": "Revise",
+      "reason": "بعد وصلة مفهومة إلى جواب الله لموسى في الآية التالية، جملة «لا نستبق ... في متن هذه الصفحة» لا تزيد معنى؛ هي إجراء إنتاج. حذفها وحدها يحفظ السياق العقدي الحساس لتكليم الله والرؤية.",
+      "witnesses": [
+        {
+          "page": 167,
+          "line": 77,
+          "surah_number": 7,
+          "verse": "7:143 / 7:144",
+          "old_exact": " لا نستبق تفاصيل تلك الأحداث في متن هذه الصفحة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0167-01",
+          "page": 167,
+          "line": 77,
+          "old_exact": " لا نستبق تفاصيل تلك الأحداث في متن هذه الصفحة.",
+          "new_exact": "",
+          "old_byte_start": 17155,
+          "old_byte_end": 17239,
+          "old_utf8_bytes": 84,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "بعد وصلة مفهومة إلى جواب الله لموسى في الآية التالية، جملة «لا نستبق ... في متن هذه الصفحة» لا تزيد معنى؛ هي إجراء إنتاج. حذفها وحدها يحفظ السياق العقدي الحساس لتكليم الله والرؤية.",
+          "preserved_meaning_and_evidence": "حقيقة تكليم الله لموسى على وجه يليق به، رؤية المؤمنين لله في الآخرة، منع الجزم بتفاصيل التجلي أو متعلق التوبة، وخبر الاصطفاء والألواح في 7:144، جميعها باقية كما كانت."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B09-N167-017-01",
+      "page": 167,
+      "linked_pages": [
+        167
+      ],
+      "decision": "Revise",
+      "reason": "مقارنة نص واجهة الترمذي العربي وترجمتها الإنجليزية مسألة توثيق شبكة ينبغي تفصيلها في سجل المصادر، لا داخل الشرح للقارئ. الاحتراز من الجزم باسم غزوة يبقى مكتوبًا، مع الإبقاء على الحديث الصحيح وحكم الترمذي ونسبته.",
+      "witnesses": [
+        {
+          "page": 167,
+          "line": 17,
+          "surah_number": 7,
+          "verse": "7:138",
+          "old_exact": "**وللأمانة:** نص الترمذي العربي المفتوح يذكر الخروج إلى خيبر، وتظهر في ترجمته الإنجليزية كلمة حنين؛ لذا لا نحدّد هنا اسم الغزوة ولا نخلط لفظ الرواية بغيرها."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0167-01",
+          "page": 167,
+          "line": 17,
+          "old_exact": "**وللأمانة:** نص الترمذي العربي المفتوح يذكر الخروج إلى خيبر، وتظهر في ترجمته الإنجليزية كلمة حنين؛ لذا لا نحدّد هنا اسم الغزوة ولا نخلط لفظ الرواية بغيرها.",
+          "new_exact": "والمهم في هالخبر أن النبي ﷺ أنكر هذا الطلب؛ أما اسم الغزوة فلا نجزم به هنا.",
+          "old_byte_start": 3613,
+          "old_byte_end": 3894,
+          "old_utf8_bytes": 281,
+          "new_utf8_bytes": 135,
+          "intended_occurrences": 1,
+          "reason": "مقارنة نص واجهة الترمذي العربي وترجمتها الإنجليزية مسألة توثيق شبكة ينبغي تفصيلها في سجل المصادر، لا داخل الشرح للقارئ. الاحتراز من الجزم باسم غزوة يبقى مكتوبًا، مع الإبقاء على الحديث الصحيح وحكم الترمذي ونسبته.",
+          "preserved_meaning_and_evidence": "اسم أبي واقد، وخبر ذات أنواط، ورفض النبي ﷺ الطلب ومقارنته بقول بني إسرائيل، وعزو الترمذي 2180 و«حسن صحيح»؛ عدم تعيين الغزوة مستمر. اختلاف «خيبر» في العربية و«حنين» في واجهة الإنجليزية محفوظ في تقرير التحكيم وتاريخ المصدر، لا في النثر."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A07-P0173",
+      "page": 173,
+      "linked_pages": [
+        173
+      ],
+      "decision": "Revise",
+      "reason": "صيغة «هنا ينتهي نطاق ص173» و«هذا وصل من ترتيب الآيات، لا إضافة لخبر» لغة إدارة وتوثيق، مع أن الصلة إلى 7:179 مهمة. يعاد البناء كجملة تفسيرية لا كتعليق على تنظيم الملفات.",
+      "witnesses": [
+        {
+          "page": 173,
+          "line": 64,
+          "surah_number": 7,
+          "verse": "7:178 / 7:179",
+          "old_exact": "هنا ينتهي نطاق ص١٧٣ عند الآية ١٧٨. الصفحة التالية تشرح كيف قد يملك الإنسان قلبًا وسمعًا وبصرًا، لكنه لا ينتفع بها في معرفة الحق. وهذا وصل من ترتيب الآيات، لا إضافة لخبر جديد خارج الصفحة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0173-01",
+          "page": 173,
+          "line": 64,
+          "old_exact": "هنا ينتهي نطاق ص١٧٣ عند الآية ١٧٨. الصفحة التالية تشرح كيف قد يملك الإنسان قلبًا وسمعًا وبصرًا، لكنه لا ينتفع بها في معرفة الحق. وهذا وصل من ترتيب الآيات، لا إضافة لخبر جديد خارج الصفحة.",
+          "new_exact": "وبعد بيان أن الهداية من الله، تأتي الآية التالية لتريك حال مَن له قلب وسمع وبصر، لكنه ما ينتفع بها في معرفة الحق. فوجود وسائل الفهم وحده ما يكفي من غير انتفاع بالهدى.",
+          "old_byte_start": 13803,
+          "old_byte_end": 14138,
+          "old_utf8_bytes": 335,
+          "new_utf8_bytes": 298,
+          "intended_occurrences": 1,
+          "reason": "صيغة «هنا ينتهي نطاق ص173» و«هذا وصل من ترتيب الآيات، لا إضافة لخبر» لغة إدارة وتوثيق، مع أن الصلة إلى 7:179 مهمة. يعاد البناء كجملة تفسيرية لا كتعليق على تنظيم الملفات.",
+          "preserved_meaning_and_evidence": "الاعتقاد أن الهداية توفيق من الله، وأن القلب والسمع والبصر قد لا ينتفع بها المرء في معرفة الحق، والانتقال إلى 7:179 في ص174، بلا اقتباس حرفي خارج المدى ولا تشخيص إنسان معاصر."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A07-P0176",
+      "page": 176,
+      "linked_pages": [
+        176
+      ],
+      "decision": "Revise",
+      "reason": "قيد «ولا تدخل في هذه الصفحة» داخل وصف افتتاح الأنفال لا يشرح سجدة الأعراف؛ بل يحكي حدود استيراد البسملة. حذف القيد فقط يترك الإحالة الطبيعية إلى السورة التالية كاملة.",
+      "witnesses": [
+        {
+          "page": 176,
+          "line": 80,
+          "surah_number": 7,
+          "verse": "7:206 / 8:1",
+          "old_exact": "، **ولا تدخل في هذه الصفحة**"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0176-01",
+          "page": 176,
+          "line": 80,
+          "old_exact": "، **ولا تدخل في هذه الصفحة**",
+          "new_exact": "",
+          "old_byte_start": 16740,
+          "old_byte_end": 16787,
+          "old_utf8_bytes": 47,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "قيد «ولا تدخل في هذه الصفحة» داخل وصف افتتاح الأنفال لا يشرح سجدة الأعراف؛ بل يحكي حدود استيراد البسملة. حذف القيد فقط يترك الإحالة الطبيعية إلى السورة التالية كاملة.",
+          "preserved_meaning_and_evidence": "ختام الأعراف عند 7:206، علامة السجدة ۩ وخلاف الفقهاء في حكمها، حديث مسلم ووصلة إبليس والسجود، والإشارة إلى البسملة المستقلة غير المرقمة في مطلع الأنفال؛ لا أي تعديل للآية أو بسملة الصفحة التالية."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B09-N176-070-01",
+      "page": 176,
+      "linked_pages": [
+        176
+      ],
+      "decision": "Revise",
+      "reason": "«سجدة لا يُغيَّر رمزها» عنوان يوجه الناسخ لحماية الرمز بدل تعريف المعنى للقارئ. تغيير العنوان وحده لا يطال رمز ۩ ولا الحكم الفقهي.",
+      "witnesses": [
+        {
+          "page": 176,
+          "line": 70,
+          "surah_number": 7,
+          "verse": "7:206",
+          "old_exact": "## آخر آية في الأعراف: سجدة لا يُغيَّر رمزها"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0176-01",
+          "page": 176,
+          "line": 70,
+          "old_exact": "## آخر آية في الأعراف: سجدة لا يُغيَّر رمزها",
+          "new_exact": "## سجدة التلاوة في ختام سورة الأعراف",
+          "old_byte_start": 14105,
+          "old_byte_end": 14182,
+          "old_utf8_bytes": 77,
+          "new_utf8_bytes": 64,
+          "intended_occurrences": 1,
+          "reason": "«سجدة لا يُغيَّر رمزها» عنوان يوجه الناسخ لحماية الرمز بدل تعريف المعنى للقارئ. تغيير العنوان وحده لا يطال رمز ۩ ولا الحكم الفقهي.",
+          "preserved_meaning_and_evidence": "موضع سجدة الأعراف وتعريفها والتنبيه إلى اختلاف العلماء، وحديث أبي هريرة في مسلم والتقابل مع استكبار إبليس، والمقتطفات والأرقام محفوظة بحروفها."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0180-L071-B15358",
+      "page": 180,
+      "linked_pages": [
+        180
+      ],
+      "decision": "Revise",
+      "reason": "«لا نستورد التالية» لفظ إدارة إنتاج لا حاجة له بعد وجود وصل صحيح ومهم إلى 8:34. حذف الجملة الأخيرة فقط يزيل التسرب دون المساس بالاحتراز من تعميم العذاب.",
+      "witnesses": [
+        {
+          "page": 180,
+          "line": 71,
+          "surah_number": 8,
+          "verse": "8:33 / 8:34",
+          "old_exact": " نحن هنا نقف عند الآية ٣٣ ولا نستورد التالية."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0180-01",
+          "page": 180,
+          "line": 71,
+          "old_exact": " نحن هنا نقف عند الآية ٣٣ ولا نستورد التالية.",
+          "new_exact": "",
+          "old_byte_start": 15306,
+          "old_byte_end": 15386,
+          "old_utf8_bytes": 80,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "«لا نستورد التالية» لفظ إدارة إنتاج لا حاجة له بعد وجود وصل صحيح ومهم إلى 8:34. حذف الجملة الأخيرة فقط يزيل التسرب دون المساس بالاحتراز من تعميم العذاب.",
+          "preserved_meaning_and_evidence": "السعدي: وجود النبي ﷺ كان سببًا لدفع العذاب في ذلك المقام؛ عدم ادعاء امتناع كل أذى عن كل أحد؛ تنبيه القارئ إلى 8:34 وصدّهم عن المسجد الحرام؛ أقوال ابن عباس عن الاستغفار التالية باقية كاملة."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A08-P0182",
+      "page": 182,
+      "linked_pages": [
+        182
+      ],
+      "decision": "Revise",
+      "reason": "«نكمل ذلك هناك، ولا نستبق نصها أو ننقلها» تعليمات تقسيم وتنفيذ لا تضيف لما سبق من بيان ارتباط 8:45 بالتالي 8:46. حذفها يترك الموضع والمعنى متصلين دون إضعاف الاحتراز من الاستعمال القتالي المعاصر.",
+      "witnesses": [
+        {
+          "page": 182,
+          "line": 74,
+          "surah_number": 8,
+          "verse": "8:45 / 8:46",
+          "old_exact": " نكمل ذلك هناك، ولا نستبق نصها أو ننقلها إلى هذه الصفحة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0182-01",
+          "page": 182,
+          "line": 74,
+          "old_exact": " نكمل ذلك هناك، ولا نستبق نصها أو ننقلها إلى هذه الصفحة.",
+          "new_exact": "",
+          "old_byte_start": 18270,
+          "old_byte_end": 18370,
+          "old_utf8_bytes": 100,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "«نكمل ذلك هناك، ولا نستبق نصها أو ننقلها» تعليمات تقسيم وتنفيذ لا تضيف لما سبق من بيان ارتباط 8:45 بالتالي 8:46. حذفها يترك الموضع والمعنى متصلين دون إضعاف الاحتراز من الاستعمال القتالي المعاصر.",
+          "preserved_meaning_and_evidence": "معنى الثبات والذكر في 8:45، حديث البخاري 3024 في طلب العافية والنهي عن تمني لقاء العدو، منع التحويل إلى توجيه عملياتي، ووصلة الأمر بالطاعة وعدم التنازع في 8:46 كلها باقية."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B10-N187-006",
+      "page": 187,
+      "linked_pages": [
+        187
+      ],
+      "decision": "Revise",
+      "reason": "«ولا بسملة سقطت من نقلنا» يحدّث القارئ عن نقل الكاتب وملفّه، وليس عن غياب البسملة من أول سورة التوبة. بدلها يؤكد عدم نقص النص مع بقاء الحديث عن جمع المصحف واسم براءة.",
+      "witnesses": [
+        {
+          "page": 187,
+          "line": 6,
+          "surah_number": 9,
+          "verse": "9:1 افتتاح",
+          "old_exact": "ولا بسملة سقطت من نقلنا"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0187-01",
+          "page": 187,
+          "line": 6,
+          "old_exact": "ولا بسملة سقطت من نقلنا",
+          "new_exact": "ولا نقص في النص",
+          "old_byte_start": 440,
+          "old_byte_end": 482,
+          "old_utf8_bytes": 42,
+          "new_utf8_bytes": 27,
+          "intended_occurrences": 1,
+          "reason": "«ولا بسملة سقطت من نقلنا» يحدّث القارئ عن نقل الكاتب وملفّه، وليس عن غياب البسملة من أول سورة التوبة. بدلها يؤكد عدم نقص النص مع بقاء الحديث عن جمع المصحف واسم براءة.",
+          "preserved_meaning_and_evidence": "غياب البسملة بين الأنفال والتوبة، ذكر عثمان رضي الله عنه والمصحف، اسما «براءة» و«التوبة»، والاحتراز من القطع بتفاصيل رواية الترمذي، وكل آيات 9:1–6 وألفاظها وأرقامها باقية."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0187-L066-B16751",
+      "page": 187,
+      "linked_pages": [
+        187
+      ],
+      "decision": "Revise",
+      "reason": "افتتاح «تنتهي الصفحة» وختام «دون إدخال الآية السابعة في متن هذه الصفحة» تعليمات إنتاج، أما تقرير العهود المستمرة عند الوفاء فهو معنى مهم في 9:7. البديل يجعله رابطًا تفسيريا لا درسًا في تخزين النص.",
+      "witnesses": [
+        {
+          "page": 187,
+          "line": 66,
+          "surah_number": 9,
+          "verse": "9:6 / 9:7",
+          "old_exact": "عند هذه النقطة تنتهي الصفحة بالآية السادسة. وفي الصفحة التالية يُعاد السؤال عن العهود، ثم يُذكر الاستثناء مرة أخرى: ما دام الطرف الآخر مستقيمًا على عهده، فالوفاء له باقٍ. وهكذا تتضح صلة الصفحتين، دون إدخال الآية السابعة في متن هذه الصفحة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J04-R0187-01",
+          "page": 187,
+          "line": 66,
+          "old_exact": "عند هذه النقطة تنتهي الصفحة بالآية السادسة. وفي الصفحة التالية يُعاد السؤال عن العهود، ثم يُذكر الاستثناء مرة أخرى: ما دام الطرف الآخر مستقيمًا على عهده، فالوفاء له باقٍ. وهكذا تتضح صلة الصفحتين، دون إدخال الآية السابعة في متن هذه الصفحة.",
+          "new_exact": "وفي الآية التالية يُعاد السؤال عن العهود، ثم يُذكر الاستثناء: ما دام الطرف الآخر مستقيمًا على عهده، فالوفاء له باقٍ. وهكذا تتضح الصلة بين الحديث عن الأمان والوفاء بالعهد.",
+          "old_byte_start": 16724,
+          "old_byte_end": 17156,
+          "old_utf8_bytes": 432,
+          "new_utf8_bytes": 309,
+          "intended_occurrences": 1,
+          "reason": "افتتاح «تنتهي الصفحة» وختام «دون إدخال الآية السابعة في متن هذه الصفحة» تعليمات إنتاج، أما تقرير العهود المستمرة عند الوفاء فهو معنى مهم في 9:7. البديل يجعله رابطًا تفسيريا لا درسًا في تخزين النص.",
+          "preserved_meaning_and_evidence": "ذكر شرط استقامة طرف العهد ووجوب الوفاء له، وربط هذا بشرح الأمان في 9:6، واحترام جميع فروق العهود والمهلة والاستجارة والأمان؛ لا نقل حرفي من 9:7 ولا تعميم حكم حرب على المعاصرين."
+        }
+      ],
+      "linked_ids": []
+    }
+  ],
+  "counts": {
+    "queue_records": 15,
+    "decisions": 15,
+    "Keep": 0,
+    "Revise": 15,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0,
+    "proposed_patch_count": 16,
+    "distinct_patched_pages": 12,
+    "governing_reader_identities": 12,
+    "final_reports_verified": 12,
+    "verification_files_verified": 12,
+    "adjacent_reader_pages_inspected": 18,
+    "a_merge_anchors_verified": 4,
+    "intentional_old_appearances": 16,
+    "unmatched_witnesses": 0,
+    "overlapping_patches": 0,
+    "non_display_items_in_full_queue": 275,
+    "display_only_excluded": 662,
+    "production_files_changed": 0
+  },
+  "protected_scope_checks": {
+    "read_only": true,
+    "published_content_changed": false,
+    "production_content_changed": false,
+    "application_changed": false,
+    "git_repository_changed": false,
+    "human_sharia_approval_claimed": false,
+    "baseline_ref": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+    "manifest_ref": "8c19a3d483fb4ceeef7e7c8ec16a597f365ba2d6",
+    "identity_evidence": [
+      {
+        "page": 152,
+        "reader_bytes": 19563,
+        "reader_git_blob": "bfa8aec1f946746d4d2cbe89d29c1e14a504196c",
+        "final_report_git_blob": "68ece9125a4ff930fc723bd36fa8a7fdcd6c1820",
+        "final_report_bytes": 39049,
+        "verification_git_blob": "aca85054591d31ae57c6971b23107fc9eeaf3b90",
+        "verification_bytes": 61103,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 156,
+        "reader_bytes": 16935,
+        "reader_git_blob": "9edb0ea6f3456b61989d137a7df133fd166c5388",
+        "final_report_git_blob": "a36c53749eeed8736aad345e8d35b67138095ca4",
+        "final_report_bytes": 32511,
+        "verification_git_blob": "f59e573b40ba08893c94f2fae0de5e86552176b6",
+        "verification_bytes": 59383,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 158,
+        "reader_bytes": 18902,
+        "reader_git_blob": "913fbdbb528a765e16029394ea8cd5d0bf5847db",
+        "final_report_git_blob": "40f550fc4cf1a5f20d88ff0575beba3a56865965",
+        "final_report_bytes": 39111,
+        "verification_git_blob": "67aa6d5bf5420e3aafa62c5aa984f82ade2e251e",
+        "verification_bytes": 68034,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 159,
+        "reader_bytes": 13996,
+        "reader_git_blob": "f18f678329874f74af512cd27c457223197238eb",
+        "final_report_git_blob": "bcaae12b8ccbe7df69ce66afb1f8f31979fa3984",
+        "final_report_bytes": 27117,
+        "verification_git_blob": "a314f74e3b7d3db997d913053342b00e11c19716",
+        "verification_bytes": 43748,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 162,
+        "reader_bytes": 17712,
+        "reader_git_blob": "74a3f601e1e1f284b02ec54c06f0dae0963dacaa",
+        "final_report_git_blob": "1dc1838a4da26072a8713c542a44d8bc3aa90fe5",
+        "final_report_bytes": 44323,
+        "verification_git_blob": "f125f2f790b23af8efafcdacd9fd56d33bc49a08",
+        "verification_bytes": 56985,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 164,
+        "reader_bytes": 14891,
+        "reader_git_blob": "c8ed957ae5d1fde92cb2dc6199e8a606fdb9eb7b",
+        "final_report_git_blob": "1ec2c306d2e82e56d02929609625bd67e8da6c1a",
+        "final_report_bytes": 30874,
+        "verification_git_blob": "d714c5df539597d2170011e7deae55246740110a",
+        "verification_bytes": 57320,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 167,
+        "reader_bytes": 17241,
+        "reader_git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
+        "final_report_git_blob": "189747a149fc79dc56ebd33aa89e8f39e11a1f2d",
+        "final_report_bytes": 33898,
+        "verification_git_blob": "e6297aaa55994917830d20ce828f328c8a2e8341",
+        "verification_bytes": 61822,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 173,
+        "reader_bytes": 14460,
+        "reader_git_blob": "c1dbe905cf5239bf4e224f2e3190c60ea2cb5563",
+        "final_report_git_blob": "267ddf4633893dfce24802426ac1aa47de2d87ed",
+        "final_report_bytes": 22998,
+        "verification_git_blob": "d7a78365bf720b2fb92ef44cc6c9c33300f20612",
+        "verification_bytes": 42945,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 176,
+        "reader_bytes": 17041,
+        "reader_git_blob": "ea1509762f45f0742320d6b8888992e880967453",
+        "final_report_git_blob": "3b2f0db61c2219f7cf38af11dd01a74e72fc9b29",
+        "final_report_bytes": 35533,
+        "verification_git_blob": "c0ad92f046aa67f8416e5477e999e8f3b32d3d21",
+        "verification_bytes": 78626,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 180,
+        "reader_bytes": 17776,
+        "reader_git_blob": "9a4f2fd96bb9a4aecbc5399466be9d22b0b69122",
+        "final_report_git_blob": "9f49b3fa3552754e915d274bf06468128d1a3092",
+        "final_report_bytes": 29353,
+        "verification_git_blob": "3b01b40255de67957b7cc0619aa2e99d9d400876",
+        "verification_bytes": 44899,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 182,
+        "reader_bytes": 18671,
+        "reader_git_blob": "3ccc77525ef47b62fea7cd995db1cd46e366b0cb",
+        "final_report_git_blob": "27b8a0002bf0d70828b04a247c69fce3f29906f9",
+        "final_report_bytes": 32444,
+        "verification_git_blob": "fe4f985034d98ccc7fb47de269cf18dd54e8e731",
+        "verification_bytes": 64240,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      },
+      {
+        "page": 187,
+        "reader_bytes": 17157,
+        "reader_git_blob": "27d5823be2f7bb2d87c24c937f1b651021080872",
+        "final_report_git_blob": "3fc39ff4f96059cc80736a1aed6264fd68136d23",
+        "final_report_bytes": 32490,
+        "verification_git_blob": "cfdfe6e37b8d9a503ed3b1cd4ef6bf0981b6182c",
+        "verification_bytes": 64496,
+        "reader_recomputed_sha1": true,
+        "final_report_recomputed_sha1": true,
+        "verification_recomputed_sha1": true
+      }
+    ],
+    "all_main_reader_bytes_and_calculated_git_blob_sha1_verified": true,
+    "final_and_verification_bytes_and_calculated_git_blob_sha1_verified": true,
+    "all_patches_prose_or_heading_only": true,
+    "no_patch_touches_numbered_quranic_verse_or_basmalah": true,
+    "no_patch_touches_quranic_excerpt_or_hadith_quote": true,
+    "no_patch_touches_protected_mushaf_symbol_or_marker": true,
+    "unchanged_protected_symbols": [
+      "۞ at 7:65",
+      "۞ at 7:117",
+      "۩ at 7:206",
+      "no basmalah at 9:1"
+    ],
+    "names_preserved": [
+      "آدم وزوجه",
+      "هود",
+      "عاد",
+      "شعيب",
+      "موسى",
+      "أبو واقد الليثي",
+      "أبو بكر",
+      "علي",
+      "عثمان",
+      "الترمذي",
+      "السعدي",
+      "ابن كثير"
+    ],
+    "matched_AMERGE_original_byte_anchors": [
+      {
+        "id": "AM-P0152-L100-B19003",
+        "page": 152,
+        "line": 100,
+        "old_exact": "تنتهي الصفحة",
+        "old_byte_start": 19003,
+        "old_byte_end": 19026,
+        "matches": true
+      },
+      {
+        "id": "AM-P0156-L068-B16596",
+        "page": 156,
+        "line": 68,
+        "old_exact": "نستورد",
+        "old_byte_start": 16596,
+        "old_byte_end": 16608,
+        "matches": true
+      },
+      {
+        "id": "AM-P0180-L071-B15358",
+        "page": 180,
+        "line": 71,
+        "old_exact": "نستورد",
+        "old_byte_start": 15358,
+        "old_byte_end": 15370,
+        "matches": true
+      },
+      {
+        "id": "AM-P0187-L066-B16751",
+        "page": 187,
+        "line": 66,
+        "old_exact": "تنتهي الصفحة",
+        "old_byte_start": 16751,
+        "old_byte_end": 16774,
+        "matches": true
+      }
+    ],
+    "context_pinned_adjacent_readers": [
+      151,
+      153,
+      155,
+      157,
+      160,
+      161,
+      163,
+      166,
+      168,
+      172,
+      174,
+      175,
+      177,
+      179,
+      181,
+      183,
+      186,
+      188
+    ],
+    "adjacent_context_checks": {
+      "152→153": "7:22 ختم بالعتاب ثم ص153 يبدأ 7:23 بدعاء آدم وزوجه بالمغفرة والرحمة.",
+      "156→157": "ص157 يبدأ 7:52 بذكر كتاب مفصّل على علم؛ رابط القراءة مشروع بلا نسخ الآية.",
+      "158→159": "ص159 يكمل كلام هود في الأعراف 7:68؛ العلامة ۞ في ص158 موضع 7:65 محفوظ.",
+      "162→163": "ص163 يفتتح 7:96: البركات مشروطة بإيمان أهل القرى وتقواهم؛ ليست ضمانًا فرديًا.",
+      "167→168": "ص168 يفتتح 7:144 بالاصطفاء والرسالات والألواح لاحقًا.",
+      "173→174": "ص174 يفتتح 7:179 عن القلوب والأسماع والأبصار التي لا يُنتفع بها.",
+      "176→177": "ص177 ينتقل من الأعراف إلى الأنفال ببسملة مستقلة.",
+      "180→181": "ص181 يفتتح 8:34 بذكر الصد عن المسجد الحرام.",
+      "182→183": "ص183 يفتتح 8:46 بالأمر بالطاعة والنهي عن التنازع.",
+      "187→188": "ص188 يفتتح 9:7 باستثناء من استقام على العهد."
+    },
+    "patch_application_performed": false,
+    "proper_source_status": "Source A07/A08, B09/B10, and A-MERGE records individually read at source_archive_commit; queue/register/manifest fetched at pinned immutable commits.",
+    "outstanding_gates": [
+      "مقابلة النص القرآني بمصحف مطبوع معلوم الطبعة وخط المصحف وRTL",
+      "مراجعة شرعية بشرية مستقلة",
+      "موافقة المالك قبل أي اعتماد أو نشر"
+    ]
+  },
+  "unresolved": []
+}

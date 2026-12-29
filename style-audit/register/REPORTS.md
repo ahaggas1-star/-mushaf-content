@@ -129,3 +129,5 @@
 - J01 — 13 معرفًا؛ [تقرير التحكيم](../adjudication/J01/mushaf-style-adjudication-J01-report.md) · [القرارات](../adjudication/J01/mushaf-style-adjudication-J01-decisions.json). جميع الشواهد تحققت؛ لا تنفيذ.
 
 - J02 — 14 معرفًا؛ [تقرير التحكيم](../adjudication/J02/mushaf-style-adjudication-J02-report.md) · [القرارات](../adjudication/J02/mushaf-style-adjudication-J02-decisions.json). جميع الشواهد تحققت؛ لا تنفيذ.
+
+- J04 — 15 معرفًا؛ [تقرير التحكيم](../adjudication/J04/mushaf-style-adjudication-J04-report.md) · [القرارات](../adjudication/J04/mushaf-style-adjudication-J04-decisions.json). الشواهد تحققت، لا تنفيذ حتى فحص الحماية.
