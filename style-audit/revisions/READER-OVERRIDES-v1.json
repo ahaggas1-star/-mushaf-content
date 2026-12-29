@@ -497,7 +497,12 @@
         "new": "أما اسم الغزوة، فما نجزم به هنا.",
         "purpose": "إزالة تكرار الإنكار في الفقرة مع حفظ عدم الجزم وترك تفصيل اختلاف الواجهتين في سجل المصادر؛ اقتراح فقط لا تنفيذ."
       },
-      "candidate_path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md"
+      "candidate_path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
+      "correction_candidate": {
+        "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
+        "proof": "style-audit/revisions/R02/P0167-CORRECTION-PROOF-v2.json",
+        "sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99"
+      }
     }
   ]
 }

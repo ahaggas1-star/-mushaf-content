@@ -1,0 +1,31 @@
+{
+  "page": 167,
+  "baseline_git_blob": "b9cde507bffa3aab282f2278318ba1f6ae2c13db",
+  "baseline_sha256": "05d3e68e7d7f628d7ddc2c6959f43dd105636c2de0eed83f4ab4193e1c2bf273",
+  "candidate_v1_git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
+  "candidate_v2_git_blob": "fb26e12b9c0b890c7682d66cf3bb6d0ac05658da",
+  "candidate_v2_sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99",
+  "candidate_v2_bytes": 16933,
+  "candidate_v2_lf": 78,
+  "candidate_v1_to_v2_inverse_exact": true,
+  "baseline_to_v2_forward_exact": true,
+  "protected_scope_unchanged": true,
+  "candidate_v1_span": [
+    3613,
+    3748
+  ],
+  "candidate_v2_span": [
+    3613,
+    3670
+  ],
+  "source_r02b_final_report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.json",
+  "baseline_path": "pages/p0167/reviewed-v2.md",
+  "baseline_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "candidate_v1_path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
+  "candidate_v1_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
+  "candidate_v2_path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
+  "old_exact": "والمهم في هالخبر أن النبي ﷺ أنكر هذا الطلب؛ أما اسم الغزوة فلا نجزم به هنا.",
+  "new_exact": "أما اسم الغزوة، فما نجزم به هنا.",
+  "status": "pending_independent_final_check",
+  "published": false
+}

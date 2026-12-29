@@ -5015,7 +5015,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
+      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
       "source": "style-audit/A07/mushaf-style-audit-A07-report.md",
       "details": {
         "report_lines": [
@@ -5073,14 +5073,14 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "correction_required_after_independent_check",
+        "execution_status": "corrected_candidate_v2_pending_independent_check",
         "verified_witnesses": true,
         "candidate": {
-          "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
-          "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
-          "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
-          "bytes": 17011,
-          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+          "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
+          "git_blob": "fb26e12b9c0b890c7682d66cf3bb6d0ac05658da",
+          "sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99",
+          "bytes": 16933,
+          "verification": "style-audit/revisions/R02/P0167-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
           "batch": "R02B",
@@ -5089,7 +5089,16 @@
           "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
           "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
           "admin_verified": true
-        }
+        },
+        "candidate_history": [
+          {
+            "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
+            "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
+            "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
+            "bytes": 17011,
+            "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+          }
+        ]
       }
     },
     {
@@ -5128,7 +5137,7 @@
       "pages": [
         167
       ],
-      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
+      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
       "source": "style-audit/B09/mushaf-style-audit-B09-coverage.json",
       "details": {
         "page": 167,
@@ -5186,14 +5195,14 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "correction_required_after_independent_check",
+        "execution_status": "corrected_candidate_v2_pending_independent_check",
         "verified_witnesses": true,
         "candidate": {
-          "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
-          "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
-          "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
-          "bytes": 17011,
-          "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+          "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v2.md",
+          "git_blob": "fb26e12b9c0b890c7682d66cf3bb6d0ac05658da",
+          "sha256": "b689e2163a05669bb32a491029c3a06ddfdb7bec32b5787ee1bea57785bf2b99",
+          "bytes": 16933,
+          "verification": "style-audit/revisions/R02/P0167-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
           "batch": "R02B",
@@ -5202,7 +5211,16 @@
           "report": "style-audit/revisions/R02/R02B-final-check/mushaf-style-revision-R02B-final-check.md",
           "candidate_commit": "181f4bc6deee0703736f41bdca759ff9a70338fa",
           "admin_verified": true
-        }
+        },
+        "candidate_history": [
+          {
+            "path": "style-audit/revisions/R02/p0167-style-revised-candidate-v1.md",
+            "git_blob": "a9c0023dbd0fff0ed10394c6a82660938ccef519",
+            "sha256": "11a0bb14eb12f272684b077c8c4cccde2fa87c727941de40fed576e347c89537",
+            "bytes": 17011,
+            "verification": "style-audit/revisions/R02/PATCH-PROOF.json"
+          }
+        ]
       }
     },
     {
