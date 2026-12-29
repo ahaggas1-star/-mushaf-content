@@ -2,19 +2,19 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "a6032d96d4d66728feabb1ab418f09f97b7e73c0",
+  "source_archive_commit": "f828479f10525fcd23a44ce981fbb743fdafb45b",
   "coverage": {
-    "auditor": 585,
+    "auditor": 604,
     "editor": 522,
     "both": 522,
-    "any": 585,
+    "any": 604,
     "total": 604
   },
   "counts": {
     "توثيق": 2,
     "عرض فقط": 543,
     "اختياري": 21,
-    "تكرار وإيقاع": 156,
+    "تكرار وإيقاع": 158,
     "نثر": 58
   },
   "items": [
@@ -30411,6 +30411,126 @@
         ],
         "reference_surahs": []
       }
+    },
+    {
+      "id": "A24-P0588",
+      "batch": "A24",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        588
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A24/mushaf-style-audit-A24-report.md",
+      "details": {
+        "report_lines": [
+          26,
+          26
+        ],
+        "verbatim_report": "| 588 | المطففين 83:7–34 | 28 | 0 | 30 | 30 | 1,983 | 1,983 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 588,
+            "line": 37,
+            "type": "إحالة إجرائية إلى سجل المصادر",
+            "literal_quote": "وتفصيل اختلاف الحكم محفوظ في سجل المصادر",
+            "reader_line_context": "وجاء في حديث أبي هريرة عند الترمذي (٣٣٣٤) أن العبد إذا أخطأ خطيئة تُجعل في قلبه نكتة سوداء، وأنه إذا ترك الذنب واستغفر وتاب صُقل قلبه، وإذا عاد إلى الذنب زاد ذلك حتى يعلو قلبه؛ وهذا هو الرَّان. الترمذي وصف حديثه بأنه حسن صحيح، وفي تحقيقات أخرى حُكم عليه بأنه حسن، وتفصيل اختلاف الحكم محفوظ في سجل المصادر. المهم هنا أن الحديث يجمع التحذير من الإصرار مع فتح باب التوبة، فلا يفهم القارئ منه أن من أذنب مرة انتهى أمر قلبه.",
+            "reason": "الحكم على رواية النكتة السوداء عن أبي هريرة ينبغي حفظ مرجعه ودرجة الحديث؛ الملاحظة على إخبار القارئ بمكان حفظ اختلاف التصحيح في سجل إنتاج داخلي ضمن الشرح، بدل صياغة بيان تفسيري طبيعي.",
+            "source": "pages/p0588/reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 83,
+                "name": "المطففين",
+                "first_verse": 7,
+                "last_verse": 34
+              }
+            ],
+            "context_surah": {
+              "number": 83,
+              "name": "المطففين",
+              "verse": 14
+            },
+            "start_byte0": 7149,
+            "end_byte0": 7223,
+            "sha256": "99aefa21f7fc5211c28997ef743a8cc71b9dfe78ff66f9a72bfba46dd7619e49",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          37
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          83
+        ],
+        "reference_surahs": []
+      }
+    },
+    {
+      "id": "A24-P0595",
+      "batch": "A24",
+      "category": "تكرار وإيقاع",
+      "pages": [
+        595
+      ],
+      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "source": "style-audit/A24/mushaf-style-audit-A24-report.md",
+      "details": {
+        "report_lines": [
+          33,
+          33
+        ],
+        "verbatim_report": "| 595 | الشمس 91:1–15، الليل 92:1–14 | 29 | 2 | 25 | 28 | 1,149 | 1,149 | **Flag** |",
+        "decision": "Flag",
+        "reason": "لغة إدارة صفحات/طبقات العرض دخلت متن القارئ؛ يلزم تقييم ملاءمتها دون حذف آلي أو المساس بالدليل العلمي والقراءات والعلامات.",
+        "flag_evidence": [
+          {
+            "page": 595,
+            "line": 116,
+            "type": "صيغة خاتمة ملف الصفحة",
+            "literal_quote": "فخاتمة هذه الصفحة متصلة بما بعدها",
+            "reader_line_context": "ثم يحذّرنا الله من نار مشتعلة شديدة اللهب. والإنذار ما انتهى هنا؛ في الصفحة التالية يبيّن من اللي يصلاها ومن اللي يُجنَّبها. فخاتمة هذه الصفحة متصلة بما بعدها.",
+            "reason": "الاتصال بين وعيد الليل 92:14 والتفصيل في 92:15 صحيح ومهم؛ المراجعة تخص وصف «خاتمة هذه الصفحة» لا سياق الآية ولا تمهيد ما بعدها.",
+            "source": "pages/p0595/style-reviewed-v2.md",
+            "scope_surahs": [
+              {
+                "number": 92,
+                "name": "الليل",
+                "first_verse": 1,
+                "last_verse": 14
+              }
+            ],
+            "context_surah": {
+              "number": 92,
+              "name": "الليل",
+              "verse": 14
+            },
+            "start_byte0": 14151,
+            "end_byte0": 14212,
+            "sha256": "bdab2c5026ef4fbf8fdb63a947a3d28e2d0e4d8cb564b6125b6602b4b5963762",
+            "reference_kind": "editorial-human-review FLAG only, not a Quran/hadith correction or source edit"
+          }
+        ],
+        "witness_lines": [
+          116
+        ],
+        "no_automated_edits": true,
+        "scope": "statistical_editorial_not_sharia_approval"
+      },
+      "projection": {
+        "kind": "local",
+        "local_surahs": [
+          92
+        ],
+        "reference_surahs": [
+          91
+        ]
+      }
     }
   ],
   "pages": {
@@ -41976,6 +42096,48 @@
         "A23-P0582"
       ]
     },
+    "583": {
+      "page": 583,
+      "surahs": [
+        {
+          "number": 78,
+          "name": "النبأ",
+          "first_verse": 31,
+          "last_verse": 40
+        },
+        {
+          "number": 79,
+          "name": "النازعات",
+          "first_verse": 1,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0583/reviewed-v2.md",
+      "reader_git_blob": "f4c3d270323d0d29c632b549b71b67c005edfb62",
+      "final_report": "pages/p0583/final-check.md",
+      "verification": "pages/p0583/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "584": {
+      "page": 584,
+      "surahs": [
+        {
+          "number": 79,
+          "name": "النازعات",
+          "first_verse": 16,
+          "last_verse": 46
+        }
+      ],
+      "reader": "pages/p0584/reviewed-v2.md",
+      "reader_git_blob": "3922e1213b837fa7f4f34b8146873cad7d557eb6",
+      "final_report": "pages/p0584/final-check.md",
+      "verification": "pages/p0584/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
     "585": {
       "page": 585,
       "surahs": [
@@ -41988,6 +42150,424 @@
       "reader_git_blob": "67ec50697859c7898df3226a335361d43ac82866",
       "final_report": "pages/p0585/final-check.md",
       "verification": "pages/p0585/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "586": {
+      "page": 586,
+      "surahs": [
+        {
+          "number": 81,
+          "name": "التكوير",
+          "first_verse": 1,
+          "last_verse": 29
+        }
+      ],
+      "reader": "pages/p0586/reviewed-v2.md",
+      "reader_git_blob": "2eeea93dd8a77fdf49465dff21bab7075f79bb3d",
+      "final_report": "pages/p0586/final-check.md",
+      "verification": "pages/p0586/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "587": {
+      "page": 587,
+      "surahs": [
+        {
+          "number": 82,
+          "name": "الانفطار",
+          "first_verse": 1,
+          "last_verse": 19
+        },
+        {
+          "number": 83,
+          "name": "المطففين",
+          "first_verse": 1,
+          "last_verse": 6
+        }
+      ],
+      "reader": "pages/p0587/reviewed-v2.md",
+      "reader_git_blob": "744c5205e9b45a01f9697c3ab452fb675fc04670",
+      "final_report": "pages/p0587/final-check.md",
+      "verification": "pages/p0587/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "588": {
+      "page": 588,
+      "surahs": [
+        {
+          "number": 83,
+          "name": "المطففين",
+          "first_verse": 7,
+          "last_verse": 34
+        }
+      ],
+      "reader": "pages/p0588/reviewed-v2.md",
+      "reader_git_blob": "900975619bc4cca9b2abf5d49495632eeaf02d9b",
+      "final_report": "pages/p0588/final-check.md",
+      "verification": "pages/p0588/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A24-P0588"
+      ]
+    },
+    "589": {
+      "page": 589,
+      "surahs": [
+        {
+          "number": 83,
+          "name": "المطففين",
+          "first_verse": 35,
+          "last_verse": 36
+        },
+        {
+          "number": 84,
+          "name": "الانشقاق",
+          "first_verse": 1,
+          "last_verse": 25
+        }
+      ],
+      "reader": "pages/p0589/reviewed-v2.md",
+      "reader_git_blob": "0d375c2d738eff538d2b1e79cc7c1885811cf0a1",
+      "final_report": "pages/p0589/final-check.md",
+      "verification": "pages/p0589/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "590": {
+      "page": 590,
+      "surahs": [
+        {
+          "number": 85,
+          "name": "البروج",
+          "first_verse": 1,
+          "last_verse": 22
+        }
+      ],
+      "reader": "pages/p0590/reviewed-v2.md",
+      "reader_git_blob": "9d5514654bc595ace38dc3a869eaee4ee56ef99a",
+      "final_report": "pages/p0590/final-check.md",
+      "verification": "pages/p0590/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "591": {
+      "page": 591,
+      "surahs": [
+        {
+          "number": 86,
+          "name": "الطارق",
+          "first_verse": 1,
+          "last_verse": 17
+        },
+        {
+          "number": 87,
+          "name": "الأعلى",
+          "first_verse": 1,
+          "last_verse": 15
+        }
+      ],
+      "reader": "pages/p0591/reviewed-v2.md",
+      "reader_git_blob": "ca7aef229487c3e0d7bf4268db139fc5f7b82c47",
+      "final_report": "pages/p0591/final-check.md",
+      "verification": "pages/p0591/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "592": {
+      "page": 592,
+      "surahs": [
+        {
+          "number": 87,
+          "name": "الأعلى",
+          "first_verse": 16,
+          "last_verse": 19
+        },
+        {
+          "number": 88,
+          "name": "الغاشية",
+          "first_verse": 1,
+          "last_verse": 26
+        }
+      ],
+      "reader": "pages/p0592/reviewed-v2.md",
+      "reader_git_blob": "7f0b3b5890399cf6fadf25cffd447f579641ce46",
+      "final_report": "pages/p0592/final-check.md",
+      "verification": "pages/p0592/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "593": {
+      "page": 593,
+      "surahs": [
+        {
+          "number": 89,
+          "name": "الفجر",
+          "first_verse": 1,
+          "last_verse": 23
+        }
+      ],
+      "reader": "pages/p0593/reviewed-v2.md",
+      "reader_git_blob": "fdb38a336feef08ea695a10ed3a3143d880a4f02",
+      "final_report": "pages/p0593/final-check.md",
+      "verification": "pages/p0593/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "594": {
+      "page": 594,
+      "surahs": [
+        {
+          "number": 89,
+          "name": "الفجر",
+          "first_verse": 24,
+          "last_verse": 30
+        },
+        {
+          "number": 90,
+          "name": "البلد",
+          "first_verse": 1,
+          "last_verse": 20
+        }
+      ],
+      "reader": "pages/p0594/reviewed-v2.md",
+      "reader_git_blob": "4f0a2620f26fd1b9aae9591bd5f308830bb817aa",
+      "final_report": "pages/p0594/final-check.md",
+      "verification": "pages/p0594/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "595": {
+      "page": 595,
+      "surahs": [
+        {
+          "number": 91,
+          "name": "الشمس",
+          "first_verse": 1,
+          "last_verse": 15
+        },
+        {
+          "number": 92,
+          "name": "الليل",
+          "first_verse": 1,
+          "last_verse": 14
+        }
+      ],
+      "reader": "pages/p0595/style-reviewed-v2.md",
+      "reader_git_blob": "10b6bc187a2fac2bd7ed341e34f2f6718725d80f",
+      "final_report": "pages/p0595/style-final-check.md",
+      "verification": "pages/p0595/style-verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": [
+        "A24-P0595"
+      ]
+    },
+    "596": {
+      "page": 596,
+      "surahs": [
+        {
+          "number": 92,
+          "name": "الليل",
+          "first_verse": 15,
+          "last_verse": 21
+        },
+        {
+          "number": 93,
+          "name": "الضحى",
+          "first_verse": 1,
+          "last_verse": 11
+        },
+        {
+          "number": 94,
+          "name": "الشرح",
+          "first_verse": 1,
+          "last_verse": 8
+        }
+      ],
+      "reader": "pages/p0596/reviewed-v2.md",
+      "reader_git_blob": "8db6dd15d3d4a05f1ce7e3e703a684e33e5f6839",
+      "final_report": "pages/p0596/final-check.md",
+      "verification": "pages/p0596/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "597": {
+      "page": 597,
+      "surahs": [
+        {
+          "number": 95,
+          "name": "التين",
+          "first_verse": 1,
+          "last_verse": 8
+        },
+        {
+          "number": 96,
+          "name": "العلق",
+          "first_verse": 1,
+          "last_verse": 19
+        }
+      ],
+      "reader": "pages/p0597/reviewed-v3.md",
+      "reader_git_blob": "1f9f6641b1025ffa3b415f35a8928802b9281b4e",
+      "final_report": "pages/p0597/final-check-v2.md",
+      "verification": "pages/p0597/verification-v3.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "598": {
+      "page": 598,
+      "surahs": [
+        {
+          "number": 97,
+          "name": "القدر",
+          "first_verse": 1,
+          "last_verse": 5
+        },
+        {
+          "number": 98,
+          "name": "البينة",
+          "first_verse": 1,
+          "last_verse": 7
+        }
+      ],
+      "reader": "pages/p0598/reviewed-v2.md",
+      "reader_git_blob": "2091d0a5dbfef68a21745c04c647eea84e3e8ebd",
+      "final_report": "pages/p0598/final-check.md",
+      "verification": "pages/p0598/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "599": {
+      "page": 599,
+      "surahs": [
+        {
+          "number": 98,
+          "name": "البينة",
+          "first_verse": 8,
+          "last_verse": 8
+        },
+        {
+          "number": 99,
+          "name": "الزلزلة",
+          "first_verse": 1,
+          "last_verse": 8
+        },
+        {
+          "number": 100,
+          "name": "العاديات",
+          "first_verse": 1,
+          "last_verse": 9
+        }
+      ],
+      "reader": "pages/p0599/reviewed-v2.md",
+      "reader_git_blob": "6b30f173b5c54c735c9c9d7f7a3afb25011a029b",
+      "final_report": "pages/p0599/final-check.md",
+      "verification": "pages/p0599/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "600": {
+      "page": 600,
+      "surahs": [
+        {
+          "number": 100,
+          "name": "العاديات",
+          "first_verse": 10,
+          "last_verse": 11
+        },
+        {
+          "number": 101,
+          "name": "القارعة",
+          "first_verse": 1,
+          "last_verse": 11
+        },
+        {
+          "number": 102,
+          "name": "التكاثر",
+          "first_verse": 1,
+          "last_verse": 8
+        }
+      ],
+      "reader": "pages/p0600/reviewed-v2.md",
+      "reader_git_blob": "431b459e0af8fc8777b731ef12e30fef1abdbf70",
+      "final_report": "pages/p0600/final-check.md",
+      "verification": "pages/p0600/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "601": {
+      "page": 601,
+      "surahs": [
+        {
+          "number": 103,
+          "name": "العصر",
+          "first_verse": 1,
+          "last_verse": 3
+        },
+        {
+          "number": 104,
+          "name": "الهمزة",
+          "first_verse": 1,
+          "last_verse": 9
+        },
+        {
+          "number": 105,
+          "name": "الفيل",
+          "first_verse": 1,
+          "last_verse": 5
+        }
+      ],
+      "reader": "pages/p0601/reviewed-v2.md",
+      "reader_git_blob": "2fcd6e86e613a65b02110a2cff7da5a68cf52061",
+      "final_report": "pages/p0601/final-check.md",
+      "verification": "pages/p0601/verification-v2.md",
+      "auditor_reviewed": true,
+      "editor_reviewed": false,
+      "item_ids": []
+    },
+    "602": {
+      "page": 602,
+      "surahs": [
+        {
+          "number": 106,
+          "name": "قريش",
+          "first_verse": 1,
+          "last_verse": 4
+        },
+        {
+          "number": 107,
+          "name": "الماعون",
+          "first_verse": 1,
+          "last_verse": 7
+        },
+        {
+          "number": 108,
+          "name": "الكوثر",
+          "first_verse": 1,
+          "last_verse": 3
+        }
+      ],
+      "reader": "pages/p0602/reviewed-v2.md",
+      "reader_git_blob": "55831639cb54b25660121e79064e0cfb7a10ba68",
+      "final_report": "pages/p0602/final-check.md",
+      "verification": "pages/p0602/verification-v2.md",
       "auditor_reviewed": true,
       "editor_reviewed": false,
       "item_ids": []
@@ -42047,6 +42627,6 @@
     }
   },
   "note": "عند اشتراك صفحتين أو سور متعددة تظهر إحالة الصفحة نفسها في كل سورة، ومعرف الملاحظة واحد ولا تكرر في العد. لا يعني Flag خطأ شرعيًا أو قرار تعديل. التقارير الأصلية تحفظ كاملة؛ التنبيهات المنهجية العامة جاءت في التقارير وملفات المعايرة. لا تغيير في المتون أو النشر.",
-  "latest_batch": "A23 / B26",
+  "latest_batch": "A24 / B26",
   "projection_rule": "ملاحظة محلية للسورة التي ينتمي إليها سياق السطر، مشتركة إذا تخص الصفحة كاملة، وإحالة فقط لسورة مجاورة؛ المعرف الأصلي واحد. تبقى الملاحظات غير المحسومة موسومة بالسياق المشترك إلى التحقق. حقول التفاصيل الأصلية محفوظة."
 }
