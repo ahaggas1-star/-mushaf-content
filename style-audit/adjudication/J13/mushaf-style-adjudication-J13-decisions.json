@@ -1,0 +1,577 @@
+{
+  "batch_id": "J13",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 420,
+      "reader_path": "pages/p0420/reviewed-v2.md",
+      "reader_git_blob": "04ffc4e55bec28564dc26bded0884c8daa17d8fa",
+      "reader_bytes": 12762,
+      "final_report_path": "pages/p0420/final-check.md",
+      "final_report_git_blob": "4d373f92bf8dfe15bc782066d2d334e33cbbfa0a",
+      "final_report_bytes": 26987,
+      "verification_path": "pages/p0420/verification-v2.md",
+      "verification_git_blob": "b843e326771095086852e0b721e4e7f3f8514ac7",
+      "verification_bytes": 49490
+    },
+    {
+      "page": 428,
+      "reader_path": "pages/p0428/reviewed-v2.md",
+      "reader_git_blob": "0068b65f59316088ad8c05d65008bbf07dab3413",
+      "reader_bytes": 12774,
+      "final_report_path": "pages/p0428/final-check.md",
+      "final_report_git_blob": "e523d72b69e5c7c16568dde7aeeafc4efd5a3ae6",
+      "final_report_bytes": 30746,
+      "verification_path": "pages/p0428/verification-v2.md",
+      "verification_git_blob": "6d811a23b0ffd871e7b447403bf968f5f7583fbc",
+      "verification_bytes": 50255
+    },
+    {
+      "page": 433,
+      "reader_path": "pages/p0433/reviewed-v2.md",
+      "reader_git_blob": "efc420fdcc334d8aa716f9c9ea9e8baf50250f11",
+      "reader_bytes": 14358,
+      "final_report_path": "pages/p0433/final-check.md",
+      "final_report_git_blob": "a2e4f594cdf1935e3fabcb998f3386232f60722f",
+      "final_report_bytes": 33709,
+      "verification_path": "pages/p0433/verification-v2.md",
+      "verification_git_blob": "395ecefd1af209e020829e30ed7474af995a764f",
+      "verification_bytes": 59036
+    },
+    {
+      "page": 435,
+      "reader_path": "pages/p0435/reviewed-v2.md",
+      "reader_git_blob": "be511cdfbd6f5664779664659dae4190518f877b",
+      "reader_bytes": 16442,
+      "final_report_path": "pages/p0435/final-check.md",
+      "final_report_git_blob": "d0da75127f65f72ccb0ef0268d3f94adb34d0ce9",
+      "final_report_bytes": 35813,
+      "verification_path": "pages/p0435/verification-v2.md",
+      "verification_git_blob": "47ba0476d0b9972a03cc9ac176d78cbcb5e56601",
+      "verification_bytes": 65634
+    },
+    {
+      "page": 442,
+      "reader_path": "pages/p0442/reviewed-v3.md",
+      "reader_git_blob": "8fa3f520ebc28034e96bb27f1d2b0f191a0d889f",
+      "reader_bytes": 14027,
+      "final_report_path": "pages/p0442/final-check-v2.md",
+      "final_report_git_blob": "cb18b31d8dd3a622bc3c692ef225f3aaf47babbd",
+      "final_report_bytes": 40682,
+      "verification_path": "pages/p0442/verification-v3.md",
+      "verification_git_blob": "ef36f81f4682bfeb3121def9ec22b11933f4e541",
+      "verification_bytes": 62051
+    },
+    {
+      "page": 443,
+      "reader_path": "pages/p0443/reviewed-v2.md",
+      "reader_git_blob": "110b56b075d167b13bb495feb97091afd5301b49",
+      "reader_bytes": 15737,
+      "final_report_path": "pages/p0443/final-check.md",
+      "final_report_git_blob": "ac0e283feb7d524cb3918b65a1be1d3f7346c29f",
+      "final_report_bytes": 36392,
+      "verification_path": "pages/p0443/verification-v2.md",
+      "verification_git_blob": "962cc50e5bf199b78601f307ce5a9ee44f61c649",
+      "verification_bytes": 46409
+    },
+    {
+      "page": 444,
+      "reader_path": "pages/p0444/reviewed-v2.md",
+      "reader_git_blob": "125f113af53aaa942402a003c6990cff4883e5f0",
+      "reader_bytes": 17721,
+      "final_report_path": "pages/p0444/final-check.md",
+      "final_report_git_blob": "23b2275f0a6dc02b1f8f92290b3b4ca12aa72a4e",
+      "final_report_bytes": 41562,
+      "verification_path": "pages/p0444/verification-v2.md",
+      "verification_git_blob": "570b37f975fa299a17bb18ecfa6f0af326690ea9",
+      "verification_bytes": 86358
+    },
+    {
+      "page": 445,
+      "reader_path": "pages/p0445/reviewed-v2.md",
+      "reader_git_blob": "aa067fdabab4f71a360b10d8f68862c20c605ad5",
+      "reader_bytes": 16118,
+      "final_report_path": "pages/p0445/final-check.md",
+      "final_report_git_blob": "fc2b11eda0a9beb5881c86b209b6e852bf84bbaa",
+      "final_report_bytes": 36844,
+      "verification_path": "pages/p0445/verification-v2.md",
+      "verification_git_blob": "c0a5a1138d1b3063ad00385984fb59a70f190af0",
+      "verification_bytes": 60026
+    },
+    {
+      "page": 447,
+      "reader_path": "pages/p0447/reviewed-v2.md",
+      "reader_git_blob": "8a97633a53c4af75a76b3db61fce926f68cddefc",
+      "reader_bytes": 19164,
+      "final_report_path": "pages/p0447/final-check.md",
+      "final_report_git_blob": "18c2b9a1619476e9fedff5d7a691903949da5f49",
+      "final_report_bytes": 46236,
+      "verification_path": "pages/p0447/verification-v2.md",
+      "verification_git_blob": "0d1704b7a40009d27f35774e9aba55cc0fe9d5a9",
+      "verification_bytes": 80081
+    },
+    {
+      "page": 448,
+      "reader_path": "pages/p0448/reviewed-v2.md",
+      "reader_git_blob": "fc3c71cb81c128395f446303693536adf836b536",
+      "reader_bytes": 17883,
+      "final_report_path": "pages/p0448/final-check.md",
+      "final_report_git_blob": "57cff0cc440c0a9f7ef08dec97eb8e884ef97026",
+      "final_report_bytes": 45790,
+      "verification_path": "pages/p0448/verification-v2.md",
+      "verification_git_blob": "09a7897a161c5b3a6e889489db0d4398c50ae9ae",
+      "verification_bytes": 90109
+    },
+    {
+      "page": 449,
+      "reader_path": "pages/p0449/reviewed-v2.md",
+      "reader_git_blob": "9ee07040ca8879eb95c0547818623bf8d65e009c",
+      "reader_bytes": 17125,
+      "final_report_path": "pages/p0449/final-check.md",
+      "final_report_git_blob": "33c81769c870d8cc5907e5a27af70b30abc30ffd",
+      "final_report_bytes": 46948,
+      "verification_path": "pages/p0449/verification-v2.md",
+      "verification_git_blob": "558152988ca4971e0e4a806d258d33caaec0713f",
+      "verification_bytes": 86913
+    },
+    {
+      "page": 450,
+      "reader_path": "pages/p0450/reviewed-v2.md",
+      "reader_git_blob": "9c7cfb3e45da4ae3be4c71434e771805090afd77",
+      "reader_bytes": 15152,
+      "final_report_path": "pages/p0450/final-check.md",
+      "final_report_git_blob": "e7ba6529d47043f2be29e2de3f0a7c5574404d1a",
+      "final_report_bytes": 45322,
+      "verification_path": "pages/p0450/verification-v2.md",
+      "verification_git_blob": "8b7ad0cb0b56d7687967c8176a94c05f1795832b",
+      "verification_bytes": 80604
+    }
+  ],
+  "decisions": [
+    {
+      "id": "AM-P0420-L059-B12428",
+      "page": 420,
+      "linked_pages": [
+        420
+      ],
+      "decision": "Keep",
+      "reason": "التعقيب يقابل بين من اعتذروا عن الوفاء ومن صدّقوا الوعد حين اشتدّ الحصار؛ وهو جزء من خلاصة تربوية مباشرة عن زيادة الإيمان والتسليم، لا أمر بتنظيم ملف أو حذف آية. تغيير اللفظ وحده لا يضيف وضوحًا ملموسًا.",
+      "witnesses": [
+        {
+          "page": 420,
+          "line": 59,
+          "surah_number": 33,
+          "verse": "٢٢",
+          "old_exact": "تنتهي الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0428",
+      "page": 428,
+      "linked_pages": [
+        428
+      ],
+      "decision": "Revise",
+      "reason": "الخاتمة تصف حدود الصفحة بدل حركة الحجة: استبعاد البعث والسخرية منه، ثم الانتقال إلى اتهام الرسول ﷺ. تُراجع الجملة الإجرائية وحدها مع إبقاء الاستشراف للآية التالية.",
+      "witnesses": [
+        {
+          "page": 428,
+          "line": 68,
+          "surah_number": 34,
+          "verse": "٧",
+          "old_exact": "وتنتهي الصفحة على هذا الاعتراض"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0428-01",
+          "page": 428,
+          "line": 68,
+          "old_exact": "وتنتهي الصفحة على هذا الاعتراض، وستسمع في الصفحة التالية كيف انتقل بعض المكذبين من السخرية إلى اتهام الرسول ﷺ نفسه.",
+          "new_exact": "وفي الآية التالية تشوف كيف انتقل بعض المكذبين من السخرية من البعث إلى اتهام الرسول ﷺ نفسه.",
+          "old_byte_start": 12371,
+          "old_byte_end": 12582,
+          "old_utf8_bytes": 211,
+          "new_utf8_bytes": 164,
+          "intended_occurrences": 1,
+          "reason": "الخاتمة تصف حدود الصفحة بدل حركة الحجة: استبعاد البعث والسخرية منه، ثم الانتقال إلى اتهام الرسول ﷺ. تُراجع الجملة الإجرائية وحدها مع إبقاء الاستشراف للآية التالية.",
+          "preserved_meaning_and_evidence": "تبقى دلالة سبأ ٣٤:٧ وسعة علم الله وقدرته في الرد على إنكار البعث، مع حفظ نسبة الاتهام إلى المكذبين في ٣٤:٨ وعدم تعميمه."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0433",
+      "page": 433,
+      "linked_pages": [
+        433
+      ],
+      "decision": "Revise",
+      "reason": "الإشارة إلى «أول سطر في الصفحة القادمة» تتحدث عن ترتيب الملف؛ الوصلة المطلوبة هي تتابع سبأ ٣٤:٤٨ مع ٣٤:٤٩، حيث يظهر الحق ويبطل الباطل.",
+      "witnesses": [
+        {
+          "page": 433,
+          "line": 70,
+          "surah_number": 34,
+          "verse": "٤٨",
+          "old_exact": "أول سطر في الصفحة القادمة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0433-01",
+          "page": 433,
+          "line": 70,
+          "old_exact": "ويأتي بعدها أول سطر في الصفحة القادمة ليُعلن النتيجة",
+          "new_exact": "ثم تأتي الآية التالية لتعلن النتيجة",
+          "old_byte_start": 13989,
+          "old_byte_end": 14085,
+          "old_utf8_bytes": 96,
+          "new_utf8_bytes": 65,
+          "intended_occurrences": 1,
+          "reason": "الإشارة إلى «أول سطر في الصفحة القادمة» تتحدث عن ترتيب الملف؛ الوصلة المطلوبة هي تتابع سبأ ٣٤:٤٨ مع ٣٤:٤٩، حيث يظهر الحق ويبطل الباطل.",
+          "preserved_meaning_and_evidence": "يبقى تفسير «يقذف بالحق» ووجها السعدي وابن كثير، ودلالة علم الله بالغيب ووصول الحق كما في ٣٤:٤٩."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B22-N435-054-01",
+      "page": 435,
+      "linked_pages": [
+        435
+      ],
+      "decision": "Revise",
+      "reason": "بعد إيضاح اختلاف ابن ماجه وأحمد، الإحالة إلى سجل المصادر تقطع شرح فضل الذكر. استبدالها بجملة تُبقي للقارئ أثر اختلاف الإسناد أدق وأنسب للسرد.",
+      "witnesses": [
+        {
+          "page": 435,
+          "line": 54,
+          "surah_number": 35,
+          "verse": "١٠",
+          "old_exact": "وتفصيل الحكم موضَّح في سجل المصادر."
+        },
+        {
+          "page": 435,
+          "line": 54,
+          "surah_number": 35,
+          "verse": "١٠",
+          "old_exact": "سجل المصادر"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0435-01",
+          "page": 435,
+          "line": 54,
+          "old_exact": "وتفصيل الحكم موضَّح في سجل المصادر.",
+          "new_exact": "وهذا الاختلاف يؤخذ في الحسبان عند النظر في الإسناد.",
+          "old_byte_start": 11356,
+          "old_byte_end": 11420,
+          "old_utf8_bytes": 64,
+          "new_utf8_bytes": 93,
+          "intended_occurrences": 1,
+          "reason": "بعد إيضاح اختلاف ابن ماجه وأحمد، الإحالة إلى سجل المصادر تقطع شرح فضل الذكر. استبدالها بجملة تُبقي للقارئ أثر اختلاف الإسناد أدق وأنسب للسرد.",
+          "preserved_meaning_and_evidence": "يبقى حديث النعمان بن بشير بعزو ابن ماجه (٣٨٠٩) وأحمد، وإفراد ألفاظ التسبيح والتهليل والتحميد عن زيادة التكبير، وتصحيح الألباني لرواية ابن ماجه، والشك «عن أبيه أو عن أخيه»، ورفض تخيل الكيفية الغيبية."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0442",
+      "page": 442,
+      "linked_pages": [
+        442
+      ],
+      "decision": "Revise",
+      "reason": "تمييز قراءة تشديد «لمّا» وتخفيفها ضرورة علمية، لكن «النص المحفوظ» و«رسم المتصل» يشبهان محضر حفظ البيانات. يصاغ التنبيه للقارئ مع إبقاء حفص والقراءات الأخرى.",
+      "witnesses": [
+        {
+          "page": 442,
+          "line": 26,
+          "surah_number": 36,
+          "verse": "٣٢",
+          "old_exact": "النص المحفوظ هنا هو رسم المتصل في مصحف حفص"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0442-01",
+          "page": 442,
+          "line": 26,
+          "old_exact": "النص المحفوظ هنا هو رسم المتصل في مصحف حفص، ولا نبدّل لفظه بقراءة أخرى داخل الآية.",
+          "new_exact": "واللفظ الذي تقرؤه هنا برواية حفص محفوظ برسمه وضبطه، ونذكر القراءات الأخرى في الشرح من غير ما نبدّل نص الآية.",
+          "old_byte_start": 4408,
+          "old_byte_end": 4556,
+          "old_utf8_bytes": 148,
+          "new_utf8_bytes": 196,
+          "intended_occurrences": 1,
+          "reason": "تمييز قراءة تشديد «لمّا» وتخفيفها ضرورة علمية، لكن «النص المحفوظ» و«رسم المتصل» يشبهان محضر حفظ البيانات. يصاغ التنبيه للقارئ مع إبقاء حفص والقراءات الأخرى.",
+          "preserved_meaning_and_evidence": "النص القرآني يس ٣٦:٣٢ ورسم حفص وضبطه ووجها القراءات في شرح ابن كثير، ومعنى حشر الجميع عند الله، باقية بلا تعديل."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0443",
+      "page": 443,
+      "linked_pages": [
+        443
+      ],
+      "decision": "Revise",
+      "reason": "توقّف الصفحة عند «الحساب والعدل» وصف تحريري؛ المقصود تأكيد ختام يس ٣٦:٥٤ بأن الحساب عادل، مع إبقاء الوصلة الصريحة بالمشهد الآتي لأهل الجنة والمكذبين.",
+      "witnesses": [
+        {
+          "page": 443,
+          "line": 74,
+          "surah_number": 36,
+          "verse": "٥٤",
+          "old_exact": "وهنا تقف الصفحة عند الحساب والعدل"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0443-01",
+          "page": 443,
+          "line": 74,
+          "old_exact": "وهنا تقف الصفحة عند الحساب والعدل.",
+          "new_exact": "وهنا يتأكد أن حساب الخلق قائم على العدل.",
+          "old_byte_start": 15151,
+          "old_byte_end": 15213,
+          "old_utf8_bytes": 62,
+          "new_utf8_bytes": 72,
+          "intended_occurrences": 1,
+          "reason": "توقّف الصفحة عند «الحساب والعدل» وصف تحريري؛ المقصود تأكيد ختام يس ٣٦:٥٤ بأن الحساب عادل، مع إبقاء الوصلة الصريحة بالمشهد الآتي لأهل الجنة والمكذبين.",
+          "preserved_meaning_and_evidence": "حفظ العدل والجزاء من ٣٦:٥٤، وذكر الصفحة التالية، وعدم مسّ سكتة `ۜ U+06DC` وعلامة `ۗ U+06D7` في يس ٣٦:٥٢ أو مسافاتهما."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0444",
+      "page": 444,
+      "linked_pages": [
+        444
+      ],
+      "decision": "Revise",
+      "reason": "لا يصح أن يكون «ما فعلته هذه الصفحة» هو الدليل على وصف الوحي بالبيان؛ الآيات نفسها هي التي عرضت الجزاء والعهد وشهادة الأعمال. التعديل موضعي ويحافظ على تعداد الفوائد.",
+      "witnesses": [
+        {
+          "page": 444,
+          "line": 80,
+          "surah_number": 36,
+          "verse": "٦٩",
+          "old_exact": "فانظر إلى ما فعلته هذه الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0444-01",
+          "page": 444,
+          "line": 80,
+          "old_exact": "فانظر إلى ما فعلته هذه الصفحة",
+          "new_exact": "فتأمّل ما بيّنته لك الآيات",
+          "old_byte_start": 16008,
+          "old_byte_end": 16061,
+          "old_utf8_bytes": 53,
+          "new_utf8_bytes": 48,
+          "intended_occurrences": 1,
+          "reason": "لا يصح أن يكون «ما فعلته هذه الصفحة» هو الدليل على وصف الوحي بالبيان؛ الآيات نفسها هي التي عرضت الجزاء والعهد وشهادة الأعمال. التعديل موضعي ويحافظ على تعداد الفوائد.",
+          "preserved_meaning_and_evidence": "يظل وصف القرآن بالذكر والبيان من يس ٣٦:٦٩، ونفي الشعر عن الوحي، والتمييز بين إنشاد النبي ﷺ وروايات الصحيحين، والأمثلة العملية؛ لا تغيير للنقول أو العزو."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0445",
+      "page": 445,
+      "linked_pages": [
+        445
+      ],
+      "decision": "Revise",
+      "reason": "الجملة تعلن منع إدخال آيات الصافات في ملف يس، مع أن ختام يس غنيّ عن هذه التعليمات. الوصلة بمعنى القدرة والبعث إلى مطلع الصافات أنفع دون حذفها.",
+      "witnesses": [
+        {
+          "page": 445,
+          "line": 80,
+          "surah_number": 36,
+          "verse": "٨٣",
+          "old_exact": "ولا يدخل من آياتها شيء في هذه الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0445-01",
+          "page": 445,
+          "line": 80,
+          "old_exact": "بعد هذه الآية تفتح سورة الصافات، ولا يدخل من آياتها شيء في هذه الصفحة.",
+          "new_exact": "وبعد هالختام تبدأ سورة الصافات بمشاهد من عظمة خلق الله وقدرته، قبل أن تعود إلى الحديث عن البعث.",
+          "old_byte_start": 15803,
+          "old_byte_end": 15929,
+          "old_utf8_bytes": 126,
+          "new_utf8_bytes": 172,
+          "intended_occurrences": 1,
+          "reason": "الجملة تعلن منع إدخال آيات الصافات في ملف يس، مع أن ختام يس غنيّ عن هذه التعليمات. الوصلة بمعنى القدرة والبعث إلى مطلع الصافات أنفع دون حذفها.",
+          "preserved_meaning_and_evidence": "آخر يس ٣٦:٨٣ بملكه تعالى ومرجع الخلق إليه محفوظ؛ أول الصافات ٣٧:١–٢٤ مستقل، ووصل القدرة بالبعث دون إدخال الآيات أو النص الجديد."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0447",
+      "page": 447,
+      "linked_pages": [
+        447
+      ],
+      "decision": "Revise",
+      "reason": "قول «الآية توقفت» و«لم تسرد بقية حديثه في هذه الصفحة» يمزج سرد القرين بتوزيع صفحات التطبيق. يحافظ البديل على عدم تسمية القرين، وعدم الجزم بأنه إنسان أو شيطان، وعلى تشويق القارئ إلى تتمة قوله.",
+      "witnesses": [
+        {
+          "page": 447,
+          "line": 126,
+          "surah_number": 37,
+          "verse": "٥١",
+          "old_exact": "والآية هنا توقفت عند قوله إنه كان له قرين"
+        },
+        {
+          "page": 447,
+          "line": 126,
+          "surah_number": 37,
+          "verse": "٥١",
+          "old_exact": "ولا سردت بقية حديثه في هذه الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0447-01",
+          "page": 447,
+          "line": 126,
+          "old_exact": "والآية هنا توقفت عند قوله إنه كان له قرين، فما ذكرت اسمه ولا سردت بقية حديثه في هذه الصفحة. بتقرأ كلامه في الصفحة التالية.",
+          "new_exact": "إلى هنا عرفت أن للمتحدث قرينًا من غير ما تُسمّيه الآية، وبتعرف في الصفحة التالية وش كان يقول له قرينه.",
+          "old_byte_start": 18521,
+          "old_byte_end": 18740,
+          "old_utf8_bytes": 219,
+          "new_utf8_bytes": 184,
+          "intended_occurrences": 1,
+          "reason": "قول «الآية توقفت» و«لم تسرد بقية حديثه في هذه الصفحة» يمزج سرد القرين بتوزيع صفحات التطبيق. يحافظ البديل على عدم تسمية القرين، وعدم الجزم بأنه إنسان أو شيطان، وعلى تشويق القارئ إلى تتمة قوله.",
+          "preserved_meaning_and_evidence": "الآية الصافات ٣٧:٥١ وحدها خبر القائل أن له قرينًا؛ تبقى روايات مجاهد وابن عباس منسوبة، ولا تُختلق هوية أو كلمات للقرين. وصل ص٤٤٨ محفوظ."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0448",
+      "page": 448,
+      "linked_pages": [
+        448
+      ],
+      "decision": "Keep",
+      "reason": "«هكذا انتهت الصفحة» هنا مدخل لخلاصة ذات وظيفة تعليمية واضحة: المقابلة بين نجاة مؤمن من قرين، وعجز الأمم رغم كثرتها، ونجاة نوح بعد دعائه. وتُوصل طبيعة تكملة القصة في الصفحة التالية. لا يُصلح حذف الجملة شيئًا؛ وقد يضعف الإيقاع والتذكّر.",
+      "witnesses": [
+        {
+          "page": 448,
+          "line": 110,
+          "surah_number": 37,
+          "verse": "٧٦",
+          "old_exact": "هكذا انتهت الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0449",
+      "page": 449,
+      "linked_pages": [
+        449
+      ],
+      "decision": "Keep",
+      "reason": "الوقوف عند جواب الابن في الصافات ٣٧:١٠٢ وقفة سردية مقصودة في ذروة ابتلاء إبراهيم، تهيئ لقراءة الفرج في ٣٧:١٠٣ وما بعدها. صيغة مخاطبة القارئ طبيعية، ولا تتضمن أمرًا آليًا بنقل نص. إبقاؤها يصون عنصر التأمّل والتدرّج.",
+      "witnesses": [
+        {
+          "page": 449,
+          "line": 102,
+          "surah_number": 37,
+          "verse": "١٠٢",
+          "old_exact": "وهنا تقف الصفحة عند جواب الابن"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A18-P0450",
+      "page": 450,
+      "linked_pages": [
+        450
+      ],
+      "decision": "Revise",
+      "reason": "عبارة «تنتهي الصفحة» لا تزيد فهم خبر إلياس، بينما قول القرآن ما يليه عن رد قومه جزء مهم من سياق قصته. تُحرّر الوصلة لتكون بين الدعوة والجواب دون ذكر حدود الملف.",
+      "witnesses": [
+        {
+          "page": 450,
+          "line": 96,
+          "surah_number": 37,
+          "verse": "١٢٦",
+          "old_exact": "وتنتهي الصفحة قبل أن يذكر القرآن جواب قوم إلياس"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J13-P0450-01",
+          "page": 450,
+          "line": 96,
+          "old_exact": "وتنتهي الصفحة قبل أن يذكر القرآن جواب قوم إلياس؛ وستراه في الآية التالية.",
+          "new_exact": "ويجي جواب قوم إلياس في الآية اللي بعدها، فتكتمل صورة موقفهم من دعوته.",
+          "old_byte_start": 14830,
+          "old_byte_end": 14963,
+          "old_utf8_bytes": 133,
+          "new_utf8_bytes": 125,
+          "intended_occurrences": 1,
+          "reason": "عبارة «تنتهي الصفحة» لا تزيد فهم خبر إلياس، بينما قول القرآن ما يليه عن رد قومه جزء مهم من سياق قصته. تُحرّر الوصلة لتكون بين الدعوة والجواب دون ذكر حدود الملف.",
+          "preserved_meaning_and_evidence": "يبقى تفسير «بعل» بوجوهه دون حسم اسم موضع تاريخي، ودعوة إلياس للتوحيد في ٣٧:١٢٣–١٢٦، مع وصل رد القوم في ٣٧:١٢٧ دون نقل آية."
+        }
+      ],
+      "linked_ids": []
+    }
+  ],
+  "counts": {
+    "total_ids": 12,
+    "Keep": 3,
+    "Revise": 9,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0,
+    "unique_replacements": 9,
+    "witness_occurrences": 14,
+    "pages": 12,
+    "identified_files": 36,
+    "context_pages": 10
+  },
+  "protected_scope_checks": {
+    "scope": "Adjudication only. All replacements are non-executed proposals relative to pinned production; no candidate reader or published artifact is produced.",
+    "production_reader_identities_verified": "12/12 Git blob SHA-1 and actual UTF-8 byte sizes against pinned manifest",
+    "production_final_report_identities_verified": "12/12 Git blob SHA-1 and actual UTF-8 byte sizes against pinned manifest",
+    "production_verification_identities_verified": "12/12 Git blob SHA-1 and actual UTF-8 byte sizes against pinned manifest",
+    "source_register_ids_verified": "12/12, no duplicate or missing queue ID",
+    "literal_witnesses_verified": "14/14 physical lines, complete-file single occurrence, byte half-open spans; one ID has two witness fragments, B22 has also an A-MERGE source fragment",
+    "patch_bounds_verified": "9/9 single occurrence, zero-based half-open original UTF-8 offsets and old/new byte lengths checked independently against pinned readers",
+    "patches_disjoint_per_reader": true,
+    "old_spans_have_no_quran_quotation_waqf_or_marker_delimiters": true,
+    "quranic_verse_lines_or_unumbered_quranic_citations_modified": false,
+    "hadith_and_attributions_modified": false,
+    "surah_titles_headers_and_display_metadata_modified": false,
+    "quran_verse_order_mushaf_original_production_github_application_or_published_text_modified": false,
+    "sakt_page_443": "36:52 contains `ۜ` U+06DC then `ۗ` U+06D7 after مَّرْقَدِنَا with spaces in continuous text; the only proposed patch on p0443 concerns line 74, 36:54, outside line 62 and both markers.",
+    "qiraat_page_442": "36:32 single verse line intact; preserve Hafs reading, Ibn Kathir report of the two forms of لَمَّا, and all diacritics.",
+    "hadith_page_435": "Ibn Majah 3809 versus Ahmad 18362 separated; al-Albani authentication attributed only to Ibn Majah route, doubt “عن أبيه أو عن أخيه” retained, no conflated quote or invented unseen detail.",
+    "important_narrative_bridges": "No proposed patch removes the logical bridge to following verses; p0448 and p0449 intentionally Keep for narrative recap and suspense.",
+    "editorial_vs_sharia": "No human Sharia review, printing proof, typography verification or permission to publish is claimed."
+  },
+  "unresolved": []
+}

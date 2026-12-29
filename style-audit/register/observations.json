@@ -2,7 +2,7 @@
   "schema_version": 1,
   "pinned_production": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
   "manifest": "progress/CORPUS-STYLE-AUDIT-v1.json",
-  "source_archive_commit": "2d149516a2f619129259c92bd925b3979e8f8b13",
+  "source_archive_commit": "9aa3d92a5b95c8c1718c79e9c063dcd8962d7ed1",
   "coverage": {
     "auditor": 604,
     "editor": 604,
@@ -28263,7 +28263,7 @@
       "pages": [
         428
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28326,6 +28326,42 @@
           34
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "الخاتمة تصف حدود الصفحة بدل حركة الحجة: استبعاد البعث والسخرية منه، ثم الانتقال إلى اتهام الرسول ﷺ. تُراجع الجملة الإجرائية وحدها مع إبقاء الاستشراف للآية التالية.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 428,
+            "line": 68,
+            "surah_number": 34,
+            "verse": "٧",
+            "old_exact": "وتنتهي الصفحة على هذا الاعتراض"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0428-01",
+            "page": 428,
+            "line": 68,
+            "old_exact": "وتنتهي الصفحة على هذا الاعتراض، وستسمع في الصفحة التالية كيف انتقل بعض المكذبين من السخرية إلى اتهام الرسول ﷺ نفسه.",
+            "new_exact": "وفي الآية التالية تشوف كيف انتقل بعض المكذبين من السخرية من البعث إلى اتهام الرسول ﷺ نفسه.",
+            "old_byte_start": 12371,
+            "old_byte_end": 12582,
+            "old_utf8_bytes": 211,
+            "new_utf8_bytes": 164,
+            "intended_occurrences": 1,
+            "reason": "الخاتمة تصف حدود الصفحة بدل حركة الحجة: استبعاد البعث والسخرية منه، ثم الانتقال إلى اتهام الرسول ﷺ. تُراجع الجملة الإجرائية وحدها مع إبقاء الاستشراف للآية التالية.",
+            "preserved_meaning_and_evidence": "تبقى دلالة سبأ ٣٤:٧ وسعة علم الله وقدرته في الرد على إنكار البعث، مع حفظ نسبة الاتهام إلى المكذبين في ٣٤:٨ وعدم تعميمه.",
+            "admin_patch_key": "J13-P0428-01-L068"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28335,7 +28371,7 @@
       "pages": [
         433
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28385,6 +28421,42 @@
           34
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "الإشارة إلى «أول سطر في الصفحة القادمة» تتحدث عن ترتيب الملف؛ الوصلة المطلوبة هي تتابع سبأ ٣٤:٤٨ مع ٣٤:٤٩، حيث يظهر الحق ويبطل الباطل.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 433,
+            "line": 70,
+            "surah_number": 34,
+            "verse": "٤٨",
+            "old_exact": "أول سطر في الصفحة القادمة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0433-01",
+            "page": 433,
+            "line": 70,
+            "old_exact": "ويأتي بعدها أول سطر في الصفحة القادمة ليُعلن النتيجة",
+            "new_exact": "ثم تأتي الآية التالية لتعلن النتيجة",
+            "old_byte_start": 13989,
+            "old_byte_end": 14085,
+            "old_utf8_bytes": 96,
+            "new_utf8_bytes": 65,
+            "intended_occurrences": 1,
+            "reason": "الإشارة إلى «أول سطر في الصفحة القادمة» تتحدث عن ترتيب الملف؛ الوصلة المطلوبة هي تتابع سبأ ٣٤:٤٨ مع ٣٤:٤٩، حيث يظهر الحق ويبطل الباطل.",
+            "preserved_meaning_and_evidence": "يبقى تفسير «يقذف بالحق» ووجها السعدي وابن كثير، ودلالة علم الله بالغيب ووصول الحق كما في ٣٤:٤٩.",
+            "admin_patch_key": "J13-P0433-01-L070"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28394,7 +28466,7 @@
       "pages": [
         442
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28444,6 +28516,42 @@
           36
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "تمييز قراءة تشديد «لمّا» وتخفيفها ضرورة علمية، لكن «النص المحفوظ» و«رسم المتصل» يشبهان محضر حفظ البيانات. يصاغ التنبيه للقارئ مع إبقاء حفص والقراءات الأخرى.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 442,
+            "line": 26,
+            "surah_number": 36,
+            "verse": "٣٢",
+            "old_exact": "النص المحفوظ هنا هو رسم المتصل في مصحف حفص"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0442-01",
+            "page": 442,
+            "line": 26,
+            "old_exact": "النص المحفوظ هنا هو رسم المتصل في مصحف حفص، ولا نبدّل لفظه بقراءة أخرى داخل الآية.",
+            "new_exact": "واللفظ الذي تقرؤه هنا برواية حفص محفوظ برسمه وضبطه، ونذكر القراءات الأخرى في الشرح من غير ما نبدّل نص الآية.",
+            "old_byte_start": 4408,
+            "old_byte_end": 4556,
+            "old_utf8_bytes": 148,
+            "new_utf8_bytes": 196,
+            "intended_occurrences": 1,
+            "reason": "تمييز قراءة تشديد «لمّا» وتخفيفها ضرورة علمية، لكن «النص المحفوظ» و«رسم المتصل» يشبهان محضر حفظ البيانات. يصاغ التنبيه للقارئ مع إبقاء حفص والقراءات الأخرى.",
+            "preserved_meaning_and_evidence": "النص القرآني يس ٣٦:٣٢ ورسم حفص وضبطه ووجها القراءات في شرح ابن كثير، ومعنى حشر الجميع عند الله، باقية بلا تعديل.",
+            "admin_patch_key": "J13-P0442-01-L026"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28453,7 +28561,7 @@
       "pages": [
         443
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28503,6 +28611,42 @@
           36
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "توقّف الصفحة عند «الحساب والعدل» وصف تحريري؛ المقصود تأكيد ختام يس ٣٦:٥٤ بأن الحساب عادل، مع إبقاء الوصلة الصريحة بالمشهد الآتي لأهل الجنة والمكذبين.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 443,
+            "line": 74,
+            "surah_number": 36,
+            "verse": "٥٤",
+            "old_exact": "وهنا تقف الصفحة عند الحساب والعدل"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0443-01",
+            "page": 443,
+            "line": 74,
+            "old_exact": "وهنا تقف الصفحة عند الحساب والعدل.",
+            "new_exact": "وهنا يتأكد أن حساب الخلق قائم على العدل.",
+            "old_byte_start": 15151,
+            "old_byte_end": 15213,
+            "old_utf8_bytes": 62,
+            "new_utf8_bytes": 72,
+            "intended_occurrences": 1,
+            "reason": "توقّف الصفحة عند «الحساب والعدل» وصف تحريري؛ المقصود تأكيد ختام يس ٣٦:٥٤ بأن الحساب عادل، مع إبقاء الوصلة الصريحة بالمشهد الآتي لأهل الجنة والمكذبين.",
+            "preserved_meaning_and_evidence": "حفظ العدل والجزاء من ٣٦:٥٤، وذكر الصفحة التالية، وعدم مسّ سكتة `ۜ U+06DC` وعلامة `ۗ U+06D7` في يس ٣٦:٥٢ أو مسافاتهما.",
+            "admin_patch_key": "J13-P0443-01-L074"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28512,7 +28656,7 @@
       "pages": [
         444
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28562,6 +28706,42 @@
           36
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "لا يصح أن يكون «ما فعلته هذه الصفحة» هو الدليل على وصف الوحي بالبيان؛ الآيات نفسها هي التي عرضت الجزاء والعهد وشهادة الأعمال. التعديل موضعي ويحافظ على تعداد الفوائد.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 444,
+            "line": 80,
+            "surah_number": 36,
+            "verse": "٦٩",
+            "old_exact": "فانظر إلى ما فعلته هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0444-01",
+            "page": 444,
+            "line": 80,
+            "old_exact": "فانظر إلى ما فعلته هذه الصفحة",
+            "new_exact": "فتأمّل ما بيّنته لك الآيات",
+            "old_byte_start": 16008,
+            "old_byte_end": 16061,
+            "old_utf8_bytes": 53,
+            "new_utf8_bytes": 48,
+            "intended_occurrences": 1,
+            "reason": "لا يصح أن يكون «ما فعلته هذه الصفحة» هو الدليل على وصف الوحي بالبيان؛ الآيات نفسها هي التي عرضت الجزاء والعهد وشهادة الأعمال. التعديل موضعي ويحافظ على تعداد الفوائد.",
+            "preserved_meaning_and_evidence": "يظل وصف القرآن بالذكر والبيان من يس ٣٦:٦٩، ونفي الشعر عن الوحي، والتمييز بين إنشاد النبي ﷺ وروايات الصحيحين، والأمثلة العملية؛ لا تغيير للنقول أو العزو.",
+            "admin_patch_key": "J13-P0444-01-L080"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28571,7 +28751,7 @@
       "pages": [
         445
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28621,6 +28801,42 @@
           36
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "الجملة تعلن منع إدخال آيات الصافات في ملف يس، مع أن ختام يس غنيّ عن هذه التعليمات. الوصلة بمعنى القدرة والبعث إلى مطلع الصافات أنفع دون حذفها.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 445,
+            "line": 80,
+            "surah_number": 36,
+            "verse": "٨٣",
+            "old_exact": "ولا يدخل من آياتها شيء في هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0445-01",
+            "page": 445,
+            "line": 80,
+            "old_exact": "بعد هذه الآية تفتح سورة الصافات، ولا يدخل من آياتها شيء في هذه الصفحة.",
+            "new_exact": "وبعد هالختام تبدأ سورة الصافات بمشاهد من عظمة خلق الله وقدرته، قبل أن تعود إلى الحديث عن البعث.",
+            "old_byte_start": 15803,
+            "old_byte_end": 15929,
+            "old_utf8_bytes": 126,
+            "new_utf8_bytes": 172,
+            "intended_occurrences": 1,
+            "reason": "الجملة تعلن منع إدخال آيات الصافات في ملف يس، مع أن ختام يس غنيّ عن هذه التعليمات. الوصلة بمعنى القدرة والبعث إلى مطلع الصافات أنفع دون حذفها.",
+            "preserved_meaning_and_evidence": "آخر يس ٣٦:٨٣ بملكه تعالى ومرجع الخلق إليه محفوظ؛ أول الصافات ٣٧:١–٢٤ مستقل، ووصل القدرة بالبعث دون إدخال الآيات أو النص الجديد.",
+            "admin_patch_key": "J13-P0445-01-L080"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28630,7 +28846,7 @@
       "pages": [
         447
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28706,6 +28922,49 @@
           37
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "قول «الآية توقفت» و«لم تسرد بقية حديثه في هذه الصفحة» يمزج سرد القرين بتوزيع صفحات التطبيق. يحافظ البديل على عدم تسمية القرين، وعدم الجزم بأنه إنسان أو شيطان، وعلى تشويق القارئ إلى تتمة قوله.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 447,
+            "line": 126,
+            "surah_number": 37,
+            "verse": "٥١",
+            "old_exact": "والآية هنا توقفت عند قوله إنه كان له قرين"
+          },
+          {
+            "page": 447,
+            "line": 126,
+            "surah_number": 37,
+            "verse": "٥١",
+            "old_exact": "ولا سردت بقية حديثه في هذه الصفحة"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0447-01",
+            "page": 447,
+            "line": 126,
+            "old_exact": "والآية هنا توقفت عند قوله إنه كان له قرين، فما ذكرت اسمه ولا سردت بقية حديثه في هذه الصفحة. بتقرأ كلامه في الصفحة التالية.",
+            "new_exact": "إلى هنا عرفت أن للمتحدث قرينًا من غير ما تُسمّيه الآية، وبتعرف في الصفحة التالية وش كان يقول له قرينه.",
+            "old_byte_start": 18521,
+            "old_byte_end": 18740,
+            "old_utf8_bytes": 219,
+            "new_utf8_bytes": 184,
+            "intended_occurrences": 1,
+            "reason": "قول «الآية توقفت» و«لم تسرد بقية حديثه في هذه الصفحة» يمزج سرد القرين بتوزيع صفحات التطبيق. يحافظ البديل على عدم تسمية القرين، وعدم الجزم بأنه إنسان أو شيطان، وعلى تشويق القارئ إلى تتمة قوله.",
+            "preserved_meaning_and_evidence": "الآية الصافات ٣٧:٥١ وحدها خبر القائل أن له قرينًا؛ تبقى روايات مجاهد وابن عباس منسوبة، ولا تُختلق هوية أو كلمات للقرين. وصل ص٤٤٨ محفوظ.",
+            "admin_patch_key": "J13-P0447-01-L126"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -28715,7 +28974,7 @@
       "pages": [
         448
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28765,6 +29024,26 @@
           37
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Keep",
+        "reason": "«هكذا انتهت الصفحة» هنا مدخل لخلاصة ذات وظيفة تعليمية واضحة: المقابلة بين نجاة مؤمن من قرين، وعجز الأمم رغم كثرتها، ونجاة نوح بعد دعائه. وتُوصل طبيعة تكملة القصة في الصفحة التالية. لا يُصلح حذف الجملة شيئًا؛ وقد يضعف الإيقاع والتذكّر.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 448,
+            "line": 110,
+            "surah_number": 37,
+            "verse": "٧٦",
+            "old_exact": "هكذا انتهت الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -28774,7 +29053,7 @@
       "pages": [
         449
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28824,6 +29103,26 @@
           37
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Keep",
+        "reason": "الوقوف عند جواب الابن في الصافات ٣٧:١٠٢ وقفة سردية مقصودة في ذروة ابتلاء إبراهيم، تهيئ لقراءة الفرج في ٣٧:١٠٣ وما بعدها. صيغة مخاطبة القارئ طبيعية، ولا تتضمن أمرًا آليًا بنقل نص. إبقاؤها يصون عنصر التأمّل والتدرّج.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 449,
+            "line": 102,
+            "surah_number": 37,
+            "verse": "١٠٢",
+            "old_exact": "وهنا تقف الصفحة عند جواب الابن"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -28833,7 +29132,7 @@
       "pages": [
         450
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/A18/mushaf-style-audit-A18-report.md",
       "details": {
         "report_lines": [
@@ -28896,6 +29195,42 @@
           37
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "عبارة «تنتهي الصفحة» لا تزيد فهم خبر إلياس، بينما قول القرآن ما يليه عن رد قومه جزء مهم من سياق قصته. تُحرّر الوصلة لتكون بين الدعوة والجواب دون ذكر حدود الملف.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 450,
+            "line": 96,
+            "surah_number": 37,
+            "verse": "١٢٦",
+            "old_exact": "وتنتهي الصفحة قبل أن يذكر القرآن جواب قوم إلياس"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0450-01",
+            "page": 450,
+            "line": 96,
+            "old_exact": "وتنتهي الصفحة قبل أن يذكر القرآن جواب قوم إلياس؛ وستراه في الآية التالية.",
+            "new_exact": "ويجي جواب قوم إلياس في الآية اللي بعدها، فتكتمل صورة موقفهم من دعوته.",
+            "old_byte_start": 14830,
+            "old_byte_end": 14963,
+            "old_utf8_bytes": 133,
+            "new_utf8_bytes": 125,
+            "intended_occurrences": 1,
+            "reason": "عبارة «تنتهي الصفحة» لا تزيد فهم خبر إلياس، بينما قول القرآن ما يليه عن رد قومه جزء مهم من سياق قصته. تُحرّر الوصلة لتكون بين الدعوة والجواب دون ذكر حدود الملف.",
+            "preserved_meaning_and_evidence": "يبقى تفسير «بعل» بوجوهه دون حسم اسم موضع تاريخي، ودعوة إلياس للتوحيد في ٣٧:١٢٣–١٢٦، مع وصل رد القوم في ٣٧:١٢٧ دون نقل آية.",
+            "admin_patch_key": "J13-P0450-01-L096"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -32261,7 +32596,7 @@
       "pages": [
         435
       ],
-      "status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "status": "تحكيم: إحلال مقترح — لم ينفذ",
       "source": "style-audit/B22/mushaf-style-audit-B22-coverage.json",
       "details": {
         "id": "B22-N435-054-01",
@@ -32300,6 +32635,49 @@
           35
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح للمراجعة المستقلة — غير منفذ",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Revise",
+        "reason": "بعد إيضاح اختلاف ابن ماجه وأحمد، الإحالة إلى سجل المصادر تقطع شرح فضل الذكر. استبدالها بجملة تُبقي للقارئ أثر اختلاف الإسناد أدق وأنسب للسرد.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 435,
+            "line": 54,
+            "surah_number": 35,
+            "verse": "١٠",
+            "old_exact": "وتفصيل الحكم موضَّح في سجل المصادر."
+          },
+          {
+            "page": 435,
+            "line": 54,
+            "surah_number": 35,
+            "verse": "١٠",
+            "old_exact": "سجل المصادر"
+          }
+        ],
+        "replacements": [
+          {
+            "patch_id": "J13-P0435-01",
+            "page": 435,
+            "line": 54,
+            "old_exact": "وتفصيل الحكم موضَّح في سجل المصادر.",
+            "new_exact": "وهذا الاختلاف يؤخذ في الحسبان عند النظر في الإسناد.",
+            "old_byte_start": 11356,
+            "old_byte_end": 11420,
+            "old_utf8_bytes": 64,
+            "new_utf8_bytes": 93,
+            "intended_occurrences": 1,
+            "reason": "بعد إيضاح اختلاف ابن ماجه وأحمد، الإحالة إلى سجل المصادر تقطع شرح فضل الذكر. استبدالها بجملة تُبقي للقارئ أثر اختلاف الإسناد أدق وأنسب للسرد.",
+            "preserved_meaning_and_evidence": "يبقى حديث النعمان بن بشير بعزو ابن ماجه (٣٨٠٩) وأحمد، وإفراد ألفاظ التسبيح والتهليل والتحميد عن زيادة التكبير، وتصحيح الألباني لرواية ابن ماجه، والشك «عن أبيه أو عن أخيه»، ورفض تخيل الكيفية الغيبية.",
+            "admin_patch_key": "J13-P0435-01-L054"
+          }
+        ],
+        "linked_ids": [],
+        "execution_status": "pending_independent_verification",
+        "verified_witnesses": true
       }
     },
     {
@@ -42989,7 +43367,7 @@
       "pages": [
         420
       ],
-      "status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "status": "تحكيم: إبقاء — لا تعديل",
       "source": "style-audit/A-MERGE/mushaf-style-audit-A-MERGE-data.json",
       "details": {
         "line": 59,
@@ -43018,6 +43396,26 @@
           33
         ],
         "reference_surahs": []
+      },
+      "initial_status": "مرشح سياقي للتحكيم — ليس خطأ أو تعديلًا",
+      "adjudication": {
+        "batch": "J13",
+        "decision": "Keep",
+        "reason": "التعقيب يقابل بين من اعتذروا عن الوفاء ومن صدّقوا الوعد حين اشتدّ الحصار؛ وهو جزء من خلاصة تربوية مباشرة عن زيادة الإيمان والتسليم، لا أمر بتنظيم ملف أو حذف آية. تغيير اللفظ وحده لا يضيف وضوحًا ملموسًا.",
+        "source": "style-audit/adjudication/J13/mushaf-style-adjudication-J13-decisions.json",
+        "witnesses": [
+          {
+            "page": 420,
+            "line": 59,
+            "surah_number": 33,
+            "verse": "٢٢",
+            "old_exact": "تنتهي الصفحة"
+          }
+        ],
+        "replacements": [],
+        "linked_ids": [],
+        "execution_status": "no_edit",
+        "verified_witnesses": true
       }
     },
     {
@@ -57824,10 +58222,10 @@
     "note": "المؤشرات والأمثلة والمرشحات في التقرير والبيانات وليست عداد أخطاء. الإسناد المكاني التقريبي للسور ليس حكمًا دلاليًا. لم يُعدل أي قارئ."
   },
   "adjudication": {
-    "decisions_completed": 185,
+    "decisions_completed": 197,
     "decision_counts": {
-      "Keep": 39,
-      "Revise": 133,
+      "Keep": 42,
+      "Revise": 142,
       "Optional": 11,
       "Document": 2,
       "Blocked": 0
@@ -57845,9 +58243,10 @@
       "J09",
       "J10",
       "J11",
-      "J12"
+      "J12",
+      "J13"
     ],
-    "revision_candidates": 149,
+    "revision_candidates": 158,
     "verified_revision_pages": 43,
     "revision_candidates_written": 102,
     "held_patch_count": 1,
