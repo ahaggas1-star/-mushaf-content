@@ -1,0 +1,903 @@
+{
+  "batch_id": "J07",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 233,
+      "reader_path": "pages/p0233/reviewed-v2.md",
+      "reader_git_blob": "e5fcf8e4006b6b87644a62c797946feb17f29da1",
+      "reader_bytes": 14632,
+      "final_report_path": "pages/p0233/final-check.md",
+      "final_report_git_blob": "4095f12f94437da2392acc576698dbd23f472c3d",
+      "final_report_bytes": 31456,
+      "verification_path": "pages/p0233/verification-v2.md",
+      "verification_git_blob": "fa4b8cc3d90feab4ba9e98dc7b1ccc4e0606e1c5",
+      "verification_bytes": 50437
+    },
+    {
+      "page": 234,
+      "reader_path": "pages/p0234/reviewed-v2.md",
+      "reader_git_blob": "41e6fe64294a819c1f95e9d98241c4f5ea62aba1",
+      "reader_bytes": 15039,
+      "final_report_path": "pages/p0234/final-check.md",
+      "final_report_git_blob": "92af75defb20bfc5e69eac75d529472641a2fd88",
+      "final_report_bytes": 25873,
+      "verification_path": "pages/p0234/verification-v2.md",
+      "verification_git_blob": "14821a3cf96a0b113285bfd855a5324eb7330e8e",
+      "verification_bytes": 49848
+    },
+    {
+      "page": 236,
+      "reader_path": "pages/p0236/reviewed-v2.md",
+      "reader_git_blob": "0419d369bb3ff965ffbe33ebcb9da73da289ac87",
+      "reader_bytes": 17341,
+      "final_report_path": "pages/p0236/final-check.md",
+      "final_report_git_blob": "279951be01b684f5624d1dae3c8a476e84124039",
+      "final_report_bytes": 26243,
+      "verification_path": "pages/p0236/verification-v2.md",
+      "verification_git_blob": "91d565bf1596decb46fc1d55c860fb3be8b5a84e",
+      "verification_bytes": 52632
+    },
+    {
+      "page": 237,
+      "reader_path": "pages/p0237/reviewed-v2.md",
+      "reader_git_blob": "afc1155683e7e3cc5668d716537470d825bbe69e",
+      "reader_bytes": 16222,
+      "final_report_path": "pages/p0237/final-check.md",
+      "final_report_git_blob": "404ed2a1bd11df24bfcdd64d5789a5ecc1b708ae",
+      "final_report_bytes": 29851,
+      "verification_path": "pages/p0237/verification-v2.md",
+      "verification_git_blob": "3e32b423a5228ba638a45004517af29060fa443f",
+      "verification_bytes": 60431
+    },
+    {
+      "page": 241,
+      "reader_path": "pages/p0241/reviewed-v2.md",
+      "reader_git_blob": "81f6232c5a8b39a7258cc9cfc1f13b0edd605d32",
+      "reader_bytes": 15537,
+      "final_report_path": "pages/p0241/final-check.md",
+      "final_report_git_blob": "5800123e1090898997c101f32a4f9e659bb36341",
+      "final_report_bytes": 30569,
+      "verification_path": "pages/p0241/verification-v2.md",
+      "verification_git_blob": "228a257b64b5c94051688f157d76ffedee981109",
+      "verification_bytes": 58546
+    },
+    {
+      "page": 242,
+      "reader_path": "pages/p0242/style-reviewed-v2.md",
+      "reader_git_blob": "3b2400ba10e6ff70b449505fb405797663afe031",
+      "reader_bytes": 12805,
+      "final_report_path": "pages/p0242/style-final-check.md",
+      "final_report_git_blob": "e6132bdccd7d69e7a61a4202840167a82b7b1a2a",
+      "final_report_bytes": 22270,
+      "verification_path": "pages/p0242/style-verification-v2.md",
+      "verification_git_blob": "3b2e9bdc99c8bd0da4eab82d6dbc2d7485fe80c4",
+      "verification_bytes": 59199
+    },
+    {
+      "page": 243,
+      "reader_path": "pages/p0243/reviewed-v2.md",
+      "reader_git_blob": "1776a9bd07c962385ad89ce0749d23e8a9f86380",
+      "reader_bytes": 13856,
+      "final_report_path": "pages/p0243/final-check.md",
+      "final_report_git_blob": "b2142792d715433a83d0c2a5daa51f6a10dac8f7",
+      "final_report_bytes": 29073,
+      "verification_path": "pages/p0243/verification-v2.md",
+      "verification_git_blob": "706d3b6c9a4f7ab2b28112f881c90c643afba628",
+      "verification_bytes": 56276
+    },
+    {
+      "page": 245,
+      "reader_path": "pages/p0245/reviewed-v2.md",
+      "reader_git_blob": "06865b82a860981f86b8e229e5101d6881ee2b2b",
+      "reader_bytes": 13307,
+      "final_report_path": "pages/p0245/final-check.md",
+      "final_report_git_blob": "9492b8173eaa88009f65d1fef378a513c9082880",
+      "final_report_bytes": 25633,
+      "verification_path": "pages/p0245/verification-v2.md",
+      "verification_git_blob": "5189cf94f357e83d6e1d701acc5d8013918205e7",
+      "verification_bytes": 51449
+    },
+    {
+      "page": 246,
+      "reader_path": "pages/p0246/reviewed-v2.md",
+      "reader_git_blob": "f0148fb2e828a23795415704c3154eacf43f211a",
+      "reader_bytes": 14720,
+      "final_report_path": "pages/p0246/final-check.md",
+      "final_report_git_blob": "f54cd89d90c1795a1c7cfce5d3afd73c7e0bdd7f",
+      "final_report_bytes": 27903,
+      "verification_path": "pages/p0246/verification-v2.md",
+      "verification_git_blob": "448d2551a5a2f5b817cd3a44474c00d06d9b5dd1",
+      "verification_bytes": 95888
+    },
+    {
+      "page": 248,
+      "reader_path": "pages/p0248/reviewed-v2.md",
+      "reader_git_blob": "82d36a31b6a708c7c9b6275213e1e2b4f1a81add",
+      "reader_bytes": 15636,
+      "final_report_path": "pages/p0248/final-check.md",
+      "final_report_git_blob": "dbe58e88cc6a934d78328e980d2a260d2a1c87f5",
+      "final_report_bytes": 31816,
+      "verification_path": "pages/p0248/verification-v2.md",
+      "verification_git_blob": "0acd91eb12b93c170ccae7c643ed3ed61b7f3f0e",
+      "verification_bytes": 58568
+    },
+    {
+      "page": 249,
+      "reader_path": "pages/p0249/reviewed-v2.md",
+      "reader_git_blob": "16fcb19af15e6a60fdff675ca61cdc0c05f2d53d",
+      "reader_bytes": 13589,
+      "final_report_path": "pages/p0249/final-check.md",
+      "final_report_git_blob": "bd13a5f854d6723cabc508cee9208a48af7d25fd",
+      "final_report_bytes": 32281,
+      "verification_path": "pages/p0249/verification-v2.md",
+      "verification_git_blob": "fc34d2400a1ccb5511ee3c5946460a6d0fd8644e",
+      "verification_bytes": 59398
+    },
+    {
+      "page": 251,
+      "reader_path": "pages/p0251/reviewed-v2.md",
+      "reader_git_blob": "9bb94bcb97d6e88be2f9491534414b246e22285a",
+      "reader_bytes": 15377,
+      "final_report_path": "pages/p0251/final-check.md",
+      "final_report_git_blob": "bb7f7a2f47c867c467f9a9a77329a45cfa1880e0",
+      "final_report_bytes": 24827,
+      "verification_path": "pages/p0251/verification-v2.md",
+      "verification_git_blob": "0a71aa98882a86de3cacd01fd38ddb074103a7a4",
+      "verification_bytes": 50979
+    }
+  ],
+  "decisions": [
+    {
+      "id": "AM-P0233-L066-B12799",
+      "page": 233,
+      "linked_pages": [
+        233
+      ],
+      "decision": "Keep",
+      "reason": "«داخل القوس» وصف لموقع علامة الربع ۞ في أول هود ١١:١٠٨، وهو مفيد لئلا يخلط القارئ بين العلامة والكلمة القرآنية؛ بقية الفقرة تحفظ اختلاف التفسير ودوام النعيم. ليس وصفًا لعملية تحرير.",
+      "witnesses": [
+        {
+          "page": 233,
+          "line": 66,
+          "surah_number": 11,
+          "verse": "١٠٨",
+          "old_exact": "داخل القوس"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0234",
+      "page": 234,
+      "linked_pages": [
+        234
+      ],
+      "decision": "Revise",
+      "reason": "الختام يجمع معاني الاستقامة والإصلاح ثم يصف ضبط حدود ملف الصفحة؛ يمكن إبقاء الاستفادة والانتقال إلى هود ١١:١١٨ دون صيغة «نحافظ على الحد».",
+      "witnesses": [
+        {
+          "page": 234,
+          "line": 70,
+          "surah_number": 11,
+          "verse": "١١٧",
+          "old_exact": "نحافظ على الحد هنا ولا نستبق تفسير الآية التالية"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0234-01",
+          "page": 234,
+          "line": 70,
+          "old_exact": "وهكذا انتهت ص٢٣٤ بسؤال مهم عن مسؤولية الإنسان في نفسه ومجتمعه: الاستقامة، والبعد عن الظلم، والصلاة، والصبر، والإصلاح. أما أول ص٢٣٥ ففيها كلام عن اختلاف الناس ومشيئة الله، وما الذي ينتفع به المؤمن من هذا كله؛ نحافظ على الحد هنا ولا نستبق تفسير الآية التالية.",
+          "new_exact": "وهكذا تجمع الآيات بين مسؤولية الإنسان عن نفسه ومجتمعه: الاستقامة، والبعد عن الظلم، والصلاة، والصبر، والإصلاح. ثم ينتقل السياق إلى اختلاف الناس ومشيئة الله، وإلى ما ينتفع به المؤمن من هذا المعنى.",
+          "old_byte_start": 14384,
+          "old_byte_end": 14851,
+          "old_utf8_bytes": 467,
+          "new_utf8_bytes": 354,
+          "intended_occurrences": 1,
+          "reason": "إزالة أمر حفظ حدّ ملف الصفحة واستبداله بوصلة بين هود ١١:١١٧ ومعاني ١١:١١٨ بلا تكرار أو لغة إنتاج.",
+          "preserved_meaning_and_evidence": "بقيت الاستقامة والبعد عن الظلم والصلاة والصبر والإصلاح، وتعلّق الآيات التالية باختلاف الناس ومشيئة الله؛ لا تُستورد ١١:١١٨ قرآنيًا."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0236",
+      "page": 236,
+      "linked_pages": [
+        236
+      ],
+      "decision": "Revise",
+      "reason": "س١٥ يصرّح بمنشأ المثال في لغة الكاتب لا لغة القارئ، وس٥٧ يحجز مشهد البئر للصفحة اللاحقة. يلزم حفظ قيد عدم تعميم الحسد وعدم اختلاق قول ليوسف؛ لذلك اقتُرح إحلالان منفصلان.",
+      "witnesses": [
+        {
+          "page": 236,
+          "line": 15,
+          "surah_number": 12,
+          "verse": "٥",
+          "old_exact": "هذا مثال افتراضي من الكاتب"
+        },
+        {
+          "page": 236,
+          "line": 57,
+          "surah_number": 12,
+          "verse": "١٠",
+          "old_exact": "مو مطلوب أن ندخل الآن في مشهد البئر القادم"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0236-01",
+          "page": 236,
+          "line": 15,
+          "old_exact": "هذا مثال افتراضي من الكاتب، مو ادّعاء أن",
+          "new_exact": "وهذا مثال للتقريب، مو معناه أن",
+          "old_byte_start": 2499,
+          "old_byte_end": 2572,
+          "old_utf8_bytes": 73,
+          "new_utf8_bytes": 55,
+          "intended_occurrences": 1,
+          "reason": "القول «من الكاتب» توجيه إلى مصدر الصياغة لا معنى الآية؛ البديل سعودي أبيض ويحفظ احتراز عدم التعميم.",
+          "preserved_meaning_and_evidence": "بقي احتمال اختيار مَن يُخبر بالنعمة، وعدم الحكم على كل عين بالحسد أو إيجاب الكتمان، وحديث البخاري ٧٠٤٤ على الرؤيا الصحيحة بحدوده."
+        },
+        {
+          "patch_id": "J07-P0236-02",
+          "page": 236,
+          "line": 57,
+          "old_exact": "مو مطلوب أن ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة.",
+          "new_exact": "ومشهد البئر تكمله الآيات التالية، وما ننسب ليوسف كلامًا لم يذكره القرآن ولم يثبت في السنة.",
+          "old_byte_start": 11987,
+          "old_byte_end": 12147,
+          "old_utf8_bytes": 160,
+          "new_utf8_bytes": 164,
+          "intended_occurrences": 1,
+          "reason": "استبدال صياغة منع إدخال مشهد قادم بوصل قصصي مع إبقاء منع اختلاق أقوال يوسف؛ patch واحد يحكم A10 وA-MERGE.",
+          "preserved_meaning_and_evidence": "يبقى ظلم الإخوة وتفاوت الشرّ وتحفظ عدم الجزم بأقوال يوسف في المشهد التالي، دون استباق نص آية ١٢:١٥."
+        }
+      ],
+      "linked_ids": [
+        "AM-P0236-L057-B12008"
+      ]
+    },
+    {
+      "id": "B12-N236-065",
+      "page": 236,
+      "linked_pages": [
+        236
+      ],
+      "decision": "Revise",
+      "reason": "في س٦٥ قرينة مهمة على الفرق بين رسم الآية وعرض الكلمات وعلامة الأداء U+06EB، لكن تكرار تعليمات مقارنة الطبقات يثقل النثر. المقترح يختصر الآلية فقط ويصرّح بعدم تطابق الطبقتين أو تحويل الأداء إلى وقف.",
+      "witnesses": [
+        {
+          "page": 236,
+          "line": 65,
+          "surah_number": 12,
+          "verse": "١١",
+          "old_exact": "وفي لفظ ﴿لَا تَأْمَ۫نَّا﴾ علامة أداء دقيقة `۫ U+06EB` في المتصل."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0236-03",
+          "page": 236,
+          "line": 65,
+          "old_exact": "وفي الكلمات المعروضة ظهر سكون وعلامة أداء بتركيب آخر، وهذا فرق **ضبط وأداء داخل الكلمة** وليس علامة وقف بين الجمل، فلا نغيّر حرفًا من نص المتصل. ولا نستعمل اتفاق الرسم التقريبي دليلًا على أن الطبقتين متطابقتان حرفيًا.",
+          "new_exact": "وفي عرض الكلمات يظهر السكون وعلامة الأداء بتركيب مختلف؛ هذا فرق **ضبط وأداء داخل الكلمة** لا علامة وقف بين الجمل، ولا يدلّ تشابه الرسم على تطابق العرضين حرفيًا أو على تغيير لفظ الآية.",
+          "old_byte_start": 13118,
+          "old_byte_end": 13510,
+          "old_utf8_bytes": 392,
+          "new_utf8_bytes": 329,
+          "intended_occurrences": 1,
+          "reason": "اختصار عبارات تسوية طبقات النص من غير فقد توثيق اختلاف السكون والأداء وعدم مساواة المتصل بالكلمات؛ التعديل بعد المقتطف المحمي.",
+          "preserved_meaning_and_evidence": "يحفظ ﴿لَا تَأْمَ۫نَّا﴾ والرسم وU+06EB كما وردت داخل الغلاف السابق، ويحفظ نفي كونه وقفًا وتساوي الطبقتين ونفي تغيير القرآن."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0236-L057-B12008",
+      "page": 236,
+      "linked_pages": [
+        236
+      ],
+      "decision": "Revise",
+      "reason": "شاهد A-MERGE في س٥٧ جزء من موضع A10 نفسه، لا خطأ مستقل آخر. تحذف عبارة «ندخل الآن» ويُصان التحذير من نسبة كلام غير ثابت ليوسف، بإحلال واحد مشترك.",
+      "witnesses": [
+        {
+          "page": 236,
+          "line": 57,
+          "surah_number": 12,
+          "verse": "١٠",
+          "old_exact": "ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0236-02",
+          "page": 236,
+          "line": 57,
+          "old_exact": "مو مطلوب أن ندخل الآن في مشهد البئر القادم وننسب ليوسف أقوالًا لم ترد في آيات هذه الصفحة.",
+          "new_exact": "ومشهد البئر تكمله الآيات التالية، وما ننسب ليوسف كلامًا لم يذكره القرآن ولم يثبت في السنة.",
+          "old_byte_start": 11987,
+          "old_byte_end": 12147,
+          "old_utf8_bytes": 160,
+          "new_utf8_bytes": 164,
+          "intended_occurrences": 1,
+          "reason": "استبدال صياغة منع إدخال مشهد قادم بوصل قصصي مع إبقاء منع اختلاق أقوال يوسف؛ patch واحد يحكم A10 وA-MERGE.",
+          "preserved_meaning_and_evidence": "يبقى ظلم الإخوة وتفاوت الشرّ وتحفظ عدم الجزم بأقوال يوسف في المشهد التالي، دون استباق نص آية ١٢:١٥."
+        }
+      ],
+      "linked_ids": [
+        "A10-P0236"
+      ]
+    },
+    {
+      "id": "AM-P0236-L083-B16742",
+      "page": 236,
+      "linked_pages": [
+        236
+      ],
+      "decision": "Revise",
+      "reason": "بداية س٨٣ «وهنا تنتهي الصفحة» ملاحظة عن الحد أكثر منها شرحًا؛ يتضمن السطر في المقابل فرقًا أصيلًا بين خشية يعقوب الفراق وردّ الإخوة على خطر الذئب، فيبقى هذا الفرق والامتناع عن تخمين النيات والحوارات.",
+      "witnesses": [
+        {
+          "page": 236,
+          "line": 83,
+          "surah_number": 12,
+          "verse": "١٤",
+          "old_exact": "تنتهي الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0236-04",
+          "page": 236,
+          "line": 83,
+          "old_exact": "وهنا تنتهي الصفحة عند ردّهم. الأخوة تكلموا عن حمايته من الذئب، لكن حزن أبيهم من الفراق لم يُجب عنه صراحة في كلامهم المنقول. لاحظ هالفرق بين ما أقلق الأب وما ركز عليه الإخوة، دون الجزم بما دار في صدورهم لحظة الرد. الصفحة التالية تنقل ما حدث حين خرج يوسف معهم، وما يلزمنا الآن ألا نضيف إلى هذا الحوار تفاصيل لم ينزل بها قرآن أو تصح بها سنة.",
+          "new_exact": "الإخوة أجابوا عن خوف يعقوب من الذئب، لكنهم ما أجابوا صراحة عن حزنه من فراق يوسف. وهذا فرق بين ما أقلق الأب وما ركّز عليه الإخوة، من غير جزم بما دار في صدورهم لحظة الرد. وبعدها تنقل الآيات ما حدث حين خرج يوسف معهم، وما نزيد على الحوار تفاصيل لم يذكرها القرآن أو تثبت بها السنة.",
+          "old_byte_start": 16733,
+          "old_byte_end": 17339,
+          "old_utf8_bytes": 606,
+          "new_utf8_bytes": 494,
+          "intended_occurrences": 1,
+          "reason": "تخفيف «تنتهي الصفحة» وتعليمات عدم الإضافة إلى حوار محفوظ بنثر يشرح اختلاف بواعث السؤال والجواب، مع استمرار السرد.",
+          "preserved_meaning_and_evidence": "لا تسقط خشية يعقوب من الفراق أو الذئب ولا احتجاج الإخوة بقوتهم؛ يبقى النهي عن ادعاء معرفة النيات أو إضافة تفاصيل بغير نقل ثابت."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0237",
+      "page": 237,
+      "linked_pages": [
+        237
+      ],
+      "decision": "Revise",
+      "reason": "تعليل س٥٤ «هذا تقريب من الكاتب» يقاطع المعنى بلا حاجة؛ ينبغي الإبقاء على أن الدرهم لم يُحدّد عدده بثبوت تاريخي، وأن المقارنة تقريب لضعف الثمن لا تقدير مالي مسند.",
+      "witnesses": [
+        {
+          "page": 237,
+          "line": 54,
+          "surah_number": 12,
+          "verse": "٢٠",
+          "old_exact": "هذا تقريب من الكاتب، لا تقرير لسعر تاريخي"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0237-02",
+          "page": 237,
+          "line": 54,
+          "old_exact": "هذا تقريب من الكاتب، لا تقرير لسعر تاريخي.",
+          "new_exact": "هذا تقريب للمعنى، مو خبر عن مقدار الدراهم في تلك الواقعة.",
+          "old_byte_start": 11437,
+          "old_byte_end": 11513,
+          "old_utf8_bytes": 76,
+          "new_utf8_bytes": 103,
+          "intended_occurrences": 1,
+          "reason": "نزع إحالة الكاتب إلى نفسه مع إبقاء الحد الفاصل بين المشهد التعليمي وتعيين قيمة الدراهم تاريخيًا.",
+          "preserved_meaning_and_evidence": "لا رقم معيّن للدراهم بلا دليل؛ بقيت قلّة الثمن وزهد البائعين وكرامة يوسف التي لا تقاس بما دفعوا فيه."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0237-L052-B10835",
+      "page": 237,
+      "linked_pages": [
+        237
+      ],
+      "decision": "Revise",
+      "reason": "لفظ «نستورد» من خطاب تدوين المصادر. يمكن نفي الجزم بحكاية العبد الهارب مباشرة، مع الحفاظ على خلاف الطبري والسعدي وابن كثير في هوية البائع وعدم نسبة تعيينه إلى الآية نفسها.",
+      "witnesses": [
+        {
+          "page": 237,
+          "line": 52,
+          "surah_number": 12,
+          "verse": "٢٠",
+          "old_exact": "نستورد"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0237-01",
+          "page": 237,
+          "line": 52,
+          "old_exact": "ولا نستورد حكاية العبد الهارب على أنها خبر مقطوع به.",
+          "new_exact": "ولا نجزم بحكاية العبد الهارب كأنها خبر ثابت.",
+          "old_byte_start": 10828,
+          "old_byte_end": 10922,
+          "old_utf8_bytes": 94,
+          "new_utf8_bytes": 80,
+          "intended_occurrences": 1,
+          "reason": "كلمة «نستورد» من لغة العمل الداخلي؛ يستبدل بها نفي الجزم لا نفي وجود أقوال مختلفة في البائع.",
+          "preserved_meaning_and_evidence": "بقي تفسير الطبري والسعدي وترجيح ابن كثير للأخوة مع نقل احتمال أهل القافلة، وحفظ أن القرآن لم يعيّن البائع بنفسه."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0237-L072-B15528",
+      "page": 237,
+      "linked_pages": [
+        237
+      ],
+      "decision": "Keep",
+      "reason": "«وتنتهي الصفحة وقد عرفت يوسف...» تهيّئ انتقالًا قصصيًا طبيعيًا من البئر إلى مصر إلى ابتلاء البيت القادم؛ ليست تعليمات نسخ آية. حذفها يضعف التشويق والتسلسل بلا فائدة.",
+      "witnesses": [
+        {
+          "page": 237,
+          "line": 72,
+          "surah_number": 12,
+          "verse": "٢٢",
+          "old_exact": "تنتهي الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0241",
+      "page": 241,
+      "linked_pages": [
+        241
+      ],
+      "decision": "Revise",
+      "reason": "س٥٤ ينسب مثال العامل إلى الكاتب عوض توضيح حدّه للقارئ؛ وس٧٢ يتحدث عن اعتماد الصفحة التالية أسلوبيًا وعدم تعديل ملفها. يُصان موقف يوسف وظهور براءته، والحديث الصحيح، وسؤال المتكلم في ١٢:٥٣، مع إحلالين مستقلين.",
+      "witnesses": [
+        {
+          "page": 241,
+          "line": 54,
+          "surah_number": 12,
+          "verse": "٥٠",
+          "old_exact": "المثال من الكاتب"
+        },
+        {
+          "page": 241,
+          "line": 72,
+          "surah_number": 12,
+          "verse": "٥٢",
+          "old_exact": "الصفحة التالية المحققة أسلوبيًا تبسط لك الخلاف نفسه"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0241-01",
+          "page": 241,
+          "line": 54,
+          "old_exact": "المثال من الكاتب، وليس أمرًا شرعيًا بأن يؤخر كل مظلوم فرصة الخروج أو قبول العفو.",
+          "new_exact": "هذا المثال للتقريب، مو حكمًا يطلب من كل مظلوم تأخير فرصة خروجه أو رفض العفو.",
+          "old_byte_start": 10663,
+          "old_byte_end": 10808,
+          "old_utf8_bytes": 145,
+          "new_utf8_bytes": 137,
+          "intended_occurrences": 1,
+          "reason": "تحويل شرح منشأ المثال إلى قيد مباشر للقارئ، دون تحويل تصرف يوسف إلى فتوى عامة.",
+          "preserved_meaning_and_evidence": "ظل التفريق بين الخروج من السجن وظهور البراءة التامة، ومعنى حديث البخاري ٤٦٩٤، ورفض إلزام كل مظلوم بتأخير الخروج أو قبول العفو."
+        },
+        {
+          "patch_id": "J07-P0241-02",
+          "page": 241,
+          "line": 72,
+          "old_exact": "والصفحة التالية المحققة أسلوبيًا تبسط لك الخلاف نفسه؛ لذلك ما أكرر شرحها ولا أغيّرها هنا.",
+          "new_exact": "والخلاف في صاحب هذا القول له أثر في فهم الحوار، فاقرأ أقوال المفسرين مع سياق الآيات.",
+          "old_byte_start": 15177,
+          "old_byte_end": 15340,
+          "old_utf8_bytes": 163,
+          "new_utf8_bytes": 152,
+          "intended_occurrences": 1,
+          "reason": "رفع عبارة «المحققة أسلوبيًا» وحراسة ملفات الشرح مع إبقاء سؤال صاحب قول «وما أبرئ نفسي» القائم قبل الإحلال دون مساس.",
+          "preserved_meaning_and_evidence": "تظل أقوال المفسرين في المتكلم بيوسف ١٢:٥٣ مرتبطة بما سبق من البراءة، ولا يُعدل الاقتباس المحمي «وما أبرئ نفسي»."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0242",
+      "page": 242,
+      "linked_pages": [
+        242
+      ],
+      "decision": "Keep",
+      "reason": "افتتاحات «طيب» الخمس موزعة بين سؤال صاحب قول «وما أبرئ نفسي»، وصفة يوسف في تدبير الخزائن، والتوفيق مع النهي عن طلب الإمارة، وردّ الثمن، ومنع الكيل مستقبلًا. س٦٠ وس٦٤ متقاربان لكن السؤالين مختلفان فعليًا؛ أي تنويع قسري سيضعف المحادثة السعودية.",
+      "witnesses": [
+        {
+          "page": 242,
+          "line": 6,
+          "surah_number": 12,
+          "verse": "٥٣",
+          "old_exact": "طيب، من اللي يقول هنا إنه ما يبرّئ نفسه؟"
+        },
+        {
+          "page": 242,
+          "line": 60,
+          "surah_number": 12,
+          "verse": "٦٢",
+          "old_exact": "طيب، كيف يرجّع لهم الثمن ويكون هذا سببًا في رجوعهم؟"
+        },
+        {
+          "page": 242,
+          "line": 64,
+          "surah_number": 12,
+          "verse": "٦٣",
+          "old_exact": "طيب، كيف يقولون له إن الكيل مُنع منهم وهم جايبين طعامًا؟"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0243",
+      "page": 243,
+      "linked_pages": [
+        243
+      ],
+      "decision": "Revise",
+      "reason": "س٦٢ يحفظ نقل ابن كثير والسعدي والامتناع عن اختلاق حوار يوسف مع أخيه، ثم يوجّه إدارة النص لصفحة ٢٤٤. يستبدل الجزء الإداري بوصلة سردية لا تجرّد المعنى من احترازه.",
+      "witnesses": [
+        {
+          "page": 243,
+          "line": 62,
+          "surah_number": 12,
+          "verse": "٦٩",
+          "old_exact": "نترك وصف الحادثة التالية لصفحة ٢٤٤"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0243-01",
+          "page": 243,
+          "line": 62,
+          "old_exact": "نترك وصف الحادثة التالية لصفحة ٢٤٤، التي تبدأ بالآية ٧٠، من غير ما نستبقها بشرح عمليات أو اتهامات لأحد.",
+          "new_exact": "والآيات التالية تكمل ما جرى بعد اجتماع يوسف بأخيه، من غير أن نضيف حكايات عن طريقة تدبير الأمر أو نتّهم أحدًا بما لم يثبت.",
+          "old_byte_start": 13489,
+          "old_byte_end": 13676,
+          "old_utf8_bytes": 187,
+          "new_utf8_bytes": 218,
+          "intended_occurrences": 1,
+          "reason": "استبدال ترتيب الملفات في ص٢٤٤ بوصلة سردية، مع إبقاء حدود المعرفة عن قصة يوسف وأخيه.",
+          "preserved_meaning_and_evidence": "أقوال ابن كثير والسعدي في كتمان المعرفة وتدبير بقائه منسوبة إليهما، لا إلى نص الآية، ولا اختلاق حوار أو اتهام بغير بينة."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0245",
+      "page": 245,
+      "linked_pages": [
+        245
+      ],
+      "decision": "Revise",
+      "reason": "«ينتهي نطاق ص٢٤٥» و«نترك نصها وشرحها» عبارتان إنتاجيتان. يبقى الرابط الحقيقي بين رجاء يعقوب في ١٢:٨٦ وأمره بالبحث عن يوسف وأخيه في ١٢:٨٧، دون جزم بمستقبل مبتلى بعينه.",
+      "witnesses": [
+        {
+          "page": 245,
+          "line": 68,
+          "surah_number": 12,
+          "verse": "٨٦",
+          "old_exact": "هنا ينتهي نطاق ص٢٤٥ عند الآية ٨٦"
+        },
+        {
+          "page": 245,
+          "line": 68,
+          "surah_number": 12,
+          "verse": "٨٦",
+          "old_exact": "نترك نصها وشرحها للصفحة التالية"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0245-01",
+          "page": 245,
+          "line": 68,
+          "old_exact": "هنا ينتهي نطاق ص٢٤٥ عند الآية ٨٦. والآية التي تليها تبدأ بتوجيه يعقوب أبناءه للبحث عن يوسف وأخيه، فتظهر ثمرة رجائه في تصرفه، لكن نترك نصها وشرحها للصفحة التالية.",
+          "new_exact": "وبعد ما أظهر يعقوب رجاءه في الله، ستراه في الآية التالية يوجّه أبناءه للبحث عن يوسف وأخيه؛ فيظهر أثر هذا الرجاء في سعيه، مو في كلامه وحده.",
+          "old_byte_start": 12824,
+          "old_byte_end": 13116,
+          "old_utf8_bytes": 292,
+          "new_utf8_bytes": 249,
+          "intended_occurrences": 1,
+          "reason": "إزالة عبارة «نطاق الصفحة» وحجز الشرح، وتحويلها إلى صلة عملية بين رجاء يعقوب في ١٢:٨٦ وأمره بالبحث في ١٢:٨٧.",
+          "preserved_meaning_and_evidence": "يبقى الرجاء في الله وتوجيه الأبناء للبحث عن يوسف وأخيه، دون ادعاء علم يعقوب بجميع التفاصيل الغيبية أو ضمان للمبتلى المعاصر."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0246-L069-B14276",
+      "page": 246,
+      "linked_pages": [
+        246
+      ],
+      "decision": "Keep",
+      "reason": "«وتنتهي الصفحة قبل وصول البشير» جزء من وقف سردي مقصود: ترك يعقوب مع أثر كلمة قاسية، ثم كشف ما يحدث عند وصول القميص في الصفحة التالية. لا يعرض تعليمات ضبط نص، بل يُشوق القارئ للمشهد الثابت.",
+      "witnesses": [
+        {
+          "page": 246,
+          "line": 69,
+          "surah_number": 12,
+          "verse": "٩٥",
+          "old_exact": "تنتهي الصفحة"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "A10-P0248",
+      "page": 248,
+      "linked_pages": [
+        248
+      ],
+      "decision": "Revise",
+      "reason": "الفارق بين رواية حفص وأقوال التفسير في القراءات واجب الحفظ؛ لكن عبارة «متننا» و«لا نغير» داخل شرح السورة أقرب لتعليمات الإنتاج. يُختار إحلال واحد مشترك مع B13 لا يلمس أي مقتطف.",
+      "witnesses": [
+        {
+          "page": 248,
+          "line": 60,
+          "surah_number": 12,
+          "verse": "١١٠",
+          "old_exact": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0248-01",
+          "page": 248,
+          "line": 60,
+          "old_exact": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى.",
+          "new_exact": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة.",
+          "old_byte_start": 12612,
+          "old_byte_end": 12782,
+          "old_utf8_bytes": 170,
+          "new_utf8_bytes": 202,
+          "intended_occurrences": 1,
+          "reason": "الإحلال الواحد لـA10 وB13 يخرج من صيغة «متننا» وقواعد الإدراج إلى خطاب للقارئ، مع فصل القراءات المنقولة عن الرسم المختار.",
+          "preserved_meaning_and_evidence": "يبقى تفسير عائشة في البخاري ٤٦٩٥ وأقوال الطبري وابن كثير في الضمائر والقراءات، ويظل الغلاف التالي ﴿جَآءَهُمْ نَصْرُنَا...﴾ وكل حروفه والاحتراز من تعيين الفرج أو العقوبة كما هي."
+        }
+      ],
+      "linked_ids": [
+        "B13-N248-060"
+      ]
+    },
+    {
+      "id": "B13-N248-060",
+      "page": 248,
+      "linked_pages": [
+        248
+      ],
+      "decision": "Revise",
+      "reason": "المصدر B13 يشهد لنفس نص A10 في ص٢٤٨ س٦٠، ولا يستقل بإحلال ثانٍ. ينتقل التعبير من ضبط ملفات العرض إلى شرح ثبوت لفظ حفص وأوجه القراءة مع صون أثر عائشة واحتراز عدم تعيين فرج أو عذاب معاصر.",
+      "witnesses": [
+        {
+          "page": 248,
+          "line": 60,
+          "surah_number": 12,
+          "verse": "١١٠",
+          "old_exact": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0248-01",
+          "page": 248,
+          "line": 60,
+          "old_exact": "والكلمة في متننا جاءت **كما في العرض المتصل لحفص**؛ لا نغيّر حرفًا أو ضبطًا بسبب شرح قراءة أخرى.",
+          "new_exact": "ونقرأ لفظ الآية هنا كما ورد برواية حفص؛ أما ما يذكره أهل التفسير من قراءات أخرى فلا نبدّل به لفظ الآية المعروضة.",
+          "old_byte_start": 12612,
+          "old_byte_end": 12782,
+          "old_utf8_bytes": 170,
+          "new_utf8_bytes": 202,
+          "intended_occurrences": 1,
+          "reason": "الإحلال الواحد لـA10 وB13 يخرج من صيغة «متننا» وقواعد الإدراج إلى خطاب للقارئ، مع فصل القراءات المنقولة عن الرسم المختار.",
+          "preserved_meaning_and_evidence": "يبقى تفسير عائشة في البخاري ٤٦٩٥ وأقوال الطبري وابن كثير في الضمائر والقراءات، ويظل الغلاف التالي ﴿جَآءَهُمْ نَصْرُنَا...﴾ وكل حروفه والاحتراز من تعيين الفرج أو العقوبة كما هي."
+        }
+      ],
+      "linked_ids": [
+        "A10-P0248"
+      ]
+    },
+    {
+      "id": "B13-N249-014",
+      "page": 249,
+      "linked_pages": [
+        249
+      ],
+      "decision": "Revise",
+      "reason": "وصف إخفاق استخراج بسملة الرعد عبر Quran.com عمل توثيقي يجب أن يبقى في سجل المصادر لا في نثر القارئ. الإحلال يقتصر على جملة الفحص ولا يمس بسملة ﴿﴾ أو وصف استقلالها وعدم ترقيمها.",
+      "witnesses": [
+        {
+          "page": 249,
+          "line": 14,
+          "surah_number": 13,
+          "verse": "بسملة افتتاح قبل ١",
+          "old_exact": "نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0249-01",
+          "page": 249,
+          "line": 14,
+          "old_exact": "نصها العربي قوبل بشاهد نَحفَظ للصفحة ٢٤٩، لأن استخراج Quran.com أظهر ترجمة البسملة في هذا الموضع لا السطر العربي نفسه. ",
+          "new_exact": "",
+          "old_byte_start": 1498,
+          "old_byte_end": 1706,
+          "old_utf8_bytes": 208,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "حذف تقرير عن أداة استخراج شاهد من نثر القارئ؛ تفاصيل اختلاف العرض تبقى في سجل المصادر والتحقق.",
+          "preserved_meaning_and_evidence": "بسملة الرعد مستقلة وغير مرقمة، ولا ربع أو سجدة فيها؛ رقم الآية ١ والخمس آيات في الصفحة محفوظة، والبسملة القرآنية نفسها خارج الإحلال."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0249-L058-B11586",
+      "page": 249,
+      "linked_pages": [
+        249
+      ],
+      "decision": "Keep",
+      "reason": "قول «داخل القوس القرآني» مفيد لتمييز ۞ ربع الحزب قبل أول لفظ من الرعد ١٣:٥، وليس علامة وقف ولا رقم آية؛ لم يتحول إلى تعليمات تنفيذ أو تعديل. يبقى مثال الاستغراب من إنكار البعث والتفسيران محفوظين.",
+      "witnesses": [
+        {
+          "page": 249,
+          "line": 58,
+          "surah_number": 13,
+          "verse": "٥",
+          "old_exact": "داخل القوس"
+        }
+      ],
+      "replacements": [],
+      "linked_ids": []
+    },
+    {
+      "id": "AM-P0249-L062-B13214",
+      "page": 249,
+      "linked_pages": [
+        249
+      ],
+      "decision": "Revise",
+      "reason": "جملة «وتنتهي الصفحة هنا» وحجز ١٣:٦ لغة تنظيم ملف، لكن جمع المغفرة وشدة العقاب بعد وعيد ١٣:٥ وصل تفسيري مهم لا يجوز إسقاطه. يُعاد وصل المعنى طبيعيًا من غير تغيير آية أو تعيين مصير أحد.",
+      "witnesses": [
+        {
+          "page": 249,
+          "line": 62,
+          "surah_number": 13,
+          "verse": "٥",
+          "old_exact": "تنتهي الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0249-02",
+          "page": 249,
+          "line": 62,
+          "old_exact": "وتنتهي الصفحة هنا، أما الرعد 6 وما بعدها فموضعه الصفحة التالية، وفيه بيان اجتماع مغفرة الله وشدة عقابه.",
+          "new_exact": "وبعد هذا الوعيد تأتي الآية التالية بذكر مغفرة الله مع شدة عقابه؛ فلا يُفصل هذا السياق عن سعة رحمته.",
+          "old_byte_start": 13212,
+          "old_byte_end": 13399,
+          "old_utf8_bytes": 187,
+          "new_utf8_bytes": 179,
+          "intended_occurrences": 1,
+          "reason": "استبدال توقف ملف الصفحة بربط تفسيري بين الرعد ١٣:٥ و١٣:٦، مع بقاء الاحتراز من تنزيل الوعيد على شخص بعينه.",
+          "preserved_meaning_and_evidence": "تُصان آية الوعيد المحمية وعلاقة الوعيد بسعة مغفرة الله وشدة عقابه في الآية التالية؛ لا حكم على فرد أو مصيبة دنيوية."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B13-N251-025",
+      "page": 251,
+      "linked_pages": [
+        251
+      ],
+      "decision": "Revise",
+      "reason": "«أثبتنا العلامة» و«لها تحقيق مستقل» تصفان عمل المدقق. يبقى تعليم القارئ بوجود سجدة ۩ وموضعها قبل رقم ١٣:١٥ وفصل معنى الخضوع عن تفصيل الأحكام الفقهية.",
+      "witnesses": [
+        {
+          "page": 251,
+          "line": 25,
+          "surah_number": 13,
+          "verse": "١٥",
+          "old_exact": "أثبتنا العلامة داخل الآية قبل رقمها"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J07-P0251-01",
+          "page": 251,
+          "line": 25,
+          "old_exact": "أثبتنا العلامة داخل الآية قبل رقمها؛ أما تفاصيل أحكام سجود التلاوة للمكلّفين ومواضع الخلاف الفقهي، فلها تحقيق مستقل، وليست هي موضوع هذه الفقرة.",
+          "new_exact": "موضعها هنا قبل رقم الآية، أما أحكام سجود التلاوة للمكلّفين والخلاف الفقهي فيها فلها تفصيل عند أهل العلم، وليست موضوع هذه الفقرة.",
+          "old_byte_start": 4723,
+          "old_byte_end": 4986,
+          "old_utf8_bytes": 263,
+          "new_utf8_bytes": 234,
+          "intended_occurrences": 1,
+          "reason": "إخراج «أثبتنا» و«تحقيق مستقل» من خطاب القارئ دون التوسع في فقه سجود التلاوة.",
+          "preserved_meaning_and_evidence": "تبقى علامة ۩ داخل الغلاف في الرعد ١٣:١٥ قبل الرقم، والخضوع العام للخلق، وفصل معنى الآية عن فتوى شخصية في سجود التلاوة."
+        }
+      ],
+      "linked_ids": []
+    }
+  ],
+  "counts": {
+    "batch_ids": 20,
+    "unique_canonical_pages": 12,
+    "witnesses": 25,
+    "Keep": 5,
+    "Revise": 15,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0,
+    "unique_proposed_patches": 15,
+    "shared_patch_ids": 2,
+    "governing_reader_identities_verified": 12,
+    "final_report_identities_verified": 12,
+    "verification_identities_verified": 12,
+    "linked_context_readers_verified": 8,
+    "pre_J07_ids_adjudicated": 92,
+    "cumulative_ids_adjudicated": 112,
+    "cumulative_denominator": 275
+  },
+  "protected_scope_checks": {
+    "identity_method": "Direct GitHub fetch_file at pinned production commit; compared server Git blob SHA-1 and measured UTF-8 size for every 12 reader, 12 final report and 12 verification file, full bytes read to EOF (36/36).",
+    "queue_register": "Queue J07 IDs 20/20 uniquely matched to the pinned 937-item register; no display-only record adjudicated.",
+    "actual_witnesses": "25/25 author-prose and metadata contextual witnesses located at their exact line with one literal match; eight A-MERGE byte witnesses matched the exact original byte span and Git blob.",
+    "replacement_byte_integrity": "15 unique proposed patches each one occurrence, original zero-based UTF-8 half-open offset, correct old/new byte lengths; no intra-page overlaps; calculated on the pinned governing reader only, never on draft/main or virtual future copy.",
+    "protected_spans": "All old_exact replacement spans exclude numbered V, basmalas, U+06DE quarter, U+06E9 sajdah, U+06EB performance sign, Quran quotations and guillemets, literal hadith quotation, protected names/attributions, titles and historical display/footer metadata.",
+    "quran_and_hadith": "No proposed change to scripture or literal reports. The Quran quote «لَا تَأْمَ۫نَّا» and U+06EB preceding the 236:65 edit stay byte identical. In 248:60, the linked patch is only before the Quran quotation and preserves Aisha’s Bukhari 4695 attribution. The 249 independent basmala and quarter and 251 sajdah stay unchanged.",
+    "line_endings": "No old/new replacement contains LF; the historical terminal-LF property of 242 (absent) and the others (present) is unchanged because no reader files were written.",
+    "linked_patch_ids": {
+      "J07-P0236-02": [
+        "A10-P0236",
+        "AM-P0236-L057-B12008"
+      ],
+      "J07-P0248-01": [
+        "A10-P0248",
+        "B13-N248-060"
+      ]
+    },
+    "context_readers": [
+      232,
+      235,
+      238,
+      240,
+      244,
+      247,
+      250,
+      252
+    ],
+    "baseline_read_only": true,
+    "patches_executed": 0,
+    "display_only_out_of_scope": 662,
+    "human_sharia_review": "Pending independent scholarly review, printed mushaf/QCF font/RTL rendering, and owner approval before any publication."
+  },
+  "unresolved": []
+}
