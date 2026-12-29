@@ -1,0 +1,890 @@
+{
+  "batch_id": "J17",
+  "source_register_commit": "bbcde717ea7e2c88cd0708e8177906b7215aca4c",
+  "queue_commit": "632f8e203b4616f4aa93f87d752e31a17d6573d8",
+  "production_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "identities": [
+    {
+      "page": 531,
+      "reader_path": "pages/p0531/reviewed-v2.md",
+      "reader_git_blob": "a0458059539a630767a29b888475734dfe572759",
+      "reader_bytes": 21432,
+      "final_report_path": "pages/p0531/final-check.md",
+      "final_report_git_blob": "9a643bbf75af137c20820fd435d227d25907feca",
+      "final_report_bytes": 51904,
+      "verification_path": "pages/p0531/verification-v2.md",
+      "verification_git_blob": "3ddb98f5018ec54481f6fbe1185059a98d374979",
+      "verification_bytes": 105131
+    },
+    {
+      "page": 532,
+      "reader_path": "pages/p0532/reviewed-v2.md",
+      "reader_git_blob": "eca1bc49f927331ecf7e40d0a9a7f90dd591be49",
+      "reader_bytes": 23260,
+      "final_report_path": "pages/p0532/final-check.md",
+      "final_report_git_blob": "19ec9cdfc1b78ceb3feedee210d64e671b4a0cbc",
+      "final_report_bytes": 54476,
+      "verification_path": "pages/p0532/verification-v2.md",
+      "verification_git_blob": "4859cc751907e500eae5de880aff5b0aff88c72c",
+      "verification_bytes": 99872
+    },
+    {
+      "page": 533,
+      "reader_path": "pages/p0533/reviewed-v2.md",
+      "reader_git_blob": "562df5f5d443afc1c4dabff84aa9218ef8830149",
+      "reader_bytes": 18919,
+      "final_report_path": "pages/p0533/final-check.md",
+      "final_report_git_blob": "331a73e0c2318e3bda23a4780ded4513797671fe",
+      "final_report_bytes": 57005,
+      "verification_path": "pages/p0533/verification-v2.md",
+      "verification_git_blob": "38406c12dc6177f99cbaff46b79de973707e6969",
+      "verification_bytes": 101510
+    },
+    {
+      "page": 536,
+      "reader_path": "pages/p0536/reviewed-v2.md",
+      "reader_git_blob": "82ca9769d162c3d914c8246279de21a3ed038da3",
+      "reader_bytes": 17520,
+      "final_report_path": "pages/p0536/final-check.md",
+      "final_report_git_blob": "95818e43c69a0418711f109a2651f0537e477847",
+      "final_report_bytes": 76756,
+      "verification_path": "pages/p0536/verification-v2.md",
+      "verification_git_blob": "4a7a1f1f4fa6fe86d9252e9923391a0eda3f1fe4",
+      "verification_bytes": 76181
+    },
+    {
+      "page": 537,
+      "reader_path": "pages/p0537/reviewed-v2.md",
+      "reader_git_blob": "be209ec7b581786a9abd17154c71119fad389c23",
+      "reader_bytes": 19082,
+      "final_report_path": "pages/p0537/final-check.md",
+      "final_report_git_blob": "35c4b54856733f9bc7fdffe4fb9978fd2f3e8b63",
+      "final_report_bytes": 70995,
+      "verification_path": "pages/p0537/verification-v2.md",
+      "verification_git_blob": "7d4013e6a4b1c29b90d453683060c2fc80fdbaf1",
+      "verification_bytes": 102143
+    },
+    {
+      "page": 540,
+      "reader_path": "pages/p0540/reviewed-v2.md",
+      "reader_git_blob": "9606962ab4e14886a9607a0335edc4eaae33bbd9",
+      "reader_bytes": 20970,
+      "final_report_path": "pages/p0540/final-check.md",
+      "final_report_git_blob": "55a8dcf31a3b23f88d7a1a816ff6c828f3128cd8",
+      "final_report_bytes": 64070,
+      "verification_path": "pages/p0540/verification-v2.md",
+      "verification_git_blob": "c1ee725e5004822b4165e9e78e87a1ecb87c414e",
+      "verification_bytes": 81676
+    },
+    {
+      "page": 541,
+      "reader_path": "pages/p0541/reviewed-v2.md",
+      "reader_git_blob": "c55767119c2baf1e90d156a5a60cf19ae53845bf",
+      "reader_bytes": 20097,
+      "final_report_path": "pages/p0541/final-check.md",
+      "final_report_git_blob": "db45a4583ee535166f379ac37f1d61437b7ac907",
+      "final_report_bytes": 47753,
+      "verification_path": "pages/p0541/verification-v2.md",
+      "verification_git_blob": "2d6776d09dd4c2e4aeb7f1a9c2ca9109a1768c7b",
+      "verification_bytes": 85339
+    },
+    {
+      "page": 543,
+      "reader_path": "pages/p0543/reviewed-v2.md",
+      "reader_git_blob": "62e12cf9b1d0591e13f464c79a09c5547e8dc7dd",
+      "reader_bytes": 17924,
+      "final_report_path": "pages/p0543/final-check.md",
+      "final_report_git_blob": "4baf8601ae81a778f7c0fa527d3fd7550add98d3",
+      "final_report_bytes": 38775,
+      "verification_path": "pages/p0543/verification-v2.md",
+      "verification_git_blob": "42bc2a057a73d03df676c67a83779947925997d4",
+      "verification_bytes": 72453
+    },
+    {
+      "page": 544,
+      "reader_path": "pages/p0544/reviewed-v2.md",
+      "reader_git_blob": "a0337b290839bfaaf90c903b45e4dae2ecdad1f6",
+      "reader_bytes": 22016,
+      "final_report_path": "pages/p0544/final-check.md",
+      "final_report_git_blob": "f881f1c014ac5574456a9dfa7d2afda3a508fc82",
+      "final_report_bytes": 59156,
+      "verification_path": "pages/p0544/verification-v2.md",
+      "verification_git_blob": "15e23460510597b41b89fc7c0151d8864b6578cd",
+      "verification_bytes": 103425
+    },
+    {
+      "page": 546,
+      "reader_path": "pages/p0546/reviewed-v2.md",
+      "reader_git_blob": "cb3fb4a87fecb9caa4e6346928228a344b7cc83a",
+      "reader_bytes": 22068,
+      "final_report_path": "pages/p0546/final-check.md",
+      "final_report_git_blob": "ae0539ccdd2a81af8c14a72aa44019eaacf81943",
+      "final_report_bytes": 48640,
+      "verification_path": "pages/p0546/verification-v2.md",
+      "verification_git_blob": "d67f2481b6d9e476ae7c994ab30aa2b566e58840",
+      "verification_bytes": 94451
+    },
+    {
+      "page": 547,
+      "reader_path": "pages/p0547/reviewed-v2.md",
+      "reader_git_blob": "a5bd5a3001654e731bf77a815d9f56913ed2918f",
+      "reader_bytes": 20985,
+      "final_report_path": "pages/p0547/final-check.md",
+      "final_report_git_blob": "4a037165f2b2f5fb3673ab6300964ae55a2ec94c",
+      "final_report_bytes": 54507,
+      "verification_path": "pages/p0547/verification-v2.md",
+      "verification_git_blob": "4be1728bd84beb37530f30965d54e32640b55a8b",
+      "verification_bytes": 90087
+    },
+    {
+      "page": 549,
+      "reader_path": "pages/p0549/reviewed-v2.md",
+      "reader_git_blob": "3bed461ac188461a40b35eb72159ea7db9dde688",
+      "reader_bytes": 20020,
+      "final_report_path": "pages/p0549/final-check.md",
+      "final_report_git_blob": "470160eb657f4b7315d6c06253fd5a0b0afeaa24",
+      "final_report_bytes": 53132,
+      "verification_path": "pages/p0549/verification-v2.md",
+      "verification_git_blob": "0da95dced5286478b525d025cc25923ba0794486",
+      "verification_bytes": 87080
+    }
+  ],
+  "decisions": [
+    {
+      "id": "B00-F531-01",
+      "page": 531,
+      "linked_pages": [
+        531
+      ],
+      "decision": "Revise",
+      "reason": "في القمر 54:53 النص يربط الكتابة الإلهية بصغائر الأعمال. عبارة «اللفظ المفتوح هناك» والتوجيه «لا نبدله» يخاطبان المراجع الفني؛ مقترحان محصوران حول لفظ ابن ماجه 4243، بحيث تبقى العبارة المنقولة بين «» بايتًا ببايت في موضعها ولا يُفتى بصحة السند.",
+      "witnesses": [
+        {
+          "page": 531,
+          "line": 23,
+          "surah_number": 54,
+          "verse": "٥٣",
+          "old_exact": "وفي ابن ماجه (٤٢٤٣) وصية لعائشة رضي الله عنها باجتناب محقرات الأعمال؛ واللفظ المفتوح هناك «مُحَقَّرَاتِ الأَعْمَالِ»، فلا نبدّله بلفظ آخر وننسبه إلى طريقه."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0531-01",
+          "page": 531,
+          "line": 23,
+          "old_exact": "وصية لعائشة رضي الله عنها باجتناب محقرات الأعمال؛ واللفظ المفتوح هناك ",
+          "new_exact": "وصية لعائشة رضي الله عنها باجتناب ",
+          "old_byte_start": 3681,
+          "old_byte_end": 3810,
+          "old_utf8_bytes": 129,
+          "new_utf8_bytes": 62,
+          "intended_occurrences": 1,
+          "reason": "حذف تكرار اسم اللفظ ومقدمة تقرير الفتح قبل الحديث المحمي؛ الإحالة إلى ابن ماجه وعائشة محفوظة.",
+          "preserved_meaning_and_evidence": "يبقى لفظ رواية ابن ماجه ٤٢٤٣ «مُحَقَّرَاتِ الأَعْمَالِ» بحروفه وحركاته، واسم عائشة رضي الله عنها والعزو، ومثال الكلمة والخير والذنوب الصغيرة، ولا تضاف درجة حديثية قطعية. لا تغيير لأي قرآن أو حديث مقتبس."
+        },
+        {
+          "patch_id": "J17-P0531-02",
+          "page": 531,
+          "line": 23,
+          "old_exact": "، فلا نبدّله بلفظ آخر وننسبه إلى طريقه.",
+          "new_exact": "؛ يعني الأعمال التي قد يستهين بها الإنسان.",
+          "old_byte_start": 3861,
+          "old_byte_end": 3931,
+          "old_utf8_bytes": 70,
+          "new_utf8_bytes": 76,
+          "intended_occurrences": 1,
+          "reason": "استبدال أمر عدم تبديل لفظ المصدر بتفسير معنى المحقّرات بعد الاقتباس المحمي.",
+          "preserved_meaning_and_evidence": "يبقى لفظ رواية ابن ماجه ٤٢٤٣ «مُحَقَّرَاتِ الأَعْمَالِ» بحروفه وحركاته، واسم عائشة رضي الله عنها والعزو، ومثال الكلمة والخير والذنوب الصغيرة، ولا تضاف درجة حديثية قطعية. لا تغيير لأي قرآن أو حديث مقتبس."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F531-02",
+      "page": 531,
+      "linked_pages": [
+        531
+      ],
+      "decision": "Revise",
+      "reason": "المقطع يذكر فعلًا الخلاف بين السعدي وابن كثير والقرطبي وبعض مصاحف العرض في مكية الرحمن ومدنيتها، فالجملة «ولذلك تُذكر الأقوال» تعليل لقرار المحرر لا شرح إضافي. حذفها وحدها لا يُسقط قائلًا ولا ترجيح القرطبي ولا مقصد السورة.",
+      "witnesses": [
+        {
+          "page": 531,
+          "line": 43,
+          "surah_number": 55,
+          "verse": "مطلع السورة قبل ٥٥:١",
+          "old_exact": "ولذلك تُذكر الأقوال بوضوح بدل إخفاء الخلاف."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0531-03",
+          "page": 531,
+          "line": 43,
+          "old_exact": " ولذلك تُذكر الأقوال بوضوح بدل إخفاء الخلاف.",
+          "new_exact": "",
+          "old_byte_start": 7627,
+          "old_byte_end": 7707,
+          "old_utf8_bytes": 80,
+          "new_utf8_bytes": 0,
+          "intended_occurrences": 1,
+          "reason": "حذف تعليل مهني سبق أن قدّم قبله الخلاف والترجيح كاملًا.",
+          "preserved_meaning_and_evidence": "تبقى السورة باسم الرحمن، والمكية عند السعدي وابن كثير، والأقوال والترجيح عند القرطبي، ونسبة تصنيف مدني إلى بعض المصادر الرقمية من غير جزم بمذهب واحد، ومقصد نعم الله والوعد والوعيد."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F531-03",
+      "page": 531,
+      "linked_pages": [
+        531
+      ],
+      "decision": "Revise",
+      "reason": "ذكر وجه الجر ووجه الرفع في «الريحان» لازم، لكن «لا نبدّل حركة المصحف» أمر تحرير للكاتب. جملة قارئية تبيّن أن القراءة المعروضة عن حفص بالرفع، من غير نسخ أحد الوجهين أو إلزام القارئ بقرار تقني.",
+      "witnesses": [
+        {
+          "page": 531,
+          "line": 101,
+          "surah_number": 55,
+          "verse": "١٢",
+          "old_exact": "وفي القراءات أيضًا وجه بالجر في الريحان ووجه بالرفع، لكن نص حفص المعروض هنا مرفوع، فلا نُبدّل حركة المصحف بسبب ترجيح تفسير آخر."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0531-04",
+          "page": 531,
+          "line": 101,
+          "old_exact": "لكن نص حفص المعروض هنا مرفوع، فلا نُبدّل حركة المصحف بسبب ترجيح تفسير آخر.",
+          "new_exact": "والقراءة التي تقرؤها هنا برواية حفص بالرفع، مع بقاء الوجه الآخر مذكورًا في التفسير.",
+          "old_byte_start": 16680,
+          "old_byte_end": 16814,
+          "old_utf8_bytes": 134,
+          "new_utf8_bytes": 152,
+          "intended_occurrences": 1,
+          "reason": "التحول من أمر حفظ حركة النص إلى بيان قراءة حفص بالرفع مع استمرار ذكر قراءة الجر.",
+          "preserved_meaning_and_evidence": "تبقى آية الرحمن 55:12 ومقتطف «وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ» وأوجه التفسير في الريحان وقراءة الرفع والجر، ولا تغيير لأي حركة أو رسم."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F531-04",
+      "page": 531,
+      "linked_pages": [
+        531
+      ],
+      "decision": "Revise",
+      "reason": "بعد تكرار «فبأي آلاء ربكما تكذبان» في الرحمن 55:16، السطر يشرح اختلاف أثر التكرار بحسب موقعه؛ إيقاع الإنهاء التقني «هذه الصفحة تقف» و«نواصل» لا يضيف معنى. البديل يحفظ امتداد تعداد النعم وعودة السؤال في مواضع أخرى.",
+      "witnesses": [
+        {
+          "page": 531,
+          "line": 123,
+          "surah_number": 55,
+          "verse": "١٦",
+          "old_exact": "وما بعدها من السورة سيزيد تعداد الآلاء؛ لكن هذه الصفحة تقف عند الآية السادسة عشرة، ونواصل من الآية التالية في الصفحة القادمة."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0531-05",
+          "page": 531,
+          "line": 123,
+          "old_exact": "وما بعدها من السورة سيزيد تعداد الآلاء؛ لكن هذه الصفحة تقف عند الآية السادسة عشرة، ونواصل من الآية التالية في الصفحة القادمة.",
+          "new_exact": "ومع الآيات التي بعدها تواصل السورة تعداد نعم الله، ويعود هذا السؤال ليذكّرك بكل نعمة في موضعها.",
+          "old_byte_start": 21015,
+          "old_byte_end": 21243,
+          "old_utf8_bytes": 228,
+          "new_utf8_bytes": 173,
+          "intended_occurrences": 1,
+          "reason": "وصل لازمة السورة بمزيد تعداد النعم من غير تقرير ملف الصفحة أو نقل متن جديد.",
+          "preserved_meaning_and_evidence": "تبقى لازمة الرحمن بلفظها وتكرارها في موضعها؛ ويظل الربط إلى الرحمن 55:17 وما بعدها وموضع الآية 16 محفوظًا، بلا إدخال آية تالية في متن 531."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F532-01",
+      "page": 532,
+      "linked_pages": [
+        532
+      ],
+      "decision": "Revise",
+      "reason": "في الرحمن 55:29 تأتي رواية ابن ماجه 202 مرفوعة، مع نقل موقوف عن أبي الدرداء. «النسخة المعروضة» و«فنبقي» أحكام فحص غير لازمة للقارئ؛ البديل يعرّف الفرق الإسنادي ويعزو تحسين الرواية إلى المحقق دون إيهام اتفاق أو توحيد مرفوع بموقوف.",
+      "witnesses": [
+        {
+          "page": 532,
+          "line": 84,
+          "surah_number": 55,
+          "verse": "٢٩",
+          "old_exact": "وحسّنه محقق سنن ابن ماجه في النسخة المعروضة، وذُكر أيضًا موقوفًا على أبي الدرداء؛ فنبقي التمييز بين الروايتين."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0532-01",
+          "page": 532,
+          "line": 84,
+          "old_exact": "وحسّنه محقق سنن ابن ماجه في النسخة المعروضة، وذُكر أيضًا موقوفًا على أبي الدرداء؛ فنبقي التمييز بين الروايتين.",
+          "new_exact": "وحسّنه محقق سنن ابن ماجه، ورُوي أيضًا موقوفًا على أبي الدرداء من كلامه؛ فله رواية مرفوعة إلى النبي ﷺ وأخرى موقوفة على الصحابي.",
+          "old_byte_start": 13140,
+          "old_byte_end": 13342,
+          "old_utf8_bytes": 202,
+          "new_utf8_bytes": 230,
+          "intended_occurrences": 1,
+          "reason": "حفظ تحسين المحقق والفصل الصريح بين المرفوع والموقوف دون عبارة النسخة المعروضة.",
+          "preserved_meaning_and_evidence": "يبقى نص الحديث المنقول كاملًا بين «»، واسم أبي الدرداء، ورقم ابن ماجه ٢٠٢، والتحسين منسوبًا إلى محقق السنن، والتمييز بين المرفوع والموقوف، دون جزم جديد بصحة جميع الطرق."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B00-F532-02",
+      "page": 532,
+      "linked_pages": [
+        532
+      ],
+      "decision": "Revise",
+      "reason": "الرحمن 55:31 و«سنفرغ لكم» شُرح بالفعل في س94 بنفي انشغال الله بشيء عن شيء، وفي س96 بالجزاء؛ السطر 98 يعيد النفي نفسه حرفيًا فيؤخر الفائدة الجديدة. إعادة موضعية تحفظ ميقات الحساب، وعجز المنصب والمال عن إسقاط السؤال، وعلم الله بكل عمل، وبقاء فرصة التوبة والعمل.",
+      "witnesses": [
+        {
+          "page": 532,
+          "line": 98,
+          "surah_number": 55,
+          "verse": "٣١",
+          "old_exact": "وجملة سنفرغ لكم ما تعني أن الله يترك شؤون خلقه في وقت ويشتغل بهم في وقت آخر، بل تخبر أن للحساب ميقاتًا يقع فيه ما سبق أن قضاه الله. والإنسان يومها لا يأتي معه منصب يمنع السؤال، ولا مال يبدل ما كتبه الله عليه، ويعلم أن ربّه لم يغفل عن شيء. وهذا يجعل الإنذار من الآن ذا معنى: باب العمل لا يزال مفتوحًا."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0532-02",
+          "page": 532,
+          "line": 98,
+          "old_exact": "وجملة سنفرغ لكم ما تعني أن الله يترك شؤون خلقه في وقت ويشتغل بهم في وقت آخر، بل تخبر أن للحساب ميقاتًا يقع فيه ما سبق أن قضاه الله. والإنسان يومها لا يأتي معه منصب يمنع السؤال، ولا مال يبدل ما كتبه الله عليه، ويعلم أن ربّه لم يغفل عن شيء. وهذا يجعل الإنذار من الآن ذا معنى: باب العمل لا يزال مفتوحًا.",
+          "new_exact": "وللحساب ميقات قضاه الله، ولا يملك إنسان يومها منصبًا يحميه من السؤال، ولا مالًا يبدّل به ما كُتب عليه. والله ما غفل عن شيء من عمله؛ ولهذا جاء الإنذار قبل فوات الأوان: ما زال عندك اليوم وقت تتوب وتصلح ما قصّرت فيه.",
+          "old_byte_start": 15178,
+          "old_byte_end": 15712,
+          "old_utf8_bytes": 534,
+          "new_utf8_bytes": 382,
+          "intended_occurrences": 1,
+          "reason": "رفع إعادة النفي العقدي السابق مع إبقاء موعد الحساب والعلم بالعمل وعدم إغناء المال والمنصب وفسحة التوبة.",
+          "preserved_meaning_and_evidence": "س94 يبقى كاملًا في إثبات أن الله لا يشغله شأن عن شأن وأن الحساب في موعده؛ تحفظ فائدة س98 عن الكتابة والجزاء وطلب التوبة والعمل، ولا يمسّ مقتطف الآية أو تنزيه الله عن الانشغال."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0533",
+      "page": 533,
+      "linked_pages": [
+        533
+      ],
+      "decision": "Revise",
+      "reason": "عبارة «يختم نطاق الصفحة» تتناول إدارة الملف، بينما موضع الرحمن 55:67 يعيد اللازمة القرآنية بعد وصف عيني الجنتين. يكفي «يعود السؤال نفسه» دون قصّ شيء من وصف ابن كثير والسعدي أو تقليل قيمة تكرار الآية.",
+      "witnesses": [
+        {
+          "page": 533,
+          "line": 123,
+          "surah_number": 55,
+          "verse": "٦٧",
+          "old_exact": "يختم نطاق الصفحة بالسؤال نفسه"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0533-01",
+          "page": 533,
+          "line": 123,
+          "old_exact": "يختم نطاق الصفحة بالسؤال نفسه",
+          "new_exact": "يعود السؤال نفسه",
+          "old_byte_start": 18355,
+          "old_byte_end": 18409,
+          "old_utf8_bytes": 54,
+          "new_utf8_bytes": 30,
+          "intended_occurrences": 1,
+          "reason": "استبدال اصطلاح نطاق الملف برجوع السؤال القرآني المقصود بعد وصف الجنتين.",
+          "preserved_meaning_and_evidence": "يبقى تكرار «فبأي آلاء ربكما تكذبان» في موضع 55:67، وفصل السعدي وابن كثير بين وصف النضخ والجري ومرتبة الجنتين، وفتح باب الرجاء والعمل من غير وعود جزاف."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0536",
+      "page": 536,
+      "linked_pages": [
+        536
+      ],
+      "decision": "Revise",
+      "reason": "الواقعة 56:76 تعظم القسم، وجوابه يأتي في الآيات التالية. وصف «تتوقف الصفحة عند كلمة عظيم» و«نبقيه لموضعه» ينقل إجراء قصّ الملف. البديل يحافظ على التسلسل من الجزاء وإنكار البعث إلى تعظيم القسم، ولا يستبق نصّ جوابه.",
+      "witnesses": [
+        {
+          "page": 536,
+          "line": 105,
+          "surah_number": 56,
+          "verse": "٧٦",
+          "old_exact": "وهنا تتوقف الصفحة عند كلمة عظيم"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0536-01",
+          "page": 536,
+          "line": 105,
+          "old_exact": "وهنا تتوقف الصفحة عند كلمة عظيم. أما جواب القسم ومقصده فيأتي بعد هذه الصفحة، فنبقيه لموضعه؛ كما بدأت الصفحة بخبر الجزاء الذي سبقه إنكار البعث، تنتهي بتعظيم القسم الذي سيأتي بيانه لاحقًا.",
+          "new_exact": "وعند قوله تعالى عن القسم إنه عظيم، تتأمل وقع هذا التعظيم؛ وجواب القسم ومقصده يأتيان في الآيات التالية. ومن خبر الجزاء والبعث انتقل السياق إلى تعظيم هذا القسم قبل بيان ما يؤكده.",
+          "old_byte_start": 16992,
+          "old_byte_end": 17331,
+          "old_utf8_bytes": 339,
+          "new_utf8_bytes": 319,
+          "intended_occurrences": 1,
+          "reason": "الانتقال من قطع الصفحة إلى دلالة تعظيم القسم ثم جوابه في الآيات التالية.",
+          "preserved_meaning_and_evidence": "يبقى قسم الواقعة 56:75–76 وتعظيمه، وإحالة القارئ إلى سياق الجواب في 56:77 وما بعدها دون نقل لفظه إلى ص536، ولا تُمس الألفاظ أو العلامات."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0537",
+      "page": 537,
+      "linked_pages": [
+        537
+      ],
+      "decision": "Revise",
+      "reason": "ربط أسماء الله الأربعة في الحديد 57:3 بمطلع 57:4 مفيد، لكن «نترك شرحها» و«نقف هنا» توجيه ملفّي لا شرح. البديل يحفظ وصل الأسماء بما ذكره الوحي من خلق السماوات والأرض والاستواء والعلم، دون تأويل حادث ولا استباق نص الآية التالية.",
+      "witnesses": [
+        {
+          "page": 537,
+          "line": 100,
+          "surah_number": 57,
+          "verse": "٣",
+          "old_exact": "نترك شرحها إلى موضعها، ونقف هنا عند الأسماء الأربعة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0537-01",
+          "page": 537,
+          "line": 100,
+          "old_exact": "والصفحة القادمة تكمل هذا الباب بذكر خلق السماوات والأرض، واستواء الله على عرشه، وعلمه بما يلج في الأرض وما يخرج منها. نترك شرحها إلى موضعها، ونقف هنا عند الأسماء الأربعة.",
+          "new_exact": "والآيات التالية تبيّن صلة هذه الأسماء بما أخبر الله به عن خلق السماوات والأرض، واستوائه على عرشه، وعلمه بما يلج في الأرض وما يخرج منها.",
+          "old_byte_start": 18584,
+          "old_byte_end": 18893,
+          "old_utf8_bytes": 309,
+          "new_utf8_bytes": 245,
+          "intended_occurrences": 1,
+          "reason": "ربط الأسماء الحسنى بآيات الخلق والاستواء والعلم من غير حجز عمل المحرر.",
+          "preserved_meaning_and_evidence": "يبقى حديث مسلم ٢٧١٣أ الوارد في شرح الأول والآخر والظاهر والباطن كاملًا، واحتراز علو الله وتنزيهه وعدم الحلول، وذكر الاستواء على العرش والعلم في 57:4 دون إدراجها في متن 537."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B27-N537-01",
+      "page": 537,
+      "linked_pages": [
+        537
+      ],
+      "decision": "Revise",
+      "reason": "«من غير تشبيه بالله بخلقه» فيها باء زائدة تفسد تركيب التنزيه؛ حذف الباء الثانية وحده يجعل «من غير تشبيه الله بخلقه» سليمًا مع إبقاء قيد «الباطن» الذي يمنع توهم الحلول.",
+      "witnesses": [
+        {
+          "page": 537,
+          "line": 96,
+          "surah_number": 57,
+          "verse": "٣",
+          "old_exact": "هذي معاني نثبتها كما جاء بها الحديث، من غير تشبيه بالله بخلقه، ولا نفهم الباطن على أنه داخل الموجودات أو حالّ فيها."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0537-02",
+          "page": 537,
+          "line": 96,
+          "old_exact": "تشبيه بالله بخلقه",
+          "new_exact": "تشبيه الله بخلقه",
+          "old_byte_start": 17880,
+          "old_byte_end": 17912,
+          "old_utf8_bytes": 32,
+          "new_utf8_bytes": 30,
+          "intended_occurrences": 1,
+          "reason": "حذف الباء الزائدة في تشبيه الله بخلقه دون إسقاط التنزيه العقدي.",
+          "preserved_meaning_and_evidence": "تظل عبارة تنزيه الله عن التشبيه ونفي حلول الباطن في الموجودات محفوظة، والحديث النبوي المقتبس في صحيح مسلم ٢٧١٣أ وأسماء الله ومعانيها والاحترازات دون تغيير."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0540",
+      "page": 540,
+      "linked_pages": [
+        540
+      ],
+      "decision": "Revise",
+      "reason": "ثلاثة مواضع مستقلة: في س46 تقرير عن سجل مصادر حديث مسلم ٥٩٥أ، وفي س74 أمر فني بحفظ رسم قراءة «بما آتاكم»، وفي س86 وصف نهاية ملف. لكل موضع Patch مختلف، مع إبقاء قصة فقراء المهاجرين، والقراءتين بالمدّ والقصر، والسؤال العملي عن العطاء.",
+      "witnesses": [
+        {
+          "page": 540,
+          "line": 46,
+          "surah_number": 57,
+          "verse": "٢١",
+          "old_exact": "احتفظنا به في سجل المصادر"
+        },
+        {
+          "page": 540,
+          "line": 74,
+          "surah_number": 57,
+          "verse": "٢٣",
+          "old_exact": "لكننا هنا نقرأ ونحفظ الرسم الذي بين يدينا كما هو، ولا نبدّله برسم القراءة الأخرى"
+        },
+        {
+          "page": 540,
+          "line": 86,
+          "surah_number": 57,
+          "verse": "٢٤",
+          "old_exact": "وتنتهي الصفحة عند هذا المعنى"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0540-01",
+          "page": 540,
+          "line": 46,
+          "old_exact": "وفي الحديث تفصيل للرواية والذكر احتفظنا به في سجل المصادر.",
+          "new_exact": "وفي روايات الحديث تفصيلٌ للأذكار التي علّمها النبي ﷺ.",
+          "old_byte_start": 11665,
+          "old_byte_end": 11771,
+          "old_utf8_bytes": 106,
+          "new_utf8_bytes": 98,
+          "intended_occurrences": 1,
+          "reason": "التنبيه إلى تفصيل روايات الحديث بدل الإحالة إلى سجل مصادر خاص بالكاتب.",
+          "preserved_meaning_and_evidence": "لا يُمس حديث مسلم ٥٩٥أ وعزوه، ولا مقتطف الحديد 57:23 «بِمَآ ءَاتَىٰكُمْ» ووجه المدّ/القصر عند الطبري، ولا خاتمة 57:24 في البخل والغنى والقدر والسباق إلى المغفرة، ولا أي نص قرآني أو وقف."
+        },
+        {
+          "patch_id": "J17-P0540-02",
+          "page": 540,
+          "line": 74,
+          "old_exact": "لكننا هنا نقرأ ونحفظ الرسم الذي بين يدينا كما هو، ولا نبدّله برسم القراءة الأخرى.",
+          "new_exact": "واللفظ الذي تقرؤه هنا برواية حفص بالمدّ، وتُذكر قراءة القصر في التفسير من غير تغيير لفظ الآية.",
+          "old_byte_start": 18111,
+          "old_byte_end": 18258,
+          "old_utf8_bytes": 147,
+          "new_utf8_bytes": 171,
+          "intended_occurrences": 1,
+          "reason": "إثبات موضع قراءتَي المد والقصر، دون أمر بنسخ أو تغيير رسم اللفظ.",
+          "preserved_meaning_and_evidence": "لا يُمس حديث مسلم ٥٩٥أ وعزوه، ولا مقتطف الحديد 57:23 «بِمَآ ءَاتَىٰكُمْ» ووجه المدّ/القصر عند الطبري، ولا خاتمة 57:24 في البخل والغنى والقدر والسباق إلى المغفرة، ولا أي نص قرآني أو وقف."
+        },
+        {
+          "patch_id": "J17-P0540-03",
+          "page": 540,
+          "line": 86,
+          "old_exact": "وتنتهي الصفحة عند هذا المعنى:",
+          "new_exact": "ومن هنا يجي السؤال العملي:",
+          "old_byte_start": 20450,
+          "old_byte_end": 20503,
+          "old_utf8_bytes": 53,
+          "new_utf8_bytes": 47,
+          "intended_occurrences": 1,
+          "reason": "استبدال إعلان إغلاق الصفحة بسؤال عملي عن المال والعمل، مع بقاء الخلاصة.",
+          "preserved_meaning_and_evidence": "لا يُمس حديث مسلم ٥٩٥أ وعزوه، ولا مقتطف الحديد 57:23 «بِمَآ ءَاتَىٰكُمْ» ووجه المدّ/القصر عند الطبري، ولا خاتمة 57:24 في البخل والغنى والقدر والسباق إلى المغفرة، ولا أي نص قرآني أو وقف."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0541",
+      "page": 541,
+      "linked_pages": [
+        541
+      ],
+      "decision": "Revise",
+      "reason": "الحديد 57:29 و«لئلا يعلم» تحتاج بيانًا للتركيب كما فعل الطبري، لا أمرًا للمحرر بألّا يغيّر حرفًا من الملف. البديل يوضح أن اختلاف تفسير التراكيب لا يستلزم تغيير لفظ الآية أو رسمها.",
+      "witnesses": [
+        {
+          "page": 541,
+          "line": 67,
+          "surah_number": 57,
+          "verse": "٢٩",
+          "old_exact": "ولا تغيّر كلمة من نص القرآن المتصل أو رسمه"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0541-01",
+          "page": 541,
+          "line": 67,
+          "old_exact": "ولا تغيّر كلمة من نص القرآن المتصل أو رسمه.",
+          "new_exact": "ولا تستلزم تبديل لفظ الآية أو رسمها.",
+          "old_byte_start": 17823,
+          "old_byte_end": 17900,
+          "old_utf8_bytes": 77,
+          "new_utf8_bytes": 65,
+          "intended_occurrences": 1,
+          "reason": "وصف مسألة لئلا بأنها تفسير لا تبديل للفظ القرآن، دون صيغة إجراء تقني.",
+          "preserved_meaning_and_evidence": "يظل نص الحديد 57:29 وتوجيه الطبري «لكي يعلم»، ونفي تحكم أهل الكتاب في فضل الله، والاقتباس والرسم والضبط بلا تغيير، مع حفظ احتراز عدم حصر الرحمة في نسب أو لقب."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0543",
+      "page": 543,
+      "linked_pages": [
+        543
+      ],
+      "decision": "Revise",
+      "reason": "إسناد ختام المجادلة 58:11 إلى «الصفحة» وصف تخطيطي؛ استبداله بخاتمة الآية يترك المقابلة النافعة بين علم الله بالنجوى وعلمه بأعمال المجلس دون إفساد لفظ «خبير».",
+      "witnesses": [
+        {
+          "page": 543,
+          "line": 74,
+          "surah_number": 58,
+          "verse": "١١",
+          "old_exact": "وتنتهي الصفحة بقوله"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0543-01",
+          "page": 543,
+          "line": 74,
+          "old_exact": "وتنتهي الصفحة بقوله ",
+          "new_exact": "وتُختَم الآية بقوله ",
+          "old_byte_start": 17155,
+          "old_byte_end": 17192,
+          "old_utf8_bytes": 37,
+          "new_utf8_bytes": 37,
+          "intended_occurrences": 1,
+          "reason": "إسناد الإغلاق إلى خاتمة الآية نفسها لا حدّ الصفحة.",
+          "preserved_meaning_and_evidence": "يبقى المقتطف «وَٱللَّهُ بِمَا تَعْمَلُونَ خَبِيرٌ» كما هو، وشرح آداب المجالس والنجوى والعلم والعمل وحديث مسلم ٨١٧ والاحترازات دون تعديل."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "B28-N543-01",
+      "page": 543,
+      "linked_pages": [
+        543
+      ],
+      "decision": "Revise",
+      "reason": "الشدة في «يجعّل/يجعّله» ليست من الفعل المناسب للمعنى المقصود، وتثقل إيضاح الفرق بين السر المحمود والمذموم. تُزال شدتان في جملة نثرية واحدة من غير تعديل لأي قرآن أو قول أو مصدر.",
+      "witnesses": [
+        {
+          "page": 543,
+          "line": 24,
+          "surah_number": 58,
+          "verse": "٨",
+          "old_exact": "فالسرّ ما يجعّل الكلام بريئًا، ولا يجعّله مذمومًا وحده؛ العبرة بما يحمل من حق أو ظلم."
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0543-02",
+          "page": 543,
+          "line": 24,
+          "old_exact": "فالسرّ ما يجعّل الكلام بريئًا، ولا يجعّله مذمومًا وحده؛ العبرة بما يحمل من حق أو ظلم.",
+          "new_exact": "فالسرّ ما يجعل الكلام بريئًا، ولا يجعله مذمومًا وحده؛ العبرة بما يحمل من حق أو ظلم.",
+          "old_byte_start": 5325,
+          "old_byte_end": 5479,
+          "old_utf8_bytes": 154,
+          "new_utf8_bytes": 150,
+          "intended_occurrences": 1,
+          "reason": "حذف شدتين زائديتين من فعل يجعل ويجعله فقط.",
+          "preserved_meaning_and_evidence": "يظل مقتطف المجادلة 58:8 عن الإثم والعدوان ومعصية الرسول محفوظًا؛ لا يُلغى اختلاف من يُقصد بالنجوى، ولا حديث مسلم في التحية والرفق ولا شواهده، والسر لا يكون مذمومًا وحده."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0544",
+      "page": 544,
+      "linked_pages": [
+        544
+      ],
+      "decision": "Revise",
+      "reason": "بعد الحديث عن قوة الله وعزته في المجادلة 58:21، الانتقال إلى بيان صفة من يوالون الله ورسوله في 58:22 رابط صحيح؛ «نقف عند نهاية الصفحة دون أن ندخل شرحها» إدارة توزيع. جملة القارئ المقترحة تحفظ الاتصال دون نسخ الآية التالية.",
+      "witnesses": [
+        {
+          "page": 544,
+          "line": 82,
+          "surah_number": 58,
+          "verse": "٢١",
+          "old_exact": "فنقف هنا عند نهاية الصفحة دون أن ندخل شرحها"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0544-01",
+          "page": 544,
+          "line": 82,
+          "old_exact": "والآية التي تليها ستبيّن لك وصف الذين يكون ولاؤهم لله ورسوله، فنقف هنا عند نهاية الصفحة دون أن ندخل شرحها.",
+          "new_exact": "والآية التي تليها تبيّن صفة من يوالون الله ورسوله، لتصل بين وعد الغلبة وبين ما يختاره المؤمن من ولاء وثبات.",
+          "old_byte_start": 21635,
+          "old_byte_end": 21827,
+          "old_utf8_bytes": 192,
+          "new_utf8_bytes": 194,
+          "intended_occurrences": 1,
+          "reason": "وصل آية القوة والعزة بوصف أولياء الله في الآية التالية دون توجيه لإدارة الملفات.",
+          "preserved_meaning_and_evidence": "تبقى آية 58:21 وشهادة قوة الله وعزته، واحتراز عدم جعل الغلبة وعدًا آليًا لجماعة معاصرة، ومفاهيم الولاء المقيّدة بالوحي؛ لا تدخل 58:22 في الصفحة."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0546",
+      "page": 546,
+      "linked_pages": [
+        546
+      ],
+      "decision": "Revise",
+      "reason": "بعد شاهد مسلم ٢٥٧٨ وموقف إيثار الأنصار والتحذير من الشح، جملة «تختم الصفحة عند» وصف حصر ملف. لتجنّب لمس عبارة «ٱلْمُفْلِحُونَ» المنقولة حُدّد إحلالان مفصولان عنها، يعيدان معنى الفلاح إلى الوقاية من الشح وأداء الحقوق.",
+      "witnesses": [
+        {
+          "page": 546,
+          "line": 76,
+          "surah_number": 59,
+          "verse": "٩",
+          "old_exact": "بهذا تختم الصفحة عند"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0546-01",
+          "page": 546,
+          "line": 76,
+          "old_exact": "بهذا تختم الصفحة عند ",
+          "new_exact": "وبهالميزان تفهم معنى قوله تعالى ",
+          "old_byte_start": 21766,
+          "old_byte_end": 21804,
+          "old_utf8_bytes": 38,
+          "new_utf8_bytes": 59,
+          "intended_occurrences": 1,
+          "reason": "استبدال افتتاح إجرائي بمعنى الفلاح المستفاد من ختام الآية، من دون لمس النقل.",
+          "preserved_meaning_and_evidence": "يبقى لفظ «ٱلْمُفْلِحُونَ» بين علامتَي الاقتباس بايتًا ببايت، وقصص المهاجرين والأنصار والفيء وشاهد مسلم ٢٥٧٨ وواجب العدل والإيثار؛ لا إعادة صياغة للنقل."
+        },
+        {
+          "patch_id": "J17-P0546-02",
+          "page": 546,
+          "line": 76,
+          "old_exact": "، دون الدخول فيما بعدها.",
+          "new_exact": "؛ فالفلاح يتصل بسلامة القلب من الشح وبذل الحقوق.",
+          "old_byte_start": 21836,
+          "old_byte_end": 21879,
+          "old_utf8_bytes": 43,
+          "new_utf8_bytes": 87,
+          "intended_occurrences": 1,
+          "reason": "حذف توجيه عدم الدخول في الصفحة التالية مع استكمال بيان الفلاح؛ النقل بين علامتَي الاقتباس محمي.",
+          "preserved_meaning_and_evidence": "يبقى لفظ «ٱلْمُفْلِحُونَ» بين علامتَي الاقتباس بايتًا ببايت، وقصص المهاجرين والأنصار والفيء وشاهد مسلم ٢٥٧٨ وواجب العدل والإيثار؛ لا إعادة صياغة للنقل."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0547",
+      "page": 547,
+      "linked_pages": [
+        547
+      ],
+      "decision": "Revise",
+      "reason": "المثل في الحشر 59:16 يقف عند تبرّؤ الشيطان، وتأتي العاقبة في 59:17. «تقف الصفحة» ليست جزءًا من الحجة؛ البديل يقرّب أثر الوعود التي تشجّع على الباطل ثم تُترك العاقبة على صاحبها، مع وصلة حقيقية للآيات التالية.",
+      "witnesses": [
+        {
+          "page": 547,
+          "line": 90,
+          "surah_number": 59,
+          "verse": "١٦",
+          "old_exact": "وهنا تقف الصفحة عند تبرّؤ الشيطان"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0547-01",
+          "page": 547,
+          "line": 90,
+          "old_exact": "وهنا تقف الصفحة عند تبرّؤ الشيطان، وستأتي عاقبة هذا المثل في الصفحة التالية.",
+          "new_exact": "وبعد أن تبرّأ الشيطان ممن استجاب له، تكمل الآيات بيان عاقبة هذا المثل؛ فلا ينفع الإنسان وعدٌ يدفعه إلى الباطل ثم يتركه وحده.",
+          "old_byte_start": 20657,
+          "old_byte_end": 20796,
+          "old_utf8_bytes": 139,
+          "new_utf8_bytes": 225,
+          "intended_occurrences": 1,
+          "reason": "توجيه الخاتمة إلى معنى خذلان الشيطان وعاقبة المثل في الآيات التالية.",
+          "preserved_meaning_and_evidence": "يبقى مثال الشيطان والتبرؤ في الحشر 59:16، والتحفظ من إثبات قصة العابد الإسرائيلية غير الصحيحة، وعاقبة المثل في 59:17 دون إدراجها في متن ص547 أو تعيين أشخاص اليوم."
+        }
+      ],
+      "linked_ids": []
+    },
+    {
+      "id": "A22-P0549",
+      "page": 549,
+      "linked_pages": [
+        549
+      ],
+      "decision": "Revise",
+      "reason": "خاتمة دعاء إبراهيم ومن معه في الممتحنة 60:5 تصل إلى الاستشهاد بالقدوة في 60:6، ثم حدّ البرّ والعدل في 60:8. «تنتهي آيات هذه الصفحة» تخاطب ملف الإنتاج؛ البديل يحفظ اكتمال هذا المقطع دون اختصار دعاء المغفرة والتوكل.",
+      "witnesses": [
+        {
+          "page": 549,
+          "line": 88,
+          "surah_number": 60,
+          "verse": "٥",
+          "old_exact": "وبهذا الدعاء تنتهي آيات هذه الصفحة"
+        }
+      ],
+      "replacements": [
+        {
+          "patch_id": "J17-P0549-01",
+          "page": 549,
+          "line": 88,
+          "old_exact": "وبهذا الدعاء تنتهي آيات هذه الصفحة.",
+          "new_exact": "وبهذا الدعاء يكتمل هذا المقطع من خبر إبراهيم ومن معه.",
+          "old_byte_start": 19396,
+          "old_byte_end": 19460,
+          "old_utf8_bytes": 64,
+          "new_utf8_bytes": 96,
+          "intended_occurrences": 1,
+          "reason": "نقل ختام الدعاء إلى ختام المقطع القرآني، دون إعلان توقف ملف أو استيراد نص تالٍ.",
+          "preserved_meaning_and_evidence": "تبقى آيات الممتحنة 60:1–5 والدعاء ونصُّه، ومضيُّ المثال في الآيات التالية، والتمييز بين النهي عن الولاء المحرم وبين البر والعدل لغير المحارب، من غير فتوى عامة بشأن أشخاص بأعيانهم."
+        }
+      ],
+      "linked_ids": []
+    }
+  ],
+  "counts": {
+    "total_ids": 18,
+    "Keep": 0,
+    "Revise": 18,
+    "Optional": 0,
+    "Document": 0,
+    "Blocked": 0,
+    "unique_replacements": 22,
+    "witness_occurrences": 20,
+    "pages": 12,
+    "identified_files": 36,
+    "context_pages": 9
+  },
+  "protected_scope_checks": {
+    "scope": "Independent J17 adjudication on pinned production reader snapshots only; suggestions not executed or published.",
+    "queue_and_register_ids": "18/18 from queue; unique, all present in observations register; 662 display-only items excluded",
+    "pinned_source_blobs_verified": "queue, register, manifest, B00, A22, B27, corrected B28 v2, and A-MERGE documents retrieved through GitHub at pinned commits, Git blob SHA-1 and UTF-8 size checked.",
+    "production_reader_identities_verified": "12/12 blob SHA-1 and UTF-8 bytes equal manifest at pinned production.",
+    "production_final_report_identities_verified": "12/12 blob SHA-1 and UTF-8 bytes equal manifest; full content read to EOF.",
+    "production_verification_identities_verified": "12/12 blob SHA-1 and UTF-8 bytes equal manifest; full content read to EOF.",
+    "context_reader_identities_verified": "9/9 adjacent readers at production; SHA-1 and UTF-8 bytes equal manifest.",
+    "literal_witnesses_verified": "20/20 exact text one occurrence in specified physical reader line and once in whole reader. All A22 register byte spans, B27/B28 complete literal witnesses and B00 source witness spans checked.",
+    "patch_offsets_verified": "22/22 old_exact uniquely present on stipulated reader line; UTF-8 byte starts/ends are original (zero-based, half-open), each old/new length checked.",
+    "patch_ids_unique_and_spans_disjoint_per_page": true,
+    "virtual_diff_protection": "12/12 in-memory reader comparisons preserve numbered Quran lines, Quran excerpts between ﴿﴾, quotations inside «», headings, all special stop/sajda/quarter signs, physical line count and final LF; no files of candidate readers were persisted.",
+    "quoted_hadith_and_names_protected": "B00-F531-01 divided into 2 patches around unchanged «مُحَقَّرَاتِ الأَعْمَالِ»; A22-P0546 split around unchanged «ٱلْمُفْلِحُونَ». Hadith citations and source attributions retained.",
+    "page_531_dual_surah": "54:50–55 and 55:1–16 remain separate; initial surah classification retains named scholarly disagreement, not a forced Meccan/Medinan determination.",
+    "page_532_raised_stopped_hadith": "Retains attribution of grading to editor of Ibn Majah and separate mawquf wording; 55:31 explicitly retains the earlier doctrinal caveat in line 94 about God not being occupied.",
+    "page_537_divine_names": "Names first/last/apparent/hidden and Muslim 2713a quotation unchanged, including rejection of tajsim or hulul; 57:4 remains context only.",
+    "page_540_qiraat": "57:23 reading of ءَاتَىٰكُمْ by madd and alternative qasr distinguished; no Quran form changed.",
+    "page_543_two_distinct_ids": "A22-P0543 at line 74 and B28-N543-01 at line 24 have separate non-overlapping unique patch IDs; Arabic shadda correction affects prose only.",
+    "page_549_previous_closure": "M549-01 remains closed per final-check; J17 changes only the concluding procedural sentence on line 88.",
+    "no_changes_to_source_or_publication": "No GitHub writes, no modification of original Quran, production readers, application, published material, or protected headers, footers, and display-only annotations.",
+    "final_approvals": "Printed mushaf comparison, application font/RTL test, final candidate checking, human Sharia review and explicit owner approval remain separate and unperformed."
+  },
+  "unresolved": []
+}
