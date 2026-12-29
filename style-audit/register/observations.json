@@ -1347,7 +1347,7 @@
       "pages": [
         58
       ],
-      "status": "تحكيم: تصحيح لازم بعد الفحص المستقل؛ المرشح غير معتمد",
+      "status": "تحكيم: مرشح مصحح بعد الفحص المستقل — إعادة الفحص قائمة",
       "source": "style-audit/B04/mushaf-style-audit-B04-coverage.json",
       "details": {
         "id": "B04-N058-01",
@@ -1428,14 +1428,14 @@
           }
         ],
         "linked_ids": [],
-        "execution_status": "correction_required_after_independent_check",
+        "execution_status": "corrected_candidate_v2_pending_independent_check",
         "verified_witnesses": true,
         "candidate": {
-          "path": "style-audit/revisions/R01/p0058-style-revised-candidate-v1.md",
-          "git_blob": "be1c1af8e44aec9c065c1e4860ac03723f9c7914",
-          "sha256": "2adcd424756fe9f2e951d493ff923eda7c3ca229222bd753739dbfda4956d694",
-          "bytes": 15487,
-          "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+          "path": "style-audit/revisions/R01/p0058-style-revised-candidate-v2.md",
+          "git_blob": "e36c1d9b976654a6344f794c0879ee2d4385d4d2",
+          "sha256": "d026f0adb7889daabc93682a03aed150fd7407baef12679bb5ee4c7639a1d529",
+          "bytes": 15534,
+          "verification": "style-audit/revisions/R01/P0058-CORRECTION-PROOF-v2.json"
         },
         "final_review": {
           "batch": "R01",
@@ -1444,7 +1444,16 @@
           "report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.md",
           "candidate_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
           "admin_verified": true
-        }
+        },
+        "candidate_history": [
+          {
+            "path": "style-audit/revisions/R01/p0058-style-revised-candidate-v1.md",
+            "git_blob": "be1c1af8e44aec9c065c1e4860ac03723f9c7914",
+            "sha256": "2adcd424756fe9f2e951d493ff923eda7c3ca229222bd753739dbfda4956d694",
+            "bytes": 15487,
+            "verification": "style-audit/revisions/R01/PATCH-PROOF.json"
+          }
+        ]
       }
     },
     {

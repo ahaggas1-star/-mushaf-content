@@ -1,0 +1,33 @@
+{
+  "page": 58,
+  "baseline_git_blob": "94e89ad08a9c556db2eaba719b9fa0b1d6268727",
+  "baseline_sha256": "77f4e962b4bde5059bd69b3c1bb944bc08f8b1aac67e712d255c7677c852a3b9",
+  "candidate_v1_git_blob": "be1c1af8e44aec9c065c1e4860ac03723f9c7914",
+  "candidate_v2_git_blob": "e36c1d9b976654a6344f794c0879ee2d4385d4d2",
+  "candidate_v2_sha256": "d026f0adb7889daabc93682a03aed150fd7407baef12679bb5ee4c7639a1d529",
+  "candidate_v2_bytes": 15534,
+  "candidate_v2_lf": 117,
+  "candidate_v1_to_v2_inverse_exact": true,
+  "baseline_to_v2_inverse_exact": true,
+  "protected_scope_unchanged": true,
+  "old_byte_start": 982,
+  "old_byte_end": 1563,
+  "candidate_v1_span": [
+    982,
+    1443
+  ],
+  "candidate_v2_span": [
+    982,
+    1490
+  ],
+  "source_r01_final_report": "style-audit/revisions/R01/R01-final-check/mushaf-style-revision-R01-final-check.json",
+  "baseline_path": "pages/p0058/style-reviewed-v2.md",
+  "baseline_commit": "8ca6df4a46f066bfe63a0a1dcd8f0c32fe44d372",
+  "candidate_v1_path": "style-audit/revisions/R01/p0058-style-revised-candidate-v1.md",
+  "candidate_v1_commit": "5f703c83a6e4c00ed06aa87f1f4676ce9e4e206a",
+  "candidate_v2_path": "style-audit/revisions/R01/p0058-style-revised-candidate-v2.md",
+  "old_exact": "وتذكّر خبر العاقب والسيّد من رؤساء نجران اللي مرّ معنا: جاءا يريدان المباهلة، فنصح أحدهما الآخر بتركها خشية ألّا يفلحا هما ولا ذريتهما إن كان محمد ﷺ نبيًّا. فتراجعا وطلبا من النبي ﷺ رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه. رواه البخاري.",
+  "new_exact": "وتذكّر خبر العاقب والسيّد من رؤساء نجران اللي مرّ معنا: جاءا إلى النبي ﷺ يريدان المباهلة، فنصح أحدهما الآخر بتركها خشية ألّا يفلحا هما ولا ذريتهما إن كان محمد ﷺ نبيًّا. فتراجعا وطلبا من النبي ﷺ أن يبعث معهما رجلًا أمينًا، فبعث معهما أبا عبيدة بن الجراح رضي الله عنه. رواه البخاري.",
+  "status": "pending_independent_final_check",
+  "published": false
+}
